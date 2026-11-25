@@ -230,7 +230,7 @@
             Loading timer...
           </div>
         </div>
-        <button onclick="openTripwireModal()" class="hidden md:inline-flex items-center gap-1 text-[11px] font-bold text-white bg-brand-600 hover:bg-brand-500 px-3 py-1 rounded-md transition shadow-xs">
+        <button onclick="showPackageSelectionModal()" class="hidden md:inline-flex items-center gap-1 text-[11px] font-bold text-white bg-brand-600 hover:bg-brand-500 px-3 py-1 rounded-md transition shadow-xs">
           Claim $1 Tasks →
         </button>
       </div>
@@ -381,7 +381,7 @@
 
       <!-- Dual Direct CTAs (index.html Button Styles) -->
       <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <button onclick="openTripwireModal()" class="w-full sm:w-auto px-8 py-4 rounded-xl text-sm font-black bg-brand-600 hover:bg-brand-500 text-white shadow-lg shadow-brand-600/25 btn-motion transition hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+        <button onclick="showPackageSelectionModal()" class="w-full sm:w-auto px-8 py-4 rounded-xl text-sm font-black bg-brand-600 hover:bg-brand-500 text-white shadow-lg shadow-brand-600/25 btn-motion transition hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
           <span>⚡ Claim Your $1 Test Tasks</span>
           <span>→</span>
         </button>
@@ -541,7 +541,7 @@
               </div>
 
               <div class="flex items-center gap-3">
-                <button onclick="openTripwireModal()" class="px-5 py-3 rounded-xl text-xs font-black uppercase tracking-wider bg-brand-600 hover:bg-brand-500 text-white shadow-md shadow-brand-600/20 btn-motion transition hover:scale-105 active:scale-95 flex items-center gap-2">
+                <button onclick="showPackageSelectionModal()" class="px-5 py-3 rounded-xl text-xs font-black uppercase tracking-wider bg-brand-600 hover:bg-brand-500 text-white shadow-md shadow-brand-600/20 btn-motion transition hover:scale-105 active:scale-95 flex items-center gap-2">
                   <span>⚡ Claim Your $1 Test Tasks</span>
                   <span>→</span>
                 </button>
@@ -687,7 +687,7 @@
 
           <!-- CTA Button -->
           <div class="mt-8 pt-6 border-t border-slate-100">
-            <button onclick="openTripwireModal()" class="w-full py-4 rounded-xl text-sm font-black uppercase tracking-wider bg-slate-950 hover:bg-slate-800 text-white transition hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 shadow-md">
+            <button onclick="showPackageSelectionModal()" class="w-full py-4 rounded-xl text-sm font-black uppercase tracking-wider bg-slate-950 hover:bg-slate-800 text-white transition hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 shadow-md">
               <span>⚡ Claim Your $1 Offer Now</span>
               <span>→</span>
             </button>
@@ -745,23 +745,15 @@
               </div>
             </div>
 
-            <!-- VIP BOGO Coupon Voucher Box -->
-            <div class="mt-6 p-4 rounded-2xl bg-gradient-to-r from-amber-50 via-brand-50 to-amber-50 border-2 border-dashed border-amber-300 relative">
-              <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+            <!-- BOGO Info Banner -->
+            <div class="mt-6 p-4 rounded-2xl bg-gradient-to-r from-amber-50 via-brand-50 to-amber-50 border-2 border-dashed border-amber-300">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">🎁</span>
                 <div class="text-left">
-                  <div class="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-brand-900">
-                    <span>🎟️ YOUR BOGO VIP COUPON</span>
-                    <span class="px-1.5 py-0.5 rounded bg-brand-600 text-white font-bold text-[9px]">2X OUTPUT</span>
+                  <div class="text-[10px] font-black uppercase tracking-widest text-brand-900">
+                    Month 1 BOGO Auto-Applied
                   </div>
-                  <div class="text-xs text-slate-600 mt-1">Use on our <strong class="text-slate-900">Services Storefront</strong> to double your Month 1 pod capacity.</div>
-                </div>
-                <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
-                  <div class="px-3.5 py-2 rounded-xl bg-slate-950 text-amber-300 font-mono font-black text-sm sm:text-base tracking-wider border border-slate-800 shadow-inner select-all" id="bogoCouponDisplay">
-                    JAMESVIP
-                  </div>
-                  <button type="button" onclick="copyBogoCoupon()" class="px-3 py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-black text-xs transition shadow-xs flex items-center gap-1.5 min-touch whitespace-nowrap active:scale-95" id="copyCouponBtn" aria-label="Copy VIP Coupon Code">
-                    <span id="copyCouponIcon">📋</span> <span id="copyCouponText">Copy</span>
-                  </button>
+                  <div class="text-xs text-slate-600 mt-1">No coupon code needed — your Month 1 pod capacity is <strong class="text-slate-900">automatically doubled</strong> on any eligible plan below.</div>
                 </div>
               </div>
             </div>
@@ -824,14 +816,14 @@
           <!-- Main BOGO Button -->
           <div class="mt-8 pt-6 border-t border-slate-100">
             <button onclick="goToServicesBogo()" class="w-full py-4 rounded-xl text-sm font-black uppercase tracking-wider bg-brand-600 hover:bg-brand-500 text-white shadow-xl shadow-brand-600/25 transition hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2">
-              <span>🎁 Browse Storefront &amp; Apply BOGO Coupon (<span class="bogo-coupon-text">JAMESVIP</span>)</span>
+              <span>🎁 Browse BOGO Pod Plans on Storefront</span>
               <span>→</span>
             </button>
             <p class="text-center text-[11px] text-slate-500 mt-2 font-medium">
               Month 1 BOGO offer. Renews at standard capacity. Cancel anytime in 1 click from your portal.
             </p>
             <p class="text-center text-[11px] text-brand-700 mt-2 font-bold bg-brand-50 rounded-lg py-2 px-3 border border-brand-100">
-              💡 BOGO applies to Pod Plans on our Services page. Apply coupon code <strong class="bogo-coupon-text text-brand-900 font-mono">JAMESVIP</strong> to double your Month 1 output.
+              💡 BOGO is auto-applied at checkout on eligible Pod Plans — no coupon code required.
             </p>
           </div>
         </div>
@@ -1430,7 +1422,7 @@
               Want to see real deliverables for your agency before committing?
             </span>
           </div>
-          <button onclick="openTripwireModal()" class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider bg-slate-950 hover:bg-slate-800 text-white shadow-xs transition hover:scale-105 active:scale-95">
+          <button onclick="showPackageSelectionModal()" class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider bg-slate-950 hover:bg-slate-800 text-white shadow-xs transition hover:scale-105 active:scale-95">
             Test Us on a Real Task for $1 →
           </button>
         </div>
@@ -1533,7 +1525,7 @@
             </div>
           </div>
         </div>
-        <button onclick="openTripwireModal()" class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider bg-brand-600 hover:bg-brand-500 text-white shadow-sm transition hover:scale-105 active:scale-95 whitespace-nowrap">
+        <button onclick="showPackageSelectionModal()" class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider bg-brand-600 hover:bg-brand-500 text-white shadow-sm transition hover:scale-105 active:scale-95 whitespace-nowrap">
           Claim $1 Test Tasks →
         </button>
       </div>
@@ -1718,7 +1710,7 @@
 
   <!-- Mobile Sticky Floating Action Bar -->
   <div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 flex items-center gap-2 shadow-2xl">
-    <button onclick="openTripwireModal()" class="flex-1 py-3 rounded-xl text-xs font-black uppercase tracking-wider bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 text-center transition">
+    <button onclick="showPackageSelectionModal()" class="flex-1 py-3 rounded-xl text-xs font-black uppercase tracking-wider bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 text-center transition">
       ⚡ $1 Tasks (High Demand)
     </button>
     <a href="#bogo" class="flex-1 py-3 rounded-xl text-xs font-black uppercase tracking-wider bg-brand-600 hover:bg-brand-500 text-white text-center shadow-lg shadow-brand-600/25 transition">
@@ -1882,67 +1874,17 @@
         if (partnerCtaBtn) {
           partnerCtaBtn.href = ref ? ("https://portal.jdp.team/partner?ref=" + encodeURIComponent(ref)) : "https://portal.jdp.team/partner";
         }
-
-        // Initialize BOGO VIP Coupon display based on active affiliate
-        updateBogoCouponDisplays();
       } catch (e) {
         console.error("Referral parse error", e);
       }
     })();
 
-    function getBogoCoupon() {
-      try {
-        var params = new URLSearchParams(window.location.search);
-        var ref = params.get('ref') || params.get('referral_code') || localStorage.getItem('jdp_ref') || '';
-        if (!ref) return 'JAMESVIP';
-        var clean = decodeURIComponent(ref).trim().replace(/[^a-zA-Z0-9]/g, '').toUpperCase();
-        return clean ? (clean + 'VIP') : 'JAMESVIP';
-      } catch (e) {
-        return 'JAMESVIP';
-      }
-    }
-
-    function updateBogoCouponDisplays() {
-      var code = getBogoCoupon();
-      var disp = document.getElementById('bogoCouponDisplay');
-      if (disp) disp.textContent = code;
-      document.querySelectorAll('.bogo-coupon-text').forEach(function(el) {
-        el.textContent = code;
-      });
-    }
-
     function goToServicesBogo(serviceName) {
-      var coupon = getBogoCoupon();
       var ref = getActiveRef();
-      var targetUrl = "/services?bogo=1&coupon=" + encodeURIComponent(coupon);
+      var targetUrl = "/services?bogo=1";
       if (ref) targetUrl += "&ref=" + ref;
       if (serviceName) targetUrl += "&service=" + encodeURIComponent(serviceName);
       window.location.href = targetUrl;
-    }
-
-    function copyBogoCoupon() {
-      var coupon = getBogoCoupon();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(coupon).then(function() {
-          var btnText = document.getElementById('copyCouponText');
-          var btnIcon = document.getElementById('copyCouponIcon');
-          if (btnText) btnText.textContent = 'Copied!';
-          if (btnIcon) btnIcon.textContent = '✓';
-          setTimeout(function() {
-            if (btnText) btnText.textContent = 'Copy';
-            if (btnIcon) btnIcon.textContent = '📋';
-          }, 2000);
-        });
-      } else {
-        var disp = document.getElementById('bogoCouponDisplay');
-        if (disp) {
-          var r = document.createRange();
-          r.selectNodeContents(disp);
-          var s = window.getSelection();
-          s.removeAllRanges();
-          s.addRange(r);
-        }
-      }
     }
 
     function getActiveRef() {
@@ -1956,19 +1898,113 @@
     }
 
     function buildCheckoutUrl(packageId, email, name, notes, tasks, amount) {
+      // Map packageId to dedicated single-plan checkout URLs
+      var checkoutMap = {
+        'geo-writing': 'https://sales.jetdigitalpro.com/jdp-bfcm-1-dollar-trial/',
+        'general-va': 'https://sales.jetdigitalpro.com/bfcm-1-trial-general-va-10h/',
+        'geo-youtube': 'https://sales.jetdigitalpro.com/bfcm-1-trial-geo-youtube-listicle-3vid/'
+      };
+      var baseUrl = checkoutMap[packageId] || checkoutMap['geo-writing'];
+      
       var ref = getActiveRef();
-      var url = "https://portal.jdp.team/checkout?package=" + encodeURIComponent(packageId);
-      if (tasks) url += "&tasks=" + encodeURIComponent(tasks);
-      if (amount) url += "&amount=" + encodeURIComponent(amount);
-      if (ref) url += "&ref=" + ref;
-      if (email) url += "&email=" + encodeURIComponent(email);
-      if (name) url += "&name=" + encodeURIComponent(name);
-      if (notes) url += "&company=" + encodeURIComponent(notes);
-      return url;
+      var params = [];
+      if (ref) params.push('ref=' + ref);
+      if (email) params.push('email=' + encodeURIComponent(email));
+      if (name) params.push('name=' + encodeURIComponent(name));
+      if (notes) params.push('company=' + encodeURIComponent(notes));
+      
+      return params.length ? baseUrl + '?' + params.join('&') : baseUrl;
     }
 
     function goToCheckout(packageId) {
       window.location.href = buildCheckoutUrl(packageId);
+    }
+
+    function showPackageSelectionModal(email) {
+      // Skip the 3-option modal: the ThriveCart checkout already offers the
+      // three plans ($37/$39/$47) as a radio choice. Capture any form data,
+      // then send the visitor straight to checkout.
+      window.bfcmEmail = email || window.bfcmEmail || '';
+      try {
+        if (!window.bfcmEmail) {
+          window.bfcmEmail = (document.getElementById('modalEmail') || {}).value || '';
+        }
+        window.bfcmName = (document.getElementById('modalName') || {}).value || window.bfcmName || '';
+        window.bfcmNotes = (document.getElementById('modalNotes') || {}).value || window.bfcmNotes || '';
+        var titles = [];
+        document.querySelectorAll('input[name="tripwireTask"]:checked').forEach(function(box) {
+          titles.push(box.getAttribute('data-title') || box.value);
+        });
+        if (titles.length) window.bfcmTasks = titles.join('; ');
+      } catch (e) {
+        window.bfcmName = window.bfcmName || '';
+        window.bfcmNotes = window.bfcmNotes || '';
+        window.bfcmTasks = window.bfcmTasks || '';
+      }
+      // 'geo-writing' (plan 10639) is the pre-selected radio on the checkout
+      // page; if the visitor picked exactly one package in the claim form,
+      // pre-select that plan instead. Visitors can switch plans at checkout.
+      var planKey = 'geo-writing';
+      try {
+        var picked = document.querySelectorAll('input[name="tripwireTask"]:checked');
+        if (picked.length === 1) {
+          var v = picked[0].value;
+          if (v.indexOf('general-va') === 0) planKey = 'general-va';
+          else if (v.indexOf('geo-youtube') === 0) planKey = 'geo-youtube';
+        }
+      } catch (e) {}
+      selectPackage(planKey);
+    }
+
+    function closePackageModal() {
+      var modal = document.getElementById('packageSelectionModal');
+      if (modal) {
+        modal.remove();
+        document.body.style.overflow = '';
+      }
+    }
+
+    function selectPackage(packageType) {
+      // Map package type to dedicated checkout URL (single-plan products)
+      var checkoutMap = {
+        'geo-writing': 'https://sales.jetdigitalpro.com/jdp-bfcm-1-dollar-trial/',
+        'general-va': 'https://sales.jetdigitalpro.com/bfcm-1-trial-general-va-10h/',
+        'geo-youtube': 'https://sales.jetdigitalpro.com/bfcm-1-trial-geo-youtube-listicle-3vid/'
+      };
+      var baseUrl = checkoutMap[packageType] || checkoutMap['geo-writing'];
+      var email = window.bfcmEmail || '';
+
+      // Pass through form data captured from the claim modal
+      var checkoutUrl = baseUrl;
+      var params = [];
+      if (email) {
+        params.push('email=' + encodeURIComponent(email));
+      }
+      var name = (window.bfcmName || '').trim();
+      if (name) {
+        params.push('name=' + encodeURIComponent(name));
+      }
+      var notes = (window.bfcmNotes || '').trim();
+      var tasks = (window.bfcmTasks || '').trim();
+      // Only send company if there are actual notes, not task data
+      // Task data triggers ThriveCart to filter plans incorrectly
+      if (notes) {
+        params.push('company=' + encodeURIComponent(notes));
+      }
+
+      // Affiliate attribution: forward active ref (e.g. james) so the
+      // ThriveCart checkout keeps partner context (passthrough + landing ref)
+      var ref = getActiveRef();
+      if (ref) {
+        params.push('ref=' + ref);
+      }
+
+      if (params.length) {
+        checkoutUrl += '?' + params.join('&');
+      }
+
+      // Redirect to checkout
+      window.location.href = checkoutUrl;
     }
 
     // 2. Urgent Live Countdown Timer
@@ -1976,8 +2012,8 @@
       var timerEl = document.getElementById('countdownTimer');
       if (!timerEl) return;
 
-      // Thanksgiving target (Nov 26, 2026 23:59:59 UTC) or dynamic rolling end
-      var targetDate = new Date('2026-11-26T23:59:59Z').getTime();
+      // BFCM offer ends Dec 4, 2026 23:59 ET (EST = UTC-5) → 2026-12-05T04:59:59Z
+      var targetDate = new Date('2026-12-05T04:59:59Z').getTime();
 
       function update() {
         var now = new Date().getTime();
@@ -2127,8 +2163,8 @@
       var packageId = count === 1 ? 'bfcm-trial-1' : ('bfcm-trial-' + amount);
       var taskDesc = selectedTaskTitles.join('; ');
       var combinedCompany = notes ? (notes + " | Tasks: " + taskDesc) : ("Tasks: " + taskDesc);
-      var targetUrl = buildCheckoutUrl(packageId, email, name, combinedCompany, selectedTaskKeys.join(','), amount);
-      window.location.href = targetUrl;
+      // Show 3-option package selection modal (each option redirects to its ThriveCart plan checkout)
+      showPackageSelectionModal(email);
     }
 
     // 5. Mobile Navigation Toggle (Aligned with index.html)
