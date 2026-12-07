@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found - JDP.team</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="That page does not exist. Browse the JDP.team service catalog or get in touch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd',
+              400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8',
+              800: '#1e40af', 900: '#1e3a8a',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="font-sans bg-white text-slate-900 antialiased">
+  <main class="min-h-screen flex items-center justify-center px-6 py-20">
+    <div class="max-w-lg text-center">
+      <p class="text-sm font-black uppercase tracking-[0.2em] text-brand-600 mb-4">Error 404</p>
+      <h1 class="text-3xl sm:text-4xl font-black text-slate-950 mb-4">That page does not exist</h1>
+      <p class="text-base text-slate-600 leading-relaxed mb-8">
+        The link may be broken, or the page may have moved. Our service catalog and rates are always one click away.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="/services" class="inline-flex items-center justify-center rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-bold px-6 py-3.5 transition">
+          Browse services &amp; rates
+        </a>
+        <a href="/" class="inline-flex items-center justify-center rounded-xl border border-slate-300 hover:border-slate-400 text-slate-900 text-sm font-bold px-6 py-3.5 transition">
+          Back to homepage
+        </a>
+      </div>
+      <p class="mt-8 text-xs text-slate-500">
+        Need a hand? Email <a href="mailto:team@jdp.team" class="text-brand-600 font-semibold underline">team@jdp.team</a>.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
