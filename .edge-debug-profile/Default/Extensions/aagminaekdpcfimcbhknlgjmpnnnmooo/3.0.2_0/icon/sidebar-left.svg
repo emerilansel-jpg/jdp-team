@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+<!-- Ticket #35: Firefox sidebar_action icon — a browser-window outline with the
+     LEFT pane filled solid, matching where Firefox docks the sidebar by default.
+     fill="context-fill" lets Firefox tint the glyph to the active theme
+     (light/dark toolbars); safe here because this file is referenced only from
+     the Firefox manifest — Chrome's side_panel key has no icon slot. -->
+<path fill="context-fill" fill-rule="evenodd" d="M3.5 2.5h9a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Zm0 1.25a.75.75 0 0 0-.75.75v7a.75.75 0 0 0 .75.75h9a.75.75 0 0 0 .75-.75v-7a.75.75 0 0 0-.75-.75h-9Z"/>
+<path fill="context-fill" d="M2.5 3.5h4.25v9H2.5Z"/>
+</svg>

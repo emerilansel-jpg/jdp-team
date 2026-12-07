@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+
+<body>
+  <script>
+    // A simple message event handler that evaluates the code in the sandbox and returns the result.
+    window.addEventListener('message', function (event) {
+      const code = event.data.code;
+      try {
+        const result = eval(`${code} evaluate()`);
+        event.source.postMessage({ result, messageId: event.data.messageId }, event.origin);
+      } catch (error) {
+        event.source.postMessage({ error: error.toString(), messageId: event.data.messageId },
+          event.origin,
+        );
+      }
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-B5Qt9EMX.js";import{S as o}from"./SandboxBridge-BTw36HE4.js";import{B as r}from"./MessageBridge-B57Uf6ne.js";import"./Logger-6dX7gwFJ.js";import"./index.esm-BbZeTit-.js";let i;const n=async()=>{i=new o(window,r.Offscreen),await i.init()};n();

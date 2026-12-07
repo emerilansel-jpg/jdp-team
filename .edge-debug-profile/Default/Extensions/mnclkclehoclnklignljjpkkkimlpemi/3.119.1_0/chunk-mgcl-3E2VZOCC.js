@@ -1,0 +1,1 @@
+function d(m){let{workspaces:t,teams:a,userTeams:c}=m;if(!t.length)return[];let r=[],s={};for(let e of a)s[e.workspaceId]=[...s[e.workspaceId]||[],e];if(t[0])for(let e of c){let o=s[t[0].id]?.find(n=>n.id===e.collectionId);o&&r.push(o)}return[...r].sort((e,o)=>new Date(o.createdAt||0).getTime()-new Date(e.createdAt||0).getTime())}export{d as a};

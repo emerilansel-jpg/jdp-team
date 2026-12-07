@@ -1,0 +1,23 @@
+/* the Bulk URL Checker: additions to sm-ui.css (4.0.0, 2026-11-02) */
+#main.wrap { max-width: none; padding-top: 20px; }   /* the 12-column table takes the whole window (owner 2026-11-02) */
+#input_section { max-width: 1132px; margin-left: auto; margin-right: auto; }
+#input_section { margin-bottom: 20px; }
+#input_section .btns { margin-top: 14px; }
+.btn:disabled { opacity: .45; cursor: default; }
+.bulk { border: 1px solid var(--line); border-radius: var(--r); background: var(--card); overflow: hidden; }
+.bulk .tbl { table-layout: fixed; width: 100%; }
+.bulk .tbl th, .bulk .tbl td { padding: 10px 12px; font-size: 12.5px; overflow-wrap: anywhere; white-space: normal; vertical-align: top; }
+.bulk .tbl th { font-size: 11px; white-space: normal; position: static; overflow-wrap: normal; word-break: keep-all; letter-spacing: 0; }
+.bulk .tbl td.n { width: auto; }
+.bulk .tbl th:first-child, .bulk .tbl td:first-child { padding-left: 16px; }
+.bulk .tbl th:last-child, .bulk .tbl td:last-child { padding-right: 16px; }
+.bulk .tbl td a { color: var(--text); }
+.bulk .tbl td a:hover { color: var(--link); }
+.bulk .tbl .count { font-size: 12px; color: var(--muted); }
+.bulk .tbl .count.over { color: var(--red); }
+.bulk .tbl .count.within { color: var(--ok); }
+.bulk .tbl .count.reason { display: block; margin-top: 4px; white-space: normal; }   /* the reason of Indexable: No, on its own line */   /* longer than the recommended length, as in the on-page analysis */
+.bulk .tbl tr.pending td { color: var(--muted); }
+.bulk .tbl .pill { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 999px; font-family: var(--fb); font-size: 12.5px; font-weight: 600; background: var(--ground); border: 1px solid var(--line); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bulk .tbl .pill.ok { color: var(--ok); } .bulk .tbl .pill.bad { color: var(--red); }
+.foot { padding-left: 0; text-align: center; }   /* owner 2026-11-06 */

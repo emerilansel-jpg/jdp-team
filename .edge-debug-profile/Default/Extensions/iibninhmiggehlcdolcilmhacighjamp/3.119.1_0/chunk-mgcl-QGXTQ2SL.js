@@ -1,0 +1,1 @@
+import{I as r,ma as t}from"./chunk-mgcl-OEVQNMFP.js";import{r as e}from"./chunk-mgcl-JPKLAYFI.js";function o(){return e(t,{p:4,alignItems:"center",justifyContent:"center","data-testid":"error-page",children:e(r,{level:"body-lg",children:"Oops, something went wrong. Please try again later."})})}export{o as a};

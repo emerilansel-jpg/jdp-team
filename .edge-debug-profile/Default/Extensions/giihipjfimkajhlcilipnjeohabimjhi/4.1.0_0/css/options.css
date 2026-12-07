@@ -1,0 +1,10 @@
+/* the settings page: additions to sm-ui.css (4.0.0, 2026-11-02) */
+.setrow .saved { display: none; font-size: 13px; color: var(--muted); }
+.setrow .saved.show { display: inline; }
+.setrow input.field.sm { width: 110px; text-align: right; }
+.hi { display: inline-flex; width: 16px; height: 16px; color: var(--muted); vertical-align: -3px; cursor: help; margin-left: 2px; }
+.hi svg { width: 16px; height: 16px; }
+.hi:hover, .hi:focus-visible { color: var(--ink); outline: 0; }
+#tip { position: absolute; z-index: 20; max-width: min(640px, calc(100vw - 32px)); background: var(--ink); color: var(--ground); font-size: 13.5px; line-height: 1.5; padding: 10px 14px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); display: none; pointer-events: none; }
+#tip.show { display: block; }
+.title .brandline { gap: 14px; }

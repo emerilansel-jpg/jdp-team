@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Sidebar</title>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="/css/sm-ui.css">
+  <link rel="stylesheet" href="/css/sidebar.css">
+  <link rel="stylesheet" type="text/css" href="/lib/country-select/css/countrySelect.min.css">
+</head>
+
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.1" fill="currentColor"/></symbol></svg>
+
+  <div class="headbar">
+    <div class="container">
+      <div class="header-holder">
+        <a class="brand" href="https://keywordseverywhere.com/seominion/" target="_blank"><img src="/img/logo_on.png" alt=""> SEO Minion</a>
+        <div class="tools">
+          <span class="toggle-extension-container">
+            <span id="toggle-extension" class="toggle-button" data-state="true"></span>
+          </span>
+
+          <a href="/html/options.html" class="settings" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="feather feather-settings">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+              </path>
+            </svg> </a>
+
+          <span class="btn-close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="feather feather-x">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="breadcrumb hidden">
+        <span data-view="main" class="back-button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="feather feather-chevrons-left">
+            <polyline points="11 17 6 12 11 7"></polyline>
+            <polyline points="18 17 13 12 18 7"></polyline>
+          </svg><span data-i18n="AllTools">All tools</span>
+        </span>
+
+        <span class="viewTitle"></span>
+      </div>
+    </div>
+  </div>
+
+  <div id="toggle-hint" class="hidden text-center toggle-hint" data-i18n="extensionEnableMsg">Please click the button
+    above to enable SEO Minion</div>
+
+  <!-- Main Menu START -->
+  <div class="main-container view view-main">
+    <div class="container">
+      <div class="url-line">
+        <span data-i18n="URL">URL</span>: <span class="url"></span>
+      </div>
+
+      <div class="menu">
+        <div class="sb-group"><h3 data-i18n="ThisPage">This page</h3><div class="sb-list">
+        <div class="menu-item">
+          <span class="menu-item-name icon-section" data-view="onpage_seo">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_analyze.svg#icon"></use>
+              </svg>
+            </div>
+            <span class="icon-label" data-i18n="AnalyzeOnPageSEO">Analyze On-Page SEO</span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-name icon-section" id="menu-highlightLinks">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_highlight.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label" data-i18n="HighlightAllLinks">Highlight All Links</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </div>
+
+          <div class="highlight-options hidden">
+            <span id="highlighted-count"></span>
+
+            <div class="flexbox center d-flex align-items-center highlight-options-prev-next">
+              <span class="link-focus mr-1" data-dir="prev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="feather feather-chevron-left">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </span>
+              <span class="link-focus" data-dir="next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="feather feather-chevron-right">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </span>
+
+              <a href="#" id="highlight-download-btn" data-i18n="DownloadLinks">Download Links</a> <span
+                class="highlight-count"></span>
+            </div>
+          </div>
+
+          <div id="highlight-options" class="hidden highlight-options pos-rel">
+            <div class="hightlight-links-filters">
+              <div class="highlight-row flexbox center small-col">
+                <label class="radio-container">
+                  <input type="radio" name="input-highlightLinksIETarget" id="input-highlightLinksIETargetAll"
+                    value="all" checked="checked" name="radio">
+                  <span class="radio-checkmark"></span><span data-i18n="All">All</span>
+                  <span class="ml-1" id="highlighted-ie-count-all"></span>
+                </label>
+              </div>
+              <div class="highlight-row flexbox center">
+                <label class="radio-container">
+                  <input type="radio" name="input-highlightLinksIETarget" id="input-highlightLinksIETargetInternal"
+                    value="internal" name="radio">
+                  <span class="radio-checkmark"></span><span data-i18n="Internal">Internal</span>
+                  <span class="ml-1" id="highlighted-ie-count-internal"></span>
+                </label>
+              </div>
+              <div class="highlight-row flexbox center">
+                <label class="radio-container">
+                  <input type="radio" name="input-highlightLinksIETarget" id="input-highlightLinksIETargetExternal"
+                    value="external" name="radio">
+                  <span class="radio-checkmark"></span><span data-i18n="External">External</span>
+                  <span class="ml-1" id="highlighted-ie-count-external"></span>
+                </label>
+              </div>
+            </div>
+            <div class="hightlight-links-filters">
+              <div class="highlight-row flexbox center small-col">
+                <label class="radio-container">
+                  <input type="radio" name="input-highlightLinksFNFTarget" id="input-highlightLinksFNFTargetAll"
+                    value="all" checked="checked" name="radio">
+                  <span class="radio-checkmark"></span><span data-i18n="All">All</span>
+                  <span class="ml-1" id="highlighted-fnf-count-all"></span>
+                </label>
+              </div>
+              <div class="highlight-row flexbox center">
+                <label class="radio-container">
+                  <input type="radio" name="input-highlightLinksFNFTarget" id="input-highlightLinksFNFTargetFollow"
+                    value="follow" name="radio">
+                  <span class="radio-checkmark"></span><span data-i18n="Follow">Follow</span>
+                  <span class="ml-1" id="highlighted-fnf-count-follow"></span>
+                </label>
+              </div>
+              <div class="highlight-row flexbox center">
+                <label class="radio-container">
+                  <input type="radio" name="input-highlightLinksFNFTarget" id="input-highlightLinksFNFTargetNofollow"
+                    value="nofollow" name="radio">
+                  <span class="radio-checkmark"></span><span data-i18n="NoFollow">No Follow</span>
+                  <span class="ml-1" id="highlighted-fnf-count-nofollow"></span>
+                </label>
+              </div>
+            </div>
+            <div class="hightlight-links-filters">
+              <div class="highlight-row flexbox center small-col"></div>
+              <div class="highlight-row flexbox center">
+                <label class="radio-container">
+                  <input type="radio" name="input-highlightLinksFNFTarget" id="input-highlightLinksFNFTargetSponsored"
+                    value="sponsored" name="radio">
+                  <span class="radio-checkmark"></span><span data-i18n="Sponsored">Sponsored</span>
+                  <span class="ml-1" id="highlighted-fnf-count-sponsored"></span>
+                </label>
+              </div>
+              <div class="highlight-row flexbox center">
+                <label class="radio-container">
+                  <input type="radio" name="input-highlightLinksFNFTarget" id="input-highlightLinksFNFTargetUGC"
+                    value="ugc" name="radio">
+                  <span class="radio-checkmark"></span><span data-i18n="UGC">UGC</span>
+                  <span class="ml-1" id="highlighted-fnf-count-ugc"></span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name icon-section" data-view="broken_links">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_check.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label"><span data-i18n="CheckBrokenLinks">Check Broken Links</span></span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name icon-section" data-view="hreflang_checker">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_hreflang.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label"><span data-i18n="HreflangChecker">Hreflang Checker</span></span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-name icon-section" id="html_vs_dom">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_htmlvsdom.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label"><span data-i18n="HTMLvsDOM">HTML v/s DOM</span></span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-name icon-section" id="analyze_structured_data">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_analyze-structured-data.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label"><span data-i18n="AnalyzeStructuredData">Analyze Structured Data</span></span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </div>
+        </div>
+        </div></div>
+        <div class="sb-group"><h3 data-i18n="SearchResults">Search results</h3><div class="sb-list">
+        <div class="menu-item">
+          <span class="menu-item-name icon-section" data-view="serp_preview">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_serp.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label"><span data-i18n="SERPPreview">SERP Preview</span></span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name icon-section" data-view="google_simulator">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" width="16" opacity="1">
+                <use xlink:href="../img/_location.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label"><span data-i18n="SERPLocationChecker">SERP Location Checker</span></span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name icon-section" data-view="google_simulatorvs">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" width="16" opacity="1">
+                <use xlink:href="../img/_location.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label"><span data-i18n="SERPLocationCheckerVS">SERP Location Checker (v/s)</span></span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </span>
+        </div>
+        </div></div>
+        <div class="sb-group"><h3 data-i18n="ToolsGroup">Tools</h3><div class="sb-list">
+        <div class="menu-item">
+          <div class="menu-item-name icon-section" id="bulk_url_checker">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_check.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label" data-i18n="BulkURLChecker">Bulk URL Checker</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-name icon-section" id="rank_tracker">
+            <div class="icon-container">
+              <svg aria-hidden="true" class="svg-icon" opacity="1">
+                <use xlink:href="../img/_rank.svg#icon"></use>
+              </svg>
+            </div>
+
+            <span class="icon-label" data-i18n="RankTracker">Rank Tracker</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="ml-auto feather feather-chevron-right">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </div>
+        </div>
+        </div></div>
+      </div>
+
+      <div id="robots" class="robots card"></div>
+      <div id="redirects"></div>
+      <div class="banner-bottom">
+        <iframe class="iframe-widget" scrolling="no" data-from="main"></iframe>
+      </div>
+      <div class="sb-foot"><span data-i18n="ShortcutHint">Alt+Shift+S opens and closes this panel</span> &middot; <a href="/html/options.html" target="_blank" data-i18n="SettingsHeading">Settings</a></div>
+    </div>
+  </div>
+  <!-- Main Menu END -->
+
+  <div class="view view-onpage_seo hidden">
+    <div class="text-center">
+      <span id="onpage_seo-loading">
+        <img src="/img/loading.gif">
+      </span>
+    </div>
+  </div>
+
+  <!-- BROKEN LINKS START -->
+  <div class="view view-broken_links hidden">
+    <div class="container">
+      <div class="url-line">
+        <strong data-i18n="URL">URL</strong>
+        <span class="url"></span>
+      </div>
+
+      <div class="all-links-filters">
+        <div class="highlight-row flexbox center small-col">
+          <label class="radio-container">
+            <input type="radio" name="input-brokenLinksIETarget" value="all" checked="checked" name="radio">
+            <span class="radio-checkmark"></span><span data-i18n="All">All</span>
+            <span class="ml-1" id="broken-ie-count-all"></span>
+          </label>
+        </div>
+        <div class="highlight-row flexbox center">
+          <label class="radio-container">
+            <input type="radio" name="input-brokenLinksIETarget" value="internal" name="radio">
+            <span class="radio-checkmark"></span><span data-i18n="Internal">Internal</span>
+            <span class="ml-1" id="broken-ie-count-internal"></span>
+          </label>
+        </div>
+        <div class="highlight-row flexbox center">
+          <label class="radio-container">
+            <input type="radio" name="input-brokenLinksIETarget" value="external" name="radio">
+            <span class="radio-checkmark"></span><span data-i18n="External">External</span>
+            <span class="ml-1" id="broken-ie-count-external"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="all-links-filters">
+        <div class="highlight-row flexbox center small-col">
+          <label class="radio-container">
+            <input type="radio" name="input-brokenLinksFNFTarget" value="all" checked="checked" name="radio">
+            <span class="radio-checkmark"></span><span data-i18n="All">All</span>
+            <span class="ml-1" id="broken-fnf-count-all"></span>
+          </label>
+        </div>
+        <div class="highlight-row flexbox center">
+          <label class="radio-container">
+            <input type="radio" name="input-brokenLinksFNFTarget" value="follow" name="radio">
+            <span class="radio-checkmark"></span><span data-i18n="Follow">Follow</span>
+            <span class="ml-1" id="broken-fnf-count-follow"></span>
+          </label>
+        </div>
+        <div class="highlight-row flexbox center">
+          <label class="radio-container">
+            <input type="radio" name="input-brokenLinksFNFTarget" value="nofollow" name="radio">
+            <span class="radio-checkmark"></span><span data-i18n="NoFollow">No Follow</span>
+            <span class="ml-1" id="broken-fnf-count-nofollow"></span>
+          </label>
+        </div>
+      </div>
+
+      <div id="brokenLinks-table-container" class="table-holder card"></div>
+      <div id="brokenLinks-allLinks" class="table-holder card">
+        <div class="table-headline d-flex">
+          <span data-i18n="AllLinks">All Links</span>
+          <a id="brokenLinks-download-btn" class="ml-auto" href="#" data-i18n="DownloadLinks">Download Links</a>
+        </div>
+
+        <div id="brokenLinks-filters" class="table-headline">
+          <strong><span data-i18n="Filters">Filters</span>:</strong>
+          <div class="highlight-row flexbox center">
+            <label class="container">
+              <input type="checkbox" data-status="valid">
+              <span class="checkmark"></span><span data-i18n="linkStatusVal">Valid</span>
+            </label>
+          </div>
+          <div class="highlight-row flexbox center">
+            <label class="container">
+              <input type="checkbox" data-status="broken" checked>
+              <span class="checkmark"></span><span data-i18n="linkStatus404">404</span>
+            </label>
+          </div>
+          <div class="highlight-row flexbox center">
+            <label class="container">
+              <input type="checkbox" data-status="nodomain" checked>
+              <span class="checkmark"></span><span data-i18n="linkStatusNod">No Domain</span>
+            </label>
+          </div>
+          <div class="highlight-row flexbox center">
+            <label class="container">
+              <input type="checkbox" data-status="redirect" checked>
+              <span class="checkmark"></span><span data-i18n="linkStatusRed">Redirect</span>
+            </label>
+          </div>
+          <div class="highlight-row flexbox center">
+            <label class="container">
+              <input type="checkbox" data-status="server" checked>
+              <span class="checkmark"></span><span data-i18n="linkStatusSer">Server Errors</span>
+            </label>
+          </div>
+          <div class="highlight-row flexbox center">
+            <label class="container">
+              <input type="checkbox" data-status="unknown" checked>
+              <span class="checkmark"></span><span data-i18n="linkStatusUnk">Unknown</span>
+            </label>
+          </div>
+        </div>
+
+        <table id="brokenLinks-allLinks-table" class="hidden">
+          <tbody>
+            <tr>
+              <th>No</th>
+              <th><span data-i18n="Link">Link</span></th>
+              <th><span data-i18n="Type">Type</span></th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="banner-bottom">
+        <iframe class="iframe-widget" scrolling="no" data-from="broken"></iframe>
+      </div>
+    </div>
+  </div>
+  <!-- BROKEN LINKS END -->
+
+  <!-- HREFLANG START -->
+  <div class="view view-hreflang_checker hidden">
+    <div class="container">
+      <div class="url-line">
+        <strong><span data-i18n="URL">URL</span></strong>
+        <span class="url"></span>
+      </div>
+
+      <div class="hreflang-status"></div>
+      <div class="hreflang-spinner text-center hidden">
+        <img src="/img/loading.gif">
+      </div>
+      <div class="hreflang-table"></div>
+    </div>
+  </div>
+  <!-- HREFLANG END -->
+
+  <!-- SERP Preview START -->
+  <div class="view view-serp_preview hidden">
+    <div class="container">
+      <div class="input-group">
+        <div class="input-group-title" data-i18n="SearchQuery">Search Query</div>
+        <input type="text" id="input-preview-query" placeholder="Enter Your Target Keyword Here..."
+          data-i18n-placeholder="inputPreviewQueryPlaceholder">
+      </div>
+
+      <div class="input-group">
+        <div class="input-group-title"><span data-i18n="Title">Title</span> (<span class="input-limit-container"><span
+              class="title-count"></span>/<span class="title-recommended"></span> <span data-i18n="chars">chars</span>)
+            (<span class="input-limit-container"><span class="title-count-px"></span>/<span
+                class="title-recommended-px">...</span> px)</div>
+        <textarea id="input-title" placeholder="Default Title picked up by default from the current URL"
+          data-i18n-placeholder="inputTitlePlaceholder"></textarea>
+      </div>
+
+      <div class="input-group">
+        <div class="input-group-title"><span data-i18n="Description">Description</span> (<span
+            class="input-limit-container"><span class="description-count"></span>/<span
+              class="description-recommended"></span> <span data-i18n="chars">char</span>)</div>
+        <textarea id="input-description" placeholder="Default description picked up by default from the current URL"
+          data-i18n-placeholder="inputDescriptionPlaceholder"></textarea>
+      </div>
+
+      <div class="input-group">
+        <div class="input-group-title" data-i18n="URL">URL</div>
+        <input type="text" id="input-url" placeholder="Default URL" data-i18n-placeholder="inputDefaultURLPlaceholder">
+      </div>
+
+      <div class="input-group">
+        <div class="input-group-title"><span data-i18n="Date">Date</span> (<span data-i18n="optional">optional</span>)
+        </div>
+        <input type="date" id="input-date">
+      </div>
+
+      <div class="input-group">
+        <div class="input-group-title"><span data-i18n="RichSnippetText">Rich Snippet Text</span> (<span
+            data-i18n="optional">optional</span>)</div>
+        <input type="text" id="input-richText" placeholder="">
+      </div>
+
+      <div class="buttons">
+        <a href="#" class="btn" id="btn-preview-serp"><span data-i18n="PreviewSERP">Preview SERP</span></a>
+      </div>
+
+      <a href="#" class="captcha-hint hint block"
+        data-title="If you use this functionality too often, Google might ask you to solve a captcha puzzle"
+        data-i18n="captchaWarning" data-i18n-title="captchaWarningMessage">Captcha warning</a>
+      <div class="preview-status"></div>
+      <div class="preview-hint" data-i18n="SERPPreviewHint">
+        You can use the SERP Preview functionality to test how your website looks in the Google search engine result
+        page (SERP). The changes you make above will be instantly reflected in the SERP on the left hand side.
+      </div>
+
+      <div class="banner-bottom">
+        <iframe class="iframe-widget" scrolling="no" data-from="serp"></iframe>
+      </div>
+    </div>
+  </div>
+  <!-- SERP Preview END -->
+
+  <div class="view view-google_simulator hidden">
+    <div class="container">
+      <p class="header" data-i18n="CookieConsent">Cookie Consent</p>
+      <div class="text-center buttons">
+        <button class="btn" id="cookie-consent-yes-btn" data-i18n="CookieConsentYes">Yes</button>
+        <button class="btn" id="cookie-consent-no-btn" data-i18n="CookieConsentNo">No</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Templates START -->
+  <script type="text/html" id="tpl-redirects">
+    <div class="header"><span data-i18n="Redirects">Redirects</span> ({{redirectsCount}})</div>
+    {{#redirectsCount}}
+    {{#hintHTML}}
+      <div class="redirects-hint">
+      {{{hintHTML}}}
+      </div>
+    {{/hintHTML}}
+    <table class="redirects-table">
+      <tr>
+        <th data-i18n="RedirectType">Redirect Type</th>
+        <th data-i18n="URL">URL</th>
+      </tr>
+      {{#path}}
+      <tr>
+        <td class="td-type">{{redirectType}}</td>
+        <td class="td-url">{{redirectUrl}}</td>
+      </tr>
+      {{/path}}
+    </table>
+    {{/redirectsCount}}
+  </script>
+  <script type="text/html" id="tpl-robots-table">
+    <table class="robots-table clear-striped">
+      <tr>
+        <td class="td-name"><span data-i18n="StatusCode">Status Code</span></td>
+        <td class="td-value">{{status}}</td>
+      </tr>
+      <tr>
+        <td class="td-name"><span data-i18n="Indexable">Indexable</span></td>
+        <td class="td-value">
+          {{#noindex}}
+          <span class="robots-td-no"><span data-i18n="No">No</span></span> ({{noindexReason}})
+          {{/noindex}}
+          {{^noindex}}
+          <span data-i18n="Yes">Yes</span>
+          {{/noindex}}
+        </td>
+      </tr>
+      <tr>
+        <td class="td-name"><span data-i18n="Followable">Followable</span></td>
+        <td class="td-value">
+          {{#nofollow}}
+          <span class="robots-td-no"><span data-i18n="No">No</span></span> ({{nofollowReason}})
+          {{/nofollow}}
+          {{^nofollow}}
+            {{#noindex}}
+            -
+            {{/noindex}}
+            {{^noindex}}
+            <span data-i18n="Yes">Yes</span>
+            {{/noindex}}
+          {{/nofollow}}
+        </td>
+      </tr>
+      <tr>
+        <td class="td-name"><span data-i18n="AllowedForGooglebot">Allowed for Googlebot</span></td>
+        <td class="td-value">
+          {{#robotsTxtBlocked}}
+          <span class="robots-td-no"><span data-i18n="No">No</span></span>
+          {{/robotsTxtBlocked}}
+          {{^robotsTxtBlocked}}
+            {{#robotsTxtUnknown}}
+            <span data-i18n="Unknown">Unknown</span>
+            {{/robotsTxtUnknown}}
+            {{^robotsTxtUnknown}}
+            <span data-i18n="Yes">Yes</span>
+            {{/robotsTxtUnknown}}
+          {{/robotsTxtBlocked}}
+          {{#robotsTxtNote}}
+          ({{robotsTxtNote}})
+          {{/robotsTxtNote}}
+          {{#robotsTxtUrl}}
+          <a class="robots-txt-link" href="{{robotsTxtUrl}}" target="_blank">robots.txt</a>
+          {{/robotsTxtUrl}}
+        </td>
+      </tr>
+    </table>
+  </script>
+  <script type="text/html" id="tpl-words-breakdown">
+    <head>
+      <link rel="stylesheet" href="/css/sm-ui.css">
+      <link rel="stylesheet" href="/css/sidebar.css">
+    </head>
+    <body>
+      <div class="headbar">
+        <div class="container">
+          <div class="header-holder">
+            <a class="brand" href="https://keywordseverywhere.com/seominion/" target="_blank"><img src="/img/logo_on.png" alt=""> SEO Minion</a>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <strong data-i18n="URL">URL</strong><a class="url" data-fullurl="{{url}}" href="{{url}}" target="_blank">{{url}}</a>
+          <div class="counters">{{wordsTotal}} <span data-i18n="words">words</span>, {{charsTotal}} <span data-i18n="characters">characters</span></div>
+        </div>
+        <div class="row pb-2">
+          <strong data-i18n="TextContentOfPage">Text Content of Page</strong>
+          <div class="table-holder card card-box">
+            {{cleanFullText}}
+          </div>
+        </div>
+      </div>
+    </body>
+  </script>
+
+
+  <script type="text/html" id="tpl-page-seo">
+    <div class="container">
+      {{#sourceError}}
+      <div class="row onpage-error">
+        <span data-i18n="SourceFetchFailed">The page source could not be fetched; the word count and the robots meta come from the rendered page instead.</span> ({{sourceError}})
+      </div>
+      {{/sourceError}}
+      <div class="card head-card">
+      <div class="row">
+        <strong data-i18n="URL">URL</strong>
+        <a class="url" data-fullurl="{{url}}" href="{{url}}" target="_blank">{{truncatedUrl}}</a>
+        <div class="counters">
+          <a href="#" id="btn-download-report" data-i18n="DownloadReport">Download report (HTML)</a>
+          &middot;
+          <a href="#" class="words-breakdown">
+            {{wordsTotal}} <span data-i18n="words">words</span>,
+            {{charsTotal}} <span data-i18n="characters">characters</span>
+
+          </a>
+        </div>
+      </div>
+      <div class="row">
+        <strong data-i18n="Title">Title</strong>
+        {{#title}}
+          {{title}} ({{titleChars}}/{{titleCharsLimit}} <span data-i18n="chars">chars</span>)
+        {{/title}}
+        {{^title}}
+          <a class="icon-exclamation" href="#" data-title="The title tag is empty" data-i18n-title="titleTagEmpty"></a>
+        {{/title}}
+        {{#titleErrorText}}
+        <div class="error-hint">
+          <a class="icon-exclamation" href="{{titleErrorLink}}" target="_blank" data-title="{{titleErrorText}}"></a>
+        </div>
+        {{/titleErrorText}}
+      </div>
+      <div class="row">
+        <strong data-i18n="Description">Description</strong>
+        {{#description}}
+          {{description}} ({{descriptionChars}}/{{descriptionCharsLimit}} <span data-i18n="chars">chars</span>)
+        {{/description}}
+        {{^description}}
+          <a class="icon-exclamation" href="#" data-title="The description meta tag is empty" data-i18n-title="metaDescriptionTagEmpty"></a>
+        {{/description}}
+        {{#descriptionErrorText}}
+        <div class="error-hint">
+          <a class="icon-exclamation" href="{{descriptionErrorLink}}" target="_blank" data-title="{{descriptionErrorText}}"></a>
+        </div>
+        {{/descriptionErrorText}}
+      </div>
+      <div class="row">
+        <strong data-i18n="Canonical">Canonical</strong>
+        {{#canonical}}
+        <a href="{{canonical}}" target="_blank">{{canonical}}</a>
+        {{/canonical}}
+        {{^canonical}}
+        <span data-i18n="None">None</span>
+        {{/canonical}}
+      </div>
+      <div class="row"><strong data-i18n="MetaRobots">Meta Robots</strong>{{robots}}</div>
+      </div>
+      {{#vitals}}
+      <div class="row table-holder card vitals">
+        <div class="table-headline"><span data-i18n="CoreWebVitals">Core Web Vitals</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="VitalsNote"><svg><use href="#i-help"/></svg></span></div>
+        <table class="content-stats-table">
+          <tr><td class="td-name">LCP</td><td class="td-value"><span class="vital-{{lcpRating}}">{{lcpValue}}</span></td></tr>
+          {{#lcpElement}}
+          <tr><td class="td-name" data-i18n="LCPElement">LCP element</td><td class="td-value vital-element">{{lcpElement}}{{#lcpSrc}} <a class="lcp-file" href="{{lcpSrc}}" title="{{lcpSrc}}" target="_blank">{{lcpName}}</a>{{/lcpSrc}}{{#lcpText}} <span class="lcp-text" title="{{lcpText}}" data-i18n="LCPText">text</span>{{/lcpText}} <a class="lcp-highlight" href="#" id="btn-highlight-lcp" data-i18n="HighlightLCPElement">Highlight element</a></td></tr>
+          {{/lcpElement}}
+          <tr><td class="td-name">CLS</td><td class="td-value"><span class="vital-{{clsRating}}">{{clsText}}</span></td></tr>
+          <tr><td class="td-name">INP</td><td class="td-value"><span class="vital-{{inpRating}}">{{inpText}}</span></td></tr>
+          <tr><td class="td-name">FCP</td><td class="td-value"><span class="vital-{{fcpRating}}">{{fcpText}}</span></td></tr>
+          <tr><td class="td-name">TTFB</td><td class="td-value"><span class="vital-{{ttfbRating}}">{{ttfbText}}</span></td></tr>
+        </table>
+      </div>
+      {{/vitals}}
+      <div class="row table-holder card">
+        <div class="table-headline">
+          <span data-i18n="Headings">Headings</span>{{#headersCount}}
+          ({{headersCount}})
+          <span class="headings-sort-setting">
+            <label><input type="radio" name="input-headingsSorted" value="bytype"><span data-i18n="sortByType">Sort by Type</span></label>
+            <label><input type="radio" name="input-headingsSorted" value="no"><span data-i18n="noSorting">No Sorting</span></label>
+          </span>
+          {{/headersCount}}
+        </div>
+
+        {{#hasHeadingWarnings}}
+        <ul class="heading-warnings">
+          {{#headingWarnings}}
+          <li>{{.}}</li>
+          {{/headingWarnings}}
+        </ul>
+        {{/hasHeadingWarnings}}
+        <span>{{^headersCount}}<span data-i18n="None">None</span>{{/headersCount}}</span>
+        <table class="headers-table headers-table-unsorted collapsed {{^headersTableUnsorted}}hidden{{/headersTableUnsorted}}">
+          <tr><th>No</th><th data-i18n="Type">Type</th><th data-i18n="HeadingText">Heading Text</th><th><span class="icon-bulb" data-state="off" data-target="all"></span></th></tr>
+          {{#headersTableUnsorted}}
+          <tr data-table="unsorted">
+            <td>{{index}}{{#hidden}}<span class="heading-hidden" data-i18n="HiddenHeading">hidden</span>{{/hidden}}</td>
+            <td class="td-tag">{{tag}}</td>
+            <td class="td-header">{{text}}</td>
+            <td><span class="icon-bulb" data-state="off"></span></td>
+          </tr>
+          {{/headersTableUnsorted}}
+        </table>
+        <table class="headers-table headers-table-sorted collapsed {{^headersTableSorted}}hidden{{/headersTableSorted}}">
+          <tr><th>No</th><th data-i18n="Type">Type</th><th data-i18n="HeadingText">Heading Text</th><th><span class="icon-bulb" data-state="off" data-target="all"></span></th></tr>
+          {{#headersTableSorted}}
+          <tr data-table="sorted">
+            <td>{{index}}{{#hidden}}<span class="heading-hidden" data-i18n="HiddenHeading">hidden</span>{{/hidden}}</td>
+            <td class="td-tag">{{tag}}</td>
+            <td class="td-header">{{text}}</td>
+            <td><span class="icon-bulb" data-state="off"></span></td>
+          </tr>
+          {{/headersTableSorted}}
+        </table>
+        <div class="table-footer">
+          {{#headersTableMore}}
+            <a href="#" id="btn-headersTable-expand" data-i18n="showAllHeadingsLink">show all headings</a>
+            <a href="#" class="hidden" id="btn-headersTable-collapse" data-i18n="showFewerHeadings">show fewer headings</a>
+          {{/headersTableMore}}
+          <a href="#" id="btn-headings-download" data-i18n="Download" data-type="all">download</a>
+        </div>
+      </div>
+      <div class="row inline">
+        <div><strong data-i18n="TotalImages">Total Images</strong>: {{img.total}} <a href="#" id="btn-all-imgs-download" data-i18n="Download" data-type="all">Download</a></div>
+        <div>
+          <strong data-i18n="ImagesWithoutALTText">Images without ALT Text</strong>: {{img.noAltCount}}
+          <a href="#" id="btn-show-no-alt-imgs" class="{{^img.noAltCount}}hidden{{/img.noAltCount}}" data-i18n="Show">Show</a>
+          <a href="#" id="btn-no-alt-imgs-download" data-i18n="Download" data-type="noalt">Download</a>
+          <div class="img-list hidden">
+            {{#img.noAltImgs}}
+            <a href="{{.}}" target="_blank">{{.}}</a>
+            {{/img.noAltImgs}}
+          </div>
+
+        </div>
+      </div>
+      {{#imageAudit}}
+      <div class="row table-holder card image-audit">
+        <div class="table-headline"><span data-i18n="ImageAudit">Image audit</span></div>
+        <table class="content-stats-table">
+          <tr><td class="td-name" data-i18n="TotalImages">Total Images</td><td class="td-value">{{summary.total}}</td></tr>
+          <tr><td class="td-name" data-i18n="ImagesWithoutALTText">Images without ALT Text</td><td class="td-value">{{summary.noAlt}}</td></tr>
+          <tr><td class="td-name" data-i18n="LazyLoaded">Lazy-loaded</td><td class="td-value">{{summary.lazy}}</td></tr>
+          <tr><td class="td-name" data-i18n="MissingDimensions">Missing width and height attributes</td><td class="td-value">{{summary.noDimensions}}</td></tr>
+          <tr><td class="td-name" data-i18n="Oversized">Oversized (2x the displayed size or more)</td><td class="td-value">{{summary.oversized}}</td></tr>
+          <tr><td class="td-name" data-i18n="HiddenImages">Not displayed</td><td class="td-value">{{summary.hidden}}</td></tr>
+          <tr><td class="td-name" data-i18n="TotalWeight">Total weight (known files)</td><td class="td-value">{{summary.weightKB}} KB ({{summary.weightKnown}}/{{summary.total}})</td></tr>
+          <tr><td class="td-name" data-i18n="Formats">Formats</td><td class="td-value td-formats">{{#summary.formatsList}}<span class="format-line">{{name}} ({{count}})</span>{{/summary.formatsList}}</td></tr>
+        </table>
+        <div class="table-footer">
+          <a href="#" id="btn-image-audit-download" data-i18n="DownloadImageAudit">Download image audit (CSV)</a>
+        </div>
+      </div>
+      {{/imageAudit}}
+      <div class="row table-holder card content-stats">
+        <div class="table-headline"><span data-i18n="ContentAnalysis">Content</span></div>
+        <table class="content-stats-table">
+          <tr><td class="td-name" data-i18n="WordCount">Words</td><td class="td-value">{{wordsTotal}}</td></tr>
+          <tr><td class="td-name" data-i18n="UniqueWords">Unique words</td><td class="td-value">{{textStats.uniqueWords}}</td></tr>
+          <tr><td class="td-name" data-i18n="Sentences">Sentences</td><td class="td-value">{{textStats.sentences}}</td></tr>
+          <tr><td class="td-name" data-i18n="WordsPerSentence">Words per sentence</td><td class="td-value">{{textStats.wordsPerSentence}}</td></tr>
+          <tr><td class="td-name" data-i18n="ReadingTime">Reading time</td><td class="td-value">{{textStats.readingTime}} <span data-i18n="min">min</span></td></tr>
+          <tr>
+            <td class="td-name"><span data-i18n="Readability">Readability</span></td>
+            <td class="td-value">
+              {{textStats.fleschScore}}/100 ({{textStats.fleschLabel}})
+              <a class="icon-exclamation" href="https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests" target="_blank" data-title="Flesch Reading Ease, calibrated for English text" data-i18n-title="FleschNote"></a>
+            </td>
+          </tr>
+        </table>
+        <div class="keyword-density">
+          <strong data-i18n="KeywordDensity">Keyword density</strong>
+          <input type="text" id="input-keyword-density" placeholder="Enter a keyword or phrase" data-i18n-placeholder="EnterKeywordOrPhrase" autocomplete="off">
+          <div id="keyword-density-result" class="counters"></div>
+        </div>
+        {{#textStats.hasTerms}}
+        <div class="table-headline"><span data-i18n="TopTerms">Top terms</span></div>
+        <table class="terms-table">
+          <tr><th data-i18n="Term">Term</th><th data-i18n="Count">Count</th><th data-i18n="Density">Density</th></tr>
+          {{#textStats.topTerms}}
+          <tr><td>{{term}}</td><td>{{count}}</td><td>{{density}}%</td></tr>
+          {{/textStats.topTerms}}
+        </table>
+        {{/textStats.hasTerms}}
+        {{#textStats.hasPhrases}}
+        <div class="table-headline"><span data-i18n="TopPhrases">Top two-word phrases</span></div>
+        <table class="terms-table">
+          <tr><th data-i18n="Phrase">Phrase</th><th data-i18n="Count">Count</th><th data-i18n="Density">Density</th></tr>
+          {{#textStats.topPhrases}}
+          <tr><td>{{term}}</td><td>{{count}}</td><td>{{density}}%</td></tr>
+          {{/textStats.topPhrases}}
+        </table>
+        {{/textStats.hasPhrases}}
+      </div>
+      {{^og}}
+        <div class="row inline">
+          <div>
+            <strong data-i18n="OpenGraph">Open Graph</strong>: <span data-i18n="NotImplemented">Not implemented</span>
+          </div>
+        </div>
+      {{/og}}
+      <div class="row table-holder card">
+      {{#hasOg}}
+        <div class="table-headline" data-i18n="OpenGraph">Open Graph</div>
+      {{/hasOg}}
+      
+      <table class="og-table {{^og}}hidden{{/og}}">
+        <tr><th data-i18n="Tag">Tag</th><th data-i18n="Text">Text</th></tr>
+        {{#og}}
+          <tr>
+            <td>{{prop}}</td>
+            <td>
+              {{#isLink}}
+                <a href="{{content}}" target="_blank">{{content}}</a>
+              {{/isLink}}
+              {{^isLink}}
+                <span class="og-value-{{status}}">{{content}}</span>
+              {{/isLink}}
+            </td>
+          </tr>
+        {{/og}}
+      </table>
+
+      {{#hasTwitterGraph}}
+      <strong class="table-headline" data-i18n="TwitterGraph">Twitter Graph</strong>
+      {{^tw}}
+        <span data-i18n="NotImplemented">Not implemented</span>
+      {{/tw}}
+      <table class="og-table {{^tw}}hidden{{/tw}}">
+        <tr><th data-i18n="Tag">Tag</th><th data-i18n="Text">Text</th></tr>
+        {{#tw}}
+          <tr>
+            <td>{{prop}}</td>
+            <td>
+              {{#isLink}}
+                <a href="{{content}}" target="_blank">{{content}}</a>
+              {{/isLink}}
+              {{^isLink}}
+                <span class="og-value-{{status}}">{{content}}</span>
+              {{/isLink}}
+            </td>
+          </tr>
+        {{/tw}}
+      </table>
+      {{/hasTwitterGraph}}
+      {{#social}}
+      <div class="row table-holder card social-cards">
+        <div class="table-headline"><span data-i18n="SocialCardPreview">Social card preview</span> <span class="hi" tabindex="0" aria-label="Help" data-tip="{{sources}}{{#xSources}} {{xSources}}{{/xSources}}"><svg><use href="#i-help"/></svg></span></div>
+        <div class="social-card social-card-facebook">
+          <div class="social-card-label">Facebook</div>
+          <div class="social-card-box">
+            {{#image}}<div class="social-card-image social-card-image-wide"><img src="{{image}}" alt=""></div>{{/image}}
+            {{^image}}<div class="social-card-image social-card-image-wide social-card-noimage" data-i18n="NoImage">No image</div>{{/image}}
+            <div class="social-card-body">
+              <div class="social-card-domain">{{domain}}</div>
+              <div class="social-card-title">{{title}}</div>
+              <div class="social-card-description">{{description}}</div>
+            </div>
+          </div>
+        </div>
+        <div class="social-card social-card-x {{#twitterLarge}}social-card-x-large{{/twitterLarge}}">
+          <div class="social-card-label">X ({{twitterCard}})</div>
+          <div class="social-card-box">
+            {{#x}}
+            {{#image}}<div class="social-card-image"><img src="{{image}}" alt=""></div>{{/image}}
+            {{^image}}<div class="social-card-image social-card-noimage" data-i18n="NoImage">No image</div>{{/image}}
+            <div class="social-card-body">
+              <div class="social-card-title">{{title}}</div>
+              <div class="social-card-description">{{description}}</div>
+              <div class="social-card-domain">{{domain}}</div>
+            </div>
+            {{/x}}
+          </div>
+        </div>
+        <div class="social-card social-card-linkedin">
+          <div class="social-card-label">LinkedIn</div>
+          <div class="social-card-box">
+            {{#image}}<div class="social-card-image social-card-image-wide"><img src="{{image}}" alt=""></div>{{/image}}
+            {{^image}}<div class="social-card-image social-card-image-wide social-card-noimage" data-i18n="NoImage">No image</div>{{/image}}
+            <div class="social-card-body">
+              <div class="social-card-title">{{title}}</div>
+              <div class="social-card-domain">{{domain}}</div>
+            </div>
+          </div>
+        </div>
+        {{#missing}}<div class="social-card-notes counters"><span data-i18n="MissingTags">Missing tags</span>: {{missing}}</div>{{/missing}}
+      </div>
+      {{/social}}
+    </div>
+
+      <div class="banner-bottom">
+        <iframe class="iframe-widget" scrolling="no" data-from="onpage"></iframe>
+      </div>
+    </div>
+  </script>
+
+
+  <script type="text/html" id="tpl-broken-links">
+    <table>
+    {{#table}}
+      <tr class="brokenLinks-row" data-type="{{type}}">
+        <td><span class="link-color"></span> {{name}}</td>
+        <td>{{count}}</td>
+        <td class="td-brokenLinks-focus">
+          <span class="brokenLinks-focus" data-dir="prev">&larr;</span>
+          <span class="brokenLinks-focus" data-dir="next">&rarr;</span>
+        </td>
+      </tr>
+    {{/table}}
+    </table>
+    {{#inProgress}}
+    <div>{{statusLine}}
+      <span id="brokenLinks-loading">
+        <img src="/img/loading.gif">
+      </span>
+    </div>
+    {{/inProgress}}
+  </script>
+
+
+  <script type="text/html" id="tpl-hreflang-table">
+    <div class="text-right">
+      <button class="btn" id="hreflang-download-btn" data-i18n="Download" data-csv={{csv}}>Download</button>
+    </div>
+
+    <div class="table-holder card">
+      <header class="t-head">
+        <div class="t-row">
+          <div class="t-col" data-i18n="Lang">Lang</div>
+          <div class="flex-fill" data-i18n="Link">Link</div>
+        </div>
+      </header>
+      {{#table}}
+        <div class="t-row border-top">
+          <div class="t-col lang-col">{{lang}}</div>
+          <div class="flex-fill">
+            {{#missing}}
+            <p class="mt-0 mb-1 hreflang-td-no" data-i18n="Missing">Missing</p>
+            {{/missing}}
+            {{^missing}}
+            <a class="mb-1 url" href="{{href}}" target="_blank">{{href}}</a>
+            {{/missing}}
+          </div>
+        </div>
+        <div class="t-row hreflang-checks">
+          <ul class="nav hreflang-nav">
+            <li class="nav-item">
+              <span class="text-muted" data-i18n="Valid">Valid</span>
+              {{#valid}}<span class="sm-badge sm-badge-sc" data-i18n="Yes">Yes</span>{{/valid}}
+              {{^valid}}<span class="sm-badge sm-badge-dg"><span data-i18n="No">No</span></span>{{/valid}}
+            </li>
+            <li class="nav-item">
+              <span class="text-muted" data-i18n="Exists">Exists</span>
+              {{#exist}}<span class="sm-badge sm-badge-sc" data-i18n="Yes">Yes</span>{{/exist}}
+              {{^exist}}<span class="sm-badge sm-badge-dg"><span data-i18n="No">No</span></span>{{/exist}}
+            </li>
+            <li class="nav-item">
+              <span class="text-muted" data-i18n="ReturnTag">Return Tag</span>
+              {{#domOnly}}
+              {{#return}}<span class="sm-badge sm-badge-sc" data-i18n="Yes">Yes</span>{{/return}}{{^return}}<span class="hint" data-title='Since the hreflang tags on this page are created by Javascript, SEO Minion cannot validate the "Return Tag" and "Default Exists" column.' data-i18n-title="hreflangDOMHint">?</span>{{/return}}
+              {{/domOnly}}
+              {{^domOnly}}
+              {{#return}}<span class="sm-badge sm-badge-sc" data-i18n="Yes">Yes</span>{{/return}}{{^return}}{{#partial}}<span class="hint" data-title="This page is larger than 5 MB; only its first 5 MB were read, so the return tag and the default could not be confirmed." data-i18n-title="hreflangPartialHint">?</span>{{/partial}}{{^partial}}<span class="sm-badge sm-badge-dg"><span data-i18n="No">No</span></span>{{/partial}}{{/return}}
+              {{/domOnly}}
+            </li>
+            <li class="nav-item">
+              <span class="text-muted" data-i18n="DefaultExists">Default Exists</span>
+              {{#domOnly}}
+              {{#default}}<span class="sm-badge sm-badge-sc" data-i18n="Yes">Yes</span>{{/default}}{{^default}}<span class="hint" data-title='Since the hreflang tags on this page are created by Javascript, SEO Minion cannot validate the "Return Tag" and "Default Exists" column.' data-i18n-title="hreflangDOMHint">?</span>{{/default}}
+              {{/domOnly}}
+              {{^domOnly}}
+              {{#default}}<span class="sm-badge sm-badge-sc" data-i18n="Yes">Yes</span>{{/default}}{{^default}}{{#partial}}<span class="hint" data-title="This page is larger than 5 MB; only its first 5 MB were read, so the return tag and the default could not be confirmed." data-i18n-title="hreflangPartialHint">?</span>{{/partial}}{{^partial}}<span class="sm-badge sm-badge-dg"><span data-i18n="No">No</span></span>{{/partial}}{{/default}}
+              {{/domOnly}}
+            </li>
+          </ul>
+        </div>
+      {{/table}}
+    </div>
+  </script>
+
+  <script type="text/javascript" src="/lib/jquery.min.js"></script>
+  <script type="text/javascript" src="/lib/mustache.min.js"></script>
+  <script type="text/javascript" src="/lib/country-select/js/countrySelect.min.js"></script>
+  <script type="text/javascript" src="/js/Localize.js"></script>
+  <script type="text/javascript" src="/js/Prefix.js"></script>
+  <script type="text/javascript" src="/js/prefix-init.js"></script>
+  <script type="text/javascript" src="/js/Helpers.js"></script>
+  <script type="text/javascript" src="/js/SERP.js"></script>
+  <script type="text/javascript" src="/js/CSV.js"></script>
+  <script type="text/javascript" src="/js/sm-tips.js"></script>
+  <script type="text/javascript" src="/js/sidebar-content.js"></script>
+</body>
+
+</html>

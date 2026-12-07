@@ -1,0 +1,93 @@
+.text--micro {
+  font-size: var(--magical-font-size-xsmall);
+  line-height: var(--magical-line-height-xsmall);
+}
+
+.text--small {
+  font-size: var(--magical-font-size-small);
+  line-height: var(--magical-line-height-small);
+}
+
+.text--medium {
+  font-size: var(--magical-font-size-medium);
+  line-height: var(--magical-line-height-medium);
+}
+
+.text--large {
+  font-size: var(--magical-font-size-large);
+  line-height: var(--magical-line-height-large);
+}
+
+.text--heading-small {
+  font-size: var(--magical-font-size-heading-small);
+  line-height: var(--magical-line-height-heading-small);
+}
+
+.text--heading-medium {
+  font-size: var(--magical-font-size-heading-medium);
+  line-height: var(--magical-line-height-heading-medium);
+}
+
+.text--heading-large {
+  font-size: var(--magical-font-size-heading-large);
+  line-height: var(--magical-line-height-heading-large);
+}
+
+.text--heading-xlarge {
+  font-size: var(--magical-font-size-heading-xlarge);
+  line-height: var(--magical-line-height-heading-xlarge);
+}
+
+.text--bold {
+  font-weight: 700;
+}
+
+.text--no-wrap {
+  white-space: nowrap;
+}
+
+.text--ellipsis {
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.text--darkest {
+  color: var(--magical-gray-80);
+}
+
+.text--dark {
+  color: var(--magical-gray-60);
+}
+
+.text--light {
+  color: var(--magical-gray-40);
+}
+
+.text--white {
+  color: white;
+}
+
+.text--align-left {
+  text-align: left;
+}
+
+.text--align-center {
+  text-align: center;
+}
+
+.text--align-right {
+  text-align: right;
+}
+
+.text--block {
+  display: block;
+}
+
+.text--link {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.text {
+  font-family: 'Magical DM Sans', sans-serif;
+}

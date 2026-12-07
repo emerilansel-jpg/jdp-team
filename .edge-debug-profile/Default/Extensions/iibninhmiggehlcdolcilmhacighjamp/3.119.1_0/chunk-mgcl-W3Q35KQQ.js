@@ -1,0 +1,1 @@
+function t(){return document.getElementById("toast-success")}function e(){return document.getElementById("toast-info")}function o(){return document.getElementById("toast-error")}export{t as a,e as b,o as c};

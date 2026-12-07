@@ -1,0 +1,91 @@
+span[data-magical-placeholder-destination-id],
+.ha-selection,
+.ha-selection-hover {
+  border-radius: 5px;
+  outline-width: 1px !important;
+}
+
+.ha-selection,
+.ha-selection-hover {
+  outline-style: solid !important;
+  color: #00059A !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  --translate-y-amount: 28px;
+  --ha-color-light: #AFFBA388;
+  --ha-color-medium: #55DF4988;
+  --ha-color-dark: #2AC72088;
+}
+
+.ha-multi-sample, .ha-multi-sample-hover {
+  --ha-color-light: #f6f7b188;
+  --ha-color-medium: #dfd34988;
+  --ha-color-dark: #c7a62088;
+}
+
+/* Repeat the same class multiple times to increase the specificity of the selector */
+.ha-selection-hover.ha-selection-hover.ha-selection-hover.ha-selection-hover.ha-selection-hover:hover {
+  overflow: visible !important;
+}
+
+.ha-selection,
+.ha-selection-hover:active {
+  background: var(--ha-color-medium) !important;
+  outline-color: var(--ha-color-dark) !important;
+}
+
+.ha-selection-hover:not(:active) {
+  background: var(--ha-color-light) !important;
+  outline-color: var(--ha-color-dark) !important;
+}
+
+.ha-selection::before,
+.ha-selection-hover::before {
+  background: #323539 !important;
+  border-radius: 4px;
+  padding: 4px;
+  display: inline-block;
+  position: absolute;
+  color: #FFF;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  width: max-content;
+  inset: auto;
+  transform: translateY(calc(-1 * var(--translate-y-amount)));
+  z-index: 2147483647;
+}
+
+.ha-selection-hover--flipped::before {
+  transform: translateY(var(--translate-y-amount));
+}
+
+[data-ha-label]:hover::before {
+  content: attr(data-ha-label);
+}
+
+.ha-selection-hover::before {
+  content: 'Label after selecting';
+}
+.ha-multi-sample-hover::before {
+  content: 'Click to re-target matchers to this element';
+}
+
+span[data-magical-placeholder-destination-id],
+.ha-selection {
+  border-image: initial;
+  box-shadow: 0 0 black;
+}
+
+span[data-magical-placeholder-destination-id] {
+  background: #D7FFCF;
+  outline-color: #06AA00;
+  color: #005A04;
+  border-radius: 8px;
+  max-width: 150px;
+  overflow: hidden;
+  padding: 0 3px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

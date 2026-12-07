@@ -1,0 +1,57 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "/assets/icon-128.png",
+         "16": "/assets/icon-16.png",
+         "48": "/assets/icon-48.png"
+      },
+      "default_popup": "popup/index.html",
+      "default_title": "Ginger"
+   },
+   "background": {
+      "service_worker": "background/js/background_2.15.357.min.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "css": [ "content/css/style.css" ],
+      "js": [ "content/js/content.vendor.js", "content/js/content.min.js" ],
+      "match_about_blank": true,
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_idle"
+   }, {
+      "js": [ "gdocs/gdoc_prebuild.js" ],
+      "matches": [ "*://docs.google.com/document/*" ],
+      "run_at": "document_start",
+      "world": "MAIN"
+   } ],
+   "content_security_policy": {
+      "extension_page": "script-src 'self' 'unsafe-eval' https://www.google-analytics.com https://www.googletagmanager.com https://ssl.google-analytics.com https://*.gingersoftware.com; object-src 'self'",
+      "sandbox": "sandbox allow-scripts; script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval'",
+      "worker-src": "script-src 'self' 'unsafe-eval' https://www.google-analytics.com https://www.googletagmanager.com https://ssl.google-analytics.com https://*.gingersoftware.com; object-src 'self'"
+   },
+   "description": "Improve your English communication with Ginger's all-in-one AI spelling and grammar checker!",
+   "externally_connectable": {
+      "matches": [ "*://gingersoftware.com/*", "*://www.gingersoftware.com/*" ]
+   },
+   "homepage_url": "http://www.gingersoftware.com",
+   "host_permissions": [ "https://*/", "http://*/" ],
+   "icons": {
+      "128": "/assets/icon-128.png",
+      "16": "/assets/icon-16.png",
+      "48": "/assets/icon-48.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCGpNgakAKD0gp66KEdgVd5DkZN65DbJDf0WWBeTdsox3jz54G8sn6adCkdZOjmXvNgdUEVCt6lAQlwvYhLpkf9HPDeCNYq36q0zhL+EPweurBujPQYsHv+Zyv459mZZx/PiGQf3kP55uqFBIy3snqD5evWNUbOnqsJlInwpLQuwQIDAQAB",
+   "manifest_version": 3,
+   "name": "AI Grammar and Spell Checker by Ginger",
+   "oauth2": {
+      "client_id": "957889341671-e142n1opuadcgtsgvc3dfoct07q2gtrd.apps.googleusercontent.com",
+      "scopes": [ "https://www.googleapis.com/auth/plus.me", "https://www.googleapis.com/auth/userinfo.email", "https://www.googleapis.com/auth/userinfo.profile" ]
+   },
+   "permissions": [ "tabs", "background", "cookies", "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.15.357",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*/*", "http://*/*", "https://*/*", "ftp://*/*", "file://*/*", "chrome-extension://*/*" ],
+      "resources": [ "writer/*", "postinstall/*", "inlineauth/*", "content/*", "auth/*", "assets/*", "background/js/background_2.15.357.min.js", "popup/index.html", "injection/js/*", "gdocs/*", "ginger-popup/*" ]
+   } ]
+}

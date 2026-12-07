@@ -1,0 +1,120 @@
+[{
+  "id" : 1,
+  "priority": 1,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "https://shoppingcart.aliexpress.com/shopcart/shopcartDetail.htm" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "shoppingcart.aliexpress.com/api/1.0/cart.do?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+},
+{
+  "id" : 2,
+  "priority": 2,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "https://www.ebay.com/mye/myebay/v2/purchase" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "*://www.ebay.com/vod/FetchOrderDetails?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+},
+{
+  "id" : 3,
+  "priority": 3,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "ilogisticsaddress.aliexpress.com/ajaxDeleteLogisticsAddress.htm*" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "*://ilogisticsaddress.aliexpress.com/ajaxDeleteLogisticsAddress.htm?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+},
+{
+  "id" : 4,
+  "priority": 4,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "https://ilogisticsaddress.aliexpress.com/ajaxGetAddressForm.htm" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "*://ilogisticsaddress.aliexpress.com/ajaxGetAddressForm.htm?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+},
+{
+  "id" : 5,
+  "priority": 5,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "https://ilogisticsaddress.aliexpress.com/AjaxQueryCountries" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "*://ilogisticsaddress.aliexpress.com/AjaxQueryCountries?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+},
+{
+  "id" : 6,
+  "priority": 6,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "https://www.aliexpress.com/glosearch/api/product" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "*://www.aliexpress.com/glosearch/api/product?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+},
+{
+  "id" : 7,
+  "priority": 7,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "www.aliexpress.com/aeglodetailweb/api/logistics/freight" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "*://www.aliexpress.com/aeglodetailweb/api/logistics/freight?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+},
+{
+  "id" : 8,
+  "priority": 6,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "https://www.aliexpress.com" },
+        { "header": "origin", "operation": "set", "value": "https://www.aliexpress.com" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "*://www.aliexpress.com/fn/search-pc/index?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+},
+{
+  "id" : 9,
+  "priority": 6,
+  "action" : { "type" : "modifyHeaders",
+    "requestHeaders": [
+        { "header": "referer", "operation": "set", "value": "https://www.aliexpress.us" },
+        { "header": "origin", "operation": "set", "value": "https://www.aliexpress.us" }
+
+      ]},
+  "condition" : {
+    "urlFilter" : "*://www.aliexpress.us/fn/search-pc/index?drop=1*",
+    "resourceTypes" : ["xmlhttprequest"]
+  }
+}
+]

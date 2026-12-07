@@ -1,0 +1,47 @@
+{
+   "action": {
+      "default_icon": "icons/google_docs_templates.png",
+      "default_title": "__MSG_appName__"
+   },
+   "author": "https://www.cloudhq.net",
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "css": [  ],
+      "exclude_globs": [  ],
+      "include_globs": [  ],
+      "js": [ "mutation-summary.js", "docs_templates.js" ],
+      "matches": [ "https://docs.google.com/*" ],
+      "run_at": "document_start"
+   }, {
+      "css": [  ],
+      "exclude_globs": [  ],
+      "include_globs": [  ],
+      "js": [ "mutation-summary.js", "drive_template_menu.js", "drive_app_menu.js" ],
+      "matches": [ "https://drive.google.com/*" ],
+      "run_at": "document_end"
+   } ],
+   "converted_from_user_script": true,
+   "default_locale": "en",
+   "description": "__MSG_appDetail__",
+   "externally_connectable": {
+      "matches": [ "*://*.cloudhq.net/*" ]
+   },
+   "host_permissions": [ "https://mail.google.com/", "https://docs.google.com/", "https://drive.google.com/", "https://mail-attachment.googleusercontent.com/", "https://inbox.google.com/", "https://www.cloudhq.net/" ],
+   "icons": {
+      "128": "icons/icon-128x128.png",
+      "48": "icons/icon-48x48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiCEF4xw3K0d4ynld5WCYc0jvKo6ghLXyo4KBWydKEMrK7Utdlal5w3rzk/JtLpoZ6U485HvRuZFKZ7KROUSdAgTskoYEU0Tast9GewkQ40+HmT6y1SX1nUhthZfS4ccu5/72ZnPWki7q/bydTqhGj7orOSJz/7bojFUm2Fnx756KVE2ceGeM6blWGrttUzuP7yvBm2/z7/7yIYFX9h/GZ2stvmEU98z/HZnlmn649l85+6axGogT/gnRWiSjYISTHxSl1KmorKQ4q4H6IHZnNlbRNCU1FOsNWfL8Glq3CEuT5+hx99WpQk13pHZUU9/AWjh5rt+lDJAtfEw3oUozXwIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "permissions": [ "scripting", "storage", "background", "tabs" ],
+   "short_name": "__MSG_appShortName__",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0.1.0",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*.cloudhq.net/*", "*://*.google-docs-templates.com/*", "*://*.google.com/*" ],
+      "resources": [ "javascripts/*", "icons/*", "*" ]
+   } ]
+}

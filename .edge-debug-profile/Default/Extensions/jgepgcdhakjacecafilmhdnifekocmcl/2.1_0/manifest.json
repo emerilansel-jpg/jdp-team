@@ -1,0 +1,23 @@
+{
+   "action": {
+      "default_icon": "icon.png",
+      "default_popup": "Popup.html"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "jquery.min.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_end"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygUgEpLbTs9H7WOMgR7b+RlFAgt8N7S+vAN5ifVONd6cvZ4o500NycgU6rG5HJ5i9py21G7j/JvDIMXdsauMBJKvFoiShI6+VKTR6VRsR/OpU899w132Eq+p3B9DS/xwPt3Uwq4wO9E/CN9MPRCWq7NbW2DUVPWL7XJEa+R+iXbTE71y35nvcSyB5Q/q6+l8XOMQnEOcMX7XxDmR/lPMBJF0EPxDQbJtnH56fv6cnoMETtBdI00oVVYmMHS/8ywNPtB3aXCUznIKjCOpaEnjCauzlxji5kixZ3ivnAnTXZ18+C/PgHMIyoIDgmBkgC9jhSTsRtEODZAzWWmmFjgwOwIDAQAB",
+   "manifest_version": 3,
+   "name": "Scan WP - WordPress Theme and Plugin Detector",
+   "permissions": [ "tabs" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.1"
+}

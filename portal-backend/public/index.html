@@ -95,6 +95,14 @@
         </span>
       </div>
 
+      <!-- Interactive Admin View Switcher (Visible only for Admin) -->
+      <div id="adminViewSwitcher" class="hidden items-center gap-1 bg-slate-900 text-white p-1 rounded-xl border border-slate-700/90 shadow-xs">
+        <span class="text-[10px] uppercase font-bold text-slate-400 px-2 tracking-wider hidden md:inline">View Mode:</span>
+        <button id="viewBtnAdmin" type="button" onclick="portal.setViewMode('admin')" class="px-2.5 py-1 text-xs rounded-lg font-bold transition text-amber-300 bg-slate-800 shadow-2xs">Admin Hub</button>
+        <button id="viewBtnClient" type="button" onclick="portal.setViewMode('client')" class="px-2.5 py-1 text-xs rounded-lg font-semibold transition text-slate-400 hover:text-white">Client View</button>
+        <button id="viewBtnCrew" type="button" onclick="portal.setViewMode('crew')" class="px-2.5 py-1 text-xs rounded-lg font-semibold transition text-slate-400 hover:text-white">Crew View</button>
+      </div>
+
       <!-- Actions -->
       <div class="flex items-center gap-2 sm:gap-3">
         <!-- Sandbox Simulator Link -->

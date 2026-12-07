@@ -1,0 +1,1 @@
+const o="reportCspViolation",i=e=>({blockedUri:e.blockedURI,columnNumber:e.columnNumber,contextUrl:globalThis.location.href,disposition:e.disposition,documentUri:e.documentURI,effectiveDirective:e.effectiveDirective,lineNumber:e.lineNumber,originalPolicy:e.originalPolicy,sourceFile:e.sourceFile,statusCode:e.statusCode,violatedDirective:e.violatedDirective});export{o as C,i as t};

@@ -1,0 +1,20 @@
+@import url('../../../shared-ui-components/variables.css');
+
+body {
+  padding: 0 16px;
+}
+
+h1 {
+  margin-right: 8px;
+  font-size: var(--magical-font-size-heading-small);
+}
+
+.header {
+  margin: 4px 0;
+  align-items: center;
+}
+
+p {
+  font-size: var(--magical-font-size-small);
+  margin: 0;
+}

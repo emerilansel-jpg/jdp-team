@@ -384,5 +384,68 @@ test('JDP Portal & Backend Comprehensive Test Suite', async (t) => {
     assert.equal(getOrderBody.order.client_name, 'Alex Simulation');
   });
 
+  await t.test('15. Dedicated JetDigitalPro checkout routes, exact rates, and PayPal config', async () => {
+    // 15.1 PayPal Config Endpoint
+    const ppCfgRes = await app.inject({ method: 'GET', url: '/api/paypal/config' });
+    assert.equal(ppCfgRes.statusCode, 200);
+    const ppCfg = ppCfgRes.json();
+    assert.equal(ppCfg.ok, true);
+    assert.ok(ppCfg.clientId);
+    assert.equal(ppCfg.currency, 'USD');
+
+    // 15.2 Dedicated Checkout Routes
+    const dedicatedRoutes = [
+      '/checkout/pr',
+      '/checkout/content',
+      '/checkout/yt-listicle',
+      '/checkout/entity-stacking',
+      '/checkout/seo-va'
+    ];
+
+    for (const route of dedicatedRoutes) {
+      const res = await app.inject({ method: 'GET', url: route });
+      assert.equal(res.statusCode, 200, `GET ${route} should return 200`);
+      assert.match(res.headers['content-type'] || '', /text\/html/);
+    }
+
+    // 15.3 Rate Card Validation against JetDigitalPro Specifications
+    const pkgRes = await app.inject({ method: 'GET', url: '/api/checkout/packages' });
+    const pkgs = pkgRes.json().packages;
+
+    // PR Subscription
+    assert.equal(pkgs.find(p => p.id === 'pr-pro')?.price_cents, 8000);
+    assert.equal(pkgs.find(p => p.id === 'pr-elite')?.price_cents, 14000);
+    assert.equal(pkgs.find(p => p.id === 'pr-authority')?.price_cents, 26000);
+    assert.equal(pkgs.find(p => p.id === 'pr-authority-plus')?.price_cents, 48000);
+
+    // SEO Content Writing
+    assert.equal(pkgs.find(p => p.id === 'content-essential')?.price_cents, 3700);
+    assert.equal(pkgs.find(p => p.id === 'content-essential-plus')?.price_cents, 12700);
+    assert.equal(pkgs.find(p => p.id === 'content-pro')?.price_cents, 31700);
+    assert.equal(pkgs.find(p => p.id === 'content-pro-plus')?.price_cents, 46700);
+    assert.equal(pkgs.find(p => p.id === 'content-elite')?.price_cents, 58700);
+    assert.equal(pkgs.find(p => p.id === 'content-authority')?.price_cents, 129700);
+
+    // YouTube Listicle
+    assert.equal(pkgs.find(p => p.id === 'yt-pro')?.price_cents, 12700);
+    assert.equal(pkgs.find(p => p.id === 'yt-elite')?.price_cents, 19700);
+    assert.equal(pkgs.find(p => p.id === 'yt-authority')?.price_cents, 39700);
+    assert.equal(pkgs.find(p => p.id === 'yt-authority-plus')?.price_cents, 64700);
+
+    // Brand Entity Stacking
+    assert.equal(pkgs.find(p => p.id === 'entity-pro')?.price_cents, 20700);
+    assert.equal(pkgs.find(p => p.id === 'entity-elite')?.price_cents, 33700);
+    assert.equal(pkgs.find(p => p.id === 'entity-authority')?.price_cents, 65700);
+    assert.equal(pkgs.find(p => p.id === 'entity-authority-plus')?.price_cents, 112700);
+
+    // SEO Virtual Assistant
+    assert.equal(pkgs.find(p => p.id === 'va-junior-pt')?.price_cents, 56000);
+    assert.equal(pkgs.find(p => p.id === 'va-junior-ft')?.price_cents, 112000);
+    assert.equal(pkgs.find(p => p.id === 'va-super-pt')?.price_cents, 80000);
+    assert.equal(pkgs.find(p => p.id === 'va-super-ft')?.price_cents, 160000);
+    assert.equal(pkgs.find(p => p.id === 'va-senior-pt')?.price_cents, 104000);
+    assert.equal(pkgs.find(p => p.id === 'va-senior-ft')?.price_cents, 208000);
+  });
+
   await app.close();
 });

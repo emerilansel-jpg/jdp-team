@@ -1,0 +1,81 @@
+{
+    "disableViews": [],
+    "isPaid": true,
+    "metrics":
+    {
+        "redirects":
+        {
+            "recommended": 3,
+            "text": "Matt Cutts recommends a max of 3 redirects",
+            "link": "https:\/\/www.youtube.com\/watch?v=r1lVPrYoBkA"
+        },
+        "title":
+        {
+            "recommended": 60,
+            "text": "Moz research in late 2018 showed that Google was showing a max of 60 characters for most titles in the SERPs",
+            "link": "https:\/\/moz.com\/learn\/seo\/title-tag"
+        },
+        "titlePx":
+        {
+            "recommended": 550,
+            "text": "Google has been showing max of around 550px of the title tag in 2019",
+            "link": "https:\/\/moz.com\/learn\/seo\/title-tag"
+        },
+        "meta-description":
+        {
+            "recommended": 150,
+            "text": "Google has been showing between 150 to 160 characters of the Meta descriptions in 2019",
+            "link": "https:\/\/moz.com\/blog\/how-to-write-meta-descriptions-in-a-changing-world"
+        }
+    },
+    "serp":
+    {
+        "template": "<div class='MjjYud'><div class='A6K0A'><div class='wHYlTd Ww4FFb vt6azd tF2Cxc asEBEc' lang='en' style='width:inherit'><div class='N54PNb BToiNc'><div class='kb0PBd A9Y9g jGGQ5e'><div class='yuRUbf'><div class='b8lM7'><span class='V9tjod'><a jsname='UWckNb' class='zReHs' href='{{url}}'><h3 class='LC20lb MBeuO DKV0Md'>{{title}}<\/h3><br><div class='notranslate ESMNde HGLrXd ojE3Fb'><div class='q0vns'><span class='DDKf1c'><div class='eqA2re UnOTSe Vwoesf' aria-hidden='true'><img class='XNo5Ab' src='{{favicon}}' style='height:26px;width:26px' alt=''><\/div><\/span><div class='CA5RN'><div><span class='VuuXrf'>{{domainName}}<\/span><\/div><div class='byrV5b'><cite class='qLRx3b tjvcx GvPZzd cHaqb' role='text'>https://{{host}}<span class='ylgVCe ob9lvb' role='text'>{{breadcrumbs}}<\/span><\/cite><\/div><\/div><\/div><\/div><span style='display:none'><\/span><\/a><\/span><div class='B6fmyf byrV5b Mg1HEd'><div class='HGLrXd ojE3Fb'><div class='q0vns'><span class='DDKf1c'><div class='eqA2re UnOTSe' style='height:26px;width:26px'><\/div><\/span><div class='CA5RN'><div><span class='VuuXrf'>{{domainName}}<\/span><\/div><div class='byrV5b'><cite class='qLRx3b tjvcx GvPZzd cHaqb' role='text'>https://{{host}}<span class='ylgVCe ob9lvb' role='text'>{{breadcrumbs}}<\/span><\/cite><\/div><\/div><\/div><\/div><div class='csDOgf BCF2pd ezY6nb L48a4c'><div><div><div><div><div><div class='MJ8UF iTPLzd rNSxBe eY4mx lUn2nc' style='position:absolute' aria-label='About this result' role='button' tabindex='0'><span jsname='czHhOd' class='D6lY4c mBswFe'><span class='xTFaxe z1asCe' style='height:18px;line-height:18px;width:18px'><svg focusable='false' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z'><\/path><\/svg><\/span><\/span><\/div><\/div><\/div><\/div><\/div><\/div><\/div><\/div><\/div><\/div><\/div><div class='kb0PBd A9Y9g'><div class='VwiC3b yXK7lf p4wth r025kc hJNv6b Hdw6tb' style='-webkit-line-clamp:2'>{{#date}}<span class='YrbPuc'><span>{{date}}<\/span> — <\/span>{{\/date}}{{#richText}}<div class='f slp'>{{richText}}<\/div>{{\/richText}}<span>{{{description}}}<\/span><\/div><\/div><\/div><\/div><\/div><\/div>",
+        "selector": "#rso .g",
+        "itemURLSelector": "a cite",
+        "insertMethod": "insertBefore",
+        "preRenderText": "SEO Minion: Google has added a prerender tag to this URL which means that Google believes that users are mostly going to click through this result. This happens generally for brand queries and means that the keyword is very difficult to rank for",
+        "bingSelectors": {
+            "organic": "#b_results > li.b_algo",
+            "organicTitle": "h2 a",
+            "organicDescription": ".b_caption p, p.b_lineclamp2, p.b_lineclamp3, .b_algoSlug",
+            "ad": "#b_results li.b_ad li.sb_add, #b_pole li.b_ad li.sb_add",
+            "adTitle": "h2 a",
+            "adDescription": ".b_caption p, p.b_lineclamp2, p.b_lineclamp3",
+            "paa": "#b_results .df_alaskcard, #relatedQnAListDisplay .df_alaskcard",
+            "paaQuestion": ".df_qntext",
+            "paaAnswer": ".df_con",
+            "paaLink": ".df_con a[href], a[href]",
+            "related": "#b_context .b_rs li a, #b_results .b_rs li a",
+            "video": "#b_results .mc_vtvc, #b_results .b_vidCard",
+            "videoTitle": ".mc_vtvc_title, [role=\"heading\"]",
+            "copilot": "#b_ans_copilot, .b_copilotAns, .cib-serp-main, [data-tag=\"copilot\"]"
+          },
+        "googleSelectors": {
+          "parentSelector": "#ires div.g, #res div.g",
+          "loadMoreSelector": "#botstuff div.g",
+          "adsSelector": "#tads .ads-ad, #tads .ads-fr, #tadsb .ads-ad, #tadsb a[data-pcu], #tads a[data-pcu]",
+          "adsUrlNodeSelector": ".ads-visurl cite",
+          "adsDescriptionSelector": ".Va3FIb.r025kc.lVm3ye span",
+          "titleSelector": "#rso a[data-ved] h3",
+          "descriptionSelector": [".s .st", "[data-snf='nke7rc'] span", "div[data-snhf='1'] span", ".VwiC3b.yXK7lf.p4wth.r025kc.hJNv6b.Hdw6tb", ".VwiC3b.yXK7lf.MUxGbd.yDYNvb.lyLwlc.lEBKkf", ".ITZIwc.p4wth"],
+          "ignoreInDescriptionSelector": ":not(.YrbPuc):not(.YrbPuc span):not(.LEwnzc.Sqrs4e):not(.LEwnzc.Sqrs4e span)",
+          "aiOverviewSelector": "#m-x-content, div[data-attrid=\"AIOverview\"], div[data-async-type=\"aiOverview\"], div[data-async-type=\"folsrch\"], div[id^=\"folsrch\"], div#eKIzJc, div.YzCcne[data-mcpr], div[data-mcp=\"18\"], div[aria-label=\"AI Overview\"], div[data-mlros]",
+          "aiOverviewLabels": ["AI Overview", "Übersicht mit KI", "KI-Übersicht", "Vista creada con IA", "Aperçu IA", "Panoramica IA", "AI-overzicht", "Przegląd AI", "Visão geral criada por IA", "AI-översikt", "Yapay zeka özeti", "Tổng quan AI", "Ringkasan AI"],
+          "relatedSearchesSelector": "#botstuff a[href*=\"/search?\"], #bres a[href*=\"/search?\"], #brs a[href*=\"/search?\"]",
+          "discussionsSelector": "",
+          "discussionsLabels": ["Discussions and forums", "Diskussionen und Foren", "Debates y foros", "Discusiones y foros", "Discussions et forums", "Discussioni e forum", "Discussies en forums", "Dyskusje i fora", "Discussões e fóruns", "Diskussioner och forum", "Tartışmalar ve forumlar", "Thảo luận và diễn đàn", "Diskusi dan forum"],
+          "whenSelector": ".st .f, .aCOpRe .f, .IsZvec .WZ8Tjf, .WZ8Tjf, .YrbPuc .LEwnzc.Sqrs4e"
+        }
+    },
+    "urlBlacklist": ["linkedin.com"],
+    "imgDomainsBlacklist": ["maps.google.com"],
+    "googlePAASlimit": "10,20,50,100,200,500,1000",
+    "googlePAASlvlET": "5 seconds,10 seconds,30 seconds,2 minutes,20 minutes,60 minutes,360 minutes",
+    "googlePAASlevel": 6,
+    "competitorTableLimit": 10,
+    "bulkCheckerLimit": 200,
+    "serpSnapshotsPerQuery": 20,
+    "batchPAALimit": 100,
+    "googlePAASlvl": 10
+}

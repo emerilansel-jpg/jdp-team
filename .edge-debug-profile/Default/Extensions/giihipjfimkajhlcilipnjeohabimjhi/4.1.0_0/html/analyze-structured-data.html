@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Analyze Structured Data</title>
+  <link rel="stylesheet" href="/css/sm-ui.css" />
+  <link rel="stylesheet" href="/css/analyzeStructuredData.css" />
+</head>
+
+<body>
+  <!-- 4.0.0 (2026-11-02): the tool-page shell of the site's design; the tab buttons (.tab-btn[data-tab]) and panes
+       (.tab-item[data-tab]) the script switches are unchanged, the tabs sit in the sticky section row -->
+  <header id="header" class="title"><div class="wrap" id="header_inner">
+    <div class="brandline"><a class="brand sm" href="https://keywordseverywhere.com/seominion/" target="_blank"><img src="/img/logo_on.png" alt=""> SEO Minion</a></div>
+    <div class="row">
+      <div class="grow" id="header_left">
+        <h1 data-i18n="AnalyzeStructuredData">Analyze Structured Data</h1>
+        <p class="sub"><a id="site-url-link" href="#" target="_blank"><span id="site-url">-</span></a></p>
+      </div>
+    </div>
+  </div></header>
+
+  <div class="subnav"><div class="wrap tabs">
+    <button class="tab-btn" data-tab="jsonld" data-i18n="JsonLd">JSON-LD</button>
+    <button class="tab-btn" data-tab="rdfa" data-i18n="RDFa">RDFa</button>
+    <button class="tab-btn" data-tab="posh" data-i18n="POSH">POSH</button>
+    <button class="tab-btn" data-tab="richresults" data-i18n="RichResults">Rich results</button>
+  </div></div>
+
+  <main id="main" class="wrap">
+    <section id="structured_data_section">
+      <div class="container">
+        <div class="tab-content">
+          <div class="tab-item" data-tab="jsonld"></div>
+          <div class="tab-item" data-tab="rdfa"></div>
+          <div class="tab-item" data-tab="posh"></div>
+          <div class="tab-item" data-tab="richresults"></div>
+        </div>
+      </div>
+    </section>
+    <div class="foot"><span id="version-foot"></span> &middot; <a href="https://keywordseverywhere.com/seominion/faq" target="_blank" data-i18n="HelpLink">Help</a></div>
+  </main>
+  <script type="text/javascript" src="/lib/jquery.min.js"></script>
+  <script type="text/javascript" src="/js/Localize.js"></script>
+  <script type="text/javascript" src="/lib/jsonld.js"></script>
+  <script type="text/javascript" src="/lib/n3-browser.js"></script>
+  <script type="text/javascript" src="/js/Helpers.js"></script>
+  <script type="text/javascript" src="/js/structuredDataHandlers.js"></script>
+  <script type="text/javascript" src="/js/richResults.js"></script>
+  <script src="/js/analyze-structured-data.js"></script>
+
+</body>
+
+</html>

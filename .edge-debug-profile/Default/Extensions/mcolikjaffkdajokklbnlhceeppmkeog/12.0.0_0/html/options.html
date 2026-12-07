@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link href="/img/icon16.png" rel="icon" type="image/png" sizes="16x16" />
+    <link href="/img/icon32.png" rel="icon" type="image/png" sizes="32x32" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings | Keywords Everywhere</title>
+    <link rel="stylesheet" href="/css/ke-ui.css" />
+    <link rel="stylesheet" href="/css/options.css" />
+  </head>
+
+  <body>
+    <!-- the help icon: every setting's help text is a tooltip on it (options.js, "help icons"), not a block on the page (owner 2026-11-01) -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.2.9-1.2 1.7v.4"/><path d="M12 16.6h.01"/></symbol></svg>
+    <!-- 12.0.0: the site's account layout (mockup /mockups/extension-ui/settings.html, approved 2026-10-31): title band,
+         sticky section row, one card per section. Every id, name and data attribute options.js binds to is kept. -->
+
+    <div class="title">
+      <div class="mid">
+        <div class="brandline">
+          <a class="brand" href="https://keywordseverywhere.com/" target="_blank"><img src="/img/icon128.png" alt=""> Keywords Everywhere</a>
+          <span class="badge" id="ext-version">Extension</span>
+        </div>
+        <div class="row">
+          <div class="grow"><h1>Settings</h1><p class="sub">Changes apply immediately.</p></div>
+          <div class="actions">
+            <button type="button" class="btn ghost" id="export-btn">Export Settings</button>
+            <button type="button" class="btn ghost" id="import-btn">Import Settings</button>
+            <button type="button" class="btn link" id="reset-btn">Reset Settings</button>
+            <input type="file" id="import-file" accept=".json" class="hidden" />
+          </div>
+        </div>
+        <div class="links">
+          <a href="#" data-to="/ctl/subscriptions">Purchase a Plan</a>
+          <a href="https://keywordseverywhere.com/contact.html" target="_blank">Contact us</a>
+          <a href="https://keywordseverywhere.com/frequently-asked-questions.html" target="_blank">FAQs</a>
+          <a href="https://keywordseverywhere.com/news/" target="_blank">News</a>
+          <a href="https://www.youtube.com/channel/UC-feIBHHJKq9ukLFHu_CSkw/videos" target="_blank">Videos</a>
+          <a href="https://keywordseverywhere.com/conserving-credits.html" target="_blank">Conserve Credits</a>
+          <a href="#" data-to="/account/usage">Usage Stats</a>
+          <a href="#" data-to="/account/invoices">Invoices</a>
+          <a href="https://keywordseverywhere.com/changelog.html" target="_blank">Changelog</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="subnav">
+      <div class="mid">
+        <a href="#api-settings" class="on">Account</a>
+        <a href="#data-sources">Data sources</a>
+        <a href="#enable-disable-metrics">Metrics</a>
+        <a href="#metrics-highlighting">Highlighting</a>
+        <a href="#supported-websites">Websites</a>
+        <a href="#credit-usage-for-widgets">Credit usage</a>
+        <a href="#miscellaneous-settings">Other settings</a>
+      </div>
+    </div>
+
+    <div class="mid">
+      <div class="stack">
+        <div id="status"></div>
+        <div class="maintenance-msg notice err hidden"></div>
+
+        <!-- Account (the old "Api Settings" panel) -->
+        <div class="card" id="api-settings">
+          <h2>Account</h2>
+
+          <div id="account">
+            <div class="account-state hidden" data-state="loading"><p class="note">Checking your sign-in&hellip;</p></div>
+
+            <div class="account-state hidden" data-state="signed-out">
+              <div id="signin-notice" class="notice err hidden"></div>
+              <div class="btns"><button type="button" id="btn-signin" class="btn">Sign in</button></div>
+            </div>
+
+            <div class="account-state hidden" data-state="signed-in">
+              <div class="acctband">
+                <div><div class="who" id="signed-in-email"></div><div class="m">Signed in on this browser<span id="signed-in-since"></span>. It stays signed in for 180 days of use.</div></div>
+                <div class="btns"><a href="#" id="btn-devices" class="btn ghost sm" data-to="/account#devices">Your devices</a><a href="#" id="btn-signout" class="btn link">Sign out</a></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- the plan block (filled by getPlan) -->
+          <div class="three" id="plan-row">
+            <div id="plan-info" class="mini hidden">
+              <span class="k">Plan</span>
+              <span class="v plan-line"><img src="" alt=""><a id="plan" href="#"></a></span>
+              <span class="s" id="credits"></span>
+            </div>
+            <div class="mini hidden" id="email-box"><span class="k">Account</span><span class="v"><a id="email" href="#"></a></span></div>
+            <div class="mini" id="lists-row">
+              <label class="k" for="current-list">Default list <span class="hi" tabindex="0" aria-label="Help" data-tip="The list that keywords you star from this browser are added to. Every starred keyword goes to My keywords on the website; with a default list chosen here it is also filed into that list, for example one per client or project. Each browser has its own default list. Create, rename and delete lists with Manage Lists."><svg><use href="#i-help"/></svg></span></label>
+              <select id="current-list" class="field xs" data-selector="lists"><option value="0">No list (My keywords only)</option></select>
+              <a class="s" href="#" data-to="/account/keywords">Manage Lists</a>
+            </div>
+          </div>
+          <div class="btns" id="plan-buttons">
+            <a href="#" id="purchase-plan-btn" class="btn ghost sm hidden" data-to="/ctl/subscriptions">Purchase a plan</a>
+          </div>
+
+          <div class="two">
+            <div><label class="lbl" for="country">Country <span class="hi" tabindex="0" aria-label="Help" data-tip="Changing the country here changes the volume data shown throughout the tool. If you choose the United States, all the search volumes shown by the tool are for the United States only."><svg><use href="#i-help"/></svg></span></label><select id="country" class="field sm"></select></div>
+            <div><label class="lbl" for="currency">Currency <span class="hi" tabindex="0" aria-label="Help" data-tip="You can change the currency to your local currency. Once done, all CPC values are shown in that currency throughout the tool."><svg><use href="#i-help"/></svg></span></label><select id="currency" class="field sm"></select></div>
+          </div>
+
+        </div>
+
+        <!-- Data sources -->
+        <div class="card" id="data-sources">
+          <h2>Data Sources <span class="hi" tabindex="0" aria-label="Help" data-tip="Keywords Everywhere primarily shows you data obtained from the Google Keyword Planner (GKP). However, for some search queries such as banned terms (where you cannot run Google Ads on those terms) and mis-spellings, we use clickstream data. If you always want to see only the data from GKP, choose Only GKP."><svg><use href="#i-help"/></svg></span></h2>
+          <div class="two">
+            <label class="radio" for="dataSource-gkp"><input type="radio" id="dataSource-gkp" name="input-dataSource" value="gkp"><span><b>Google Keyword Planner</b>Only GKP</span></label>
+            <label class="radio" for="dataSource-cli"><input type="radio" id="dataSource-cli" name="input-dataSource" value="cli"><span><b>Google Keyword Planner + Clickstream data</b>GKP + CLI</span></label>
+          </div>
+        </div>
+
+        <!-- Metrics -->
+        <div class="card" id="enable-disable-metrics">
+          <h2>Enable/Disable Metrics <span class="hi" tabindex="0" aria-label="Help" data-tip="Choose which metrics you would like to see for the keywords. Changing this affects which metrics the tool shows you everywhere."><svg><use href="#i-help"/></svg></span></h2>
+          <div class="checks" id="metricsList">
+            <label class="check"><input type="checkbox" data-metric="vol"> Volume</label>
+            <label class="check"><input type="checkbox" data-metric="cpc"> CPC</label>
+            <label class="check"><input type="checkbox" data-metric="comp"> Competition</label>
+            <label class="check"><input type="checkbox" data-metric="trend"> Trend</label>
+          </div>
+          <div class="help"><span>Disabling these settings will not prevent credit usage. If you want to prevent credits from being used, either sign out above or disable the settings in the 'Credit Usage For Widgets' section.</span></div>
+        </div>
+
+        <!-- Highlighting -->
+        <div class="card" id="metrics-highlighting">
+          <h2>Metrics Highlighting <span class="hi" tabindex="0" aria-label="Help" data-tip="Highlight keywords based on specific values of the metrics, for example every keyword with a search volume of more than 1000 per month. With multiple conditions, a keyword is highlighted only when all of them are met: with volume > 1000 and CPC > $1, only keywords with more than 1000 searches per month and a CPC above $1 are highlighted."><svg><use href="#i-help"/></svg></span></h2>
+          <div class="swatch"><label class="lbl" for="highlightColor">Highlight Color</label><input type="color" id="highlightColor" value="#D3FFCC"></div>
+          <div class="hlrows">
+            <label class="check group-row" for="highlightVolume"><input type="checkbox" id="highlightVolume"> Highlight Volume</label>
+            <div class="hlrow">
+              <select id="highlightVolumeCond" class="field xs"><option value=">">&gt;</option><option value="==">==</option><option value="<">&lt;</option></select>
+              <input type="number" id="highlightVolumeValue" class="field xs" value="1000">
+              <span class="and">and</span>
+              <select id="highlightVolumeCondSec" class="field xs"><option value=">">&gt;</option><option value="==">==</option><option value="<">&lt;</option></select>
+              <input type="number" id="highlightVolumeValueSec" class="field xs" value="">
+            </div>
+            <label class="check group-row" for="highlightCPC"><input type="checkbox" id="highlightCPC"> Highlight CPC</label>
+            <div class="hlrow">
+              <select id="highlightCPCCond" class="field xs"><option value=">">&gt;</option><option value="==">==</option><option value="<">&lt;</option></select>
+              <input type="number" id="highlightCPCValue" class="field xs" value="1.5" step="0.01">
+              <span class="and">and</span>
+              <select id="highlightCPCCondSec" class="field xs"><option value=">">&gt;</option><option value="==">==</option><option value="<">&lt;</option></select>
+              <input type="number" id="highlightCPCValueSec" class="field xs" value="" step="0.01">
+            </div>
+            <label class="check group-row" for="highlightComp"><input type="checkbox" id="highlightComp"> Highlight Competition</label>
+            <div class="hlrow">
+              <select id="highlightCompCond" class="field xs"><option value=">">&gt;</option><option value="==">==</option><option value="<">&lt;</option></select>
+              <input type="number" id="highlightCompValue" class="field xs" value="0.5" step="0.01">
+              <span class="and">and</span>
+              <select id="highlightCompCondSec" class="field xs"><option value=">">&gt;</option><option value="==">==</option><option value="<">&lt;</option></select>
+              <input type="number" id="highlightCompValueSec" class="field xs" value="" step="0.01">
+            </div>
+          </div>
+        </div>
+
+        <!-- Supported websites -->
+        <div class="card" id="supported-websites">
+          <div class="head"><h2>Supported Websites <span class="hi" tabindex="0" aria-label="Help" data-tip="All the websites where Keywords Everywhere shows you data. Disable the websites where you do not want Keywords Everywhere to show you data, which also saves credits."><svg><use href="#i-help"/></svg></span></h2><label class="check all" title="All on / all off"><input type="checkbox" class="section-toggle" data-selector="#sourceList"> All</label></div>
+          <div class="checks" id="sourceList"></div>
+        </div>
+
+        <!-- Credit usage -->
+        <div class="card" id="credit-usage-for-widgets">
+          <div class="head"><h2>Credit Usage for Widgets <span class="hi" tabindex="0" aria-label="Help" data-tip="On certain websites such as Google, YouTube and Bing, Keywords Everywhere places widgets that show you a list of keywords or trend charts. These widgets use credits when they show you metrics. These settings decide whether the widgets show the search volume, CPC, competition and trend data. Disabling them stops the credits from being used for this data; the widgets themselves are still displayed."><svg><use href="#i-help"/></svg></span></h2><label class="check all" title="All on / all off"><input type="checkbox" class="section-toggle" data-selector="#widgetsList"> All</label></div>
+          <div class="checks two-col" id="widgetsList"></div>
+        </div>
+
+        <!-- Other settings -->
+        <div class="card" id="miscellaneous-settings">
+          <div class="head"><h2>Miscellaneous Settings <span class="hi" tabindex="0" aria-label="Help" data-tip="The buttons and widgets the extension adds to pages. The icon beside each setting explains it."><svg><use href="#i-help"/></svg></span></h2><label class="check all" title="All on / all off"><input type="checkbox" class="section-toggle" data-selector="#miscList"> All</label></div>
+          <div class="checks one-col" id="miscList">
+            <label class="check top" for="showAutocompleteButton"><input type="checkbox" id="showAutocompleteButton"><span><span class="t">Show "Find Keywords" Button <span class="hi" tabindex="0" aria-label="Help" data-tip="Adds a button at the top left of certain websites which finds thousands of long-tail keywords for your search query using the auto-suggest APIs of those websites."><svg><use href="#i-help"/></svg></span></span><span class="m">Google, YouTube, Bing, Pinterest, Amazon, eBay &amp; Etsy</span></span></label>
+            <label class="check" for="showDifficultyMetrics"><input type="checkbox" id="showDifficultyMetrics"> Show Difficulty Metrics <span class="hi" tabindex="0" aria-label="Help" data-tip="Adds a widget at the top right of every Google SERP with the SEO Difficulty, On-Page Difficulty and Off-Page Difficulty metrics."><svg><use href="#i-help"/></svg></span></label>
+            <label class="check" for="showGoogleTrendChart"><input type="checkbox" id="showGoogleTrendChart"> Show Trend Chart in Google/YouTube/Pinterest <span class="hi" tabindex="0" aria-label="Help" data-tip="Adds a widget at the top right of every Google SERP with the trend chart and the historical search volume of the search term."><svg><use href="#i-help"/></svg></span></label>
+            <label class="check" for="showYoutubeAdvancedMetrics"><input type="checkbox" id="showYoutubeAdvancedMetrics"> Show YouTube Advanced Metrics <span class="hi" tabindex="0" aria-label="Help" data-tip="Shows the advanced metrics in the YouTube Search Insights widget automatically. When disabled, the widget shows only the basic metrics and a button to fetch the advanced metrics."><svg><use href="#i-help"/></svg></span></label>
+            <label class="check" for="showAddAllButton"><input type="checkbox" id="showAddAllButton"> Show [Add All Keywords] Button <span class="hi" tabindex="0" aria-label="Help" data-tip="Shows a button that adds all keywords on a page to your favorite keywords."><svg><use href="#i-help"/></svg></span></label>
+            <label class="check" for="showExportButton"><input type="checkbox" id="showExportButton"> Show "Export CSV" Button <span class="hi" tabindex="0" aria-label="Help" data-tip="Shows a button that exports all data shown on a page to a CSV file."><svg><use href="#i-help"/></svg></span></label>
+            <label class="check top" for="showMetricsForSuggestions"><input type="checkbox" id="showMetricsForSuggestions"><span><span class="t">Show Metrics in Autocomplete Suggestion Drop Downs <span class="hi" tabindex="0" aria-label="Help" data-tip="Shows the volume metrics inside the autocomplete drop down on websites like Google and YouTube."><svg><use href="#i-help"/></svg></span></span><span class="m">Google, YouTube, Amazon, Bing, Pinterest, DuckDuckGo, eBay &amp; Etsy</span></span></label>
+            <label class="check" for="showChartsForGoogleTrends"><input type="checkbox" id="showChartsForGoogleTrends"> Show Chart in Google Trends <span class="hi" tabindex="0" aria-label="Help" data-tip="Shows the chart in Google Trends with the search volume data added."><svg><use href="#i-help"/></svg></span></label>
+            <label class="check" for="showGoogleTraffic"><input type="checkbox" id="showGoogleTraffic"> Show Traffic Data in SERPs <span class="hi" tabindex="0" aria-label="Help" data-tip="Shows the URL and domain traffic metrics inside the search result pages."><svg><use href="#i-help"/></svg></span></label>
+            <label class="check" for="showGoogleMetrics"><input type="checkbox" id="showGoogleMetrics"> Show Link Metrics in SERPs <span class="hi" tabindex="0" aria-label="Help" data-tip="Shows the Moz link metrics of the domains inside the search result pages."><svg><use href="#i-help"/></svg></span></label>
+            <label class="check" for="showChatGPTactions"><input type="checkbox" id="showChatGPTactions"> Show [Continue] Button on ChatGPT <span class="hi" tabindex="0" aria-label="Help" data-tip="Disable this to switch off the Continue flow on ChatGPT."><svg><use href="#i-help"/></svg></span></label>
+          </div>
+          <div class="two" style="margin-top:18px">
+            <div><label class="lbl" for="googlePos">Location of metrics <span class="hi" tabindex="0" aria-label="Help" data-tip="Where the metrics widget sits on the Google results page."><svg><use href="#i-help"/></svg></span></label><select id="googlePos" class="field sm"><option value="default">Under Search Box</option><option value="abvres">Above Search Results</option></select></div>
+          </div>
+        </div>
+
+        <!-- Your current settings: a JSON the customer pastes into a mail to support (owner 2026-11-01; was a chip breakdown
+             meant for screenshots). options.js updateSettingsBreakdown() builds it; it never carries a credential. -->
+        <div class="card" id="current-settings">
+          <div class="head"><h2>Your current settings</h2><button type="button" class="btn ghost sm" id="copy-settings">Copy</button></div>
+          <p class="lead">When you write to support, copy this and paste it into your e-mail. It lists your settings and your account, nothing secret.</p>
+          <pre id="settings-json" class="json"></pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- the reset confirmation -->
+    <div id="reset-modal" class="modal-back">
+      <div class="modal">
+        <h2>Reset the settings?</h2>
+        <p>Every setting goes back to its default. You stay signed in.</p>
+        <div class="btns"><button type="button" class="btn" id="reset-confirm">Yes, reset</button><button type="button" class="btn ghost" id="reset-no">No</button></div>
+      </div>
+    </div>
+
+    <script type="text/javascript" src="/lib/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="/js/SourceList.js"></script>
+    <script type="text/javascript" src="/js/Status.js"></script>
+    <script type="text/javascript" src="/js/options.js"></script>
+  </body>
+</html>

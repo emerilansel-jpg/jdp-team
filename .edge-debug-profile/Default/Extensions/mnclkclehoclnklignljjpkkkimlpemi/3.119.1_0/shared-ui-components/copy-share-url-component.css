@@ -1,0 +1,44 @@
+#share-copy-url {
+  width: 100%;
+  display: inline-flex;
+}
+
+input {
+  background: white;
+  border-radius: 5px 0 0 5px;
+  border: 1px solid var(--magical-gray-20);
+  border-right-width: 0;
+  color: black;
+  font-size: var(--magical-font-size-small);
+  padding: 8px;
+  font: inherit;
+}
+
+input:not([type=checkbox]) {
+  width: 100%;
+}
+
+#share-copy {
+  background-color: var(--magical-primary-60);
+  border-radius: 0 5px 5px 0;
+  color: #efefef;
+  padding: 6px 11px;
+  border: 1px solid var(--magical-gray-20);
+  font-weight: 700;
+}
+
+#share-copy:focus {
+  background-color: var(--magical-green-60);
+}
+
+#share-copy-url + svg {
+  margin-right: 32px;
+  vertical-align: top;
+}
+
+.share-link-copied {
+  text-align: center;
+  margin-top: 8px;
+  font-size: var(--magical-font-size-small);
+  color: var(--magical-green-60);
+}

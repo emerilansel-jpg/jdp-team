@@ -1,0 +1,33 @@
+.view-try-variabled-shortcuts main {
+    margin: 0;
+    background: var(--magical-gray-10);
+}
+
+.try-variabled-shortcuts-view-header {
+    background: white;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    padding-bottom: 24px;
+}
+
+.try-variabled-shortcuts-view article {
+    margin: 0 var(--magical-right-rail-outer-padding);
+}
+
+.try-variabled-shortcuts-view article>*+* {
+    margin-top: 8px;
+}
+
+.try-variabled-shortcuts-view-header-names>*+* {
+    margin-left: 8px;
+}
+
+.try-variabled-shortcuts-view-content article {
+    padding-top: 24px;
+}
+
+.try-variabled-shortcuts-view-content-button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

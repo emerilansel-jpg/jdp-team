@@ -1,0 +1,1 @@
+chrome.runtime.onMessage.addListener((e,r,t)=>{"inboxsdk__injectPageWorld"===e.type&&r.tab&&(chrome.scripting?(chrome.scripting.executeScript({target:{tabId:r.tab.id,frameIds:[r.frameId]},world:"MAIN",files:["./js/utils/pageWorld.js"]}),t(!0)):t(!1))});

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>SEO Minion Settings</title>
+  <link rel="stylesheet" href="/css/sm-ui.css">
+  <link rel="stylesheet" href="/css/options.css">
+</head>
+<body>
+  <!-- 4.0.0 (2026-11-02): the settings page in the site's design (mockup /mockups/seominion-ui/options.html). Every control
+       keeps its id (input-<setting>); a change is saved at once, there is no save button. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.1" fill="currentColor"/></symbol></svg>
+
+  <div class="title"><div class="mid">
+    <div class="brandline"><a class="brand" href="https://keywordseverywhere.com/seominion/" target="_blank"><img src="/img/logo_on.png" alt=""> SEO Minion</a><span class="badge" id="version-badge"></span></div>
+    <div class="row">
+      <div class="grow"><h1 data-i18n="SettingsHeading">Settings</h1><p class="sub" data-i18n="SettingsSub">Changes apply immediately. Alt+Shift+S opens the sidebar on any page.</p></div>
+    </div>
+  </div></div>
+
+  <div class="subnav"><div class="mid">
+    <a class="on" href="#links" data-i18n="NavBrokenLinks">Broken links</a><a href="#google" data-i18n="NavGoogle">Google</a><a href="#limits" data-i18n="AdvisoryLimits">Advisory limits</a><a href="#sync" data-i18n="SyncSettings">Sync</a>
+  </div></div>
+
+  <div class="mid"><div class="stack">
+
+    <div class="card" id="links">
+      <h2 data-i18n="BrokenLinkChecker">Broken Link Checker</h2>
+      <p class="lead"><span data-i18n="BrokenLinkBlacklistLead">Links that are never checked: complete URLs, or any part of a URL (a domain, a path).</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="BrokenLinkBlacklistHintMore"><svg><use href="#i-help"/></svg></span></p>
+      <textarea id="input-linksBlacklist" class="field" rows="4"></textarea>
+      <div class="setrow" style="margin-top:18px"><div class="grow"><span data-i18n="BrokenLinkCheckingInterval">Interval between checks</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="BrokenLinkCheckingIntervalHint"><svg><use href="#i-help"/></svg></span></div><span class="saved note" data-i18n="Saved">Saved</span><input type="number" id="input-brokenLinksCheckingInterval" class="field sm" min="100" step="50"><span class="unit">ms</span></div>
+      <div class="setrow"><div class="grow"><span data-i18n="cacheLinksLabel">Cache my links for one month</span><span class="m" data-i18n="cacheLinksHint">A link checked once is not fetched again for 30 days.</span></div><span class="saved note" data-i18n="Saved">Saved</span><label class="ketoggle"><input type="checkbox" id="input-cacheForOneMonth"><i></i></label></div>
+      <div class="setrow"><div class="grow"><span data-i18n="notCheckNoFollow">Do not check No-Follow links</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="notCheckNoFollowHint"><svg><use href="#i-help"/></svg></span></div><span class="saved note" data-i18n="Saved">Saved</span><label class="ketoggle"><input type="checkbox" id="input-dontCheckNoFollow"><i></i></label></div>
+    </div>
+
+    <div class="card" id="google">
+      <h2 data-i18n="NavGoogle">Google</h2>
+      <div class="setrow"><div class="grow"><span data-i18n="showPrerenderedURLs">Show pre-rendered URLs on Google</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="showPrerenderedURLsHint"><svg><use href="#i-help"/></svg></span></div><span class="saved note" data-i18n="Saved">Saved</span><label class="ketoggle"><input type="checkbox" id="input-googleShowPrerender"><i></i></label></div>
+      <div class="setrow"><div class="grow"><span data-i18n="showDataExportWidget">Show Data Export Widget on Google</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="showDataExportWidgetHint"><svg><use href="#i-help"/></svg></span></div><span class="saved note" data-i18n="Saved">Saved</span><label class="ketoggle"><input type="checkbox" id="input-googleShowExportWidget"><i></i></label></div>
+      <div class="setrow"><div class="grow"><span data-i18n="googleSERPUtilShowTable">Show SERP Statistics on Google</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="googleSERPUtilShowTableHint"><svg><use href="#i-help"/></svg></span></div><span class="saved note" data-i18n="Saved">Saved</span><label class="ketoggle"><input type="checkbox" id="input-googleSERPUtilShowTable"><i></i></label></div>
+    </div>
+
+    <div class="card" id="limits">
+      <h2 data-i18n="AdvisoryLimits">Advisory limits</h2>
+      <p class="lead" data-i18n="AdvisoryLimitsLead">Your own length limits for the on-page report. 0 keeps the SEO Minion default.</p>
+      <div class="setrow"><div class="grow" data-i18n="TitleLengthLimitShort">Title length limit in characters</div><span class="saved note" data-i18n="Saved">Saved</span><input type="number" id="input-titleLengthLimit" class="field sm" min="0" max="500"></div>
+      <div class="setrow"><div class="grow" data-i18n="DescriptionLengthLimitShort">Description length limit in characters</div><span class="saved note" data-i18n="Saved">Saved</span><input type="number" id="input-descriptionLengthLimit" class="field sm" min="0" max="1000"></div>
+    </div>
+
+    <div class="card" id="sync">
+      <h2 data-i18n="SyncSettings">Sync</h2>
+      <div class="setrow"><div class="grow"><span data-i18n="SyncSettingsLabel">Sync my settings across devices through the browser account</span><span class="m" data-i18n="SyncSettingsHint">Off by default. The settings only, nothing about the pages you visit.</span></div><span class="saved note" data-i18n="Saved">Saved</span><label class="ketoggle"><input type="checkbox" id="input-syncSettings"><i></i></label></div>
+    </div>
+
+  </div></div>
+  <div class="foot"><div class="mid"><span id="version-foot"></span> &middot; <a href="https://keywordseverywhere.com/seominion/faq" target="_blank" data-i18n="HelpLink">Help</a> &middot; <a href="https://keywordseverywhere.com/contact-us.html" target="_blank" data-i18n="ReportProblem">Report a problem</a> &middot; <a href="https://keywordseverywhere.com/" target="_blank">Keywords Everywhere</a></div></div>
+
+  <div id="tip" role="tooltip"></div>
+
+  <script type="text/javascript" src="/lib/jquery.min.js"></script>
+  <script type="text/javascript" src="/js/Localize.js"></script>
+  <script type="text/javascript" src="/js/sm-tips.js"></script>
+  <script type="text/javascript" src="/js/Helpers.js"></script>
+  <script type="text/javascript" src="/js/options.js"></script>
+</body>
+</html>

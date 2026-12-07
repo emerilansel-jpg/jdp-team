@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0,maximum-scale=1.0,user-scalable=no,shrink-to-fit=no">
+<title>Open SEO Stats - Settings</title>
+<meta name="description" content="Settings">
+<Meta name="keywords"  content="Settings">
+<script type="text/javascript" src="jsr/lib/jquery-3.6.4.min.js"></script> 
+<script type="text/javascript" src="jsr/lib/jquery.lightbox_me.js"></script> 
+<script type="text/javascript" src="jsr/lib/bootstrap.bundle.min.js"></script> 
+<script type="text/javascript" src="jsr/public-chrome.js"></script> 
+<script type="text/javascript" src="jsr/config.js"></script> 
+<script type="text/javascript" src="jsr/options.js"></script> 
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+
+<style type="text/css">
+.icon_64{width:4rem;height:5rem;vertical-align:middle;border:0px;}
+.site_icon{font-size:1.25rem;vertical-align: middle!important;}
+.sidebar-link:hover{background:#343b4e}
+.sidebar-nav .active{background:#394052}
+.footer{padding:0rem 0.75rem}
+
+.fs_p12{font-size:0.75rem!important;}
+.fs_p14{font-size:0.875rem!important;}
+.fs_p16{font-size:1rem!important;}
+.fs_p18{font-size:1.125rem!important;}
+.fs_p20{font-size:1.25rem!important;}
+
+.href {text-decoration:none}
+.site_border_x{border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.site_set_action{text-align:right;width:20%}
+.site_set_icon{width:2.25rem;vertical-align:top}
+.mt_icon{margin-top: 0.5rem!important}
+.r{color:#f00}
+
+/*overrite the bootstrap CSS*/
+:root {--input-padding-x:0.75rem;--input-padding-y:0.75rem;--bs-font-sans-serif: "Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;--bs-font-monospace: SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;--bs-dark-rgb: 41,48,66;}
+.navbar-align {margin-left: auto;}
+.navbar-align—RTL{margin-right:auto;}
+
+.card{border:0px;box-shadow:0 0 0 0}
+.card-header{border:0px;background-color:#fff}
+.h1, h1{font-size: 1.65rem;}
+.h4, h4{font-size: 1.03125rem;}
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {color: #495057;font-weight: 500;line-height: 1.2;margin-bottom: 0.5rem;margin-top: 0;}
+.font-weight-bold, b, strong {font-weight: 500;}
+A{text-decoration: none;color:#069}
+.form-check .form-check-input {float:right;margin-left: -1.5em;}
+.avatar {width:2.5rem;height:2.5rem;margin-bottom:-1rem;margin-top:-1rem;}
+.dropdown-item-RTL{text-align:right}
+td select{min-width:12rem;}
+</style>  
+</head>
+
+<body data-theme="default" data-layout="fluid" data-sidebar-position="left" data-sidebar-behavior="sticky">
+<div class="wrapper">
+  <!-- begin: main -->
+  <div class="main">
+    <!-- begin: top navbar -->
+    <header id="header">
+    <nav class="navbar navbar-expand navbar-dark bg-dark navbar-bg">
+      <div class="container my-2">
+      <img src="/image/logo-128.png" class="py-2 icon_64"><div class="mx-4 text-white"><div><span class="fs-4 fw-bold">Open SEO Stats</span> &nbsp;<span id="id_version" class="fs_p14 fw-normal"></span></div><div><span class="fs_p14 fw-normal" id="id_title_desc">Chrome SEO Toolbar(Former name: PageRank Status)</span></div></div>
+      <div class="navbar-collapse collapse" id="id_nav_user">
+        <ul class="navbar-nav navbar-align"  id="id_nav_ulbar">
+          <!-- user menu -->
+          <li class="nav-item dropdown">
+            <!-- For desktop device -->
+            <a class="nav-link dropdown-toggle d-none d-sm-inline-block" href="#" data-bs-toggle="dropdown"><span id="id_profile_image"><svg xmlns="http://www.w3.org/2000/svg" width="1.50rem" height="1.50rem" fill="currentColor" class="bi bi-person-circle me-2" viewBox="0 0 16 16"><path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/><path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z"/></svg></span>
+              <span style="max-width:15rem;overflow:hidden;display: inline-block;text-wrap: nowrap;">
+                <span class="px-1" id="id_name_top"></span>
+              </span>
+           </a>
+            <div class="dropdown-menu dropdown-menu-end">
+              <a class="dropdown-item" href="/profile.html" id="id_profile_lnk" title="Profile"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-box-arrow-right me-2" viewBox="0 0 16 16"><path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4Zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10Z"/></svg> <span id="id_profile_lbl">Profile</span></a>
+              <a class="dropdown-item" href="/options.html" id="id_setting_lnk" title="Settings"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-gear me-2" viewBox="0 0 16 16"><path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492zM5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0z"/><path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52l-.094-.319zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115l.094-.319z"/></svg> <span id="id_setting_lbl">Settings</span></a>
+              <a class="dropdown-item" href="#" id="id_logout_lnk" title="Sign out"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-box-arrow-right me-2" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0v2z"/><path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3z"/></svg> <span id="id_logout_lbl">Sign out</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+      </div>
+    </nav>
+    </header>
+    <!-- end: top navbar -->
+
+    <!-- begin: Main pannel -->
+    <main class="content" style="background:#fff">
+      <div class="container" style="height:100%;padding-top:4rem;background:#fff">
+        <div class="d-flex w-100">
+          
+<div class="card" style="width:100%">
+  <div class="card-header text-center text-dark m-3"><h1 id="id_title" class="mb-5">Options</h1></div>
+  <table id="id_profile_tbl">
+  <tbody>
+    <tr class="site_border_x">
+      <td class="py-4 site_set_icon"><div class="text-dark mt-2 mb-1 font-weight-bold"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-clock-history me-1" viewBox="0 0 16 16"><path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022l-.074.997zm2.004.45a7.003 7.003 0 0 0-.985-.299l.219-.976c.383.086.76.2 1.126.342l-.36.933zm1.37.71a7.01 7.01 0 0 0-.439-.27l.493-.87a8.025 8.025 0 0 1 .979.654l-.615.789a6.996 6.996 0 0 0-.418-.302zm1.834 1.79a6.99 6.99 0 0 0-.653-.796l.724-.69c.27.285.52.59.747.91l-.818.576zm.744 1.352a7.08 7.08 0 0 0-.214-.468l.893-.45a7.976 7.976 0 0 1 .45 1.088l-.95.313a7.023 7.023 0 0 0-.179-.483zm.53 2.507a6.991 6.991 0 0 0-.1-1.025l.985-.17c.067.386.106.778.116 1.17l-1 .025zm-.131 1.538c.033-.17.06-.339.081-.51l.993.123a7.957 7.957 0 0 1-.23 1.155l-.964-.267c.046-.165.086-.332.12-.501zm-.952 2.379c.184-.29.346-.594.486-.908l.914.405c-.16.36-.345.706-.555 1.038l-.845-.535zm-.964 1.205c.122-.122.239-.248.35-.378l.758.653a8.073 8.073 0 0 1-.401.432l-.707-.707z"/><path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0v1z"/><path d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5z"/></svg></div></td>
+      <td class="py-4">
+        <div class="text-dark fs-5 mt-2 mb-1 font-weight-bold" id="id_lbl_cache">Cache Duration</div>
+       </td>
+      <td class="site_set_action" nowrap id="id_ctrl_cache">
+        
+      </td>
+    </tr>
+    <tr class="site_border_x">
+      <td class="py-4 site_set_icon"><div class="text-dark mt-2 mb-1 font-weight-bold"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-card-checklist me-1" viewBox="0 0 16 16"><path d="M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h13zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2h-13z"/><path d="M7 5.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5zm-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0zM7 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5zm-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 0 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0z"/></svg></div></td>
+      <td class="py-4">
+        <div class="text-dark fs-5 mt-2 mb-1 font-weight-bold" id="id_lbl_firstpage">The first displayed page when extension opened</div>
+      </td>
+      <td class="site_set_action" id="id_ctrl_firstpage" nowrap>
+      </td>
+    </tr>
+    
+    <tr class="site_border_x">
+      <td class="py-4 site_set_icon"><div class="text-dark mt-2 mb-1 font-weight-bold"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-code-slash me-1" viewBox="0 0 16 16"><path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294l4-13zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0zm6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0z"/></svg></div></td>
+      <td class="py-4">
+        <div class="text-dark fs-5 mt-2 mb-1 font-weight-bold"><label id="id_lbl_debug" for="f_debugmode">Developer Mode</label></div>
+       </td>
+      <td class="site_set_action" nowrap>
+        <div class="form-check form-switch text-left">
+          <input class="form-check-input" type="checkbox" role="switch" name="f_debugmode" id="f_debugmode">
+        </div>
+      </td>
+    </tr>
+    
+    <tr class="site_border_x">
+      <td class="py-4 site_set_icon"><div class="text-dark mt-2 mb-1 font-weight-bold"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-envelope me-1" viewBox="0 0 16 16"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/></svg></div></td>
+      <td class="py-4">
+        <div class="text-dark fs-5 mt-2 mb-1 font-weight-bold" id="id_lbl_feedback">Feedback</div>
+       </td>
+      <td class="site_set_action" nowrap>
+        <div class="form-check form-switch text-left">
+          <a href="mailto:oss@openadmintools.com" target=_blank>oss@openadmintools.com</a>
+        </div>
+      </td>
+    </tr>
+
+    <tr class="site_border_x">
+      <td class="py-4 site_set_icon"><div class="text-dark mt-2 mb-1 font-weight-bold"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-twitter me-1" viewBox="0 0 16 16"><path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/></svg></div></td>
+      <td class="py-4">
+        <div class="text-dark fs-5 mt-2 mb-1 font-weight-bold">Twitter</div>
+       </td>
+      <td class="site_set_action" nowrap>
+        <div class="form-check form-switch text-left">
+          <a href="https://www.twitter.com/lovechrome" target=_blank title="Twitter: @lovechrome">@lovechrome</a>
+        </div>
+      </td>
+    </tr>
+
+    <tr class="site_border_x">
+      <td class="py-4 site_set_icon"><div class="text-dark mt-2 mb-1 font-weight-bold"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-telegram me-1" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8.287 5.906c-.778.324-2.334.994-4.666 2.01-.378.15-.577.298-.595.442-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294.26.006.549-.1.868-.32 2.179-1.471 3.304-2.214 3.374-2.23.05-.012.12-.026.166.016.047.041.042.12.037.141-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8.154 8.154 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629.093.06.183.125.27.187.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.426 1.426 0 0 0-.013-.315.337.337 0 0 0-.114-.217.526.526 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09z"/></svg></div></td>
+      <td class="py-4">
+        <div class="text-dark fs-5 mt-2 mb-1 font-weight-bold">Telegram Group</div>
+       </td>
+      <td class="site_set_action" nowrap>
+        <div class="form-check form-switch text-left">
+          <a href="https://t.me/OpenSeoStats" target=_blank title="Twitter: @lovechrome">https://t.me/OpenSeoStats</a>
+        </div>
+      </td>
+    </tr>
+
+    <tr class="site_border_x" id="id_qq_group" style="display:none">
+      <td class="py-4 site_set_icon"><div class="text-dark mt-2 mb-1 font-weight-bold"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-tencent-qq me-1" viewBox="0 0 16 16"><path d="M6.048 3.323c.022.277-.13.523-.338.55-.21.026-.397-.176-.419-.453-.022-.277.13-.523.338-.55.21-.026.397.176.42.453Zm2.265-.24c-.603-.146-.894.256-.936.333-.027.048-.008.117.037.15.045.035.092.025.119-.003.361-.39.751-.172.829-.129l.011.007c.053.024.147.028.193-.098.023-.063.017-.11-.006-.142-.016-.023-.089-.08-.247-.118Z"/><path d="M11.727 6.719c0-.022.01-.375.01-.557 0-3.07-1.45-6.156-5.015-6.156-3.564 0-5.014 3.086-5.014 6.156 0 .182.01.535.01.557l-.72 1.795a25.85 25.85 0 0 0-.534 1.508c-.68 2.187-.46 3.093-.292 3.113.36.044 1.401-1.647 1.401-1.647 0 .979.504 2.256 1.594 3.179-.408.126-.907.319-1.228.556-.29.213-.253.43-.201.518.228.386 3.92.246 4.985.126 1.065.12 4.756.26 4.984-.126.052-.088.088-.305-.2-.518-.322-.237-.822-.43-1.23-.557 1.09-.922 1.594-2.2 1.594-3.178 0 0 1.041 1.69 1.401 1.647.168-.02.388-.926-.292-3.113a25.78 25.78 0 0 0-.534-1.508l-.72-1.795ZM9.773 5.53a.095.095 0 0 1-.009.096c-.109.159-1.554.943-3.033.943h-.017c-1.48 0-2.925-.784-3.034-.943a.098.098 0 0 1-.018-.055c0-.015.004-.028.01-.04.13-.287 1.43-.606 3.042-.606h.017c1.611 0 2.912.319 3.042.605Zm-4.32-.989c-.483.022-.896-.529-.922-1.229-.026-.7.344-1.286.828-1.308.483-.022.896.529.922 1.23.027.7-.344 1.286-.827 1.307Zm2.538 0c-.484-.022-.854-.607-.828-1.308.027-.7.44-1.25.923-1.23.483.023.853.608.827 1.309-.026.7-.439 1.251-.922 1.23ZM2.928 8.99c.213.042.426.081.639.117v2.336s1.104.222 2.21.068V9.363c.326.018.64.026.937.023h.017c1.117.013 2.474-.136 3.786-.396.097.622.151 1.386.097 2.284-.146 2.45-1.6 3.99-3.846 4.012h-.091c-2.245-.023-3.7-1.562-3.846-4.011-.054-.9 0-1.663.097-2.285Z"/></svg></div></td>
+      <td class="py-4">
+        <div class="text-dark fs-5 mt-2 mb-1 font-weight-bold">QQ 官方讨论群</div>
+       </td>
+      <td class="site_set_action" nowrap>
+        <div class="form-check form-switch text-left">
+          群号：295234<br>验证请注明：插件用户
+        </div>
+      </td>
+    </tr>
+
+    
+    <tr class="site_border_x">
+      <td class="py-4 site_set_icon"><div class="text-dark mt-2 mb-1 font-weight-bold"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" fill="currentColor" class="bi bi-info-circle me-1" viewBox="0 0 16 16"><path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/><path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533L8.93 6.588zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></div></td>
+      <td class="py-4">
+        <div class="text-dark fs-5 mt-2 mb-1 font-weight-bold"><label id="id_lbl_about">About Open SEO Stats</label></div>
+        <div class="about_links">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1.0rem" height="1.0rem" fill="currentColor" class="bi bi-share mx-1" viewBox="0 0 16 16"><path d="M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.499 2.499 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5zm-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg> <a href="https://pagerank.chromefans.org/" id="id_lnk_support">Support Site</a><br>
+          <svg xmlns="http://www.w3.org/2000/svg" width="1.0rem" height="1.0rem" fill="currentColor" class="bi bi-star mx-1" viewBox="0 0 16 16"><path d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.565.565 0 0 0-.163-.505L1.71 6.745l4.052-.576a.525.525 0 0 0 .393-.288L8 2.223l1.847 3.658a.525.525 0 0 0 .393.288l4.052.575-2.906 2.77a.565.565 0 0 0-.163.506l.694 3.957-3.686-1.894a.503.503 0 0 0-.461 0z"/></svg> <a href="#" target=_blank id="id_lnk_rate">Like this extension? Rate it!</a><br>
+        </div>
+       </td>
+      <td class="site_set_action" nowrap>
+      </td>
+    </tr>
+    
+
+  </tbody>
+  </table>
+
+</div>
+
+        </div>
+      </div>
+    </main>
+    <!-- end: Main pannel -->
+
+    <!-- begin: footer -->
+    <footer class="footer">
+        <div class="mt-5 pt-5 row text-muted text-center">
+            <span class="mb-0" style="font-size:0.825rem;font-family:'Segoe UI',SegoeUI,'Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif;"><a href="https://www.openadmintools.com/" class="text-muted" target=_blank>Opem Admin Tools</a> &copy; 2008<span id="id_year_info"></span></span>
+        </div>
+    </footer>
+    <!-- end: footer -->
+  </div>
+  <!-- end main -->
+</div>
+<!-- end body wrapper -->
+
+</body>
+</html>

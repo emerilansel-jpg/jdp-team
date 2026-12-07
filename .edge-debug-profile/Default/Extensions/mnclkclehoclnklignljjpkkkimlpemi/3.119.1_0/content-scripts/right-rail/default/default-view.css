@@ -1,0 +1,71 @@
+.view-default .tab-list {
+  --magical-transfer-card-max-width: 100%;
+  list-style-type: none;
+  list-style-position: outside;
+  padding: 0;
+}
+
+.view-default .tab-content-header {
+  display: flex;
+  color: var(--magical-gray-60);
+  gap: 5px;
+  align-items: center;
+  min-height: 35px;
+  line-height: 16px;
+}
+
+.view-default .tab-content-header > .chevron {
+  margin: 0 -4px 0 0;
+  padding: 4px;
+  min-height: 20px;
+}
+
+.view-default .tab-content-header > .chevron > svg {
+  margin: 0;
+}
+
+.view-default .tab-content-header > p {
+  flex-grow: 1;
+  margin: 0;
+  font-weight: bold;
+  font-size: var(--magical-font-size-xsmall);
+}
+
+.view-default .tab-content-expansion {
+  margin-bottom: 12px;
+}
+
+.view-default .help-card {
+  border: 1px solid var(--magical-gray-20);
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 12px;
+}
+
+.view-default .help-card h3 {
+  margin-top: 0;
+}
+
+.variable-beta-icon {
+  position: absolute;
+  right: 8px;
+  top: 0px;
+}
+
+.assist--ai-icon {
+  margin-left: 4px;
+  position: relative;
+  top: -2px;
+}
+
+.tab-list-transfer-cards-subheading {
+  font-size: var(--magical-font-size-xsmall);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+.cta--buttons-container {
+  display: flex;
+  gap: 8px;
+}

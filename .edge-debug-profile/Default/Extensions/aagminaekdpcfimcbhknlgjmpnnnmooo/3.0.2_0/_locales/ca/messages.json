@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "Mostra el registre de canvis"
+   },
+   "about_donate": {
+      "message": "Convida'm a un cafè"
+   },
+   "about_eyebrow": {
+      "message": "Una nota del desenvolupador · des del 2011"
+   },
+   "about_featMarksDesc": {
+      "message": "Inicials opcionals que es mostren abans del nom de cada motor."
+   },
+   "about_featMarksTitle": {
+      "message": "Xips de marca de 2 lletres"
+   },
+   "about_featReplaceDesc": {
+      "message": "Cerca/substitueix + transformacions regex abans de cercar."
+   },
+   "about_featReplaceTitle": {
+      "message": "Substitució de text"
+   },
+   "about_featSidePanelDesc": {
+      "message": "Panell acoblat sempre actiu amb cerca a tot arreu."
+   },
+   "about_featSidePanelTitle": {
+      "message": "Panell lateral"
+   },
+   "about_featSyncDesc": {
+      "message": "Sincronització nativa del navegador; mai passa pels nostres servidors."
+   },
+   "about_featSyncTitle": {
+      "message": "Sincronització entre navegadors"
+   },
+   "about_footerTagline": {
+      "message": "fet amb paciència sostinguda"
+   },
+   "about_p1": {
+      "message": "Hola! Durant més d'una dècada, he mantingut aquesta extensió gratuïta amb amor pur per la programació. Un petit token d'agraïment (com un cafè!) segurament donaria un bon impuls a aquest desenvolupador aficionat. 🥸☕️🙌💻"
+   },
+   "about_p2": {
+      "message": "Vaig crear aquesta extensió el 2011 per ajudar-me a cercar a la web de manera més eficient usant només el ratolí. Era pare d'un nadó i navegar per la web des del sofà amb una mà, mentre aguantava el nadó amb l'altra, era molt lent i dolorós. Vaig buscar alguna cosa que m'ajudés i no vaig trobar res. Així que vaig crear aquesta extensió."
+   },
+   "about_p3": {
+      "message": "La v3 és una reescriptura completa, feta de zero — he trigat molt més del que m'agradaria admetre. Neteja una pila d'errors antics i, per fi, porta les coses que m'has estat demanant: carpetes imbricades, múltiples conjunts i les bases per a la sincronització i un panell lateral."
+   },
+   "about_p5": {
+      "message": "Aquí tens l'únic canvi real de la història: a partir de la v3.1, presento Pro. És així com el projecte per fi es paga el seu propi cafè — els servidors dels quals depenen la sincronització i el panell lateral, més el manteniment constant que exigeix cada actualització del navegador. El pla gratuït conserva tot el que fa avui, i els teus motors i les teves dades continuen sent teus — mai no es ven res. Quan les dades d'ús estan activades, l'extensió informa a Google Analytics (Google): el domini del motor de cerca que has fet servir — només l'amfitrió, com ara duckduckgo.com, mai la teva consulta, el text seleccionat, l'adreça completa ni el nom del motor (i un amfitrió privat o d'intranet pot revelar per si sol un servei intern); un recompte de quines accions han passat — una cerca, obrir la pàgina de configuració, el panell o la finestra emergent, o afegir un motor del catàleg (que també registra quina entrada del nostre catàleg era); l'idioma del teu navegador; en quina família de navegadors s'executa (Chrome, Firefox o Edge), la versió de l'extensió i el teu pla (gratuït o Pro); i un identificador aleatori persistent desat al teu dispositiu, juntament amb un id de sessió, que enllacen aquests esdeveniments entre reinicis i sessions. Mai inclou què cerques ni els llocs que visites — però com que aquest identificador és persistent, aquestes són dades pseudònimes, no anònimes. I si no vols o no necessites Pro, encara em pots convidar a un cafè — de debò que ajuda a mantenir-ho tot en marxa. ☕️"
+   },
+   "about_title": {
+      "message": "Sobre aquesta extensió"
+   },
+   "about_v31Title": {
+      "message": "Què porta la v3.1"
+   },
+   "advanced_eyebrow": {
+      "message": "Comportament global"
+   },
+   "advanced_groupNewTab": {
+      "message": "Comportament de la nova pestanya"
+   },
+   "advanced_groupReliability": {
+      "message": "Fiabilitat"
+   },
+   "advanced_groupRightClick": {
+      "message": "Menú del clic dret"
+   },
+   "advanced_proPreviewNote": {
+      "message": "Gratuït a la v3.0 com a previsualització — passarà a ser Pro a la v3.1."
+   },
+   "advanced_sub": {
+      "message": "Valors per defecte que s'apliquen a tots els motors de tots els conjunts."
+   },
+   "background_openOnNewTab": {
+      "message": "Obre els resultats en una nova pestanya"
+   },
+   "background_options": {
+      "message": "Opcions"
+   },
+   "background_searchEverywhere": {
+      "message": "Cercar a tot arreu"
+   },
+   "background_searchStringOn": {
+      "message": "Cerca \"%s\" amb "
+   },
+   "background_selectActiveSet": {
+      "message": "Selecciona el conjunt actiu"
+   },
+   "catalog_addSelected": {
+      "message": "Afegeix els seleccionats"
+   },
+   "catalog_addedMessageMany": {
+      "message": "%s motors afegits al conjunt"
+   },
+   "catalog_addedMessageOne": {
+      "message": "1 motor afegit al conjunt"
+   },
+   "catalog_addedTitle": {
+      "message": "Motors afegits"
+   },
+   "catalog_alreadyAdded": {
+      "message": "Ja afegit"
+   },
+   "catalog_browseButton": {
+      "message": "Explora el catàleg"
+   },
+   "catalog_colName": {
+      "message": "Nom"
+   },
+   "catalog_featured": {
+      "message": "Destacat"
+   },
+   "catalog_filterLanguage": {
+      "message": "Idioma"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "Filtra per nom o URL"
+   },
+   "catalog_filterType": {
+      "message": "Tipus"
+   },
+   "catalog_loadError": {
+      "message": "Error en carregar el catàleg"
+   },
+   "catalog_loading": {
+      "message": "Carregant el catàleg…"
+   },
+   "catalog_noResults": {
+      "message": "Cap motor coincideix amb els teus filtres."
+   },
+   "catalog_presetCount": {
+      "message": "%s motors"
+   },
+   "catalog_selectedCount": {
+      "message": "%s seleccionats"
+   },
+   "catalog_title": {
+      "message": "Explora el catàleg"
+   },
+   "common_active": {
+      "message": "Actiu"
+   },
+   "common_cancel": {
+      "message": "Cancel·lar"
+   },
+   "common_confirm": {
+      "message": "Confirmar"
+   },
+   "common_delete": {
+      "message": "Eliminar"
+   },
+   "common_enterKey": {
+      "message": "Retorn"
+   },
+   "common_name": {
+      "message": "Nom"
+   },
+   "common_ok": {
+      "message": "D'acord"
+   },
+   "common_preview": {
+      "message": "Previsualització"
+   },
+   "common_save": {
+      "message": "Desar"
+   },
+   "common_searchEngines": {
+      "message": "Motors de cerca"
+   },
+   "common_setIsEmpty": {
+      "message": "El conjunt és buit"
+   },
+   "common_unknownError": {
+      "message": "Error desconegut"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "S'ha cancel·lat l'arrossegament de %s."
+   },
+   "dnd_dropFailed": {
+      "message": "No s'ha pogut moure %s."
+   },
+   "dnd_dropped": {
+      "message": "S'ha deixat anar %s."
+   },
+   "dnd_droppedInto": {
+      "message": "S'ha mogut %s dins de %s."
+   },
+   "dnd_instructions": {
+      "message": "Per agafar un motor o una carpeta, prem espai o retorn sobre la seva nansa d'arrossegament. Fes servir les fletxes amunt i avall per triar la posició, i les fletxes esquerra i dreta per canviar el nivell d'imbricació. Prem espai o retorn de nou per deixar-lo anar, o escapada per cancel·lar."
+   },
+   "dnd_overInto": {
+      "message": "Posició %s dins de %s."
+   },
+   "dnd_overRoot": {
+      "message": "Posició %s al nivell superior."
+   },
+   "dnd_pickedUp": {
+      "message": "S'està arrossegant %s."
+   },
+   "dnd_roleDescription": {
+      "message": "arrossegable"
+   },
+   "engineList_dropInside": {
+      "message": "Deixa anar a dins →"
+   },
+   "engineList_emptyFolder": {
+      "message": "Carpeta buida. Utilitza el menú ⋯ per afegir un motor."
+   },
+   "engineList_emptyTopLevel": {
+      "message": "Encara no hi ha motors. Utilitza els botons de dalt o de baix per afegir-ne un."
+   },
+   "engineList_maxDepthReached": {
+      "message": "S'ha assolit la profunditat màxima de carpetes"
+   },
+   "error_boundaryBody": {
+      "message": "La pàgina ha trobat un error inesperat. Recarrega per continuar — la teva configuració desada està fora de perill."
+   },
+   "error_boundaryReload": {
+      "message": "Recarrega"
+   },
+   "error_boundaryTitle": {
+      "message": "Alguna cosa ha fallat"
+   },
+   "error_genericTitle": {
+      "message": "Error"
+   },
+   "error_retry": {
+      "message": "Reintenta"
+   },
+   "error_validationTitle": {
+      "message": "Error de validació"
+   },
+   "extDescription": {
+      "message": "Selecciona text, clic dret, cerca — als motors que triïs. Agrupa'ls, canvia de conjunt o llança'ls tots alhora."
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "Arrossega la carpeta per reordenar"
+   },
+   "group_folderActions": {
+      "message": "Accions de la carpeta"
+   },
+   "help_createUrlIntro": {
+      "message": "Per crear una URL de cerca, segueix aquests passos:"
+   },
+   "help_createUrlOutro": {
+      "message": "Ara, quan l'usis a les teves cerques, \"%s\" serà substituït dinàmicament pel text que hagis ressaltat."
+   },
+   "help_createUrlStep1": {
+      "message": "Visita el teu motor de cerca preferit o el lloc web on vols fer cerques."
+   },
+   "help_createUrlStep2": {
+      "message": "A la barra de cerca, introdueix el terme \"TESTSEARCH\" i inicia la cerca."
+   },
+   "help_createUrlStep3": {
+      "message": "Quan es carreguin els resultats, copia la URL de la barra d'adreces. Hauria de contenir \"TESTSEARCH\"."
+   },
+   "help_createUrlStep4": {
+      "message": "Substitueix \"TESTSEARCH\" a la URL per \"%s\". Aquest marcador serà substituït pels teus termes de cerca reals."
+   },
+   "help_createUrlStep5": {
+      "message": "Enganxa aquesta URL modificada a la configuració del motor de cerca on posa \"URL de cerca\"."
+   },
+   "help_createUrlStep6": {
+      "message": "Assigna un nom a aquest motor de cerca que t'ajudi a identificar-lo al menú."
+   },
+   "help_createUrlTitle": {
+      "message": "Com crear una URL de cerca?"
+   },
+   "help_exampleCopied": {
+      "message": "has copiat"
+   },
+   "help_exampleLabel": {
+      "message": "Exemple"
+   },
+   "help_exampleSaved": {
+      "message": "deses"
+   },
+   "help_eyebrow": {
+      "message": "Fes-ho bé"
+   },
+   "help_howToHeadline": {
+      "message": "Troba el marcador. Substitueix-lo per"
+   },
+   "help_permAlarms": {
+      "message": "Alarmes"
+   },
+   "help_permClipboard": {
+      "message": "Porta-retalls (només Firefox)"
+   },
+   "help_permContextMenus": {
+      "message": "Menús contextuals"
+   },
+   "help_permHostPermissions": {
+      "message": "Permisos d'amfitrió"
+   },
+   "help_permStorage": {
+      "message": "Emmagatzematge"
+   },
+   "help_permissionsIntro": {
+      "message": "Aquesta extensió requereix els permisos següents per funcionar:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "Pots llegir més sobre els permisos seguint"
+   },
+   "help_permissionsThisLink": {
+      "message": "aquest enllaç."
+   },
+   "help_permissionsTitle": {
+      "message": "Comprèn els permisos"
+   },
+   "help_sub": {
+      "message": "Tota l'extensió es basa en un truc: una URL de cerca amb un marcador. Un cop n'hagis creat una, la resta encaixa sola."
+   },
+   "help_title": {
+      "message": "Ajuda"
+   },
+   "importExport_backupDescription": {
+      "message": "Creem una còpia local abans de cada importació."
+   },
+   "importExport_backupSavedAt": {
+      "message": "Última còpia"
+   },
+   "importExport_backupTitle": {
+      "message": "Còpia de seguretat i restauració"
+   },
+   "importExport_copied": {
+      "message": "JSON copiat al porta-retalls"
+   },
+   "importExport_copyFailed": {
+      "message": "No s'ha pogut copiar al porta-retalls"
+   },
+   "importExport_copyJson": {
+      "message": "Copia JSON"
+   },
+   "importExport_description": {
+      "message": "Descarrega la teva configuració o importa un fitxer JSON. Detectem automàticament el format llegat o nou."
+   },
+   "importExport_downloadBackup": {
+      "message": "Descarrega la còpia"
+   },
+   "importExport_downloadJson": {
+      "message": "Descarrega JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "Desa una còpia de la teva configuració v3 actual."
+   },
+   "importExport_exportTitle": {
+      "message": "Exportar configuració"
+   },
+   "importExport_eyebrow": {
+      "message": "Mou les teves dades"
+   },
+   "importExport_fileReadFailed": {
+      "message": "No s'ha pogut llegir el fitxer seleccionat."
+   },
+   "importExport_fileTooLarge": {
+      "message": "Aquest fitxer és massa gran per ser una exportació de configuració (màx. 5 MB)."
+   },
+   "importExport_fixErrors": {
+      "message": "Corregeix els errors de validació i torna-ho a intentar."
+   },
+   "importExport_fixInEditor": {
+      "message": "Corregeix els problemes al teu fitxer i torna a intentar-ho."
+   },
+   "importExport_formatLegacy": {
+      "message": "Format llegat (v2.x)"
+   },
+   "importExport_formatNew": {
+      "message": "Nou format v3"
+   },
+   "importExport_importButton": {
+      "message": "Valida i importa"
+   },
+   "importExport_importDescription": {
+      "message": "Enganxa o puja JSON. Les exportacions v2 es converteixen automàticament."
+   },
+   "importExport_importFailed": {
+      "message": "La importació ha fallat — la teva configuració actual no s'ha modificat."
+   },
+   "importExport_importSuccess": {
+      "message": "Importació completada. La teva configuració ha estat actualitzada."
+   },
+   "importExport_importTitle": {
+      "message": "Importar configuració"
+   },
+   "importExport_invalidJson": {
+      "message": "No s'ha pogut analitzar el JSON. Comprova la sintaxi."
+   },
+   "importExport_noBackup": {
+      "message": "Encara no hi ha cap còpia de seguretat"
+   },
+   "importExport_problemTitle": {
+      "message": "Acció requerida"
+   },
+   "importExport_restoreBackup": {
+      "message": "Restaura la còpia"
+   },
+   "importExport_restoreFailed": {
+      "message": "No s'ha pogut restaurar la còpia. L'arxiu no és vàlid."
+   },
+   "importExport_restoreSuccess": {
+      "message": "Còpia de seguretat restaurada."
+   },
+   "importExport_successTitle": {
+      "message": "Tot correcte"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "Enganxa aquí el JSON de configuració"
+   },
+   "importExport_title": {
+      "message": "Importar i exportar configuració"
+   },
+   "importExport_unknownFormat": {
+      "message": "Format desconegut. S'espera format v3 amb sets o format llegat amb searchEngines."
+   },
+   "importExport_uploadJson": {
+      "message": "Puja un fitxer JSON"
+   },
+   "importExport_validationErrors": {
+      "message": "Errors de validació"
+   },
+   "migration_failedBody": {
+      "message": "La teva configuració anterior està segura. Obre la configuració de l'extensió per restaurar-la."
+   },
+   "migration_failedTitle": {
+      "message": "La migració ha fallat"
+   },
+   "migration_successBody": {
+      "message": "La teva configuració s'ha actualitzat al nou format."
+   },
+   "migration_successTitle": {
+      "message": "Migració completada"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "La configuració s'ha actualitzat, però algunes entrades no s'han pogut traslladar. Obre la configuració de l'extensió per revisar què s'ha omès."
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "Migració completada — s'han omès alguns elements"
+   },
+   "nav_about": {
+      "message": "Quant a"
+   },
+   "nav_advancedSettings": {
+      "message": "Configuració avançada"
+   },
+   "nav_colorSchemeDark": {
+      "message": "Fosc"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "Esquema de color"
+   },
+   "nav_colorSchemeLight": {
+      "message": "Clar"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "Canvia l'esquema de color (actual: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "Sistema"
+   },
+   "nav_copyrightLabel": {
+      "message": "Drets d'autor"
+   },
+   "nav_feedbackLabel": {
+      "message": "Comentaris"
+   },
+   "nav_help": {
+      "message": "Ajuda"
+   },
+   "nav_importExportSettings": {
+      "message": "Importar i exportar configuració"
+   },
+   "nav_loadingColorScheme": {
+      "message": "Carregant el commutador d'esquema de color"
+   },
+   "nav_migrationRecovery": {
+      "message": "Problemes en migrar a la v3.0?"
+   },
+   "nav_proCardBody": {
+      "message": "El pla gratuït conserva totes les teves dades."
+   },
+   "nav_proCardTitle": {
+      "message": "Pro arriba a la v3.1."
+   },
+   "nav_searchEngines": {
+      "message": "Motors de cerca"
+   },
+   "nav_searchSettings": {
+      "message": "Cerca la configuració..."
+   },
+   "nav_sectionCore": {
+      "message": "Principal"
+   },
+   "nav_sectionData": {
+      "message": "Dades i ajuda"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "Panell lateral"
+   },
+   "nav_sync": {
+      "message": "Sincronització"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "Lloc web de l'extensió"
+   },
+   "options_addFolder": {
+      "message": "Afegeix una carpeta"
+   },
+   "options_addSearchEngine": {
+      "message": "Afegeix un motor de cerca"
+   },
+   "options_advancedOptions": {
+      "message": "Opcions avançades"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 Transformació avançada de text"
+   },
+   "options_captureGroups": {
+      "message": "Grups de captura"
+   },
+   "options_clearSeparator": {
+      "message": "Esborra el separador"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "Estàs segur que vols eliminar el grup \"%s\"?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "Estàs segur que vols eliminar el grup \"%s\"?\nAixò també eliminarà tots els elements secundaris d'aquest grup."
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "Estàs segur que vols eliminar \"%s\"?"
+   },
+   "options_deleteGroup": {
+      "message": "Elimina el grup"
+   },
+   "options_deleteGroupTitle": {
+      "message": "Elimina el Grup"
+   },
+   "options_deleteSearchEngine": {
+      "message": "Elimina el motor de cerca"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "Elimina el Motor de Cerca"
+   },
+   "options_editSearchEngine": {
+      "message": "Edita el motor de cerca"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "Activa 'Cerca a tot arreu'"
+   },
+   "options_enterName": {
+      "message": "Introdueix un nom"
+   },
+   "options_enterRegexPattern": {
+      "message": "Introdueix un patró d'expressió regular"
+   },
+   "options_enterTextToTest": {
+      "message": "Introdueix text per provar contra l'expressió regular"
+   },
+   "options_example": {
+      "message": "Exemple"
+   },
+   "options_findAndReplaceText": {
+      "message": "Cerca i substitueix text"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "Si us plau, corregeix els errors de sintaxi a la teva expressió regular."
+   },
+   "options_focusNewTab": {
+      "message": "Enfoca la nova pestanya en obrir-la"
+   },
+   "options_focusNewTabDesc": {
+      "message": "Quan està desactivat, els resultats s'obren silenciosament en segon pla."
+   },
+   "options_from": {
+      "message": "de"
+   },
+   "options_howItOpens": {
+      "message": "Com s'obre"
+   },
+   "options_incognitoMode": {
+      "message": "Mode d'incògnit"
+   },
+   "options_invalidRegex": {
+      "message": "Expressió regular no vàlida"
+   },
+   "options_invalidRegularExpression": {
+      "message": "Expressió Regular No Vàlida"
+   },
+   "options_keepAlive": {
+      "message": "Mantén el service worker actiu"
+   },
+   "options_keepAliveDesc": {
+      "message": "Activat per defecte. Manté despert el procés en segon pla de l'extensió perquè la primera cerca, just després que el navegador hagi estat inactiu, funcioni al primer clic. Desactivar-ho pot fer que aquest primer clic es perdi — hauries de tornar a fer clic — a canvi d'un petit estalvi d'energia en segon pla."
+   },
+   "options_matchText": {
+      "message": "Text a cercar"
+   },
+   "options_matchTextDescription": {
+      "message": "El text o patró a cercar al text seleccionat."
+   },
+   "options_matchTextExample": {
+      "message": "Exemple"
+   },
+   "options_matchTextExampleResult": {
+      "message": "elimina [DRAFT] i qualsevol espai posterior."
+   },
+   "options_matchTextRegexOff": {
+      "message": "Si Utilitza regex està desactivat, això és una cadena de text normal."
+   },
+   "options_matchTextRegexOn": {
+      "message": "Si Utilitza regex està activat, això és una expressió regular."
+   },
+   "options_nameRequired": {
+      "message": "El nom és obligatori"
+   },
+   "options_newTabPosition": {
+      "message": "Posició de la nova pestanya:"
+   },
+   "options_openInIncognito": {
+      "message": "Obre en mode d'incògnit"
+   },
+   "options_openIncognito": {
+      "message": "Incògnit"
+   },
+   "options_openIncognitoSub": {
+      "message": "Obre en una finestra privada. El navegador ho ha de permetre."
+   },
+   "options_openNewWindow": {
+      "message": "Obre els resultats en una nova finestra"
+   },
+   "options_openNewWindowDesc": {
+      "message": "Obre cada resultat en una finestra del navegador separada en lloc d'una pestanya. Té prioritat sobre les opcions de nova pestanya de dalt."
+   },
+   "options_openNormal": {
+      "message": "Finestra normal"
+   },
+   "options_openNormalSub": {
+      "message": "Obre els resultats a la finestra actual."
+   },
+   "options_openResultsInNewTab": {
+      "message": "Obre els resultats en una nova pestanya"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "Desactivat → els resultats substitueixen la pestanya actual."
+   },
+   "options_original": {
+      "message": "Original"
+   },
+   "options_pattern": {
+      "message": "Patró"
+   },
+   "options_positionEnd": {
+      "message": "Final de la barra de pestanyes"
+   },
+   "options_positionNext": {
+      "message": "Següent a la pestanya actual"
+   },
+   "options_positionStart": {
+      "message": "Inici de la barra de pestanyes"
+   },
+   "options_preview": {
+      "message": "Previsualització"
+   },
+   "options_regexNotSupported": {
+      "message": "Aquest patró no és compatible amb el motor d'expressions regulars de l'extensió (RE2). Les retroreferències (\\1) i els lookarounds ((?=…), (?\u003C=…)) no estan disponibles — amb aquest patró la cerca s'executaria sense la substitució."
+   },
+   "options_regularExpression": {
+      "message": "Expressió regular"
+   },
+   "options_renameGroup": {
+      "message": "Reanomena el grup"
+   },
+   "options_replaceWith": {
+      "message": "Substitueix per"
+   },
+   "options_replaceWithDescription": {
+      "message": "Què inserir en lloc de la coincidència."
+   },
+   "options_replaceWithEmpty": {
+      "message": "Deixa'l en blanc per eliminar completament el text coincident."
+   },
+   "options_replaceWithGroups": {
+      "message": "En usar regex, pots usar $$1, $$2, etc. per fer referència a grups de captura."
+   },
+   "options_replacementText": {
+      "message": "Text de substitució"
+   },
+   "options_result": {
+      "message": "Resultat"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "Permet cercar amb tots els motors del conjunt actual alhora"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "Afegeix també una entrada \"Cerca a tot arreu\" dins del submenú de cada carpeta."
+   },
+   "options_searchEverywhereItem": {
+      "message": "Mostra l'element \"Cerca a tot arreu\""
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "Cerca el text seleccionat a tots els motors del conjunt actiu alhora. Activat per defecte en conjunts amb dos o més motors."
+   },
+   "options_searchEverywhereTitle": {
+      "message": "Cerca a tot arreu"
+   },
+   "options_selectNewTab": {
+      "message": "Selecciona la nova pestanya automàticament"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "Mostra 'Cerca a tot arreu' per a tots els grups"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "Mostra el selector de conjunts al menú contextual"
+   },
+   "options_tabPositionEnd": {
+      "message": "Al final"
+   },
+   "options_tabPositionNext": {
+      "message": "Següent a la pestanya actual"
+   },
+   "options_tabPositionPrevious": {
+      "message": "Anterior a la pestanya actual"
+   },
+   "options_tabPositionStart": {
+      "message": "Al principi"
+   },
+   "options_tabSettings": {
+      "message": "Configuració de pestanyes"
+   },
+   "options_tabSettingsDescription": {
+      "message": "Configura com s'obren els resultats de cerca a les pestanyes del navegador"
+   },
+   "options_tabSettingsTitle": {
+      "message": "Configuració de pestanyes"
+   },
+   "options_testText": {
+      "message": "Text de prova"
+   },
+   "options_textReplacement": {
+      "message": "Substitució de text"
+   },
+   "options_textToMatch": {
+      "message": "Text a fer coincidir"
+   },
+   "options_transformationHelp": {
+      "message": "Ajuda de transformació"
+   },
+   "options_transformed": {
+      "message": "Transformat"
+   },
+   "options_updateRegex": {
+      "message": "Actualitza RegEx"
+   },
+   "options_urlDescription": {
+      "message": "Utilitza %s com a marcador per a la consulta de cerca"
+   },
+   "options_urlPreviewLabel": {
+      "message": "On va la teva selecció"
+   },
+   "options_urlRequired": {
+      "message": "La URL és obligatòria"
+   },
+   "options_urlValidOk": {
+      "message": "La URL sembla correcta · conté el marcador %s"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "Hem substituït %s per un valor de mostra i el resultat no és una URL vàlida. Pots desar, però la cerca pot fallar."
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "La URL no té el marcador %s, per la qual cosa el terme de cerca no té lloc on anar. Pots desar aquest motor, però no cercarà res."
+   },
+   "options_urlWarningTitle": {
+      "message": "Aquesta URL pot no funcionar"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "Aquesta URL utilitza un esquema diferent de http o https. Per la teva seguretat, es bloquejarà quan executis la cerca."
+   },
+   "options_usePlusSign": {
+      "message": "Utilitza el signe més per als espais"
+   },
+   "options_useRegex": {
+      "message": "Utilitza regex"
+   },
+   "options_useRegexDescription": {
+      "message": "Activa això per permetre expressions regulars al Text a cercar. Útil per a coincidències flexibles i extracció de parts d'una cadena."
+   },
+   "options_useRegexForReplacement": {
+      "message": "Utilitza regex per al reemplaçament de text"
+   },
+   "options_validateAndTestRegex": {
+      "message": "Valida i prova RegEx"
+   },
+   "options_validateRegex": {
+      "message": "Valida RegEx"
+   },
+   "options_wordSeparator": {
+      "message": "Separador de paraules"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "Caràcter utilitzat en lloc dels espais a la URL de cerca (p. ex. '+', '-', '_'). Deixa-ho en blanc per a cap."
+   },
+   "options_wordSeparatorError": {
+      "message": "El separador de paraules ha de ser un únic caràcter"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "Error en afegir el motor de cerca"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "Error en afegir la carpeta"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "No es pot afegir una carpeta"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "No es pot moure la carpeta"
+   },
+   "panel_discardChanges": {
+      "message": "Descarta els canvis"
+   },
+   "panel_editing": {
+      "message": "S'està editant"
+   },
+   "panel_maxDepthReached": {
+      "message": "S'ha assolit la profunditat màxima d'imbricació (%s)"
+   },
+   "panel_newFolderName": {
+      "message": "Nova carpeta"
+   },
+   "panel_parentNotFound": {
+      "message": "No s'ha trobat la carpeta superior"
+   },
+   "panel_retrySave": {
+      "message": "Reintenta desar"
+   },
+   "panel_saveErrorTitle": {
+      "message": "Error en desar"
+   },
+   "panel_savedAt": {
+      "message": "desat %s"
+   },
+   "panel_setNotFound": {
+      "message": "No s'ha trobat el conjunt"
+   },
+   "popup_activeInMenu": {
+      "message": "Actiu al menú"
+   },
+   "popup_emptySetDisabled": {
+      "message": "Aquest conjunt és buit — afegeix-hi un motor per usar-lo"
+   },
+   "popup_enginesSuffix": {
+      "message": "motors"
+   },
+   "popup_openSettings": {
+      "message": "Obre la configuració"
+   },
+   "popup_openSidepanel": {
+      "message": "Obre el panell lateral"
+   },
+   "popup_selectActiveSet": {
+      "message": "Selecciona el conjunt actiu"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "Afegit · global"
+   },
+   "preview_eyebrow": {
+      "message": "Què mostrarà el menú"
+   },
+   "preview_folders": {
+      "message": "carpetes"
+   },
+   "preview_inMenuNow": {
+      "message": "Ara al menú"
+   },
+   "preview_items": {
+      "message": "elements"
+   },
+   "preview_notRealMenu": {
+      "message": "Previsualització · no és un menú real"
+   },
+   "preview_searchEverywhere": {
+      "message": "Cerca a tot arreu"
+   },
+   "preview_switchSet": {
+      "message": "Canvia el conjunt actiu"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · PRÈVIA"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · AVIAT"
+   },
+   "pro_learnMore": {
+      "message": "Més informació sobre Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "Descarta"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "La teva configuració original està segura. Obre la recuperació per restaurar-la."
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "L'actualització a la v3.0 no s'ha completat"
+   },
+   "recovery_bannerOpen": {
+      "message": "Obre la recuperació"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "La teva configuració s'ha actualitzat, però s'han omès alguns elements. Obre la recuperació per revisar-los."
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "Alguns elements s'han omès durant l'actualització"
+   },
+   "recovery_contact": {
+      "message": "Contacta amb el suport"
+   },
+   "recovery_description": {
+      "message": "La teva configuració original sempre es conserva segura. Si l'actualització a la v3.0 no ho va traslladar tot, recupera-ho aquí."
+   },
+   "recovery_downloadQuarantine": {
+      "message": "Baixa les dades apartades"
+   },
+   "recovery_emptyBody": {
+      "message": "No hi ha res a recuperar: o bé la teva configuració ja s'ha actualitzat correctament, o bé es tracta d'una instal·lació nova. Les dades originals no s'eliminen mai."
+   },
+   "recovery_emptyTitle": {
+      "message": "No s'han trobat dades anteriors"
+   },
+   "recovery_eyebrow": {
+      "message": "Recuperació"
+   },
+   "recovery_failedBody": {
+      "message": "No s'ha pogut crear la teva configuració de la v3.0 a partir de les teves dades anteriors, així que no s'ha canviat res. La teva configuració original es mostra a sota: segueix els passos per recuperar-la."
+   },
+   "recovery_failedReasonLabel": {
+      "message": "Detalls"
+   },
+   "recovery_failedTitle": {
+      "message": "L'actualització a la v3.0 no s'ha completat"
+   },
+   "recovery_legacyBody": {
+      "message": "Aquesta és la teva configuració original de v2, conservada tal com era. Copia-la o descarrega-la abans de recuperar, perquè sempre tinguis una còpia de seguretat."
+   },
+   "recovery_legacyEmpty": {
+      "message": "La teva configuració original no té cap motor de cerca desat."
+   },
+   "recovery_legacyTitle": {
+      "message": "La teva configuració original"
+   },
+   "recovery_openImport": {
+      "message": "Obre Importa / Exporta"
+   },
+   "recovery_quarantineBody": {
+      "message": "Una configuració anterior de la v3.0 semblava no vàlida i s'ha apartat en lloc d'eliminar-la. Baixa-la per revisar-la o recuperar-la."
+   },
+   "recovery_quarantineTitle": {
+      "message": "S'ha apartat una còpia de les teves dades de la v3.0"
+   },
+   "recovery_quotaBody": {
+      "message": "La teva configuració original supera l'espai d'emmagatzematge que el navegador permet a aquesta extensió. No s'ha pogut crear la v3.0 sense superar aquest límit, així que no s'ha canviat res. Fes una còpia de les teves dades originals a sota i després elimina alguns motors de cerca o grups per quedar per sota del límit abans d'importar."
+   },
+   "recovery_quotaTitle": {
+      "message": "La teva configuració és massa gran per migrar"
+   },
+   "recovery_startFreshBody": {
+      "message": "Com a últim recurs, configura un parell de motors de zero, exporta el resultat i compara'l amb les teves dades originals de dalt per reconstruir la resta a mà."
+   },
+   "recovery_startFreshTitle": {
+      "message": "Comença de zero i compara"
+   },
+   "recovery_step1Body": {
+      "message": "Usa Copia o Baixa a dalt per desar les teves dades originals en un lloc segur."
+   },
+   "recovery_step1Title": {
+      "message": "1 · Fes una còpia de la teva configuració original"
+   },
+   "recovery_step2Body": {
+      "message": "Obre Importa / Exporta i enganxa o puja les teves dades originals per incorporar-les a la v3.0."
+   },
+   "recovery_step2Title": {
+      "message": "2 · Prova d'importar"
+   },
+   "recovery_step3Body": {
+      "message": "Si la importació informa de problemes, el validador indica exactament quines entrades cal corregir abans de poder-les importar."
+   },
+   "recovery_step3Title": {
+      "message": "3 · Comprova què ha fallat"
+   },
+   "recovery_step4Body": {
+      "message": "Envia'ns la teva configuració original mitjançant el formulari de contacte i t'ajudarem a recuperar-la."
+   },
+   "recovery_step4Title": {
+      "message": "4 · Encara encallat? Contacta'ns"
+   },
+   "recovery_stepsTitle": {
+      "message": "Com recuperar"
+   },
+   "recovery_title": {
+      "message": "Problemes en migrar a la v3.0?"
+   },
+   "recovery_warningsBody": {
+      "message": "La teva configuració s'ha actualitzat, però aquests elements no s'han pogut traslladar. Revisa'ls a sota: pots tornar a afegir el que encara necessitis."
+   },
+   "recovery_warningsTitle": {
+      "message": "Alguns elements s'han omès durant l'actualització"
+   },
+   "row_dragToReorder": {
+      "message": "Arrossega per reordenar"
+   },
+   "row_engineActions": {
+      "message": "Accions del motor"
+   },
+   "row_incognitoTitle": {
+      "message": "Obre en mode d'incògnit"
+   },
+   "row_regexModeTitle": {
+      "message": "Mode regex actiu"
+   },
+   "row_textReplacementTitle": {
+      "message": "Substitució de text activa"
+   },
+   "save_error": {
+      "message": "Error en desar"
+   },
+   "save_saved": {
+      "message": "Desat"
+   },
+   "save_saving": {
+      "message": "S'està desant…"
+   },
+   "save_unsaved": {
+      "message": "Sense desar"
+   },
+   "searchEngines_eyebrow": {
+      "message": "Motors · la teva llista"
+   },
+   "searchEngines_hidePreview": {
+      "message": "Amaga la previsualització"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "Aquest conjunt té %s motors. Considera dividir-los en conjunts separats — el teu menú del clic dret es manté curt i pots canviar de conjunt des de la finestra emergent."
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "Això són molts motors"
+   },
+   "searchEngines_showPreview": {
+      "message": "Mostra la previsualització"
+   },
+   "searchEngines_sub": {
+      "message": "Construeix la llista de destinacions que apareix al menú del clic dret. Arrossega per reordenar, imbrica carpetes fins a 5 nivells."
+   },
+   "searchEngines_togglePreview": {
+      "message": "Commuta la previsualització"
+   },
+   "sets_activeSetTooltip": {
+      "message": "Aquest és el conjunt actiu — és el que es carrega al menú contextual. Per canviar-lo, utilitza la finestra emergent o el selector de conjunts del menú contextual."
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "No es pot eliminar el conjunt actiu"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "No es pot eliminar el conjunt"
+   },
+   "sets_clearColor": {
+      "message": "Sense color"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "Estàs segur que vols eliminar el conjunt \"%s\"?"
+   },
+   "sets_createNewSet": {
+      "message": "Crea un conjunt nou"
+   },
+   "sets_deleteSet": {
+      "message": "Elimina el conjunt"
+   },
+   "sets_deleteSetTitle": {
+      "message": "Elimina el conjunt"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "No pots eliminar el conjunt actiu actual. Si us plau, canvia a un altre conjunt primer."
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "No pots eliminar l'últim conjunt restant."
+   },
+   "sets_eyebrow": {
+      "message": "Conjunts"
+   },
+   "sets_inMenu": {
+      "message": "Al menú"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "Nom del nou conjunt"
+   },
+   "sets_proLimitNote": {
+      "message": "A partir de la v3.1, els plans gratuïts usen fins a 2 conjunts — els teus conjunts extres es conserven, només de lectura."
+   },
+   "sets_renameSet": {
+      "message": "Reanomena el conjunt"
+   },
+   "sets_seePro": {
+      "message": "Consulta Pro"
+   },
+   "sets_setColor": {
+      "message": "Color del conjunt"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "Panell sempre actiu"
+   },
+   "sidepanelPage_footnote": {
+      "message": "Els motors i els conjunts es gestionen a la pàgina $ENGINES$ — el panell recull els canvis a mesura que els fas.",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "Motors de cerca"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "Com funciona"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "El desplegable de dalt canvia entre els mateixos conjunts que fas servir a la finestra emergent."
+   },
+   "sidepanelPage_step1Title": {
+      "message": "Tria un conjunt"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "No cal seleccionar res a la pàgina — el panell cerca el que escriguis."
+   },
+   "sidepanelPage_step2Title": {
+      "message": "Escriu la teva cerca"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "Retorn (o el botó de cerca) envia la consulta a tots els motors del conjunt — cadascun s'obre en una pestanya pròpia. Fes clic en un sol motor de la llista per cercar només amb aquell."
+   },
+   "sidepanelPage_step3Title": {
+      "message": "Prem $KEY$ per cercar amb tots",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Retorn"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "Una superfície de cerca acoblada que viu al costat del que estàs llegint."
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "Obre en mode d'incògnit"
+   },
+   "sidepanel_previewBanner": {
+      "message": "Prova gratuïta fins a la v3.1"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "Mode regex actiu"
+   },
+   "sidepanel_searchAll": {
+      "message": "Cerca a tot arreu"
+   },
+   "sidepanel_searchHint": {
+      "message": "Prem Retorn per cercar amb tots els motors, o fes clic en un de sota."
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "Cerca…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "Cerca amb aquest motor"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "Substitució de text activa"
+   },
+   "sync_bannerBody": {
+      "message": "La sincronització està disponible i ara desactivada per a aquest dispositiu. Activa-la per reflectir els ajustos en altres dispositius connectats al teu navegador."
+   },
+   "sync_bannerTitle": {
+      "message": "Sincronització del navegador disponible"
+   },
+   "sync_deviceCardBody": {
+      "message": "Quan s'activa, les deses s'envien a browser.storage.sync després d'un breu retard sense bloquejar les deses locals."
+   },
+   "sync_deviceCardTitle": {
+      "message": "Sincronitza aquest dispositiu"
+   },
+   "sync_howBody": {
+      "message": "La sincronització utilitza la sincronització de compte integrada del teu navegador. Les deses locals ocorren primer (500ms debounce). Si la sincronització està activada, un enviament separat s'executa ~5s després de l'última desa."
+   },
+   "sync_howTitle": {
+      "message": "Com funciona"
+   },
+   "sync_intro": {
+      "message": "La sincronització emmagatzema una còpia comprimida dels teus ajustos a browser.storage.sync. L'emmagatzematge local és la font de veritat; la sincronització és opcional per dispositiu."
+   },
+   "sync_lastPush": {
+      "message": "Últim enviament $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "L'últim enviament ha fallat: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "Els teus motors, carpetes i conjunts, replicats a tots els navegadors on inicies la sessió — mitjançant la sincronització nativa del compte del teu navegador. Sense servidor, sense renunciar a la privadesa."
+   },
+   "sync_lockCta": {
+      "message": "Més informació sobre Pro"
+   },
+   "sync_lockTitle": {
+      "message": "La sincronització arriba amb Pro a la v3.1"
+   },
+   "sync_pushButton": {
+      "message": "Envia a tots els dispositius"
+   },
+   "sync_pushHint": {
+      "message": "Sobreescriu immediatament la còpia sincronitzada amb els ajustos d'aquest dispositiu."
+   },
+   "sync_sizeLabel": {
+      "message": "Mida:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / límit $LIMIT$",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "Desactivat"
+   },
+   "sync_statusEnabled": {
+      "message": "Activat"
+   },
+   "sync_statusFailed": {
+      "message": "L'últim enviament ha fallat"
+   },
+   "sync_statusLabel": {
+      "message": "Estat:"
+   },
+   "sync_statusPending": {
+      "message": "Pendent"
+   },
+   "sync_statusTooLarge": {
+      "message": "Massa gran per sincronitzar"
+   },
+   "sync_title": {
+      "message": "Sincronització"
+   },
+   "sync_toastSkippedBody": {
+      "message": "Ajustos desats. Sincronització omesa — la configuració és massa gran per a la sincronització del navegador."
+   },
+   "sync_toastSkippedTitle": {
+      "message": "Sincronització omesa"
+   },
+   "sync_tooLargeHint": {
+      "message": "La teva configuració supera el límit de mida de sincronització. Elimina alguns motors o carpetes per reprendre la sincronització."
+   }
+}

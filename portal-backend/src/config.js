@@ -44,11 +44,26 @@ export const config = {
     privateKeyPath: process.env.DKIM_KEY_PATH || path.resolve(dkimDir, 'private.key')
   },
   
-  // PayPal Webhook
+  // PayPal Live Credentials & Integration
   paypal: {
-    webhookId: process.env.PAYPAL_WEBHOOK_ID || ''
+    webhookId: process.env.PAYPAL_WEBHOOK_ID || '',
+    clientId: process.env.PAYPAL_CLIENT_ID || '',
+    clientSecret: process.env.PAYPAL_CLIENT_SECRET || process.env.PAYPAL_SECRET_KEY || '',
+    env: process.env.PAYPAL_ENVIRONMENT || process.env.PAYPAL_ENV || 'live',
+    webhookUrl: process.env.PAYPAL_WEBHOOK_URL || 'https://jdp.team/api/paypal/webhook'
   },
-  
+
+  // ThriveCart universal intake bridge.
+  // Two modes:
+  //   1. Generic webhook (recommended): set the same POST /api/thrivecart/webhook URL on EVERY product.
+  //      Uses {customer_email}/{product_id}/{order_id} macros or payload fallback.
+  //   2. Direct URL redirect: /intake?key=...&email=...&product=...
+  thrivecart: {
+    intakeKey: process.env.THRIVECART_INTAKE_KEY || '',
+    // Secret for POST webhook signature (X-ThriveCart-Signature header)
+    webhookSecret: process.env.THRIVECART_WEBHOOK_SECRET || '',
+  },
+
   // Initial admin credentials
   admin: {
     email: process.env.ADMIN_EMAIL || 'admin@jdp.team',

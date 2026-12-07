@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "Vezi jurnalul de modificări"
+   },
+   "about_donate": {
+      "message": "Cumpără-mi o cafea"
+   },
+   "about_eyebrow": {
+      "message": "O notă de la dezvoltator · din 2011"
+   },
+   "about_featMarksDesc": {
+      "message": "Inițiale opționale afișate înaintea numelui fiecărui motor."
+   },
+   "about_featMarksTitle": {
+      "message": "Marcaje de 2 litere"
+   },
+   "about_featReplaceDesc": {
+      "message": "Găsire/înlocuire + transformări regex înainte de căutare."
+   },
+   "about_featReplaceTitle": {
+      "message": "Înlocuire text"
+   },
+   "about_featSidePanelDesc": {
+      "message": "Panou andocat mereu activ, cu 'Caută peste tot'."
+   },
+   "about_featSidePanelTitle": {
+      "message": "Panou lateral"
+   },
+   "about_featSyncDesc": {
+      "message": "Sincronizare nativă de browser; nu trece niciodată prin serverele noastre."
+   },
+   "about_featSyncTitle": {
+      "message": "Sincronizare între browsere"
+   },
+   "about_footerTagline": {
+      "message": "construită cu răbdare susținută"
+   },
+   "about_p1": {
+      "message": "Bună! De mai bine de un deceniu, am menținut această extensie gratuită din pur drag de programare. Un mic semn de apreciere (ca o cafea!) ar fi o mare motivație pentru acest dezvoltator amator. 🥸☕️🙌💻"
+   },
+   "about_p2": {
+      "message": "Am creat această extensie în 2011 pentru a naviga pe web mai eficient folosind doar mouse-ul. Eram tată de bebeluș și navigarea de pe canapea cu o mână, ținând bebelușul cu cealaltă, era lentă și anevoioasă. Am căutat ceva care să mă ajute și nu am găsit nimic. Așa că am creat această extensie."
+   },
+   "about_p3": {
+      "message": "v3 este o rescriere completă, de la zero — mi-a luat mult mai mult decât mi-ar plăcea să recunosc. Curăță o grămadă de erori vechi și aduce în sfârșit lucrurile pe care le-ai tot cerut: foldere imbricate, seturi multiple și baza pentru sincronizare și un panou lateral."
+   },
+   "about_p5": {
+      "message": "Iată singura schimbare reală din poveste: începând cu v3.1, introduc Pro. Așa își plătește proiectul, în sfârșit, propria cafea — serverele pe care se bazează sincronizarea și panoul lateral, plus întreținerea constantă pe care o cere fiecare actualizare de browser. Planul gratuit păstrează tot ce face astăzi, iar motoarele și datele tale rămân ale tale — nimic nu se vinde niciodată. Când datele de utilizare sunt activate, extensia raportează către Google Analytics (Google): domeniul motorului de căutare pe care l-ai folosit — doar gazda, precum duckduckgo.com, niciodată interogarea ta, textul selectat, adresa completă sau numele motorului (iar o gazdă privată sau de intranet poate dezvălui prin ea însăși un serviciu intern); un număr al acțiunilor care au avut loc — o căutare, deschiderea paginii de setări, a panoului sau a ferestrei pop-up, ori adăugarea unui motor din catalog (înregistrând și ce intrare din catalogul nostru a fost); limba browserului tău; familia de browsere în care rulează (Chrome, Firefox sau Edge), versiunea extensiei și planul tău (gratuit sau Pro); și un identificator aleatoriu persistent stocat pe dispozitivul tău, împreună cu un id de sesiune, care leagă aceste evenimente între reporniri și sesiuni. Nu include niciodată ce cauți sau site-urile pe care le vizitezi — dar, deoarece acel identificator este persistent, acestea sunt date pseudonime, nu anonime. Și dacă nu vrei sau nu ai nevoie de Pro, poți totuși să-mi cumperi o cafea — chiar ține luminile aprinse. ☕️"
+   },
+   "about_title": {
+      "message": "Despre această extensie"
+   },
+   "about_v31Title": {
+      "message": "Ce aduce v3.1"
+   },
+   "advanced_eyebrow": {
+      "message": "Comportament global"
+   },
+   "advanced_groupNewTab": {
+      "message": "Comportament filă nouă"
+   },
+   "advanced_groupReliability": {
+      "message": "Fiabilitate"
+   },
+   "advanced_groupRightClick": {
+      "message": "Meniu contextual"
+   },
+   "advanced_proPreviewNote": {
+      "message": "Gratuit în v3.0 ca avanpremieră — devine Pro în v3.1."
+   },
+   "advanced_sub": {
+      "message": "Valori implicite care se aplică fiecărui motor din fiecare set."
+   },
+   "background_openOnNewTab": {
+      "message": "Deschide rezultatele în filă nouă"
+   },
+   "background_options": {
+      "message": "Opțiuni"
+   },
+   "background_searchEverywhere": {
+      "message": "Caută peste tot"
+   },
+   "background_searchStringOn": {
+      "message": "Caută '%s' cu "
+   },
+   "background_selectActiveSet": {
+      "message": "Selectează setul activ"
+   },
+   "catalog_addSelected": {
+      "message": "Adaugă selectate"
+   },
+   "catalog_addedMessageMany": {
+      "message": "%s motoare adăugate la set"
+   },
+   "catalog_addedMessageOne": {
+      "message": "1 motor adăugat la set"
+   },
+   "catalog_addedTitle": {
+      "message": "Motoare adăugate"
+   },
+   "catalog_alreadyAdded": {
+      "message": "Deja adăugat"
+   },
+   "catalog_browseButton": {
+      "message": "Răsfoiește catalogul"
+   },
+   "catalog_colName": {
+      "message": "Nume"
+   },
+   "catalog_featured": {
+      "message": "Recomandat"
+   },
+   "catalog_filterLanguage": {
+      "message": "Limbă"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "Filtrează după nume sau URL"
+   },
+   "catalog_filterType": {
+      "message": "Tip"
+   },
+   "catalog_loadError": {
+      "message": "Eșec la încărcarea catalogului"
+   },
+   "catalog_loading": {
+      "message": "Se încarcă catalogul…"
+   },
+   "catalog_noResults": {
+      "message": "Niciun motor nu corespunde filtrelor tale."
+   },
+   "catalog_presetCount": {
+      "message": "%s motoare"
+   },
+   "catalog_selectedCount": {
+      "message": "%s selectat(e)"
+   },
+   "catalog_title": {
+      "message": "Răsfoiește catalogul"
+   },
+   "common_active": {
+      "message": "Activ"
+   },
+   "common_cancel": {
+      "message": "Anulează"
+   },
+   "common_confirm": {
+      "message": "Confirmă"
+   },
+   "common_delete": {
+      "message": "Șterge"
+   },
+   "common_enterKey": {
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "Nume"
+   },
+   "common_ok": {
+      "message": "OK"
+   },
+   "common_preview": {
+      "message": "Previzualizare"
+   },
+   "common_save": {
+      "message": "Salvează"
+   },
+   "common_searchEngines": {
+      "message": "Motoare de căutare"
+   },
+   "common_setIsEmpty": {
+      "message": "Setul este gol"
+   },
+   "common_unknownError": {
+      "message": "Eroare necunoscută"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "Glisarea %s a fost anulată."
+   },
+   "dnd_dropFailed": {
+      "message": "Nu s-a putut muta %s."
+   },
+   "dnd_dropped": {
+      "message": "%s eliberat."
+   },
+   "dnd_droppedInto": {
+      "message": "%s mutat în %s."
+   },
+   "dnd_instructions": {
+      "message": "Pentru a ridica un motor de căutare sau un dosar, apasă spațiu sau enter pe mânerul de glisare. Folosește săgețile sus și jos pentru a alege poziția și săgețile stânga și dreapta pentru a schimba nivelul de imbricare. Apasă din nou spațiu sau enter pentru a elibera, sau escape pentru a anula."
+   },
+   "dnd_overInto": {
+      "message": "Poziția %s în %s."
+   },
+   "dnd_overRoot": {
+      "message": "Poziția %s la nivelul superior."
+   },
+   "dnd_pickedUp": {
+      "message": "%s ridicat."
+   },
+   "dnd_roleDescription": {
+      "message": "glisabil"
+   },
+   "engineList_dropInside": {
+      "message": "Plasează înăuntru →"
+   },
+   "engineList_emptyFolder": {
+      "message": "Folder gol. Folosește meniul ⋯ pentru a adăuga un motor."
+   },
+   "engineList_emptyTopLevel": {
+      "message": "Niciun motor încă. Folosește butoanele de sus sau de jos pentru a adăuga unul."
+   },
+   "engineList_maxDepthReached": {
+      "message": "Adâncimea maximă a folderelor a fost atinsă"
+   },
+   "error_boundaryBody": {
+      "message": "Pagina a întâmpinat o eroare neașteptată. Reîncarcă pentru a continua — setările tale salvate sunt în siguranță."
+   },
+   "error_boundaryReload": {
+      "message": "Reîncarcă"
+   },
+   "error_boundaryTitle": {
+      "message": "Ceva nu a mers bine"
+   },
+   "error_genericTitle": {
+      "message": "Eroare"
+   },
+   "error_retry": {
+      "message": "Reîncearcă"
+   },
+   "error_validationTitle": {
+      "message": "Eroare de validare"
+   },
+   "extDescription": {
+      "message": "Selectează text, clic dreapta, caută — pe motoarele alese de tine. Grupează-le, schimbă seturile sau lansează-le pe toate deodată."
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "Trage folderul pentru a reordona"
+   },
+   "group_folderActions": {
+      "message": "Acțiuni folder"
+   },
+   "help_createUrlIntro": {
+      "message": "Pentru a crea un URL de căutare, urmează acești pași:"
+   },
+   "help_createUrlOutro": {
+      "message": "Acum, când folosești această funcție, \"%s\" va fi înlocuit dinamic cu textul pe care l-ai evidențiat."
+   },
+   "help_createUrlStep1": {
+      "message": "Vizitează motorul tău de căutare preferat sau site-ul web unde vrei să efectuezi căutări."
+   },
+   "help_createUrlStep2": {
+      "message": "În bara de căutare, introdu termenul \"TESTSEARCH\" și pornește căutarea."
+   },
+   "help_createUrlStep3": {
+      "message": "După ce se încarcă rezultatele, copiază URL-ul din bara de adrese. Ar trebui să conțină \"TESTSEARCH\"."
+   },
+   "help_createUrlStep4": {
+      "message": "Înlocuiește \"TESTSEARCH\" din URL cu \"%s\". Acest marcator va fi substituit cu termenii tăi reali de căutare."
+   },
+   "help_createUrlStep5": {
+      "message": "Lipește acest URL modificat în configurația motorului de căutare unde scrie \"URL de căutare\"."
+   },
+   "help_createUrlStep6": {
+      "message": "Atribuie un nume acestui motor de căutare care te va ajuta să-l identifici în meniu."
+   },
+   "help_createUrlTitle": {
+      "message": "Cum se creează un URL de căutare?"
+   },
+   "help_exampleCopied": {
+      "message": "ai copiat"
+   },
+   "help_exampleLabel": {
+      "message": "Exemplu"
+   },
+   "help_exampleSaved": {
+      "message": "salvezi"
+   },
+   "help_eyebrow": {
+      "message": "Ca să iasă bine"
+   },
+   "help_howToHeadline": {
+      "message": "Găsește marcatorul. Înlocuiește-l cu"
+   },
+   "help_permAlarms": {
+      "message": "Alarme"
+   },
+   "help_permClipboard": {
+      "message": "Clipboard (doar Firefox)"
+   },
+   "help_permContextMenus": {
+      "message": "Meniuri contextuale"
+   },
+   "help_permHostPermissions": {
+      "message": "Permisiuni gazdă"
+   },
+   "help_permStorage": {
+      "message": "Stocare"
+   },
+   "help_permissionsIntro": {
+      "message": "Această extensie necesită următoarele permisiuni pentru a funcționa:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "Poți afla mai multe despre permisiuni urmând"
+   },
+   "help_permissionsThisLink": {
+      "message": "acest link."
+   },
+   "help_permissionsTitle": {
+      "message": "Înțelege permisiunile"
+   },
+   "help_sub": {
+      "message": "Toată extensia se bazează pe un singur truc: un URL de căutare cu un marcator. Odată ce ai creat unul, restul vine de la sine."
+   },
+   "help_title": {
+      "message": "Ajutor"
+   },
+   "importExport_backupDescription": {
+      "message": "Creăm un backup local înainte de fiecare import."
+   },
+   "importExport_backupSavedAt": {
+      "message": "Ultimul backup"
+   },
+   "importExport_backupTitle": {
+      "message": "Backup și restaurare"
+   },
+   "importExport_copied": {
+      "message": "JSON copiat în clipboard"
+   },
+   "importExport_copyFailed": {
+      "message": "Nu s-a putut copia în clipboard"
+   },
+   "importExport_copyJson": {
+      "message": "Copiază JSON"
+   },
+   "importExport_description": {
+      "message": "Descarcă configurația ta sau importă un fișier JSON. Detectăm automat formatul vechi sau nou."
+   },
+   "importExport_downloadBackup": {
+      "message": "Descarcă backup"
+   },
+   "importExport_downloadJson": {
+      "message": "Descarcă JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "Salvează o copie a configurației tale v3 actuale."
+   },
+   "importExport_exportTitle": {
+      "message": "Exportă configurația"
+   },
+   "importExport_eyebrow": {
+      "message": "Mută-ți datele"
+   },
+   "importExport_fileReadFailed": {
+      "message": "Nu s-a putut citi fișierul selectat."
+   },
+   "importExport_fileTooLarge": {
+      "message": "Fișierul este prea mare pentru a fi un export de setări (max. 5 MB)."
+   },
+   "importExport_fixErrors": {
+      "message": "Corectează erorile de validare și încearcă din nou."
+   },
+   "importExport_fixInEditor": {
+      "message": "Corectează problemele din fișierul tău și încearcă din nou."
+   },
+   "importExport_formatLegacy": {
+      "message": "Format moștenit (v2.x)"
+   },
+   "importExport_formatNew": {
+      "message": "Format nou v3"
+   },
+   "importExport_importButton": {
+      "message": "Validează și importă"
+   },
+   "importExport_importDescription": {
+      "message": "Lipește sau încarcă JSON. Exporturile v2 sunt convertite automat."
+   },
+   "importExport_importFailed": {
+      "message": "Importul a eșuat — setările tale curente nu au fost modificate."
+   },
+   "importExport_importSuccess": {
+      "message": "Import finalizat. Configurația ta a fost actualizată."
+   },
+   "importExport_importTitle": {
+      "message": "Importă configurația"
+   },
+   "importExport_invalidJson": {
+      "message": "Nu s-a putut analiza JSON-ul. Verifică sintaxa."
+   },
+   "importExport_noBackup": {
+      "message": "Niciun backup salvat încă"
+   },
+   "importExport_problemTitle": {
+      "message": "Acțiune necesară"
+   },
+   "importExport_restoreBackup": {
+      "message": "Restaurează backup"
+   },
+   "importExport_restoreFailed": {
+      "message": "Nu s-a putut restaura backup-ul. Instantaneul este invalid."
+   },
+   "importExport_restoreSuccess": {
+      "message": "Backup restaurat."
+   },
+   "importExport_successTitle": {
+      "message": "Totul este bine"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "Lipește JSON-ul de configurare aici"
+   },
+   "importExport_title": {
+      "message": "Importă și exportă setările"
+   },
+   "importExport_unknownFormat": {
+      "message": "Format necunoscut. Se așteaptă seturi v3 sau array searchEngines moștenite."
+   },
+   "importExport_uploadJson": {
+      "message": "Încarcă fișier JSON"
+   },
+   "importExport_validationErrors": {
+      "message": "Erori de validare"
+   },
+   "migration_failedBody": {
+      "message": "Setările tale anterioare sunt în siguranță. Deschide setările extensiei pentru a le restaura."
+   },
+   "migration_failedTitle": {
+      "message": "Migrarea a eșuat"
+   },
+   "migration_successBody": {
+      "message": "Setările tale au fost actualizate la noul format."
+   },
+   "migration_successTitle": {
+      "message": "Migrare reușită"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "Setările tale au fost actualizate, dar unele intrări nu au putut fi preluate. Deschide setările extensiei pentru a verifica ce a fost omis."
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "Migrare finalizată — unele elemente au fost omise"
+   },
+   "nav_about": {
+      "message": "Despre"
+   },
+   "nav_advancedSettings": {
+      "message": "Setări avansate"
+   },
+   "nav_colorSchemeDark": {
+      "message": "Întunecat"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "Temă de culoare"
+   },
+   "nav_colorSchemeLight": {
+      "message": "Luminos"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "Schimbă tema de culoare (curentă: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "Sistem"
+   },
+   "nav_copyrightLabel": {
+      "message": "Drepturi de autor"
+   },
+   "nav_feedbackLabel": {
+      "message": "Feedback"
+   },
+   "nav_help": {
+      "message": "Ajutor"
+   },
+   "nav_importExportSettings": {
+      "message": "Importă și exportă setările"
+   },
+   "nav_loadingColorScheme": {
+      "message": "Se încarcă selectorul de temă de culoare"
+   },
+   "nav_migrationRecovery": {
+      "message": "Probleme la trecerea la v3.0?"
+   },
+   "nav_proCardBody": {
+      "message": "Planul gratuit îți păstrează toate datele."
+   },
+   "nav_proCardTitle": {
+      "message": "Pro sosește în v3.1."
+   },
+   "nav_searchEngines": {
+      "message": "Motoare de căutare"
+   },
+   "nav_searchSettings": {
+      "message": "Caută în setări..."
+   },
+   "nav_sectionCore": {
+      "message": "De bază"
+   },
+   "nav_sectionData": {
+      "message": "Date și ajutor"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "Panou lateral"
+   },
+   "nav_sync": {
+      "message": "Sincronizare"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "Site-ul extensiei"
+   },
+   "options_addFolder": {
+      "message": "Adaugă folder"
+   },
+   "options_addSearchEngine": {
+      "message": "Adaugă motor de căutare"
+   },
+   "options_advancedOptions": {
+      "message": "Opțiuni avansate"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 Transformare avansată de text"
+   },
+   "options_captureGroups": {
+      "message": "Grupuri de captură"
+   },
+   "options_clearSeparator": {
+      "message": "Șterge separatorul"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "Ești sigur că vrei să ștergi grupul \"%s\"?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "Ești sigur că vrei să ștergi grupul \"%s\"?\nAceasta va șterge și toate elementele copil din acest grup."
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "Ești sigur că vrei să ștergi \"%s\"?"
+   },
+   "options_deleteGroup": {
+      "message": "Șterge grupul"
+   },
+   "options_deleteGroupTitle": {
+      "message": "Șterge Grupul"
+   },
+   "options_deleteSearchEngine": {
+      "message": "Șterge motorul de căutare"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "Șterge Motorul de Căutare"
+   },
+   "options_editSearchEngine": {
+      "message": "Editează motorul de căutare"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "Activează 'Caută peste tot'"
+   },
+   "options_enterName": {
+      "message": "Introdu un nume"
+   },
+   "options_enterRegexPattern": {
+      "message": "Introdu model regex"
+   },
+   "options_enterTextToTest": {
+      "message": "Introdu text pentru a testa față de expresia regulată"
+   },
+   "options_example": {
+      "message": "Exemplu"
+   },
+   "options_findAndReplaceText": {
+      "message": "Găsește și înlocuiește text"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "Te rugăm să corectezi erorile de sintaxă din expresia ta regulată."
+   },
+   "options_focusNewTab": {
+      "message": "Focalizează fila nouă la deschidere"
+   },
+   "options_focusNewTabDesc": {
+      "message": "Când este dezactivat, rezultatele se deschid discret în fundal."
+   },
+   "options_from": {
+      "message": "din"
+   },
+   "options_howItOpens": {
+      "message": "Cum se deschide"
+   },
+   "options_incognitoMode": {
+      "message": "Mod incognito"
+   },
+   "options_invalidRegex": {
+      "message": "Expresie regulată invalidă"
+   },
+   "options_invalidRegularExpression": {
+      "message": "Expresie Regulată Invalidă"
+   },
+   "options_keepAlive": {
+      "message": "Menține service worker-ul activ"
+   },
+   "options_keepAliveDesc": {
+      "message": "Activat implicit. Menține treaz procesul din fundal al extensiei, astfel încât prima căutare, imediat după ce browserul a fost inactiv, să pornească de la primul clic. Dezactivarea poate face ca acel prim clic să fie pierdut — ar trebui să dai clic din nou — în schimbul unei mici economii de energie în fundal."
+   },
+   "options_matchText": {
+      "message": "Text de căutat"
+   },
+   "options_matchTextDescription": {
+      "message": "Textul sau modelul de căutat în textul selectat."
+   },
+   "options_matchTextExample": {
+      "message": "Exemplu"
+   },
+   "options_matchTextExampleResult": {
+      "message": "elimină [DRAFT] și orice spațiu următor."
+   },
+   "options_matchTextRegexOff": {
+      "message": "Dacă Folosește regex este dezactivat, aceasta este un șir simplu."
+   },
+   "options_matchTextRegexOn": {
+      "message": "Dacă Folosește regex este activat, aceasta este o expresie regulată."
+   },
+   "options_nameRequired": {
+      "message": "Numele este obligatoriu"
+   },
+   "options_newTabPosition": {
+      "message": "Poziția filei noi:"
+   },
+   "options_openInIncognito": {
+      "message": "Deschide în modul incognito"
+   },
+   "options_openIncognito": {
+      "message": "Incognito"
+   },
+   "options_openIncognitoSub": {
+      "message": "Deschide într-o fereastră privată. Browserul trebuie să o permită."
+   },
+   "options_openNewWindow": {
+      "message": "Deschide rezultatele într-o fereastră nouă"
+   },
+   "options_openNewWindowDesc": {
+      "message": "Deschide fiecare rezultat într-o fereastră de browser separată, în loc de o filă. Are prioritate față de opțiunile pentru filă nouă de mai sus."
+   },
+   "options_openNormal": {
+      "message": "Fereastră normală"
+   },
+   "options_openNormalSub": {
+      "message": "Deschide rezultatele în fereastra ta curentă."
+   },
+   "options_openResultsInNewTab": {
+      "message": "Deschide rezultatele în filă nouă"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "Dezactivat → rezultatele înlocuiesc fila curentă."
+   },
+   "options_original": {
+      "message": "Original"
+   },
+   "options_pattern": {
+      "message": "Model"
+   },
+   "options_positionEnd": {
+      "message": "Sfârșitul barei de file"
+   },
+   "options_positionNext": {
+      "message": "Lângă fila curentă"
+   },
+   "options_positionStart": {
+      "message": "Începutul barei de file"
+   },
+   "options_preview": {
+      "message": "Previzualizare"
+   },
+   "options_regexNotSupported": {
+      "message": "Acest tipar nu este acceptat de motorul de expresii regulate al extensiei (RE2). Referințele inverse (\\1) și lookaround-urile ((?=…), (?\u003C=…)) nu sunt disponibile — cu acest tipar căutarea s-ar executa fără înlocuire."
+   },
+   "options_regularExpression": {
+      "message": "Expresie regulată"
+   },
+   "options_renameGroup": {
+      "message": "Redenumește grupul"
+   },
+   "options_replaceWith": {
+      "message": "Înlocuiește cu"
+   },
+   "options_replaceWithDescription": {
+      "message": "Ce să introduci în locul potrivirii."
+   },
+   "options_replaceWithEmpty": {
+      "message": "Lasă gol pentru a elimina complet textul potrivit."
+   },
+   "options_replaceWithGroups": {
+      "message": "Când folosești regex, poți folosi $$1, $$2, etc. pentru grupuri de captură."
+   },
+   "options_replacementText": {
+      "message": "Text de înlocuire"
+   },
+   "options_result": {
+      "message": "Rezultat"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "Permite căutarea cu toate motoarele din setul curent simultan"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "Adaugă și o intrare \"Caută peste tot\" în submeniul fiecărui folder."
+   },
+   "options_searchEverywhereItem": {
+      "message": "Afișează elementul \"Caută peste tot\""
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "Caută textul selectat în toate motoarele din setul activ simultan. Activat implicit pentru seturile cu două sau mai multe motoare."
+   },
+   "options_searchEverywhereTitle": {
+      "message": "Caută peste tot"
+   },
+   "options_selectNewTab": {
+      "message": "Selectează automat fila nouă"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "Afișează 'Caută peste tot' pentru toate grupurile"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "Afișează selectorul de seturi în meniul contextual"
+   },
+   "options_tabPositionEnd": {
+      "message": "La sfârșit"
+   },
+   "options_tabPositionNext": {
+      "message": "După fila curentă"
+   },
+   "options_tabPositionPrevious": {
+      "message": "Înainte de fila curentă"
+   },
+   "options_tabPositionStart": {
+      "message": "La început"
+   },
+   "options_tabSettings": {
+      "message": "Setări file"
+   },
+   "options_tabSettingsDescription": {
+      "message": "Configurează cum se deschid rezultatele de căutare în filele browserului"
+   },
+   "options_tabSettingsTitle": {
+      "message": "Setări file"
+   },
+   "options_testText": {
+      "message": "Text de test"
+   },
+   "options_textReplacement": {
+      "message": "Înlocuire text"
+   },
+   "options_textToMatch": {
+      "message": "Text de potrivit"
+   },
+   "options_transformationHelp": {
+      "message": "Ajutor pentru transformare"
+   },
+   "options_transformed": {
+      "message": "Transformat"
+   },
+   "options_updateRegex": {
+      "message": "Actualizează RegEx"
+   },
+   "options_urlDescription": {
+      "message": "Folosește %s ca marcator pentru interogarea de căutare"
+   },
+   "options_urlPreviewLabel": {
+      "message": "Unde ajunge selecția ta"
+   },
+   "options_urlRequired": {
+      "message": "URL-ul este obligatoriu"
+   },
+   "options_urlValidOk": {
+      "message": "URL-ul arată bine · conține marcatorul %s"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "Am înlocuit %s cu o valoare exemplu și rezultatul nu este un URL valid. Poți salva oricum, dar căutarea ar putea eșua."
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "URL-ul nu are marcatorul %s, deci termenul de căutare nu are unde să fie inserat. Poți salva oricum, dar nu va căuta nimic."
+   },
+   "options_urlWarningTitle": {
+      "message": "Acest URL s-ar putea să nu funcționeze"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "Acest URL folosește o schemă diferită de http sau https. Pentru siguranța ta, va fi blocat când rulezi căutarea."
+   },
+   "options_usePlusSign": {
+      "message": "Folosește semnul plus pentru spații"
+   },
+   "options_useRegex": {
+      "message": "Folosește regex"
+   },
+   "options_useRegexDescription": {
+      "message": "Activează asta pentru a permite expresii regulate în Textul de căutat. Util pentru potriviri flexibile și extragerea de părți dintr-un șir."
+   },
+   "options_useRegexForReplacement": {
+      "message": "Folosește regex pentru înlocuirea textului"
+   },
+   "options_validateAndTestRegex": {
+      "message": "Validează și testează RegEx"
+   },
+   "options_validateRegex": {
+      "message": "Validează RegEx"
+   },
+   "options_wordSeparator": {
+      "message": "Separator de cuvinte"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "Caracterul folosit în locul spațiilor în URL-ul de căutare (ex. '+', '-', '_'). Lasă gol pentru niciunul."
+   },
+   "options_wordSeparatorError": {
+      "message": "Separatorul de cuvinte trebuie să fie un singur caracter"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "Eșec la adăugarea motorului de căutare"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "Eșec la adăugarea folderului"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "Nu se poate adăuga folderul"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "Nu se poate muta folderul"
+   },
+   "panel_discardChanges": {
+      "message": "Renunță la modificări"
+   },
+   "panel_editing": {
+      "message": "Se editează"
+   },
+   "panel_maxDepthReached": {
+      "message": "Adâncimea maximă de imbricare (%s) a fost atinsă"
+   },
+   "panel_newFolderName": {
+      "message": "Folder Nou"
+   },
+   "panel_parentNotFound": {
+      "message": "Folderul părinte nu a fost găsit"
+   },
+   "panel_retrySave": {
+      "message": "Reîncearcă salvarea"
+   },
+   "panel_saveErrorTitle": {
+      "message": "Eroare la salvare"
+   },
+   "panel_savedAt": {
+      "message": "salvat %s"
+   },
+   "panel_setNotFound": {
+      "message": "Setul nu a fost găsit"
+   },
+   "popup_activeInMenu": {
+      "message": "Activ în meniu"
+   },
+   "popup_emptySetDisabled": {
+      "message": "Acest set este gol — adaugă un motor pentru a-l folosi"
+   },
+   "popup_enginesSuffix": {
+      "message": "motoare"
+   },
+   "popup_openSettings": {
+      "message": "Deschide setările"
+   },
+   "popup_openSidepanel": {
+      "message": "Deschide panoul lateral"
+   },
+   "popup_selectActiveSet": {
+      "message": "Selectează setul activ"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "Adăugate · global"
+   },
+   "preview_eyebrow": {
+      "message": "Ce va afișa meniul"
+   },
+   "preview_folders": {
+      "message": "foldere"
+   },
+   "preview_inMenuNow": {
+      "message": "În meniu acum"
+   },
+   "preview_items": {
+      "message": "elemente"
+   },
+   "preview_notRealMenu": {
+      "message": "Previzualizare · nu e un meniu real"
+   },
+   "preview_searchEverywhere": {
+      "message": "Caută peste tot"
+   },
+   "preview_switchSet": {
+      "message": "Schimbă setul activ"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · AVANPREMIERĂ"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · CURÂND"
+   },
+   "pro_learnMore": {
+      "message": "Află despre Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "Închide"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "Setările tale originale sunt în siguranță. Deschide recuperarea pentru a le aduce înapoi."
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "Actualizarea la v3.0 nu s-a finalizat"
+   },
+   "recovery_bannerOpen": {
+      "message": "Deschide recuperarea"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "Setările tale au fost actualizate, dar câteva elemente au fost omise. Deschide recuperarea pentru a le verifica."
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "Unele elemente au fost omise în timpul actualizării"
+   },
+   "recovery_contact": {
+      "message": "Contactează asistența"
+   },
+   "recovery_description": {
+      "message": "Setările tale originale sunt păstrate întotdeauna în siguranță. Dacă actualizarea la v3.0 nu a preluat totul, recuperează-le aici."
+   },
+   "recovery_downloadQuarantine": {
+      "message": "Descarcă datele puse deoparte"
+   },
+   "recovery_emptyBody": {
+      "message": "Nu este nimic de recuperat — fie setările tale au fost deja actualizate corect, fie aceasta este o instalare nouă. Datele originale nu sunt niciodată șterse."
+   },
+   "recovery_emptyTitle": {
+      "message": "Nu s-au găsit date anterioare"
+   },
+   "recovery_eyebrow": {
+      "message": "Recuperare"
+   },
+   "recovery_failedBody": {
+      "message": "Setările tale v3.0 nu au putut fi create din datele vechi, așa că nu s-a modificat nimic. Setările tale originale sunt afișate mai jos — urmează pașii pentru a le recupera."
+   },
+   "recovery_failedReasonLabel": {
+      "message": "Detalii"
+   },
+   "recovery_failedTitle": {
+      "message": "Actualizarea la v3.0 nu s-a finalizat"
+   },
+   "recovery_legacyBody": {
+      "message": "Aceasta este configurația ta v2 originală, păstrată exact așa cum era. Copiaz-o sau desc-o înainte de recuperare, ca să ai mereu o copie de rezervă."
+   },
+   "recovery_legacyEmpty": {
+      "message": "Setările tale originale nu au motoare de căutare salvate."
+   },
+   "recovery_legacyTitle": {
+      "message": "Setările tale originale"
+   },
+   "recovery_openImport": {
+      "message": "Deschide Import / Export"
+   },
+   "recovery_quarantineBody": {
+      "message": "O configurație v3.0 anterioară părea nevalidă și a fost pusă deoparte în loc să fie ștearsă. Descarc-o pentru a o inspecta sau recupera."
+   },
+   "recovery_quarantineTitle": {
+      "message": "O copie a datelor tale v3.0 a fost pusă deoparte"
+   },
+   "recovery_quotaBody": {
+      "message": "Setările tale originale depășesc spațiul de stocare pe care browserul îl permite acestei extensii. v3.0 nu a putut fi creată fără a depăși acea limită, așa că nu s-a modificat nimic. Fă o copie a datelor tale originale mai jos, apoi elimină câteva motoare de căutare sau grupuri pentru a reveni sub limită înainte de a importa."
+   },
+   "recovery_quotaTitle": {
+      "message": "Setările tale sunt prea mari pentru a fi migrate"
+   },
+   "recovery_startFreshBody": {
+      "message": "Ca ultimă soluție, configurează câteva motoare de la zero, exportă rezultatul și compară-l cu datele tale originale de mai sus pentru a reconstrui restul manual."
+   },
+   "recovery_startFreshTitle": {
+      "message": "Începe de la zero și compară"
+   },
+   "recovery_step1Body": {
+      "message": "Folosește Copiază sau Descarcă de mai sus pentru a salva datele originale într-un loc sigur."
+   },
+   "recovery_step1Title": {
+      "message": "1 · Fă o copie a setărilor tale originale"
+   },
+   "recovery_step2Body": {
+      "message": "Deschide Import / Export și lipește sau încarcă datele originale pentru a le aduce în v3.0."
+   },
+   "recovery_step2Title": {
+      "message": "2 · Încearcă importul"
+   },
+   "recovery_step3Body": {
+      "message": "Dacă importul raportează probleme, validatorul arată exact ce intrări trebuie corectate înainte de a putea fi importate."
+   },
+   "recovery_step3Title": {
+      "message": "3 · Verifică ce nu a mers"
+   },
+   "recovery_step4Body": {
+      "message": "Trimite-ne setările tale originale prin formularul de contact și te vom ajuta să le recuperezi."
+   },
+   "recovery_step4Title": {
+      "message": "4 · Încă blocat? Contactează-ne"
+   },
+   "recovery_stepsTitle": {
+      "message": "Cum să recuperezi"
+   },
+   "recovery_title": {
+      "message": "Probleme la trecerea la v3.0?"
+   },
+   "recovery_warningsBody": {
+      "message": "Setările tale au fost actualizate, dar aceste elemente nu au putut fi preluate. Verifică-le mai jos — poți readăuga ce mai ai nevoie."
+   },
+   "recovery_warningsTitle": {
+      "message": "Unele elemente au fost omise în timpul actualizării"
+   },
+   "row_dragToReorder": {
+      "message": "Trage pentru a reordona"
+   },
+   "row_engineActions": {
+      "message": "Acțiuni motor"
+   },
+   "row_incognitoTitle": {
+      "message": "Se deschide în modul incognito"
+   },
+   "row_regexModeTitle": {
+      "message": "Modul regex activ"
+   },
+   "row_textReplacementTitle": {
+      "message": "Înlocuire text activă"
+   },
+   "save_error": {
+      "message": "Salvarea a eșuat"
+   },
+   "save_saved": {
+      "message": "Salvat"
+   },
+   "save_saving": {
+      "message": "Se salvează…"
+   },
+   "save_unsaved": {
+      "message": "Nesalvat"
+   },
+   "searchEngines_eyebrow": {
+      "message": "Motoare · lista ta"
+   },
+   "searchEngines_hidePreview": {
+      "message": "Ascunde previzualizarea"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "Acest set are %s motoare. Ia în considerare împărțirea lor în seturi separate — meniul contextual rămâne scurt, iar seturile le schimbi din fereastra popup."
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "Cam multe motoare"
+   },
+   "searchEngines_showPreview": {
+      "message": "Afișează previzualizarea"
+   },
+   "searchEngines_sub": {
+      "message": "Construiește lista de destinații care apare în meniul contextual. Trage pentru a reordona, imbrică foldere până la 5 niveluri adâncime."
+   },
+   "searchEngines_togglePreview": {
+      "message": "Comută previzualizarea"
+   },
+   "sets_activeSetTooltip": {
+      "message": "Acesta este setul activ — este cel încărcat în meniul contextual. Pentru a-l schimba, folosește fereastra popup sau selectorul de seturi din meniul contextual."
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "Nu se poate șterge setul activ"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "Nu se poate șterge setul"
+   },
+   "sets_clearColor": {
+      "message": "Fără culoare"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "Ești sigur că vrei să ștergi setul \"%s\"?"
+   },
+   "sets_createNewSet": {
+      "message": "Creează set nou"
+   },
+   "sets_deleteSet": {
+      "message": "Șterge setul"
+   },
+   "sets_deleteSetTitle": {
+      "message": "Șterge setul"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "Nu poți șterge setul activ curent. Te rugăm să treci mai întâi la alt set."
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "Nu poți șterge ultimul set rămas."
+   },
+   "sets_eyebrow": {
+      "message": "Seturi"
+   },
+   "sets_inMenu": {
+      "message": "În meniu"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "Numele noului set"
+   },
+   "sets_proLimitNote": {
+      "message": "Din v3.1, planurile gratuite folosesc până la 2 seturi — seturile în plus rămân, doar pentru vizualizare."
+   },
+   "sets_renameSet": {
+      "message": "Redenumește setul"
+   },
+   "sets_seePro": {
+      "message": "Vezi Pro"
+   },
+   "sets_setColor": {
+      "message": "Culoarea setului"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "Panou mereu activ"
+   },
+   "sidepanelPage_footnote": {
+      "message": "Motoarele și seturile se gestionează pe pagina $ENGINES$ — panoul preia modificările pe măsură ce le faci.",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "Motoare de căutare"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "Cum funcționează"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "Meniul derulant de sus comută între aceleași seturi pe care le folosești în fereastra popup."
+   },
+   "sidepanelPage_step1Title": {
+      "message": "Alege un set"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "Nu trebuie să selectezi nimic pe pagină — panoul caută ce scrii."
+   },
+   "sidepanelPage_step2Title": {
+      "message": "Scrie căutarea"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "Enter (sau butonul de căutare) trimite interogarea către toate motoarele din set — fiecare se deschide în propriul tab. Dă clic pe un singur motor din listă pentru a căuta doar cu acela."
+   },
+   "sidepanelPage_step3Title": {
+      "message": "Apasă $KEY$ pentru a căuta cu toate",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "O suprafață de căutare andocată, care stă alături de orice citești."
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "Se deschide în modul incognito"
+   },
+   "sidepanel_previewBanner": {
+      "message": "Încearcă gratuit până la v3.1"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "Modul regex activ"
+   },
+   "sidepanel_searchAll": {
+      "message": "Caută tot"
+   },
+   "sidepanel_searchHint": {
+      "message": "Apasă Enter pentru a căuta cu toate motoarele, sau dă clic pe unul mai jos."
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "Caută…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "Caută cu acest motor"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "Înlocuire text activă"
+   },
+   "sync_bannerBody": {
+      "message": "Sincronizarea este disponibilă și în prezent dezactivată pentru acest dispozitiv. Activează-o pentru a oglindi setările pe alte dispozitive conectate la browserul tău."
+   },
+   "sync_bannerTitle": {
+      "message": "Sincronizare browser disponibilă"
+   },
+   "sync_deviceCardBody": {
+      "message": "Când este activată, salvările sunt trimise la browser.storage.sync după o scurtă întârziere fără a bloca salvările locale."
+   },
+   "sync_deviceCardTitle": {
+      "message": "Sincronizează acest dispozitiv"
+   },
+   "sync_howBody": {
+      "message": "Sincronizarea folosește sincronizarea de cont integrată a browserului. Salvările locale au loc mai întâi (debounce 500ms). Dacă sincronizarea este activată, o trimitere separată se execută ~5s după ultima salvare."
+   },
+   "sync_howTitle": {
+      "message": "Cum funcționează"
+   },
+   "sync_intro": {
+      "message": "Sincronizarea stochează o copie comprimată a setărilor tale în browser.storage.sync. Stocarea locală rămâne sursa de adevăr; sincronizarea este opțională per dispozitiv."
+   },
+   "sync_lastPush": {
+      "message": "Ultima trimitere $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "Ultima trimitere a eșuat: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "Motoarele, folderele și seturile tale, oglindite în fiecare browser în care te conectezi — folosind sincronizarea nativă de cont a browserului tău. Fără server, fără compromisuri de confidențialitate."
+   },
+   "sync_lockCta": {
+      "message": "Află despre Pro"
+   },
+   "sync_lockTitle": {
+      "message": "Sincronizarea sosește cu Pro în v3.1"
+   },
+   "sync_pushButton": {
+      "message": "Trimite la toate dispozitivele"
+   },
+   "sync_pushHint": {
+      "message": "Suprascrie imediat copia sincronizată cu setările acestui dispozitiv."
+   },
+   "sync_sizeLabel": {
+      "message": "Mărime:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / limită $LIMIT$",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "Dezactivată"
+   },
+   "sync_statusEnabled": {
+      "message": "Activată"
+   },
+   "sync_statusFailed": {
+      "message": "Ultima trimitere a eșuat"
+   },
+   "sync_statusLabel": {
+      "message": "Status:"
+   },
+   "sync_statusPending": {
+      "message": "În așteptare"
+   },
+   "sync_statusTooLarge": {
+      "message": "Prea mare pentru sincronizare"
+   },
+   "sync_title": {
+      "message": "Sincronizare"
+   },
+   "sync_toastSkippedBody": {
+      "message": "Setări salvate. Sincronizare omisă — configurația este prea mare pentru sincronizarea browserului."
+   },
+   "sync_toastSkippedTitle": {
+      "message": "Sincronizare omisă"
+   },
+   "sync_tooLargeHint": {
+      "message": "Configurația ta depășește limita de dimensiune pentru sincronizare. Elimină câteva motoare sau foldere pentru a relua sincronizarea."
+   }
+}

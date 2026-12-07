@@ -1,0 +1,1 @@
+function m(t,e,n=e*2){let u=Date.now()+e;return setTimeout(()=>{let i=Date.now();if(i>u&&i-u>n){setTimeout(t,e);return}t()},e)}function r(t){return new Promise(e=>setTimeout(()=>{e(void 0)},t))}function T(t,e){let n=!1,u=setTimeout(()=>{n=!0,t()},e);return{extendTimeout:d=>{if(!n)return clearTimeout(u),u=setTimeout(t,d),u},getTimeoutId:()=>u}}export{m as a,r as b,T as c};

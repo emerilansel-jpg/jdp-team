@@ -1,0 +1,5 @@
+/* The shell around a framed website page (page.html?page=trends ...): the same ground as the page inside, so shell and
+   frame never differ in either theme (css/ke-ui.css tokens, light/dark by the browser setting). */
+html, body { height: 100%; }
+body { margin: 0; background: var(--ground); overflow: hidden; }
+iframe { border: 0; width: 100%; height: 100%; display: block; background: var(--ground); }

@@ -1,0 +1,32 @@
+body {
+  padding: 8px 16px;
+  overflow: hidden;
+}
+
+h1 {
+  font-size: var(--magical-font-size-heading-small);
+  margin-top: 0;
+  padding-right: 8px;
+}
+
+.bottom-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  height: 24px;
+  width: 24px;
+  margin-bottom: 8px;
+}
+
+.close-button {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+}
+
+.steps {
+  color: var(--magical-gray-50);
+}

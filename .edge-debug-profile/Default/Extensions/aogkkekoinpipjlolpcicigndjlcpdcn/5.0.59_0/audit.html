@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="styles/vendor2.css"><link rel="stylesheet" href="styles/audit.css"><link href="https://fonts.googleapis.com/css?family=Lato:300,400,400i,700,700i|Roboto+Slab:400,700" rel="stylesheet"><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" rel="stylesheet"><title>Orders Audit</title></head><body style="width:100%;height: 100%;padding: 0;"><div class="container-fluid"><div class="row"><div class="col-md-4 col-md-offset-4 order-audit-select well"><p>Audit Aliexpress Orders For:</p><form method="POST" class="m-t" role="form" action=""><div class="row"><div class="col-md-12"><div class="checkbox"><label><input name="audit-type" type="radio" value="audit-orphan"> Orphan Aliexpress Orders <span class="text-info" data-toggle="tooltip" data-placement="right" title="A comparison between the orders placed in AliExpress and the orders that have been placed via Dropified that shows all orders">[?]</span></label></div></div><div class="col-md-12"><div class="checkbox"><label><input name="audit-type" type="radio" value="audit-duplicate"> Duplicate Aliexpress Orders <span class="text-info" data-toggle="tooltip" data-placement="right" title="A comparison between AliExpress and Dropified that only shows duplicate orders">[?]</span></label></div></div><div class="col-md-12"><div class="checkbox"><label><input name="audit-type" type="radio" value="audit-address"> Order with wrong address <span class="text-info" data-toggle="tooltip" data-placement="right" title="A comparison of shipping addresses between AliExpress and Shopify">[?]</span></label></div></div><div class="col-md-12"><div class="checkbox"><label style="padding:5px 0 0px 20px">Date Range:</label><div id="reportrange" class="pull-right" style="background:#fff;cursor:pointer;padding: 5px;border:1px solid #ccc;"><span></span> <b class="caret"></b></div></div></div></div><div class="row" style="margin-top:15px"><div class="col-xs-12 text-center"><a id="start-audit-btn" class="btn btn btn-success" href="#">Start Orders Audit</a></div></div></form></div></div><div class="audit-progress" style="display:none"><div class="row"><div class="col-sm-12"><div class="update-progress" style=""><p class="current-task"></p><div class="progress _progress-striped active"><div style="width: 0%" class="progress-bar progress-bar-danger"></div><div style="width: 0%;" class="progress-bar progress-bar-success"></div></div></div></div></div><div class="row"><div class="col-sm-12 progress-table-row" style="overflow:auto;"></div></div></div></div><div id="modal-tracking-update" class="modal" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h4 class="modal-title">Orders Status To Audit</h4></div><div class="modal-body"><div class="row"><div class="col-sm-12"><p>Please select Orders Status you want to include in the audit:</p></div></div><div class="row order-status-list"></div></div><div class="modal-footer"><button class="btn btn-primary pull-left filter-audit-orders-btn" data-store="{{store.id}}">Continue Audit</button></div></div></div></div><script id="order-status-select-template" type="text/x-handlebars-template"><div class="col-sm-12">
+            <label style="font-weight:inherit" style="">
+                <input name="{{stat}}" value="{{stat}}" type="checkbox" {{checked}}>
+                {{stat}}
+            </label>
+        </div></script><script id="autit-duplicate-table-template" type="text/x-handlebars-template"><table class="table progress-table">
+            <thead>
+                <tr>
+                    <th>Aliexpress Order#</th>
+                    <th>Shopify Order#</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                    <th>Price</th>
+                    <th>Info</th>
+                    <th>Customer</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table></script><script id="autit-duplicate-row-template" type="text/x-handlebars-template"><tr>
+            <td style="white-space:nowrap;padding: 3px 8px;{{extra_style}}">
+                <a class="aliexpess-order-link" href="https://trade.aliexpress.com/order_detail.htm?orderId={{aliexpress_order}}" target="_blank">
+                    <span class="aliexpress-order-id" data-id="{{aliexpress_order}}" data-type="aliexpress">
+                        <i class="fa fa-spin fa-spinner"></i> #{{aliexpress_order}}
+                    </span>
+                </a>
+            </td>
+            <td style="white-space:nowrap;padding: 3px 8px;{{extra_style}}">
+                <span class="aliexpress-order-id" data-id="{{aliexpress_order}}" data-type="shopify"></span>
+            </td>
+            <td style="white-space:nowrap;padding: 3px 8px;{{extra_style}}" class="itooltip">{{order_status}}</td>
+            <td style="white-space:nowrap;padding: 3px 8px;{{extra_style}}"><span class="itooltip" title="{{order_date}}">{{order_date_from}}</span></td>
+            <td style="white-space:nowrap;padding: 3px 8px;{{extra_style}}">$ {{order_amount}}</td>
+            <td style="white-space:nowrap;padding: 3px 8px;{{extra_style}}">
+                <span class="aliexpress-order-id" data-id="{{aliexpress_order}}" data-type="status"></span>
+            </td>
+            {{customer_info}}
+        </tr></script><script id="autit-address-table-template" type="text/x-handlebars-template"><table class="table progress-table">
+            <thead>
+                <tr>
+                    <th>Aliexpress Order#</th>
+                    <th>Shopify Order#</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                    <th>Price</th>
+                    <th>Unmatched</th>
+                    <th>Customer</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table></script><script id="autit-address-row-template" type="text/x-handlebars-template"><tr>
+            <td style="white-space:nowrap;padding:3px 8px;">
+                <a target="_blank" class="itooltip" href="https://app.dropified.com/locate/order?aliexpress={{aliexpress_order}}" title="Open in Dropified">
+                    <img src="/images/icon-19.png">
+                </a>
+                <a class="aliexpess-order-link" href="https://trade.aliexpress.com/order_detail.htm?orderId={{aliexpress_order}}" target="_blank">
+                    <span class="aliexpress-order-id text-red" data-id="{{aliexpress_order}}" data-type="aliexpress">
+                        #{{aliexpress_order}}
+                    </span>
+                </a>
+            </td>
+            <td style="white-space:nowrap;padding:3px 8px;">
+                <span class="aliexpress-order-id" data-id="{{aliexpress_order}}" data-type="shopify">
+                    <a href="{{shopify_url}}" target="_blank" class="itooltip"  title="Open in Shopify">{{shopify_number}}</a>
+                </span>
+            </td>
+            <td style="white-space:nowrap;padding:3px 8px;" class="itooltip">{{order_status}}</td>
+            <td style="white-space:nowrap;padding:3px 8px;"><span class="itooltip" title="{{order_date}}">{{order_date_from}}</span></td>
+            <td style="white-space:nowrap;padding:3px 8px;">$ {{order_amount}}</td>
+            <td style="white-space:nowrap;padding:3px 8px;">{{unmatched_element}}</td>
+            <td style="white-space:nowrap;padding:3px 8px;">{{info_diff}}</td>
+        </tr></script><script src="scripts/vendor2.js"></script><script src="scripts/audit.js"></script></body></html>

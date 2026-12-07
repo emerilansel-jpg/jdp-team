@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TweetAI.com</title>
+    <link href="style.css" rel="stylesheet">
+    <!--<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">-->
+    <style>
+        body.tweetai-ext {
+            /*font-family: 'Roboto', sans-serif;*/
+            font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            width: 340px;
+            height: 455px;
+            margin: 0;
+            padding: 10px;
+            background-color: #101827;
+            color: #fff;
+        }
+
+        .tweetai-ext h1 {
+            font-weight: 700;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .tweetai-ext h2 {
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 0px;
+        }
+
+        .tweetai-ext a {
+            color: #fff;
+        }
+
+        /*input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            font-size: 14px;
+            border: 1px solid #AAB8C2;
+            border-radius: 4px;
+            box-sizing: border-box;
+            margin-bottom: 10px;
+            outline-color: #1DA1F2;
+        }*/
+
+        /*button {
+            width: 100%;
+            padding: 10px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #FFFFFF;
+            background-color: #1DA1F2;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background-color 0.25s;
+        }*/
+
+        /*button:hover {
+            background-color: #018ED7;
+        }*/
+    </style>
+</head>
+<body class="tweetai-ext">
+<div class="px-4- tweetai-ext">
+    <h1 class="text-center pb-4 text-2xl"><a target="_blank"
+                                             class="text-center no-underline tracking-tight font-extrabold pb-2 pt-1"
+                                             href="https://TweetAI.com/?utm_source=popup-chrome-ext">
+        Tweet <span
+            class="animated-gradient-text- text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-500 to-red-500">AI</span>
+    </a>
+    </h1>
+    <h2>
+        Credits: <span id="tweetai-remaining-credits">Loading...</span>
+    </h2>
+    <!--<h2>Twitter username (optional, match your tweeting style, best effort)</h2>
+    <div>
+        <input type="text" id="username" placeholder="@elonmusk">
+    </div>-->
+    <h2 class="mt-5">
+        <label for="tone-of-voice" class="text-sm font-medium leading-6">About you, sample replies &amp; any other details</label>
+    </h2>
+    <div>
+        <textarea type="text" id="tone-of-voice" class="block w-full bg-gray-800 rounded-md border-0 px-3 py-2 mt-2 mb-3 text-gray-50 shadow-sm ring-1 ring-inset ring-gray-600 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[#f37055] sm:text-sm sm:leading-6" rows="6"
+               placeholder="Example: I'm Peter, a software engineer and my top lessons learned are... I write in lowercase and in an energetic tone. My sample replies are..."></textarea>
+    </div>
+    <h2>
+        <label for="api_key" class="text-sm font-medium leading-6">API Key <span id="ext-how-to-get-api-key" class="hidden">(see: <a target="_blank" class="underline"
+                                                                                               href="https://TweetAI.com/blog/how-to-get-api-key-to-use-with-tweet-ai-chrome-extension?utm_source=how-to-get-api-key">How to get an API key?</a>)</span>
+        </label>
+    </h2>
+    <div>
+        <input type="text" id="api_key" class="block w-full bg-gray-800 rounded-md border-0 px-3 py-2 mt-2 mb-3 text-gray-50 shadow-sm ring-1 ring-inset ring-gray-600 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[#f37055] sm:text-sm sm:leading-6" placeholder="Enter your API key">
+    </div>
+    <h2>
+        <label for="language" class="text-sm font-medium leading-6">Language</label>
+    </h2>
+    <div>
+        <input type="text" id="language" class="block w-full bg-gray-800 rounded-md border-0 px-3 py-2 mt-2 mb-3 text-gray-50 shadow-sm ring-1 ring-inset ring-gray-600 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[#f37055] sm:text-sm sm:leading-6" placeholder="English">
+    </div>
+    <div class="leading-5">More tools:<br/><a href="https://tweetai.com/thread-maker?utm_source=chrome-ext"
+                                              target="_blank" class="underline">Thread Maker</a><br/><a
+            href="https://tweetai.com/rewriter?utm_source=chrome-ext" target="_blank" class="underline">Tweet
+        Rewriter</a></div>
+    <div class="flex flex-row justify-end tweetai-action-elements">
+        <button id="tweetai_close" style="background: #101827;" class="tweetai-link">Close</button>
+        <button id="save" class="tweetai-btn w-28">Save</button>
+    </div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

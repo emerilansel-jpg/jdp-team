@@ -8,6 +8,7 @@
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "seed": "node src/scripts/seed.js",
+    "wipe": "node src/scripts/wipe-dummy-data.js",
     "reset-passwords": "node src/scripts/reset-staff-passwords.js",
     "gen-dkim": "node src/scripts/gen-dkim.js",
     "test": "node --test test/*.test.js"

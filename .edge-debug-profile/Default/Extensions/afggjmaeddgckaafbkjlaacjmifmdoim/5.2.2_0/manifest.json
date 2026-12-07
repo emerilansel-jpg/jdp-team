@@ -1,0 +1,39 @@
+{
+   "background": {
+      "scripts": [ "libs/jquery/jquery-3.3.1.js", "libs/purify/purify.js", "extWordHighlighter_notifications.js", "extWordHighlighter_skipSettings.js", "extWordHighlighter.js" ]
+   },
+   "browser_action": {
+      "default_icon": "Plugin16.png",
+      "default_popup": "popup.html?width=450"
+   },
+   "commands": {
+      "ScrollHighlight": {
+         "description": "ScrollHighlight",
+         "suggested_key": {
+            "default": "Ctrl+Shift+Space",
+            "mac": "Command+Shift+Space"
+         }
+      }
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "css": [ "highlightThis.css" ],
+      "js": [ "common.js", "libs/jquery/jquery-3.3.1.js", "highlightEngine.js", "tabWordHighlighter.js" ],
+      "match_about_blank": true,
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_application_description__",
+   "icons": {
+      "16": "Plugin16.png",
+      "96": "Plugin96.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6DwkwjX+DnBvR3oAuSvlgrm/gkyx1nzVuuKGgjX7fgwSl8tiT+DhzJcxd5BQsdVIy9pz824/iVK/pDxfauTeEw+Y5ArsJSZHGttUW3FdBjsdjXxc4NvdG+NzHSOn4Tav1NijxzfSUnbuiku6elxbwQE81H+FK3TSMo+Kee76kvV/cWYZqs/rorWWp/C76OI10sYGnIRxnYZqrr5dqdH/yM8nmG1AROO8iuufY56iTqeLHSPSl8ZOaZfutFlHfA7Z7EyDRNZ4BNzrFeydkeYk1vxCoRYVjMTLCe4+McpcrsYSBy3HQt7bu93p11g77mssnCAVA0rUbEKqo0VqaDTPxQIDAQAB",
+   "manifest_version": 2,
+   "name": "__MSG_application_title__",
+   "permissions": [ "tabs", "contextMenus", "notifications", "alarms", "storage" ],
+   "short_name": "Highlight This",
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "5.2.2"
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="background-action-popup.css" />
+    <title></title>
+  </head>
+  <body>
+    <main>
+      <header class="brand">
+        <img src="beacon-icon-48.png" alt="" width="20" height="20" />
+        <span id="brand-name"></span>
+      </header>
+      <div class="status-row" role="status" aria-live="polite">
+        <span id="status-dot" aria-hidden="true"></span>
+        <span id="status"></span>
+      </div>
+      <h1 id="title"></h1>
+      <p id="body"></p>
+      <p id="error" role="status" aria-live="polite" tabindex="-1" hidden></p>
+      <div class="actions">
+        <button id="secondary" type="button" disabled hidden></button>
+        <button id="primary" type="button" disabled hidden></button>
+      </div>
+    </main>
+    <script src="background-action-popup.js"></script>
+  </body>
+</html>

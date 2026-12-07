@@ -1,0 +1,71 @@
+/* HTML vs DOM: additions to sm-ui.css for the structure the script builds (4.0.0, 2026-11-02) */
+#main { padding-top: 20px; padding-bottom: 20px; }
+.wrap { max-width: none; }   /* the page takes the window's whole width: the three Source columns need it (owner 2026-11-15) */
+h2.sect { font-size: 17px; margin: 0 0 10px; display: flex; align-items: center; gap: 10px; }
+h2.sect + .cmp { margin-bottom: 24px; }
+.title .sub .dim { color: var(--muted); }
+.title .sub a { text-decoration: none; color: var(--text); }
+#site-url { display: inline; overflow-wrap: anywhere; }
+.title h1 .badge.compare_status:empty { display: none; }
+.title h1 .badge.compare_status.different { border-color: var(--ink); }
+.loading { padding: 6px 0; } .loading img { height: 22px; display: inline-block; }
+
+/* the compare grid: label column, raw HTML, rendered DOM */
+.cmp { display: block; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--card); font-size: 13.5px; }
+.cmp .row { display: flex; }
+.cmp .col { display: flex; flex-direction: column; min-width: 0; }
+.cmp .col-10 { flex: 0 0 150px; }
+.cmp .col-90 { flex: 1 1 auto; }
+.cmp .col-50 { flex: 1 1 0; }
+.cmp .col-3 { flex: 0 0 150px; }
+.cmp .col-47 { flex: 1 1 0; }
+.cmp > .row, #seoSummaryWrapper > .row, #headingsWrapper > .row { border-bottom: 1px solid var(--line-soft); }
+.cmp > .row:last-child { border-bottom: 0; }
+.cmp .h { padding: 10px 12px; background: var(--ground); font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+.cmp .cell_head { padding: 10px 12px 2px; color: var(--ink); font-weight: 600; }
+.cmp .compare_status { padding: 0 12px 10px; font-size: 12px; color: var(--muted); }
+.cmp .compare_status.different { color: var(--ink); font-weight: 600; }
+.cmp .compare_status.different::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--ink); margin-right: 6px; vertical-align: 1px; }
+.cmp .cell { padding: 10px 12px; color: var(--text); overflow-wrap: anywhere; min-height: 100%; }
+.cmp .html_col { border-right: 1px solid var(--line-soft); }
+.cmp .row:has(> .col > .compare_status.different) .dom_cell,
+.cmp .row:has(> .col-3 > .cell_head.different) .dom_cell { background: var(--warn-soft); color: var(--ink); font-weight: 600; }
+.cmp .cell_head.same, .cmp .cell_head.different { color: var(--ink); }
+#headingsWrapper .cell_head { padding: 10px 12px; }
+#headingsWrapper .cell_head.different::after { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--ink); margin-left: 8px; vertical-align: 1px; }
+.showAllHeadingsBtnWrapper { text-align: right; padding: 8px 2px 0; font-size: 13.5px; }
+.showAllHeadingsBtnWrapper a { text-decoration: underline; text-underline-offset: 3px; }
+#seo_primary_tags_section { margin-bottom: 28px; }
+
+/* the three source panes */
+.panes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.source-col { float: none; padding: 0; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); overflow: hidden; min-width: 0; }
+.source-col table { width: 100%; border-collapse: collapse; table-layout: fixed; font-family: var(--fm); font-size: 12px; line-height: 1.55; color: var(--text); white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 4; }
+.table-th { position: relative; text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); background: var(--ground); font-family: var(--fb); font-size: 13.5px; font-weight: 600; color: var(--ink); white-space: normal; }
+.table-th .label { display: inline-flex; align-items: center; gap: 6px; }
+.table-th .label .m { font-weight: 400; color: var(--muted); font-size: 12.5px; }
+.table-th .copy-btn { position: absolute; right: 8px; top: 7px; }
+.source-col .table-th { height: 68px; vertical-align: top; }   /* the three headers share one height (the Difference one carries the legend line), so the code rows align (owner 2026-11-06) */
+.column-info { margin-top: 6px; font-size: 12px; font-weight: 400; display: flex; gap: 10px; }
+.legend { padding: 1px 7px; border-radius: 5px; }
+.legend.del, del { background: var(--red-soft); color: var(--ink); text-decoration: none; }
+.legend.ins, ins { background: var(--ok-soft); color: var(--ink); text-decoration: none; }
+td.html-code-line, td.traked-diff { padding: 2px 12px; vertical-align: top; }
+tbody td:hover { background: var(--ground); }
+td.traked-diff del, td.traked-diff ins { display: inline-block; width: 100%; }
+.pos-fix { position: fixed; top: 0; z-index: 4; background: var(--ground); box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.table-margin-fix { margin-top: 77px; }
+#filter-empty { position: relative; top: -26%; font-size: 15px; color: var(--muted); }
+#html-loader, #dom-loader, #diff-loader { padding: 24px 12px; text-align: center; font-family: var(--fb); font-size: 13.5px; }
+.error { color: var(--red); }
+#scroll_to_top { display: none; position: fixed; bottom: 32px; right: 32px; width: 40px; height: 40px; border-radius: 50%; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); cursor: pointer; align-items: center; justify-content: center; color: var(--ink); }
+#scroll_to_top svg { width: 20px; height: 20px; margin: 9px auto; display: block; }   /* the script sets display: block */
+
+/* help tips */
+.hi { display: inline-flex; width: 16px; height: 16px; color: var(--muted); vertical-align: -3px; cursor: help; }
+.hi svg { width: 16px; height: 16px; }
+.hi:hover, .hi:focus-visible { color: var(--ink); outline: 0; }
+#tip { position: absolute; z-index: 20; max-width: min(640px, calc(100vw - 32px)); background: var(--ink); color: var(--ground); font-size: 13.5px; line-height: 1.5; padding: 10px 14px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); display: none; pointer-events: none; font-family: var(--fb); font-weight: 400; white-space: normal; }
+#tip.show { display: block; }
+
+@media (max-width: 1100px) { .panes { grid-template-columns: 1fr; } }

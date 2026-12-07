@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>SEO Minion: Rank Tracker</title>
+  <link rel="stylesheet" href="/css/sm-ui.css" />
+  <link rel="stylesheet" href="/css/ranktracker.css" />
+</head>
+
+<body>
+  <!-- 4.1.0 (2026-11-13): the Rank Tracker (mockup /mockups/seominion-ui/rank-tracker.html, owner approved): the user's
+       domains, the tracked keywords with position, change, best, first and trend, a keyword opened in place with the
+       position chart and the comparison of two checks; Check all keywords; sign-in with a Keywords Everywhere account
+       to save the history; Export / Import as a backup file. Script js/rank-page.js, data js/RankStore.js. -->
+  <div class="title"><div class="wrap">
+    <div class="brandline"><a class="brand sm" href="https://keywordseverywhere.com/seominion/" target="_blank"><img src="/img/logo_on.png" alt=""> SEO Minion</a></div>
+    <div class="row">
+      <div class="grow"><h1 data-i18n="RankTracker">Rank Tracker</h1></div>
+      <div class="actions">
+        <select class="field xs" id="run-delay" aria-label="Pause"><option value="15">15 s</option><option value="30" selected>30 s</option><option value="60">60 s</option><option value="120">120 s</option></select>
+        <span class="tipwrap"><button class="btn sm" id="btn-check-all" data-i18n="RankCheckAll">Check all keywords</button><span class="tipbox right" id="check-all-tip"></span></span>
+        <button class="btn ghost sm" id="btn-csv" data-i18n="DownloadCSV">Download CSV</button>
+      </div>
+    </div>
+  </div></div>
+
+  <main id="main" class="wrap">
+    <section id="google-band" class="card band hidden"><div class="grow" id="google-text"></div><button class="btn sm" id="btn-google-signin"></button></section>
+    <section id="run-band" class="card band hidden"><div class="grow" id="run-text"></div><button class="btn ghost sm" id="btn-run-stop" data-i18n="RankRunStop">Stop</button></section>
+    <section id="account-band" class="card band"></section>
+    <section class="card" id="setup">
+      <div class="doms"><b data-i18n="RankYourDomains">Your domains</b><span id="domain-list"></span><input class="field sm" id="domain-input" spellcheck="false"><button class="btn ghost sm" id="btn-domain-add" data-i18n="RankAdd">Add</button></div>
+      <div class="btns">
+        <b><span data-i18n="RankYourKeywords">Your keywords</span> <span id="kw-count" class="dim"></span></b>
+        <input class="field sm" id="kw-input" spellcheck="false">
+        <input class="field sm" id="kw-host" spellcheck="false" value="www.google.com" aria-label="Google">
+        <button class="btn ghost sm" id="btn-kw-add" data-i18n="RankAdd">Add</button>
+        <label class="note"><input type="checkbox" id="auto-check"> <span data-i18n="RankAuto">Record a check automatically whenever I search one of these keywords on Google</span></label>
+      </div>
+      <p class="note warn hidden" id="setup-note"></p>
+    </section>
+    <!-- the filter belongs to the table, not to the row that adds a keyword (owner 2026-11-14) -->
+    <div class="caprow"><p class="cap" id="table-cap"></p><span class="grow"></span>
+      <span class="pager"><button type="button" class="tog" id="btn-open-all"><svg viewBox="0 0 16 16" aria-hidden="true"><polyline points="3,3 8,8 13,3"/><polyline points="3,8.5 8,13.5 13,8.5"/></svg></button><button type="button" class="tog" id="btn-close-all"><svg viewBox="0 0 16 16" aria-hidden="true"><polyline points="3,7.5 8,2.5 13,7.5"/><polyline points="3,13 8,8 13,13"/></svg></button></span>
+      <span class="pager hidden" id="pager"><button type="button" class="tog" id="pager-prev"><svg viewBox="0 0 16 16" aria-hidden="true"><polyline points="10.5,3 5.5,8 10.5,13"/></svg></button><span id="pager-text"></span><button type="button" class="tog" id="pager-next"><svg viewBox="0 0 16 16" aria-hidden="true"><polyline points="5.5,3 10.5,8 5.5,13"/></svg></button></span>
+      <select class="field xs hidden" id="per-page"></select>
+      <input class="field sm" id="kw-filter" spellcheck="false"></div>
+    <section class="tblwrap rank"><table class="tbl" id="rank-table">
+      <thead><tr>
+        <th data-sort="keyword"><span data-i18n="Keyword">Keyword</span></th><th data-sort="google"><span>Google</span></th><th class="r" data-sort="pos"><span data-i18n="Position">Position</span></th><th class="r" data-sort="change"><span data-i18n="Change">Change</span></th>
+        <th class="r" data-sort="best"><span data-i18n="RankBest">Best</span></th><th class="r" data-sort="first"><span data-i18n="RankFirst">First</span></th><th data-i18n="RankTrend">Trend</th>
+        <th class="r" data-sort="checks"><span data-i18n="RankChecks">Checks</span></th><th data-sort="last"><span data-i18n="RankLastChecked">Last checked</span></th><th></th>
+      </tr></thead>
+      <tbody></tbody>
+    </table></section>
+  </main>
+  <input type="file" id="import-file" accept="application/json,.json" class="hidden">
+  <script type="text/javascript" src="/lib/jquery.min.js"></script>
+  <script type="text/javascript" src="/js/Localize.js"></script>
+  <script type="text/javascript" src="/js/Helpers.js"></script>
+  <script type="text/javascript" src="/js/CSV.js"></script>
+  <script type="text/javascript" src="/js/rank-page.js"></script>
+</body>
+
+</html>

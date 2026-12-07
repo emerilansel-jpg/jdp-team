@@ -1,0 +1,196 @@
+
+#content{color:#303942;width:564px;}
+a{color:#303942;text-decoration: none;}
+a:hover{color:#202932;text-decoration: none;}
+
+.icon_16{width:16px;height:16px;vertical-align:middle;border:0px;}
+.clear{clear:both}
+.center{text-align:center}
+.b{font-weight:bold}
+.r{color:#f00}
+.g{color:#0f0}
+.g8{color:#080}
+.nowrap{white-space:nowrap;}
+.right{text-align:right}
+.w20{width:20%}
+.w30{width:30%}
+.err{font-size:1.4em;color:#f00}
+.tips{font-size:1.4em;color:#060}
+.top{vertical-align:top}
+.middle{vertical-align:middle}
+.noshow{display:none}
+
+
+/*Page: SEO Stats*/
+#table_2cols{width:35.25rem;margin:0px;border-spacing:0px;}
+#table_2cols .col{width:17.1875rem;}
+#table_2cols .space{width:0.625rem;}
+
+.report_title{color:#666;height:1.75rem;font-size:0.75rem;font-weight:bold;border:1px solid #E0E0E0;background:-webkit-gradient(linear,0% 0,0% 100%,from(#f7f7f7),to(#eeeeee));}
+.report_title_txt{margin:6px 0px 0px 8px}
+.report_items{margin:0px 0px 0px 0px;border:1px solid #DBDBDB;border-top:0px;padding:0px 0px 0px 0px}
+.report_space{height:9px;margin:0px;padding:0px;}
+.report_space2{height:1.75rem;margin:0px;padding:0px;}
+.report_space3{height:0.75rem;margin:0px;padding:0px;}
+.report_tbl{width:100%;font-size:0.75rem;border-spacing:0;border-collapse:collapse;padding:0px;}
+.report_tbl TD{height:28px;border:0px;}
+.report_tbl TR{border-top:1px solid #eeeeee;}
+.report_tbl .noborder{border-top:0px;}
+.report_tbl .tr_a{background:#ffffff}
+.report_tbl .tr_b{background:#fdfdfd}
+.report_tbl TR:hover{	background: #f7f7f7;}
+#tbl_backlinks{margin-bottom:0px}
+#tbl_sns{margin-bottom:1px}
+.td_1{width:30px;}
+
+.td_2{white-space:nowrap;width:auto;}
+.td_2_txt{overflow:hidden;width:100%;}
+.td_3{width:110px;white-space:nowrap;text-align:right;}
+.td_3_txt{width:100%;overflow:hidden;text-align:right;padding-right:0.25rem;}
+
+.td_2_gg{white-space:nowrap;width:120px;}
+.td_2_gg_txt{overflow:hidden;width:120px;}
+.td_3_gg{white-space:nowrap;text-align:right;}
+.td_3_gg_txt{overflow:hidden;text-align:right;padding-right:2px;}
+
+.td_2_ip{white-space:nowrap;width:60px;}
+.td_2_ip_txt{overflow:hidden;width:60px;}
+.td_3_ip{white-space:nowrap;text-align:right;}
+.td_3_ip_txt{float:right;width:150px;overflow:hidden;text-align:right;padding-right:0.25rem;}
+
+.td_2_ch{white-space:nowrap;width:80px;}
+.td_2_ch_txt{overflow:hidden;width:80px;}
+.td_3_ch{width:130px;white-space:nowrap;text-align:right;}
+.td_3_ch_txt{float:right;width:130px;overflow:hidden;text-align:right;padding-right:0.25rem;}
+
+.td_2_tf{white-space:nowrap;width:450px;}
+.td_2_tf_txt{overflow:hidden;width:450px;}
+.td_3_tf{width:130px;white-space:nowrap;text-align:left;}
+.td_3_tf_txt{float:right;width:130;overflow:hidden;text-align:right;padding-right:0.25rem;}
+
+#a_checkfull{width:25rem}
+#add_pr{white-space:nowrap;}
+#add_pr_txt{width:217px;overflow:hidden;}
+#geoip_whois,#geoip_whois2{float:right}
+
+.ext_tips{color:#aaa;}
+
+#traffic_ctrl{text-align:center;height:25px;margin:0px;padding:0px;}
+#f_traffic_type{width:510px;margin:4px 2px;height:20px}
+#f_traffic_btn{width:16px;height:16px;border:0px;margin:2px 0px 0px 0px;background:url(image/icon-search.png) no-repeat;cursor:pointer;}
+#traffic_img{text-align:center;margin:0px;padding:0px;height:191px;}
+/*#traffic_img img{width:510px;height:210px;margin:2px auto;}*/
+#traffic_img .loading,
+#traffic_img .icon_tr_alexa{width:510px;height:185px;margin:2px auto;}
+#traffic_img .icon_tr_compete{width:470px;height:165px;margin:10px auto;}
+
+
+.icon_flag{width:16px;height:11px}
+.imgicon{width:16px;height:16px;margin-right:4px;}
+#img_rank_compete,
+#img_tf_compete{background:url(image/icon-compete-g.png) top right no-repeat}
+#img_tf_quantcast{background:url(image/icon-quantcast-g.png) top right no-repeat}
+#img_ch_archive{background:url(image/icon-archive-g.png) top right no-repeat}
+
+#img_bl_ose{background:url(image/icon-ose-g.png) top right no-repeat}
+
+#img_addpr{background:url(image/icon-pr-g.png) top right no-repeat}
+#img_domain_whois{background:url(image/icon-whois-g.png) top right no-repeat}
+#img_domain_dns,
+#img_domain_dns2{background:url(image/icon-dns-g.png) top right no-repeat}
+#img_sns_facebook{background:url(image/icon-facebook-g.png) top right no-repeat}
+#img_sns_ggplus{background:url(image/icon-ggplus.png) top right no-repeat}
+#img_sns_twitter{background:url(image/icon-twitter.png) top right no-repeat}
+#img_sns_stumbles{background:url(image/icon-stumbles-g.png) top right no-repeat}
+#img_sns_delicious{background:url(image/icon-delicious-g.png) top right no-repeat}
+#img_geoip_ip2,
+#img_geoip_ip{background:url(image/icon-ip-g.png) top right no-repeat}
+#img_geoip_city2,
+#img_geoip_city{background:url(image/icon-city-g.png) top right no-repeat}
+#img_geoip_country2,
+#img_geoip_country{background:url(image/icon-country-g.png) top right no-repeat}
+#img_geoip_whois,
+#img_geoip_whois2{background:url(image/icon-whois-g.png) top right no-repeat}
+#img_on_builtwith{background:url(image/icon-builtwith-g.png) top right no-repeat}
+#img_on_robots{background:url(image/icon-robots-g.png) top right no-repeat}
+#img_on_sitemap{background:url(image/icon-sitemap-g.png) top right no-repeat}
+#img_on_source{background:url(image/icon-source-g.png) top right no-repeat}
+#img_sec_norton{background:url(image/icon-norton-g.png) top right no-repeat}
+#img_sec_siteadv{background:url(image/icon-siteadv-g.png) top right no-repeat}
+#img_sec_wot{background:url(image/icon-wot-g.png) top right no-repeat}
+
+
+
+.report_tbl TR:hover #img_bl_alexa,
+.report_tbl TR:hover #img_tf_alexa,
+.report_tbl TR:hover #img_tf_alexa_cnt,
+.report_tbl TR:hover #img_rank_alexa{background:url(image/icon-alexa.png) top right no-repeat}
+.report_tbl TR:hover #img_bl_ose{background:url(image/icon-ose.png) top right no-repeat}
+.report_tbl TR:hover #img_rank_compete,
+.report_tbl TR:hover #img_tf_compete{background:url(image/icon-compete.png) top right no-repeat}
+.report_tbl TR:hover #img_tf_quantcast{background:url(image/icon-quantcast.png) top right no-repeat}
+.report_tbl TR:hover #img_ch_archive{background:url(image/icon-archive.png) top right no-repeat}
+
+
+.report_tbl TR:hover #img_addpr{background:url(image/icon-pr.gif) top right no-repeat}
+.report_tbl TR:hover #img_domain_whois{background:url(image/icon-whois.png) top right no-repeat}
+.report_tbl TR:hover #img_domain_dns,
+.report_tbl TR:hover #img_domain_dns2{background:url(image/icon-dns.png) top right no-repeat}
+.report_tbl TR:hover #img_sns_facebook{background:url(image/icon-facebook.png) top right no-repeat}
+.report_tbl TR:hover #img_sns_ggplus{background:url(image/icon-ggplus-h.png) top right no-repeat}
+.report_tbl TR:hover #img_sns_twitter{background:url(image/icon-twitter-h.png) top right no-repeat}
+.report_tbl TR:hover #img_sns_stumbles{background:url(image/icon-stumbles.png) top right no-repeat}
+.report_tbl TR:hover #img_sns_delicious{background:url(image/icon-delicious.png) top right no-repeat}
+.report_tbl TR:hover #img_geoip_ip2,
+.report_tbl TR:hover #img_geoip_ip{background:url(image/icon-ip.png) top right no-repeat}
+.report_tbl TR:hover #img_geoip_city2,
+.report_tbl TR:hover #img_geoip_city{background:url(image/icon-city.png) top right no-repeat}
+.report_tbl TR:hover #img_geoip_country2
+.report_tbl TR:hover #img_geoip_country{background:url(image/icon-country.png) top right no-repeat}
+.report_tbl TR:hover #img_geoip_whois,
+.report_tbl TR:hover #img_geoip_whois2{background:url(image/icon-whois.png) top right no-repeat}
+
+.report_tbl TR:hover #img_on_builtwith{background:url(image/icon-builtwith.png) top right no-repeat}
+.report_tbl TR:hover #img_on_robots{background:url(image/icon-robots.png) top right no-repeat}
+.report_tbl TR:hover #img_on_sitemap{background:url(image/icon-sitemap.png) top right no-repeat}
+.report_tbl TR:hover #img_on_source{background:url(image/icon-source.png) top right no-repeat}
+.report_tbl TR:hover #img_sec_norton{background:url(image/icon-norton.png) top right no-repeat}
+.report_tbl TR:hover #img_sec_siteadv{background:url(image/icon-siteadv.png) top right no-repeat}
+.report_tbl TR:hover #img_sec_wot{background:url(image/icon-wot.png) top right no-repeat}
+
+
+
+#ssebtn{width:400px;margin:10px auto 0 auto;border:1px solid #2d53af;border-radius: 2px;
+cursor: pointer;
+text-shadow: 0 1px 1px rgba(0,0,0,0.1);
+background-image: -webkit-linear-gradient(top,#5689db 0%,#4d7bd6 100%);
+box-shadow: 0 2px 0 0 rgba(255,255,255,.06) inset,0 2px 3px 0 rgba(0,0,0,.2);
+}
+#ssebtn:hover{background-image: -webkit-linear-gradient(top,#669eff 0%,#5286ff 100%);}
+#sse{margin:0px;padding:2px;font-size:1.3em;line-height:180%;text-align:center;overflow:hidden;}
+#sse A{color:#f0f0f0;text-decoration: none;word-break: break-word;}
+#sse A:hover{color:#f0f0f0}
+
+
+/*Page: SEO Stats 2023*/
+.report_container{width:564px;font-size:0.75rem;border-spacing:0;border-collapse:collapse;padding:0px;}
+.report_container TH, .report_container TD{border:1px solid #DBDBDB;}
+.report_container .report_tbl TD{border:0px;}
+.report_container TH{color:#666;height:1.75rem;font-size:0.75rem;padding-left:0.5rem;font-weight:bold;background:-webkit-gradient(linear,0% 0,0% 100%,from(#f7f7f7),to(#eeeeee));}
+.report_container .report_items{border:0px;}
+.report_container .col{width:50%!important}
+
+/* Report Icons */
+.report_tbl TR SVG{fill:#888;MARGIN-LEFT:0.25rem}
+.report_tbl TR:hover SVG{fill:#57e;}
+.report_tbl TR:hover .goo{stroke:#00f;}
+
+/*Report Chat*/
+#report_chart_div{width:564px;height:156px}
+#report_chart{margin: 12px 0 0 0; padding:0px; border:0px;display: block;padding: 0px;border-radius:0px}
+
+/*Version error*/
+.VerErr{font-size:1.3em;line-height:1.8em;width:500px;margin:10px auto;}
+.VerErr table{width:500px;border:0px;border-spacing:0px;}
+.VerErr table TD{vertical-align:top}
+.VerErr .warning{WIDTH:40px;padding-top:20px;}

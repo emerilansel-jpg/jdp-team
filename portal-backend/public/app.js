@@ -11,6 +11,7 @@ const portal = {
   autoSaveTimer: null,
   staffList: [],
   mobileView: 'orders', // 'orders' or 'details'
+  currentViewMode: null, // 'admin' | 'client' | 'crew' for admin preview
 
   // Step definition for the 6-stage tracker
   steps: ['paid', 'intake_submitted', 'in_progress', 'approval_progress', 'delivered', 'completed'],
@@ -25,8 +26,23 @@ const portal = {
       this.me = await res.json();
       this.renderUser();
 
-      // If staff, reveal privileged UI controls
-      if (this.me.role !== 'client') {
+      // Check admin view switcher
+      if (this.me.role === 'admin') {
+        const switcher = document.getElementById('adminViewSwitcher');
+        if (switcher) {
+          switcher.classList.remove('hidden');
+          switcher.classList.add('flex');
+        }
+        const urlParams = new URLSearchParams(window.location.search);
+        const viewParam = urlParams.get('view');
+        if (viewParam === 'client') {
+          this.setViewMode('client', false);
+        } else if (viewParam === 'crew' || viewParam === 'staff') {
+          this.setViewMode('crew', false);
+        } else {
+          this.setViewMode('admin', false);
+        }
+      } else if (this.me.role !== 'client') {
         document.getElementById('staffOpsSummaryBar')?.classList.remove('hidden');
         document.getElementById('staffFilterBar')?.classList.remove('hidden');
         document.getElementById('btnNewOrder')?.classList.remove('hidden');
@@ -91,6 +107,98 @@ const portal = {
     }
   },
 
+  isStaff() {
+    if (!this.me) return false;
+    if (this.me.role === 'admin' && this.currentViewMode) {
+      return this.currentViewMode === 'admin' || this.currentViewMode === 'crew';
+    }
+    return this.me.role !== 'client';
+  },
+
+  isClientView() {
+    if (!this.me) return true;
+    if (this.me.role === 'admin' && this.currentViewMode) {
+      return this.currentViewMode === 'client';
+    }
+    return this.me.role === 'client';
+  },
+
+  setViewMode(mode, reRender = true) {
+    this.currentViewMode = mode;
+    const btns = {
+      admin: document.getElementById('viewBtnAdmin'),
+      client: document.getElementById('viewBtnClient'),
+      crew: document.getElementById('viewBtnCrew')
+    };
+
+    Object.keys(btns).forEach(k => {
+      const btn = btns[k];
+      if (!btn) return;
+      if (k === mode) {
+        btn.className = 'px-2.5 py-1 text-xs rounded-lg font-bold transition text-amber-300 bg-slate-800 shadow-2xs';
+      } else {
+        btn.className = 'px-2.5 py-1 text-xs rounded-lg font-semibold transition text-slate-400 hover:text-white';
+      }
+    });
+
+    const badgeEl = document.getElementById('roleBadge');
+    if (badgeEl) {
+      const baseCls = 'text-[11px] uppercase tracking-wider font-bold px-2.5 py-0.5 rounded-full border shadow-2xs ';
+      if (mode === 'admin') {
+        badgeEl.textContent = 'Operations Command Hub';
+        badgeEl.className = baseCls + 'text-amber-800 border-amber-300 bg-amber-50';
+      } else if (mode === 'client') {
+        badgeEl.textContent = 'Client View (Preview)';
+        badgeEl.className = baseCls + 'text-emerald-800 border-emerald-200 bg-emerald-50';
+      } else if (mode === 'crew') {
+        badgeEl.textContent = 'Crew Workspace (Preview)';
+        badgeEl.className = baseCls + 'text-cyan-800 border-cyan-200 bg-cyan-50';
+      }
+    }
+
+    const staffOpsBar = document.getElementById('staffOpsSummaryBar');
+    const staffFilterBar = document.getElementById('staffFilterBar');
+    const btnNewOrder = document.getElementById('btnNewOrder');
+    const staffMsgOptions = document.getElementById('staffMsgOptions');
+    const btnStaffAddDeliv = document.getElementById('btnStaffAddDeliv');
+    const btnStaffAddItem = document.getElementById('btnStaffAddItem');
+
+    if (mode === 'client') {
+      staffOpsBar?.classList.add('hidden');
+      staffFilterBar?.classList.add('hidden');
+      btnNewOrder?.classList.add('hidden');
+      staffMsgOptions?.classList.add('hidden');
+      btnStaffAddDeliv?.classList.add('hidden');
+      btnStaffAddItem?.classList.add('hidden');
+    } else if (mode === 'crew') {
+      staffOpsBar?.classList.add('hidden');
+      staffFilterBar?.classList.remove('hidden');
+      btnNewOrder?.classList.remove('hidden');
+      staffMsgOptions?.classList.remove('hidden');
+      btnStaffAddDeliv?.classList.remove('hidden');
+      btnStaffAddItem?.classList.remove('hidden');
+      this.fetchStaffList();
+    } else { // admin
+      staffOpsBar?.classList.remove('hidden');
+      staffFilterBar?.classList.remove('hidden');
+      btnNewOrder?.classList.remove('hidden');
+      staffMsgOptions?.classList.remove('hidden');
+      btnStaffAddDeliv?.classList.remove('hidden');
+      btnStaffAddItem?.classList.remove('hidden');
+      this.fetchStaffList();
+    }
+
+    if (reRender) {
+      this.renderOrdersList();
+      if (this.activeOrder) {
+        this.renderActiveOrderHeader();
+        this.renderIntakeTab();
+        this.renderDeliverablesTab();
+        this.renderItemsTab();
+      }
+    }
+  },
+
   async loadOrders() {
     const res = await fetch('/api/orders');
     if (!res.ok) return;
@@ -137,7 +245,7 @@ const portal = {
     const container = document.getElementById('ordersContainer');
     if (!container) return;
 
-    const isStaff = this.me && this.me.role !== 'client';
+    const isStaff = this.isStaff();
 
     let filtered = this.orders;
     if (this.activeFilter === 'attention') {
@@ -241,7 +349,7 @@ const portal = {
     const o = this.activeOrder;
     if (!o) return;
 
-    const isStaff = this.me && this.me.role !== 'client';
+    const isStaff = this.isStaff();
     const shortId = '#' + o.id.replace('ord_', '').slice(0, 7).toUpperCase();
 
     const idTag = document.getElementById('orderIdTag');
@@ -264,7 +372,7 @@ const portal = {
     }
 
     // Masked relay address display
-    const relayAddr = this.me.role === 'client'
+    const relayAddr = this.isClientView()
       ? o.relayAddresses?.clientRelay
       : o.relayAddresses?.staffRelay;
     const relayEl = document.getElementById('relayEmailAddress');
@@ -423,7 +531,7 @@ const portal = {
     const o = this.activeOrder;
     if (!o) return;
 
-    const isStaff = this.me && this.me.role !== 'client';
+    const isStaff = this.isStaff();
     const currentIndex = this.steps.indexOf(o.status);
     const validIndex = currentIndex === -1 ? 0 : currentIndex;
     const percentage = (validIndex / (this.steps.length - 1)) * 100;
@@ -472,7 +580,7 @@ const portal = {
     const banner = document.getElementById('guidanceBanner');
     if (!banner || !o) return;
 
-    const isStaff = this.me && this.me.role !== 'client';
+    const isStaff = this.isStaff();
 
     const clientGuidanceMap = {
       paid: {
@@ -945,7 +1053,7 @@ const portal = {
         statusBadge = '<span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-800 border border-rose-200">REVISION REQUESTED</span>';
       }
 
-      const clientActions = this.me.role === 'client' && !isApproved ? `
+      const clientActions = this.isClientView() && !isApproved ? `
         <div class="flex items-center gap-2 pt-3 border-t border-slate-100">
           <button onclick="portal.approveDeliverable('${d.id}')" class="px-4 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white shadow-xs transition">
             Approve Deliverable
@@ -998,7 +1106,7 @@ const portal = {
       await this.loadOrders();
 
       // Trigger the 10/10 milestone celebration upsell modal for client
-      if (this.me.role === 'client') {
+      if (this.isClientView()) {
         this.openMilestoneModal();
       }
     }
@@ -1269,7 +1377,7 @@ const portal = {
 
   formatStatusBadge(status, large = false) {
     const pad = large ? 'px-3 py-1 text-xs' : 'px-2 py-0.5 text-[10px]';
-    const isStaff = this.me && this.me.role !== 'client';
+    const isStaff = this.isStaff();
 
     const badges = {
       paid: {

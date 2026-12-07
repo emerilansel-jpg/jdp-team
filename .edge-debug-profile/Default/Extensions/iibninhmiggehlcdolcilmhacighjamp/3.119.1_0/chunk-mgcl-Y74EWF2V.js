@@ -1,0 +1,1 @@
+import{m as e}from"./chunk-mgcl-LQ2LR3ZC.js";function S(r,t){let{transformsSingleSiteInfoWithAI:o,useFilesAsASource:c}=r;return!!o&&!!c&&t}function i(r){return r.paths[0].data.sourceIds[0]}function f(r){return r.paths[0].data.prompt}function l(r){return!e(r)}export{S as a,i as b,f as c,l as d};

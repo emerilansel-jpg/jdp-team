@@ -14,6 +14,7 @@ import { paypalWebhookRoutes } from './routes/webhook-paypal.js';
 import { orderRoutes } from './routes/orders.js';
 import { checkoutRoutes } from './routes/checkout.js';
 import { affiliateRoutes } from './routes/affiliates.js';
+import { thrivecartIntakeRoutes } from './routes/thrivecart-intake.js';
 import { startSmtpServer, stopSmtpServer } from './services/smtp.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -64,6 +65,7 @@ export async function buildApp() {
   await app.register(orderRoutes);
   await app.register(checkoutRoutes);
   await app.register(affiliateRoutes);
+  await app.register(thrivecartIntakeRoutes);
 
   // Frontend HTML Page Routes
   app.get('/affiliate', (req, reply) => {
@@ -87,6 +89,27 @@ export async function buildApp() {
   });
 
   app.get('/checkout.html', (req, reply) => {
+    return reply.sendFile('checkout.html', publicDir);
+  });
+
+  // Dedicated checkout routes for JetDigitalPro services
+  app.get('/checkout/pr', (req, reply) => {
+    return reply.sendFile('checkout.html', publicDir);
+  });
+
+  app.get('/checkout/content', (req, reply) => {
+    return reply.sendFile('checkout.html', publicDir);
+  });
+
+  app.get('/checkout/yt-listicle', (req, reply) => {
+    return reply.sendFile('checkout.html', publicDir);
+  });
+
+  app.get('/checkout/entity-stacking', (req, reply) => {
+    return reply.sendFile('checkout.html', publicDir);
+  });
+
+  app.get('/checkout/seo-va', (req, reply) => {
     return reply.sendFile('checkout.html', publicDir);
   });
 

@@ -1,0 +1,31 @@
+.facepile {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+.facepile > span {
+  margin: 0 -4px;
+}
+
+.facepile__more {
+  border-radius: 99999px;
+  background-color: var(--magical-gray-20);
+  color: var(--magical-gray-60);
+  display: inline-flex;
+  text-align: center;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+}
+
+.facepile__more--small {
+  height: 18px;
+  width: 18px;
+  font-size: x-small;
+}
+
+.facepile__more--medium {
+  height: 28px;
+  width: 28px;
+}

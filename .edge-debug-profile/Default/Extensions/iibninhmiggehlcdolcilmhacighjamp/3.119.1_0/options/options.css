@@ -1,0 +1,482 @@
+@import url('../shared-ui-components/variables.css');
+@import url('../shared-ui-components/fonts.css');
+
+*::before,
+*::after,
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  /* Flex-grow .options-app to fill the height not occupied by the "sticky" headers. */
+  flex-direction: column;
+  height: 100vh;
+  margin: 0;
+  /* .options-app will do the horizontal scrolling instead so the headers appear sticky. */
+  overflow-y: hidden;
+}
+
+ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/** Support for "placeholders" on arbitrary elements (e.g. [contenteditable]). */
+[data-placeholder]:empty::before {
+  content: attr(data-placeholder);
+  display: block;
+}
+
+.grow-wrap::after {
+  color: var(--magical-gray-80);
+}
+
+.grow-wrap::after,
+input,
+textarea {
+  border-radius: 8px;
+  font-size: var(--magical-font-size-small);
+  padding: 8px 12px;
+}
+
+
+.options-app {
+  display: grid;
+  grid-template-areas: "a a a" "b c d";
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: 280px 1fr 246px;
+  overflow: auto;
+  height: 100vh;
+  /* When scrolling, leave a top gap for the sticky bulk actions. */
+  scroll-padding-top: 60px;
+  /* Center the <main> and sidebar horizontally within this. */
+  text-align: center;
+}
+
+.options-app > *:not(.toast) {
+  /* Don't let text-align:center be inheritted. */
+  text-align: initial;
+}
+
+.options-main {
+  --vertical-margin: 16px;
+  min-width: 350px;
+  justify-content: center;
+  margin: var(--vertical-margin) auto;
+  gap: 24px;
+  height: calc(100% - var(--vertical-margin) * 2);
+
+  /* Using padding here instead of "gap" on the parent element
+  to make scrollbars look a little nicer in the main content.
+  */
+  padding: 0 24px;
+}
+
+main > section {
+  margin-block: 24px;
+}
+
+.options-card {
+  border-radius: 8px;
+  padding: 12px;
+}
+
+main h2 {
+  font-size: var(--magical-font-size-heading-small);
+  line-height: calc(20 / 16);
+  margin-bottom: 0;
+}
+
+main h2:first-of-type {
+  margin-block-start: 0;
+}
+
+.close-dialog-button {
+  float: right;
+}
+
+#host-permissions-section {
+  border-radius: 8px;
+  text-align: center;
+  background: var(--magical-red-10);
+}
+
+dialog {
+  border-radius: 8px;
+  border: none;
+  max-width: 60%;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+dialog p {
+  color: var(--magical-gray-60);
+}
+
+.shared-shortcuts-container {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.share-shortcuts-subtitle {
+  text-align: left;
+}
+
+.shared-shortcuts-number {
+  font-weight: 700;
+  font-size: var(--magical-font-size-heading-xlarge);
+  fill: var(--magical-gray-80);
+}
+
+.shared-shortcuts-label {
+  font-weight: 400;
+  fill: var(--magical-gray-60);
+}
+
+.none-shared,
+.none-shared .none-shared-text,
+.none-shared .none-shared-text .none-shared-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.none-shared > svg {
+  margin-block-end: 16px;
+}
+
+.none-shared .none-shared-text .none-shared-heading {
+  font-weight: bold;
+  margin-block-end: 8px;
+}
+
+/** Snippets/shortcuts list */
+#snippets {
+  margin-top: 0;
+}
+
+header[role="row"] {
+  margin: 8px 8px 4px 8px;
+}
+
+div[role="columnheader"] {
+  display: inline-block;
+  font-weight: bold;
+  font-size: var(--magical-font-size-xsmall);
+  color: var(--magical-gray-60);
+  line-height: 16px;
+}
+
+div[role="columnheader"]:first-child {
+  margin-left: 30px;
+}
+
+div[role="columnheader"]:first-child,
+.trigger-field {
+  margin-inline-end: 8px;
+  width: 104px;
+}
+
+form[role="row"] {
+  margin: 0 0 8px 0;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.shortcut-cell-body {
+  /*
+    By default, flex and grid items won't shrink smaller than their longest word.
+    Setting min-width is the recommended way to address this by the W3C.
+  */
+  min-width: 0;
+}
+
+#sidebar {
+  color: var(--magical-gray-60);
+  display: inline-block;
+  position: sticky;
+  top: 0;
+  vertical-align: top;
+  display: flex;
+  flex-direction: column;
+  max-width: 200px;
+}
+
+#sidebar h2 {
+  font-size: var(--magical-font-size-medium);
+  font-weight: normal;
+  line-height: calc(22 / 16);
+  margin-block-end: 8px;
+  padding-inline-start: 16px;
+}
+
+#sidebar ul {
+  font-weight: bold;
+  list-style: none;
+  margin-block: 4px;
+  padding-inline-start: 0;
+}
+
+#sidebar ul button,
+#sidebar ul a {
+  margin-block: 4px;
+}
+
+.sidebar-content-block {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--workspace-sidebar-content-spacing-m) / 2);
+}
+
+.team-sidebar .team-members:empty {
+  display: none;
+}
+
+.team-sidebar .team-members {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-sidebar .team-members-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: flex-start;
+  --overflow-dropdown__toggle--margin-right: 0px;
+}
+
+.team-sidebar .team-member-row {
+  --gap: 8px;
+  display: flex;
+  gap: var(--gap);
+  align-items: center;
+  color: var(--magical-gray-80);
+  border-radius: 4px;
+}
+
+.team-sidebar .team-member-row .team-member-row__name {
+  flex-grow: 1;
+}
+
+.team-sidebar button.team-member-row {
+  --side-padding: 8px;
+  background: none;
+  border: 0;
+  padding: 2px var(--side-padding);
+  margin: -2px calc(-1 * var(--side-padding));
+  cursor: pointer;
+  width: calc(100% + calc(2 * var(--side-padding)));
+  border-radius: 4px;
+}
+
+.team-sidebar button.team-member-row svg {
+  width: 18px;
+}
+
+.team-sidebar button.team-member-row:focus-visible,
+.team-sidebar button.team-member-row:hover {
+  background: var(--magical-primary-10);
+}
+
+.team-sidebar button.team-member-row:active {
+  background: var(--magical-primary-20);
+}
+
+.team-sidebar p {
+  color: var(--magical-gray-60);
+}
+
+.team-sidebar__subheading {
+  align-items: baseline;
+  display: flex;
+  justify-content: space-between;
+}
+
+.team-sidebar__subheading button {
+  border: 0;
+  background: none;
+  color: var(--magical-gray-60);
+  cursor: pointer;
+  padding: 0;
+}
+
+.team-sidebar__subheading button.button-small.tertiary-muted {
+  --side-padding: 8px;
+  --top-padding: 2px;
+  --border-width: 1px;
+
+  margin: calc(-1 * calc(var(--top-padding) + var(--border-width))) calc(-1 * calc(var(--side-padding) + var(--border-width)));
+  padding: var(--top-padding) var(--side-padding);
+}
+
+.team-sidebar__subheading button:active {
+  opacity: .7;
+}
+
+.team-member-row__role {
+  color: var(--magical-gray-60);
+  flex-grow: 1;
+}
+
+#toast-success {
+  background: var(--magical-green-60);
+  color: white;
+}
+
+#toast-info {
+  /* 21px is the height of the content with text. */
+  --toast-bottom: calc(21px + 4 * var(--toast-padding) + 4 * var(--toast-margin));
+  background: var(--magical-gray-60);
+  color: white;
+}
+
+#toast-error {
+  /* 21px is the height of the content with text. */
+  --toast-bottom: calc(21px + 2 * var(--toast-padding) + 2 * var(--toast-margin));
+  background: var(--magical-red-60);
+  color: white;
+}
+
+.sidebar-content-block + .sidebar-content-block {
+  margin-top: var(--workspace-sidebar-content-spacing-m);
+  margin-left: calc(-1 * var(--workspace-sidebar-content-spacing-m));
+  margin-right: calc(-1 * var(--workspace-sidebar-content-spacing-m));
+  padding: var(--workspace-sidebar-content-spacing-m);
+  padding-bottom: 0;
+  border-top: 1px solid var(--magical-gray-20);
+}
+
+/*
+  The right way to fix this is for the sidebar to have 0 padding and the items have padding that
+  way the horizontal rule stretches all the way from border to border. This way we can get rid
+  of using negative margins throughout the sidebar
+
+  However this is a quick fix for now.
+*/
+@media (max-width: 1250px) {
+  .sidebar-content-block + .sidebar-content-block {
+    margin-left: -8px;
+    margin-right: -8px;
+    padding: var(--workspace-sidebar-content-spacing-m) 8px;
+  }
+}
+
+.sidebar-content-block:not(.sidebar-content-block--ignore-typography) h1 {
+  margin-top: 0;
+  font-size: var(--magical-font-size-large);
+  font-weight: 700;
+  color: var(--magical-gray-60);
+  margin-bottom: 0;
+}
+
+.sidebar-content-block:not(.sidebar-content-block--ignore-typography) p {
+  font-size: var(--magical-font-size-xsmall);
+  color: var(--magical-gray-60);
+  margin: 0;
+}
+
+/* TODO: THis needs to be the same across all the sidebar stuff. Also, need to fix the padding too */
+#referral-credits h2 {
+  margin-bottom: 10px;
+  padding: 0;
+  font-weight: 700;
+}
+
+#time-saved button {
+  width: 100%;
+}
+
+#time-saved p {
+  margin-block-end: 0;
+}
+
+.content-panel-frame {
+  border: none;
+  border-radius: 10px;
+  box-shadow: -4px 4px 16px rgba(0, 0, 0, 0.15), -4px 4px 0px rgba(0, 0, 0, 0.1);
+  margin-right: 12px;
+  pointer-events: auto;
+}
+
+.variable-suggestion-frame {
+  width: 380px;
+  position: absolute;
+  z-index: 2;
+  left: 10px;
+  bottom: 10px;
+}
+
+.workspaces-suggestion-frame {
+  padding: 12px 4px;
+  width: 220px;
+  background: white;
+}
+
+#iframe-banner {
+  height: 65px;
+  width: 100%;
+  border: none;
+}
+
+.options-promo-frame {
+  display: flex;
+}
+
+.options-promo-frame-close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  color: white;
+}
+
+.walkthrough-team {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 15px;
+}
+
+.walkthrough-team img {
+  height: 32px;
+  width: 32px;
+}
+
+.create-shortcut-option {
+  display: flex;
+  align-items: center;
+}
+
+.create-shortcut-option-button {
+  width: 100px;
+  margin-right: 8px;
+}
+
+.unjoined-collection {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  margin-top: 16px;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--magical-gray-20);
+}
+
+
+.options-main-page--tabs-list {
+  position: sticky;
+  top: 0;
+  /* Above the shortcut list bulk actions */
+  z-index: 5;
+  background: white;
+}

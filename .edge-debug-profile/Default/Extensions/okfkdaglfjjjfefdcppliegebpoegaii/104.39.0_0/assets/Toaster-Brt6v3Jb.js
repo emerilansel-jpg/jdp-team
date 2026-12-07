@@ -1,0 +1,1 @@
+import{j as s}from"./cn-D38VGb5_.js";import{f as m,T as c,b as p,a as d}from"./TeamParticipationBanner-BNFOd9J0.js";const x=()=>{const{toasts:i}=m();return s.jsxs(c,{children:[i.map(({id:t,title:o,description:r,action:a,onDismiss:n,...e})=>s.jsx(p,{onDismiss:n,title:o,description:r,...e,children:a},t)),s.jsx(d,{})]})};export{x as T};

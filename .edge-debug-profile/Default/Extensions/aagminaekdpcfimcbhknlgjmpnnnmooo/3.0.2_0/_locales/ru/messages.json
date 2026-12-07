@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "История изменений"
+   },
+   "about_donate": {
+      "message": "Угостить меня кофе"
+   },
+   "about_eyebrow": {
+      "message": "Записка от разработчика · с 2011 года"
+   },
+   "about_featMarksDesc": {
+      "message": "Необязательные инициалы перед названием каждой поисковой системы."
+   },
+   "about_featMarksTitle": {
+      "message": "Двухбуквенные метки"
+   },
+   "about_featReplaceDesc": {
+      "message": "Поиск/замена + преобразования с регулярными выражениями перед поиском."
+   },
+   "about_featReplaceTitle": {
+      "message": "Замена текста"
+   },
+   "about_featSidePanelDesc": {
+      "message": "Постоянная панель с функцией \"Искать везде\"."
+   },
+   "about_featSidePanelTitle": {
+      "message": "Боковая панель"
+   },
+   "about_featSyncDesc": {
+      "message": "Встроенная синхронизация браузера; данные никогда не проходят через наши серверы."
+   },
+   "about_featSyncTitle": {
+      "message": "Синхронизация между браузерами"
+   },
+   "about_footerTagline": {
+      "message": "создано с неиссякаемым терпением"
+   },
+   "about_p1": {
+      "message": "Привет! Больше десяти лет я поддерживаю это расширение бесплатно — из чистой любви к программированию. Небольшой знак благодарности (например, кофе!) определённо придаст сил этому разработчику-хоббисту. 🥸☕️🙌💻"
+   },
+   "about_p2": {
+      "message": "Я создал это расширение в 2011 году, чтобы эффективнее работать в сети, используя только мышь. Я был молодым папой и серфинг в интернете с дивана одной рукой, держа ребёнка другой, был очень медленным и неудобным. Я искал что-нибудь, что могло бы помочь, но ничего не нашёл. Поэтому создал это расширение."
+   },
+   "about_p3": {
+      "message": "v3 — это полная переработка с нуля; она заняла куда больше времени, чем мне хотелось бы признавать. Она вычищает кучу старых ошибок и наконец приносит то, о чём вы давно просили: вложенные папки, несколько наборов и основу для синхронизации и боковой панели."
+   },
+   "about_p5": {
+      "message": "Вот единственное реальное изменение во всей этой истории: начиная с v3.1 я представляю Pro. Именно так проект наконец начнёт сам оплачивать свой кофе — серверы, от которых зависят синхронизация и боковая панель, плюс постоянное сопровождение, которого требует каждое обновление браузера. Бесплатный план сохраняет всё, что умеет сегодня, а ваши поисковые системы и ваши данные остаются вашими — и ничего никогда не продаётся. Когда сбор данных об использовании включён, расширение передаёт в Google Analytics (Google): домен поисковой системы, которой вы воспользовались — только узел, например duckduckgo.com, никогда ваш запрос, выделенный текст, полный адрес или название системы (а частный или внутрисетевой узел сам по себе может выдать внутренний сервис); подсчёт того, какие действия произошли — поиск, открытие страницы настроек, панели или всплывающего окна, добавление системы из каталога (при этом также записывается, какая это была позиция нашего каталога); язык вашего браузера; семейство браузеров, в котором оно работает (Chrome, Firefox или Edge), версию расширения и ваш план (бесплатный или Pro); и постоянный случайный идентификатор, хранящийся на вашем устройстве, вместе с идентификатором сессии, которые связывают эти события между перезапусками и сессиями. Он никогда не включает то, что вы ищете, или сайты, которые вы посещаете — но поскольку этот идентификатор постоянный, это псевдонимные данные, а не анонимные. А если Pro вам не нужен или неинтересен, вы всё равно можете просто угостить меня кофе — это по-настоящему помогает держаться на плаву. ☕️"
+   },
+   "about_title": {
+      "message": "О расширении"
+   },
+   "about_v31Title": {
+      "message": "Что принесёт v3.1"
+   },
+   "advanced_eyebrow": {
+      "message": "Глобальное поведение"
+   },
+   "advanced_groupNewTab": {
+      "message": "Поведение новых вкладок"
+   },
+   "advanced_groupReliability": {
+      "message": "Надёжность"
+   },
+   "advanced_groupRightClick": {
+      "message": "Контекстное меню"
+   },
+   "advanced_proPreviewNote": {
+      "message": "Бесплатно в v3.0 как предварительная версия — в v3.1 станет функцией Pro."
+   },
+   "advanced_sub": {
+      "message": "Настройки по умолчанию, применяемые ко всем поисковым системам во всех наборах."
+   },
+   "background_openOnNewTab": {
+      "message": "Открыть результаты в новой вкладке"
+   },
+   "background_options": {
+      "message": "Параметры"
+   },
+   "background_searchEverywhere": {
+      "message": "Искать везде"
+   },
+   "background_searchStringOn": {
+      "message": "Искать «%s» с помощью "
+   },
+   "background_selectActiveSet": {
+      "message": "Выбрать активный набор"
+   },
+   "catalog_addSelected": {
+      "message": "Добавить выбранные"
+   },
+   "catalog_addedMessageMany": {
+      "message": "%s поисковых систем добавлено в набор"
+   },
+   "catalog_addedMessageOne": {
+      "message": "1 поисковая система добавлена в набор"
+   },
+   "catalog_addedTitle": {
+      "message": "Поисковые системы добавлены"
+   },
+   "catalog_alreadyAdded": {
+      "message": "Уже добавлено"
+   },
+   "catalog_browseButton": {
+      "message": "Просмотреть каталог"
+   },
+   "catalog_colName": {
+      "message": "Название"
+   },
+   "catalog_featured": {
+      "message": "Рекомендуемые"
+   },
+   "catalog_filterLanguage": {
+      "message": "Язык"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "Фильтровать по названию или URL"
+   },
+   "catalog_filterType": {
+      "message": "Тип"
+   },
+   "catalog_loadError": {
+      "message": "Не удалось загрузить каталог"
+   },
+   "catalog_loading": {
+      "message": "Загрузка каталога…"
+   },
+   "catalog_noResults": {
+      "message": "Нет поисковых систем, соответствующих вашим фильтрам."
+   },
+   "catalog_presetCount": {
+      "message": "%s поисковых систем"
+   },
+   "catalog_selectedCount": {
+      "message": "Выбрано: %s"
+   },
+   "catalog_title": {
+      "message": "Просмотр каталога"
+   },
+   "common_active": {
+      "message": "Активный"
+   },
+   "common_cancel": {
+      "message": "Отмена"
+   },
+   "common_confirm": {
+      "message": "Подтвердить"
+   },
+   "common_delete": {
+      "message": "Удалить"
+   },
+   "common_enterKey": {
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "Название"
+   },
+   "common_ok": {
+      "message": "ОК"
+   },
+   "common_preview": {
+      "message": "Предварительный просмотр"
+   },
+   "common_save": {
+      "message": "Сохранить"
+   },
+   "common_searchEngines": {
+      "message": "Поисковые системы"
+   },
+   "common_setIsEmpty": {
+      "message": "Набор пуст"
+   },
+   "common_unknownError": {
+      "message": "Неизвестная ошибка"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "Перетаскивание %s отменено."
+   },
+   "dnd_dropFailed": {
+      "message": "Не удалось переместить %s."
+   },
+   "dnd_dropped": {
+      "message": "Элемент %s отпущен."
+   },
+   "dnd_droppedInto": {
+      "message": "Элемент %s перемещён в %s."
+   },
+   "dnd_instructions": {
+      "message": "Чтобы поднять поисковую систему или папку, нажмите пробел или Enter на её ручке перетаскивания. Стрелками вверх и вниз выберите позицию, стрелками влево и вправо измените уровень вложенности. Нажмите пробел или Enter ещё раз, чтобы отпустить, или Escape, чтобы отменить."
+   },
+   "dnd_overInto": {
+      "message": "Позиция %s в папке %s."
+   },
+   "dnd_overRoot": {
+      "message": "Позиция %s на верхнем уровне."
+   },
+   "dnd_pickedUp": {
+      "message": "Элемент %s поднят."
+   },
+   "dnd_roleDescription": {
+      "message": "перетаскиваемый элемент"
+   },
+   "engineList_dropInside": {
+      "message": "Поместить внутрь →"
+   },
+   "engineList_emptyFolder": {
+      "message": "Пустая папка. Используйте меню ⋯ для добавления поисковой системы."
+   },
+   "engineList_emptyTopLevel": {
+      "message": "Нет поисковых систем. Используйте кнопки выше или ниже для добавления."
+   },
+   "engineList_maxDepthReached": {
+      "message": "Достигнута максимальная глубина папок"
+   },
+   "error_boundaryBody": {
+      "message": "На странице произошла непредвиденная ошибка. Перезагрузите её, чтобы продолжить — ваши сохранённые настройки в безопасности."
+   },
+   "error_boundaryReload": {
+      "message": "Перезагрузить"
+   },
+   "error_boundaryTitle": {
+      "message": "Что-то пошло не так"
+   },
+   "error_genericTitle": {
+      "message": "Ошибка"
+   },
+   "error_retry": {
+      "message": "Повторить"
+   },
+   "error_validationTitle": {
+      "message": "Ошибка проверки"
+   },
+   "extDescription": {
+      "message": "Выделите текст, правый клик, ищите — в выбранных поисковых системах. Группируйте их, переключайте наборы или запускайте все сразу."
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "Перетащить папку для изменения порядка"
+   },
+   "group_folderActions": {
+      "message": "Действия папки"
+   },
+   "help_createUrlIntro": {
+      "message": "Чтобы создать URL для поиска, выполните следующие шаги:"
+   },
+   "help_createUrlOutro": {
+      "message": "Теперь при использовании этой поисковой системы «%s» будет динамически заменяться выделенным вами текстом."
+   },
+   "help_createUrlStep1": {
+      "message": "Посетите вашу любимую поисковую систему или сайт, на котором вы хотите выполнять поиск."
+   },
+   "help_createUrlStep2": {
+      "message": "В строке поиска введите слово «TESTSEARCH» и запустите поиск."
+   },
+   "help_createUrlStep3": {
+      "message": "После загрузки результатов скопируйте URL из адресной строки браузера. В нём должно быть «TESTSEARCH»."
+   },
+   "help_createUrlStep4": {
+      "message": "Замените «TESTSEARCH» в URL на «%s». Этот заполнитель будет заменён вашими реальными поисковыми запросами."
+   },
+   "help_createUrlStep5": {
+      "message": "Вставьте этот изменённый URL в конфигурацию поисковой системы в поле «URL для поиска»."
+   },
+   "help_createUrlStep6": {
+      "message": "Присвойте этой поисковой системе название, которое поможет вам идентифицировать её в меню."
+   },
+   "help_createUrlTitle": {
+      "message": "Как создать URL для поиска?"
+   },
+   "help_exampleCopied": {
+      "message": "вы скопировали"
+   },
+   "help_exampleLabel": {
+      "message": "Пример"
+   },
+   "help_exampleSaved": {
+      "message": "вы сохраняете"
+   },
+   "help_eyebrow": {
+      "message": "Как всё настроить"
+   },
+   "help_howToHeadline": {
+      "message": "Найдите заполнитель. Замените его на"
+   },
+   "help_permAlarms": {
+      "message": "Будильники"
+   },
+   "help_permClipboard": {
+      "message": "Буфер обмена (только Firefox)"
+   },
+   "help_permContextMenus": {
+      "message": "Контекстные меню"
+   },
+   "help_permHostPermissions": {
+      "message": "Разрешения хоста"
+   },
+   "help_permStorage": {
+      "message": "Хранилище"
+   },
+   "help_permissionsIntro": {
+      "message": "Это расширение требует следующие разрешения для работы:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "Подробнее о разрешениях можно узнать по"
+   },
+   "help_permissionsThisLink": {
+      "message": "этой ссылке."
+   },
+   "help_permissionsTitle": {
+      "message": "Сведения о разрешениях"
+   },
+   "help_sub": {
+      "message": "Всё расширение держится на одном приёме: URL поиска с заполнителем. Стоит создать один — и всё остальное встаёт на свои места."
+   },
+   "help_title": {
+      "message": "Справка"
+   },
+   "importExport_backupDescription": {
+      "message": "Мы создаём локальную резервную копию перед каждым импортом."
+   },
+   "importExport_backupSavedAt": {
+      "message": "Последняя резервная копия"
+   },
+   "importExport_backupTitle": {
+      "message": "Резервная копия и восстановление"
+   },
+   "importExport_copied": {
+      "message": "JSON скопирован в буфер обмена"
+   },
+   "importExport_copyFailed": {
+      "message": "Не удалось скопировать в буфер обмена"
+   },
+   "importExport_copyJson": {
+      "message": "Скопировать JSON"
+   },
+   "importExport_description": {
+      "message": "Скачайте свою конфигурацию или импортируйте JSON-файл. Мы автоматически определяем устаревший или новый формат."
+   },
+   "importExport_downloadBackup": {
+      "message": "Скачать резервную копию"
+   },
+   "importExport_downloadJson": {
+      "message": "Скачать JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "Сохранить копию текущей конфигурации v3."
+   },
+   "importExport_exportTitle": {
+      "message": "Экспорт конфигурации"
+   },
+   "importExport_eyebrow": {
+      "message": "Перенос данных"
+   },
+   "importExport_fileReadFailed": {
+      "message": "Не удалось прочитать выбранный файл."
+   },
+   "importExport_fileTooLarge": {
+      "message": "Этот файл слишком большой для экспорта настроек (макс. 5 МБ)."
+   },
+   "importExport_fixErrors": {
+      "message": "Исправьте ошибки проверки и повторите попытку."
+   },
+   "importExport_fixInEditor": {
+      "message": "Исправьте проблемы в файле и повторите попытку."
+   },
+   "importExport_formatLegacy": {
+      "message": "Устаревший формат (v2.x)"
+   },
+   "importExport_formatNew": {
+      "message": "Новый формат v3"
+   },
+   "importExport_importButton": {
+      "message": "Проверить и импортировать"
+   },
+   "importExport_importDescription": {
+      "message": "Вставьте или загрузите JSON. Устаревшие экспорты v2 конвертируются автоматически."
+   },
+   "importExport_importFailed": {
+      "message": "Импорт не удался — ваши текущие настройки не изменены."
+   },
+   "importExport_importSuccess": {
+      "message": "Импорт завершён. Конфигурация обновлена."
+   },
+   "importExport_importTitle": {
+      "message": "Импорт конфигурации"
+   },
+   "importExport_invalidJson": {
+      "message": "Не удалось разобрать JSON. Проверьте синтаксис."
+   },
+   "importExport_noBackup": {
+      "message": "Резервная копия ещё не сохранена"
+   },
+   "importExport_problemTitle": {
+      "message": "Требуется действие"
+   },
+   "importExport_restoreBackup": {
+      "message": "Восстановить резервную копию"
+   },
+   "importExport_restoreFailed": {
+      "message": "Не удалось восстановить резервную копию. Снимок недействителен."
+   },
+   "importExport_restoreSuccess": {
+      "message": "Резервная копия восстановлена."
+   },
+   "importExport_successTitle": {
+      "message": "Всё хорошо"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "Вставьте JSON конфигурации сюда"
+   },
+   "importExport_title": {
+      "message": "Импорт и экспорт настроек"
+   },
+   "importExport_unknownFormat": {
+      "message": "Неизвестный формат. Ожидаются наборы v3 или устаревший массив searchEngines."
+   },
+   "importExport_uploadJson": {
+      "message": "Загрузить JSON-файл"
+   },
+   "importExport_validationErrors": {
+      "message": "Ошибки проверки"
+   },
+   "migration_failedBody": {
+      "message": "Ваши прежние настройки в безопасности. Откройте настройки расширения, чтобы восстановить их."
+   },
+   "migration_failedTitle": {
+      "message": "Миграция не удалась"
+   },
+   "migration_successBody": {
+      "message": "Ваши настройки обновлены до нового формата."
+   },
+   "migration_successTitle": {
+      "message": "Миграция прошла успешно"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "Ваши настройки обновлены, но некоторые записи перенести не удалось. Откройте настройки расширения, чтобы посмотреть, что было пропущено."
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "Миграция завершена — некоторые элементы пропущены"
+   },
+   "nav_about": {
+      "message": "О программе"
+   },
+   "nav_advancedSettings": {
+      "message": "Расширенные настройки"
+   },
+   "nav_colorSchemeDark": {
+      "message": "Тёмная"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "Цветовая схема"
+   },
+   "nav_colorSchemeLight": {
+      "message": "Светлая"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "Сменить цветовую схему (текущая: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "Системная"
+   },
+   "nav_copyrightLabel": {
+      "message": "Авторские права"
+   },
+   "nav_feedbackLabel": {
+      "message": "Отзыв"
+   },
+   "nav_help": {
+      "message": "Помощь"
+   },
+   "nav_importExportSettings": {
+      "message": "Импорт и экспорт настроек"
+   },
+   "nav_loadingColorScheme": {
+      "message": "Загрузка переключателя цветовой схемы"
+   },
+   "nav_migrationRecovery": {
+      "message": "Проблемы с переходом на v3.0?"
+   },
+   "nav_proCardBody": {
+      "message": "Бесплатный план сохраняет все ваши данные."
+   },
+   "nav_proCardTitle": {
+      "message": "Pro появится в v3.1."
+   },
+   "nav_searchEngines": {
+      "message": "Поисковые системы"
+   },
+   "nav_searchSettings": {
+      "message": "Поиск в настройках..."
+   },
+   "nav_sectionCore": {
+      "message": "Основное"
+   },
+   "nav_sectionData": {
+      "message": "Данные и помощь"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "Боковая панель"
+   },
+   "nav_sync": {
+      "message": "Синхронизация"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "Сайт расширения"
+   },
+   "options_addFolder": {
+      "message": "Добавить папку"
+   },
+   "options_addSearchEngine": {
+      "message": "Добавить поисковую систему"
+   },
+   "options_advancedOptions": {
+      "message": "Расширенные параметры"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 Расширенное преобразование текста"
+   },
+   "options_captureGroups": {
+      "message": "Группы захвата"
+   },
+   "options_clearSeparator": {
+      "message": "Очистить разделитель"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "Вы уверены, что хотите удалить группу \"%s\"?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "Вы уверены, что хотите удалить группу \"%s\"?\nЭто также удалит все дочерние элементы этой группы."
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "Вы уверены, что хотите удалить \"%s\"?"
+   },
+   "options_deleteGroup": {
+      "message": "Удалить группу"
+   },
+   "options_deleteGroupTitle": {
+      "message": "Удалить группу"
+   },
+   "options_deleteSearchEngine": {
+      "message": "Удалить поисковую систему"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "Удалить поисковую систему"
+   },
+   "options_editSearchEngine": {
+      "message": "Изменить поисковую систему"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "Включить 'Искать везде'"
+   },
+   "options_enterName": {
+      "message": "Введите название"
+   },
+   "options_enterRegexPattern": {
+      "message": "Введите шаблон регулярного выражения"
+   },
+   "options_enterTextToTest": {
+      "message": "Введите текст для тестирования с регулярным выражением"
+   },
+   "options_example": {
+      "message": "Пример"
+   },
+   "options_findAndReplaceText": {
+      "message": "Найти и заменить текст"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "Пожалуйста, исправьте синтаксические ошибки в регулярном выражении."
+   },
+   "options_focusNewTab": {
+      "message": "Фокусировать новую вкладку при открытии"
+   },
+   "options_focusNewTabDesc": {
+      "message": "Если выключено, результаты тихо открываются в фоне."
+   },
+   "options_from": {
+      "message": "из"
+   },
+   "options_howItOpens": {
+      "message": "Как открывается"
+   },
+   "options_incognitoMode": {
+      "message": "Режим инкогнито"
+   },
+   "options_invalidRegex": {
+      "message": "Недопустимое регулярное выражение"
+   },
+   "options_invalidRegularExpression": {
+      "message": "Недопустимое регулярное выражение"
+   },
+   "options_keepAlive": {
+      "message": "Поддерживать активность service worker"
+   },
+   "options_keepAliveDesc": {
+      "message": "Включено по умолчанию. Удерживает фоновый процесс расширения активным, чтобы первый поиск сразу после простоя браузера срабатывал с первого клика. Если выключить, этот первый клик может быть потерян — придётся нажать ещё раз — ради небольшой экономии энергии в фоне."
+   },
+   "options_matchText": {
+      "message": "Искать текст"
+   },
+   "options_matchTextDescription": {
+      "message": "Текст или шаблон для поиска в выделенном тексте."
+   },
+   "options_matchTextExample": {
+      "message": "Пример"
+   },
+   "options_matchTextExampleResult": {
+      "message": "удаляет [DRAFT] и любой следующий пробел."
+   },
+   "options_matchTextRegexOff": {
+      "message": "Если Использовать регулярные выражения отключено, это обычная строка."
+   },
+   "options_matchTextRegexOn": {
+      "message": "Если Использовать регулярные выражения включено, это регулярное выражение."
+   },
+   "options_nameRequired": {
+      "message": "Название обязательно"
+   },
+   "options_newTabPosition": {
+      "message": "Положение новой вкладки:"
+   },
+   "options_openInIncognito": {
+      "message": "Открыть в режиме инкогнито"
+   },
+   "options_openIncognito": {
+      "message": "Инкогнито"
+   },
+   "options_openIncognitoSub": {
+      "message": "Открывать в приватном окне. Браузер должен разрешать это."
+   },
+   "options_openNewWindow": {
+      "message": "Открывать результаты в новом окне"
+   },
+   "options_openNewWindowDesc": {
+      "message": "Открывает каждый результат в отдельном окне браузера вместо вкладки. Имеет приоритет над настройками новых вкладок выше."
+   },
+   "options_openNormal": {
+      "message": "Обычное окно"
+   },
+   "options_openNormalSub": {
+      "message": "Открывать результаты в текущем окне."
+   },
+   "options_openResultsInNewTab": {
+      "message": "Открывать результаты в новой вкладке"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "Выкл. → результаты заменяют текущую вкладку."
+   },
+   "options_original": {
+      "message": "Оригинал"
+   },
+   "options_pattern": {
+      "message": "Шаблон"
+   },
+   "options_positionEnd": {
+      "message": "Конец панели вкладок"
+   },
+   "options_positionNext": {
+      "message": "Рядом с текущей вкладкой"
+   },
+   "options_positionStart": {
+      "message": "Начало панели вкладок"
+   },
+   "options_preview": {
+      "message": "Предварительный просмотр"
+   },
+   "options_regexNotSupported": {
+      "message": "Этот шаблон не поддерживается движком регулярных выражений расширения (RE2). Обратные ссылки (\\1) и просмотровые проверки ((?=…), (?\u003C=…)) недоступны — с этим шаблоном поиск выполнится без замены."
+   },
+   "options_regularExpression": {
+      "message": "Регулярное выражение"
+   },
+   "options_renameGroup": {
+      "message": "Переименовать группу"
+   },
+   "options_replaceWith": {
+      "message": "Заменить на"
+   },
+   "options_replaceWithDescription": {
+      "message": "Что вставить вместо совпадения."
+   },
+   "options_replaceWithEmpty": {
+      "message": "Оставьте пустым, чтобы полностью удалить совпавший текст."
+   },
+   "options_replaceWithGroups": {
+      "message": "При использовании регулярных выражений можно использовать $$1, $$2 и т.д. для ссылки на группы захвата."
+   },
+   "options_replacementText": {
+      "message": "Текст замены"
+   },
+   "options_result": {
+      "message": "Результат"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "Позволяет выполнять поиск всеми поисковыми системами в текущем наборе одновременно"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "Также добавляет пункт \"Искать везде\" в подменю каждой папки."
+   },
+   "options_searchEverywhereItem": {
+      "message": "Показывать пункт \"Искать везде\""
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "Ищет выделенный текст сразу во всех поисковых системах активного набора. По умолчанию включено для наборов с двумя и более системами."
+   },
+   "options_searchEverywhereTitle": {
+      "message": "Искать везде"
+   },
+   "options_selectNewTab": {
+      "message": "Автоматически выбирать новую вкладку"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "Показывать 'Искать везде' для всех групп"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "Показывать переключатель наборов в контекстном меню"
+   },
+   "options_tabPositionEnd": {
+      "message": "В конце"
+   },
+   "options_tabPositionNext": {
+      "message": "После текущей вкладки"
+   },
+   "options_tabPositionPrevious": {
+      "message": "Перед текущей вкладкой"
+   },
+   "options_tabPositionStart": {
+      "message": "В начале"
+   },
+   "options_tabSettings": {
+      "message": "Настройки вкладок"
+   },
+   "options_tabSettingsDescription": {
+      "message": "Настройте, как результаты поиска открываются во вкладках браузера"
+   },
+   "options_tabSettingsTitle": {
+      "message": "Настройки вкладок"
+   },
+   "options_testText": {
+      "message": "Тестовый текст"
+   },
+   "options_textReplacement": {
+      "message": "Замена текста"
+   },
+   "options_textToMatch": {
+      "message": "Текст для сопоставления"
+   },
+   "options_transformationHelp": {
+      "message": "Справка по преобразованию"
+   },
+   "options_transformed": {
+      "message": "Преобразованный"
+   },
+   "options_updateRegex": {
+      "message": "Обновить регулярное выражение"
+   },
+   "options_urlDescription": {
+      "message": "Используйте %s в качестве заполнителя для поискового запроса"
+   },
+   "options_urlPreviewLabel": {
+      "message": "Куда попадёт выделенный текст"
+   },
+   "options_urlRequired": {
+      "message": "URL обязателен"
+   },
+   "options_urlValidOk": {
+      "message": "URL выглядит корректно · содержит заполнитель %s"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "Мы заменили %s примерным значением, и результат не является допустимым URL. Вы всё равно можете сохранить, но поиск может не сработать."
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "URL не содержит заполнителя %s, поэтому поисковый запрос некуда вставить. Вы всё равно можете сохранить эту систему, но она ничего не будет искать."
+   },
+   "options_urlWarningTitle": {
+      "message": "Этот URL может не работать"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "Этот URL использует схему, отличную от http или https. В целях вашей безопасности он будет заблокирован при выполнении поиска."
+   },
+   "options_usePlusSign": {
+      "message": "Использовать знак плюс для пробелов"
+   },
+   "options_useRegex": {
+      "message": "Использовать регулярные выражения"
+   },
+   "options_useRegexDescription": {
+      "message": "Включите это, чтобы разрешить регулярные выражения в поле Искать текст. Полезно для гибкого сопоставления и извлечения частей строки."
+   },
+   "options_useRegexForReplacement": {
+      "message": "Использовать регулярные выражения для замены текста"
+   },
+   "options_validateAndTestRegex": {
+      "message": "Проверить и протестировать регулярное выражение"
+   },
+   "options_validateRegex": {
+      "message": "Проверить регулярное выражение"
+   },
+   "options_wordSeparator": {
+      "message": "Разделитель слов"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "Символ, используемый вместо пробелов в URL поиска (например, '+', '-', '_'). Оставьте пустым, чтобы не использовать."
+   },
+   "options_wordSeparatorError": {
+      "message": "Разделитель слов должен быть одним символом"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "Ошибка при добавлении поисковой системы"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "Ошибка при добавлении папки"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "Не удаётся добавить папку"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "Не удаётся переместить папку"
+   },
+   "panel_discardChanges": {
+      "message": "Отменить изменения"
+   },
+   "panel_editing": {
+      "message": "Редактирование"
+   },
+   "panel_maxDepthReached": {
+      "message": "Достигнута максимальная глубина вложенности (%s)"
+   },
+   "panel_newFolderName": {
+      "message": "Новая папка"
+   },
+   "panel_parentNotFound": {
+      "message": "Родительская папка не найдена"
+   },
+   "panel_retrySave": {
+      "message": "Повторить сохранение"
+   },
+   "panel_saveErrorTitle": {
+      "message": "Ошибка сохранения"
+   },
+   "panel_savedAt": {
+      "message": "сохранено %s"
+   },
+   "panel_setNotFound": {
+      "message": "Набор не найден"
+   },
+   "popup_activeInMenu": {
+      "message": "Активен в меню"
+   },
+   "popup_emptySetDisabled": {
+      "message": "Этот набор пуст — добавьте поисковую систему, чтобы использовать его"
+   },
+   "popup_enginesSuffix": {
+      "message": "поисковых систем"
+   },
+   "popup_openSettings": {
+      "message": "Открыть настройки"
+   },
+   "popup_openSidepanel": {
+      "message": "Открыть боковую панель"
+   },
+   "popup_selectActiveSet": {
+      "message": "Выбрать активный набор"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "Добавлено · глобально"
+   },
+   "preview_eyebrow": {
+      "message": "Что покажет меню"
+   },
+   "preview_folders": {
+      "message": "папок"
+   },
+   "preview_inMenuNow": {
+      "message": "Сейчас в меню"
+   },
+   "preview_items": {
+      "message": "пунктов"
+   },
+   "preview_notRealMenu": {
+      "message": "Предпросмотр · не настоящее меню"
+   },
+   "preview_searchEverywhere": {
+      "message": "Искать везде"
+   },
+   "preview_switchSet": {
+      "message": "Переключить активный набор"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · ПРЕВЬЮ"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · СКОРО"
+   },
+   "pro_learnMore": {
+      "message": "Узнать о Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "Закрыть"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "Ваши исходные настройки в безопасности. Откройте восстановление, чтобы вернуть их."
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "Обновление до v3.0 не завершилось"
+   },
+   "recovery_bannerOpen": {
+      "message": "Открыть восстановление"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "Ваши настройки обновлены, но несколько элементов были пропущены. Откройте восстановление, чтобы просмотреть их."
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "Некоторые элементы были пропущены при обновлении"
+   },
+   "recovery_contact": {
+      "message": "Связаться с поддержкой"
+   },
+   "recovery_description": {
+      "message": "Ваши исходные настройки всегда хранятся в безопасности. Если при обновлении до v3.0 перенеслось не всё, восстановите их здесь."
+   },
+   "recovery_downloadQuarantine": {
+      "message": "Скачать отложенные данные"
+   },
+   "recovery_emptyBody": {
+      "message": "Восстанавливать нечего — либо ваши настройки уже успешно обновлены, либо это новая установка. Исходные данные никогда не удаляются."
+   },
+   "recovery_emptyTitle": {
+      "message": "Прежние данные не найдены"
+   },
+   "recovery_eyebrow": {
+      "message": "Восстановление"
+   },
+   "recovery_failedBody": {
+      "message": "Настройки v3.0 не удалось создать из ваших старых данных, поэтому ничего не изменилось. Ваши исходные настройки показаны ниже — выполните шаги, чтобы вернуть их."
+   },
+   "recovery_failedReasonLabel": {
+      "message": "Подробности"
+   },
+   "recovery_failedTitle": {
+      "message": "Обновление до v3.0 не завершилось"
+   },
+   "recovery_legacyBody": {
+      "message": "Это ваша исходная конфигурация v2, сохранённая как есть. Скопируйте или скачайте её перед восстановлением, чтобы всегда иметь резервную копию."
+   },
+   "recovery_legacyEmpty": {
+      "message": "В ваших исходных настройках нет сохранённых поисковых систем."
+   },
+   "recovery_legacyTitle": {
+      "message": "Ваши исходные настройки"
+   },
+   "recovery_openImport": {
+      "message": "Открыть «Импорт / Экспорт»"
+   },
+   "recovery_quarantineBody": {
+      "message": "Предыдущая конфигурация v3.0 выглядела недействительной и была отложена, а не удалена. Скачайте её, чтобы просмотреть или восстановить."
+   },
+   "recovery_quarantineTitle": {
+      "message": "Копия ваших данных v3.0 была отложена"
+   },
+   "recovery_quotaBody": {
+      "message": "Ваши исходные настройки превышают объём хранилища, который браузер выделяет этому расширению. Создать v3.0, не выйдя за этот предел, не удалось, поэтому ничего не изменилось. Сделайте резервную копию исходных данных ниже, затем удалите несколько поисковых систем или групп, чтобы уложиться в лимит перед импортом."
+   },
+   "recovery_quotaTitle": {
+      "message": "Ваши настройки слишком велики для переноса"
+   },
+   "recovery_startFreshBody": {
+      "message": "В крайнем случае настройте пару поисковых систем с нуля, экспортируйте результат и сравните его с исходными данными выше, чтобы восстановить остальное вручную."
+   },
+   "recovery_startFreshTitle": {
+      "message": "Начать заново и сравнить"
+   },
+   "recovery_step1Body": {
+      "message": "Нажмите «Копировать» или «Скачать» выше, чтобы сохранить исходные данные в надёжном месте."
+   },
+   "recovery_step1Title": {
+      "message": "1 · Сделайте резервную копию исходных настроек"
+   },
+   "recovery_step2Body": {
+      "message": "Откройте «Импорт / Экспорт» и вставьте или загрузите исходные данные, чтобы перенести их в v3.0."
+   },
+   "recovery_step2Title": {
+      "message": "2 · Попробуйте импорт"
+   },
+   "recovery_step3Body": {
+      "message": "Если импорт сообщает о проблемах, валидатор точно укажет, какие записи нужно исправить перед импортом."
+   },
+   "recovery_step3Title": {
+      "message": "3 · Выясните, что пошло не так"
+   },
+   "recovery_step4Body": {
+      "message": "Отправьте нам свои исходные настройки через форму обратной связи, и мы поможем их восстановить."
+   },
+   "recovery_step4Title": {
+      "message": "4 · Всё ещё не получается? Свяжитесь с нами"
+   },
+   "recovery_stepsTitle": {
+      "message": "Как восстановить"
+   },
+   "recovery_title": {
+      "message": "Проблемы с переходом на v3.0?"
+   },
+   "recovery_warningsBody": {
+      "message": "Ваши настройки обновлены, но эти элементы не удалось перенести. Просмотрите их ниже — всё нужное можно добавить заново."
+   },
+   "recovery_warningsTitle": {
+      "message": "Некоторые элементы были пропущены при обновлении"
+   },
+   "row_dragToReorder": {
+      "message": "Перетащить для изменения порядка"
+   },
+   "row_engineActions": {
+      "message": "Действия поисковой системы"
+   },
+   "row_incognitoTitle": {
+      "message": "Открывается в режиме инкогнито"
+   },
+   "row_regexModeTitle": {
+      "message": "Режим регулярных выражений активен"
+   },
+   "row_textReplacementTitle": {
+      "message": "Замена текста активна"
+   },
+   "save_error": {
+      "message": "Ошибка сохранения"
+   },
+   "save_saved": {
+      "message": "Сохранено"
+   },
+   "save_saving": {
+      "message": "Сохранение…"
+   },
+   "save_unsaved": {
+      "message": "Не сохранено"
+   },
+   "searchEngines_eyebrow": {
+      "message": "Поисковые системы · ваш список"
+   },
+   "searchEngines_hidePreview": {
+      "message": "Скрыть предпросмотр"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "В этом наборе %s поисковых систем. Попробуйте разделить их на отдельные наборы — контекстное меню останется коротким, а наборы можно переключать из всплывающего окна."
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "Многовато поисковых систем"
+   },
+   "searchEngines_showPreview": {
+      "message": "Показать предпросмотр"
+   },
+   "searchEngines_sub": {
+      "message": "Составьте список поисковых систем, который появится в контекстном меню. Перетаскивайте для изменения порядка, вкладывайте папки до 5 уровней в глубину."
+   },
+   "searchEngines_togglePreview": {
+      "message": "Переключить предпросмотр"
+   },
+   "sets_activeSetTooltip": {
+      "message": "Это активный набор — он загружается в контекстном меню. Чтобы изменить его, используйте всплывающее окно или переключатель наборов в контекстном меню."
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "Нельзя удалить активный набор"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "Нельзя удалить набор"
+   },
+   "sets_clearColor": {
+      "message": "Без цвета"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "Вы уверены, что хотите удалить набор \"%s\"?"
+   },
+   "sets_createNewSet": {
+      "message": "Создать новый набор"
+   },
+   "sets_deleteSet": {
+      "message": "Удалить набор"
+   },
+   "sets_deleteSetTitle": {
+      "message": "Удалить набор"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "Нельзя удалить текущий активный набор. Сначала переключитесь на другой набор."
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "Нельзя удалить последний оставшийся набор."
+   },
+   "sets_eyebrow": {
+      "message": "Наборы"
+   },
+   "sets_inMenu": {
+      "message": "В меню"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "Название нового набора"
+   },
+   "sets_proLimitNote": {
+      "message": "С v3.1 бесплатный план использует до 2 наборов — дополнительные наборы сохранятся, но станут доступны только для просмотра."
+   },
+   "sets_renameSet": {
+      "message": "Переименовать набор"
+   },
+   "sets_seePro": {
+      "message": "О Pro"
+   },
+   "sets_setColor": {
+      "message": "Цвет набора"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "Постоянная панель"
+   },
+   "sidepanelPage_footnote": {
+      "message": "Поисковые системы и наборы настраиваются на странице $ENGINES$ — панель подхватывает изменения сразу.",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "Поисковые системы"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "Как это работает"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "Выпадающий список сверху переключает те же наборы, что и во всплывающем окне."
+   },
+   "sidepanelPage_step1Title": {
+      "message": "Выберите набор"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "На странице ничего выделять не нужно — панель ищет то, что вы введёте."
+   },
+   "sidepanelPage_step2Title": {
+      "message": "Введите запрос"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "Enter (или кнопка поиска) отправляет запрос во все поисковые системы набора — каждая открывается в своей вкладке. Нажмите на одну систему в списке, чтобы искать только в ней."
+   },
+   "sidepanelPage_step3Title": {
+      "message": "Нажмите $KEY$, чтобы искать во всех",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "Закреплённая панель поиска, которая всегда рядом с тем, что вы читаете."
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "Открывается в режиме инкогнито"
+   },
+   "sidepanel_previewBanner": {
+      "message": "Можно бесплатно попробовать до v3.1"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "Режим регулярных выражений активен"
+   },
+   "sidepanel_searchAll": {
+      "message": "Искать везде"
+   },
+   "sidepanel_searchHint": {
+      "message": "Нажмите Enter, чтобы искать во всех системах, или выберите одну ниже."
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "Поиск…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "Искать с помощью этой системы"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "Замена текста активна"
+   },
+   "sync_bannerBody": {
+      "message": "Синхронизация доступна и в настоящее время отключена для этого устройства. Включите её, чтобы отражать настройки на других устройствах, вошедших в браузер."
+   },
+   "sync_bannerTitle": {
+      "message": "Синхронизация браузера доступна"
+   },
+   "sync_deviceCardBody": {
+      "message": "При включении данные отправляются в browser.storage.sync после небольшой задержки без блокировки локального сохранения."
+   },
+   "sync_deviceCardTitle": {
+      "message": "Синхронизировать это устройство"
+   },
+   "sync_howBody": {
+      "message": "Синхронизация использует встроенную синхронизацию аккаунта браузера. Локальное сохранение происходит сначала (debounce 500мс). Если синхронизация включена, отдельная отправка запускается ~5с после последнего сохранения."
+   },
+   "sync_howTitle": {
+      "message": "Как это работает"
+   },
+   "sync_intro": {
+      "message": "Синхронизация хранит сжатую копию настроек в browser.storage.sync. Локальное хранилище остаётся источником истины; синхронизация необязательна для каждого устройства."
+   },
+   "sync_lastPush": {
+      "message": "Последняя отправка $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "Последняя отправка не удалась: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "Ваши поисковые системы, папки и наборы, зеркалируемые во всех браузерах, куда вы вошли, — через встроенную синхронизацию аккаунта браузера. Без сервера и без компромиссов для приватности."
+   },
+   "sync_lockCta": {
+      "message": "Узнать о Pro"
+   },
+   "sync_lockTitle": {
+      "message": "Синхронизация появится с Pro в v3.1"
+   },
+   "sync_pushButton": {
+      "message": "Отправить на все устройства"
+   },
+   "sync_pushHint": {
+      "message": "Немедленно перезаписывает синхронизированную копию настройками этого устройства."
+   },
+   "sync_sizeLabel": {
+      "message": "Размер:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / лимит $LIMIT$",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "Отключена"
+   },
+   "sync_statusEnabled": {
+      "message": "Включена"
+   },
+   "sync_statusFailed": {
+      "message": "Последняя отправка не удалась"
+   },
+   "sync_statusLabel": {
+      "message": "Статус:"
+   },
+   "sync_statusPending": {
+      "message": "Ожидание"
+   },
+   "sync_statusTooLarge": {
+      "message": "Слишком большой для синхронизации"
+   },
+   "sync_title": {
+      "message": "Синхронизация"
+   },
+   "sync_toastSkippedBody": {
+      "message": "Настройки сохранены. Синхронизация пропущена — конфигурация слишком велика для синхронизации браузера."
+   },
+   "sync_toastSkippedTitle": {
+      "message": "Синхронизация пропущена"
+   },
+   "sync_tooLargeHint": {
+      "message": "Конфигурация превышает ограничение размера синхронизации. Удалите несколько поисковых систем или папок, чтобы возобновить синхронизацию."
+   }
+}

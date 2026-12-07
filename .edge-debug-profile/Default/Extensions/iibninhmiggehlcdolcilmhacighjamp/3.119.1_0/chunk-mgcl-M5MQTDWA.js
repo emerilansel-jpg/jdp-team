@@ -1,0 +1,1 @@
+import{M as o}from"./chunk-mgcl-52COTP23.js";function c(e,l){for(let a of e){let{labelId:r}=a;if(r&&l[r])return l[r]}return null}function n(e){return{id:e.id||o(),isPublic:!1,...e}}export{c as a,n as b};

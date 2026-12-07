@@ -1,0 +1,493 @@
+#smin-serp-widget {
+  position: relative;
+  background: #fff;
+  margin-bottom: 10px;
+  min-width: 400px;
+  z-index: 2;
+}
+
+html[dark="true"] #smin-serp-widget {
+  background-color: #202124;
+  color: #bdc1c6;
+  border-radius: 8px;
+}
+
+#smin-serp-widget.smin-serp-widget-lang-fr select,
+#smin-serp-widget.smin-serp-widget-lang-fr button {
+  font-size: 12px;
+}
+
+.smin-serp-widget-close {
+  position: absolute;
+  cursor: pointer;
+  top: 0px;
+  right: 0px;
+  color: rgb(144, 147, 154);
+  line-height: 1;
+  font-size: 14px;
+  padding: 0.5rem;
+  transition: color 0.3s ease-in-out 0s;
+}
+
+.smin-serp-widget-inner {
+  border: solid 1px #f0f0f0;
+  border-radius: 8px;
+  padding: 10px;
+  white-space: nowrap;
+}
+
+html[dark="true"] .smin-serp-widget-inner {
+  border-color: #3c4043;
+}
+
+.smin-serp-widget-logo {
+  /*display: block;*/
+  /*text-align: center;*/
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  margin-right: 5px;
+}
+
+.smin-serp-widget-logo img {
+  position: relative;
+  top: -2px;
+  vertical-align: middle;
+  width: 25px;
+  height: 25px;
+}
+
+#smin-serp-widget-status {
+  margin-right: 8px;
+}
+
+#smin-serp-widget-paa-tree {
+  text-align: center;
+  cursor: pointer;
+}
+
+.smin-hidden {
+  display: none;
+}
+
+.smin-serp-widget-iframe iframe {
+  width: 100%;
+  height: 30px;
+  overflow: hidden;
+  border: none;
+}
+
+#smin-serp-widget table {
+  text-align: left;
+  border-collapse: collapse;
+  border-radius: 4px;
+}
+
+#smin-serp-widget table td {
+  border-top: 1px solid #f0f0f0;
+}
+
+html[dark="true"] #smin-serp-widget table td {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.smin-serp-widget-table-buttons {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+/* our root while it holds nothing (the widget sits in the Keywords Everywhere column when that extension is installed):
+   an empty item of Google's results grid took the cell beside the results and pushed the Keywords Everywhere column,
+   with our widget in it, into the next row = the bottom of the page (owner's saved page, 2026-11-13) */
+#smin-widgets-root:empty { display: none; }
+
+.smin-google-widgets-float {
+  float: left;
+  margin-left: 900px;
+  width: 431px;
+}
+
+.smin-google-widgets-absolute {
+  position: absolute;
+  top: 140px;
+  left: 900px;
+  width: 431px;
+}
+
+.smin-text-right {
+  text-align: right;
+}
+.smin-serp-widget-select {
+  margin: 0 4px 0 0;
+  padding: 4px 16px 4px 8px;
+  color: #4e4444;
+  border: 1px solid #eee6e6;
+  appearance: none;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJmZWF0aGVyIGZlYXRoZXItY2hldnJvbi1kb3duIj48cG9seWxpbmUgcG9pbnRzPSI2IDkgMTIgMTUgMTggOSI+PC9wb2x5bGluZT48L3N2Zz4=");
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-position: right 4px top 50%, 0 0;
+  background-size: 12px auto, 100%;
+  outline: none;
+  border-radius: 4px;
+  font-size: 0.7rem;
+}
+
+html[dark="true"] .smin-serp-widget-select {
+  border: 1px solid #303030;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #909090;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM5MDkwOTAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iZmVhdGhlciBmZWF0aGVyLWNoZXZyb24tZG93biI+PHBvbHlsaW5lIHBvaW50cz0iNiA5IDEyIDE1IDE4IDkiPjwvcG9seWxpbmU+PC9zdmc+");
+}
+
+.smin-serp-widget-btn {
+  background: #fff;
+  border: 1px solid #d9e2ef;
+  border-radius: 3rem;
+  padding: 4px 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+}
+.smin-serp-widget-btn:hover {
+  background: #f8f9fa;
+}
+html[dark="true"] .smin-serp-widget-btn {
+  border: 1px solid #303030;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #909090;
+}
+.smin-serp-widget-btn:focus {
+  outline: none;
+}
+.smin-serp-widget-btn .feather {
+  margin-right: 0.25rem;
+}
+
+.smin-serp-widget-btn-tree {
+  background: #df7b26;
+  border-color: #d3711e;
+  color: #fff;
+  margin-left: 4px;
+}
+.smin-serp-widget-btn-tree:hover {
+  background: #d77523;
+}
+
+.smin-serp-widget-row {
+  display: flex;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.smin-serp-widget-tools {
+  margin-left: auto;
+}
+
+#smin-serp-widget-table table {
+  width: 100%;
+  margin: 16px 0;
+  font-size: 12px;
+  color: #4d5156;
+}
+
+html[dark="true"] #smin-serp-widget-table table {
+  color: #bdc1c6;
+}
+
+#smin-serp-widget-table table td,
+#smin-serp-widget-table table th {
+  padding: 8px;
+}
+
+#smin-serp-widget-table table tr:first-child td {
+  border-top: none;
+}
+
+.smin-serp-widget-go-btn {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.smin-serp-widget-badge {
+  padding: 4px 12px;
+  border-radius: 1rem;
+  color: #202124;
+  background-color: #f1f3f4;
+}
+
+html[dark="true"] .smin-serp-widget-badge {
+  /*border: 1px solid #303030;*/
+  background-color: rgba(255, 255, 255, 0.075);
+  color: #bdc1c6;
+}
+
+.smin-serp-widget-options {
+  margin-top: 10px;
+}
+
+#smin-serp-widget-spinner img {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+
+/* Competitor on-page table */
+#smin-serp-widget-own-url {
+  margin-top: 8px;
+  position: relative; display: flex; align-items: center;   /* the help icon and its tooltip box (owner 2026-11-06) */
+}
+#smin-serp-widget-own-url.smin-hidden { display: none; }   /* the id rule above outranks .smin-hidden: the field shows only for the competitor table */
+
+#smin-serp-widget-own-url input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 4px 8px;
+  border: 1px solid #eee6e6;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #4e4444;
+  background: #fff;
+}
+
+html[dark="true"] #smin-serp-widget-own-url input {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: #303030;
+  color: #bdc1c6;
+}
+
+#smin-serp-widget-competitors table {
+  width: 100%;
+  margin: 8px 0;
+  font-size: 11px;
+  color: #4d5156;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+#smin-serp-widget-competitors th,
+#smin-serp-widget-competitors td {
+  padding: 4px 6px;
+  text-align: left;
+  border-top: 1px solid #f0f0f0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#smin-serp-widget-competitors th {
+  font-weight: bold;
+}
+
+#smin-serp-widget-competitors tr.smin-serp-widget-you td {
+  font-weight: bold;
+}
+
+/* a page cut at the worker's size cap: its counts are lower bounds (the note under the table says so) */
+#smin-serp-widget-competitors .smin-serp-widget-partial {
+  font-weight: bold;
+  cursor: help;
+}
+
+#smin-serp-widget-competitors .smin-serp-widget-note {
+  margin: 6px 0 0;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+html[dark="true"] #smin-serp-widget-competitors table {
+  color: #bdc1c6;
+}
+
+html[dark="true"] #smin-serp-widget-competitors th,
+html[dark="true"] #smin-serp-widget-competitors td {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+/* SERP snapshots */
+#smin-serp-widget-snapshots {
+  margin-top: 10px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 8px;
+  font-size: 12px;
+}
+
+html[dark="true"] #smin-serp-widget-snapshots {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+.smin-serp-widget-snapshots-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.smin-serp-widget-snapshots-title {
+  font-weight: bold;
+}
+
+.smin-serp-widget-snapshot-status {
+  color: #70757a;
+  min-height: 14px;
+  /* a long message (the keyword limit with the help address) wraps inside the panel */
+  white-space: normal; overflow-wrap: anywhere; word-break: break-word; max-width: 100%; line-height: 1.4;
+}
+
+.smin-serp-widget-snapshot-diff table {
+  width: 100%;
+  margin: 8px 0;
+  font-size: 11px;
+  color: #4d5156;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.smin-serp-widget-snapshot-diff th,
+.smin-serp-widget-snapshot-diff td {
+  padding: 4px 6px;
+  text-align: left;
+  border-top: 1px solid #f0f0f0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* the comparison (owner 2026-11-13): a narrow # column, the site column takes the rest and wraps so that the whole
+   domain shows, arrows in the change column */
+.smin-serp-widget-snapshot-diff col.smin-serp-widget-col-pos { width: 30px; }
+.smin-serp-widget-snapshot-diff col.smin-serp-widget-col-change { width: 62px; }
+.smin-serp-widget-snapshot-diff td:nth-child(1), .smin-serp-widget-snapshot-diff th:nth-child(1) { text-align: right; }
+.smin-serp-widget-snapshot-diff td:nth-child(2) { white-space: normal; overflow-wrap: anywhere; }
+.smin-serp-widget-snapshot-diff td:nth-child(3) span { cursor: help; font-size: 13px; }
+
+.smin-serp-widget-snapshot-diff-title {
+  color: #70757a;
+}
+
+.smin-serp-widget-change-new td:last-child { color: #1b7f3b; font-weight: bold; }
+.smin-serp-widget-change-up td:last-child { color: #1b7f3b; font-weight: bold; }
+.smin-serp-widget-change-down td:last-child { color: #b30e1c; font-weight: bold; }
+.smin-serp-widget-change-dropped td { color: #909399; }
+.smin-serp-widget-change-dropped td:last-child { color: #b30e1c; font-weight: bold; }
+
+html[dark="true"] .smin-serp-widget-snapshot-diff table { color: #bdc1c6; }
+html[dark="true"] .smin-serp-widget-snapshot-diff th,
+html[dark="true"] .smin-serp-widget-snapshot-diff td { border-top-color: rgba(255, 255, 255, 0.1); }
+
+/* Batch PAA */
+#smin-serp-widget-batch {
+  margin-top: 10px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 8px;
+  font-size: 12px;
+}
+
+html[dark="true"] #smin-serp-widget-batch {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+.smin-serp-widget-help {
+  display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;
+  width: 16px; height: 16px; margin-left: 6px; border-radius: 50%;
+  border: 1px solid #c4c7c5; color: #70757a; font-size: 11px; font-weight: bold;
+  cursor: help; vertical-align: middle; outline: none;
+}
+html[dark="true"] .smin-serp-widget-help { border-color: rgba(255, 255, 255, 0.3); color: #bdc1c6; }
+.smin-serp-widget-snapshots-row, .smin-serp-widget-signin-band { position: relative; }
+.smin-serp-widget-tip {
+  display: none; position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 20;
+  padding: 8px 10px; border: 1px solid #dadce0; border-radius: 6px; background: #fff; color: #3c4043;
+  font-size: 12px; line-height: 1.45; white-space: normal; font-weight: normal; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+.smin-serp-widget-help:hover + .smin-serp-widget-tip, .smin-serp-widget-help:focus + .smin-serp-widget-tip { display: block; }
+html[dark="true"] .smin-serp-widget-tip { background: #303134; border-color: rgba(255, 255, 255, 0.2); color: #e8eaed; }
+.smin-serp-widget-row-center { justify-content: center; }
+.smin-serp-widget-batch-note { font-size: 12px; line-height: 1.4; opacity: .75; white-space: normal; }
+.smin-serp-widget-batch-status { margin-bottom: 8px; }
+.smin-serp-widget-batch-status:empty { margin-bottom: 0; }
+
+/* signed out of Google: the widget is shown in full but locked */
+.smin-serp-widget-signin-band {
+  display: flex; align-items: center; justify-content: center; margin: 8px 0 4px; padding: 7px 10px; border: 1px solid #dadce0; border-radius: 6px;
+  background: #f8f9fa; color: #3c4043; font-size: 12px; line-height: 1.45; white-space: normal;
+  transition: border-color .2s, background .2s;
+}
+.smin-serp-widget-signin-band a { color: #1a73e8; text-decoration: underline; font-weight: bold; white-space: nowrap; }
+.smin-serp-widget-signin-band.smin-serp-widget-flash { border-color: #3c4043; background: #fff; }
+.smin-serp-widget-locked .smin-serp-widget-select,
+.smin-serp-widget-locked .smin-serp-widget-go-btn,
+.smin-serp-widget-locked .smin-serp-widget-snapshot-save,
+.smin-serp-widget-locked .smin-serp-widget-snapshot-compare,
+.smin-serp-widget-locked .smin-serp-widget-batch-start { opacity: .5; }
+html[dark="true"] .smin-serp-widget-signin-band { border-color: rgba(255, 255, 255, 0.2); background: rgba(255, 255, 255, 0.06); color: #bdc1c6; }
+html[dark="true"] .smin-serp-widget-signin-band a { color: #8ab4f8; }
+html[dark="true"] .smin-serp-widget-signin-band.smin-serp-widget-flash { border-color: #e8eaed; background: rgba(255, 255, 255, 0.12); }
+
+.smin-serp-widget-batch-keywords {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 12px;
+  padding: 4px 8px;
+  border: 1px solid #eee6e6;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  background: #fff;
+  color: #4e4444;
+}
+
+html[dark="true"] .smin-serp-widget-batch-keywords {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: #303030;
+  color: #bdc1c6;
+}
+
+/* The progress pill of a running batch (4.1.0): logo in a ring, count, stop button; beside the search box */
+.smin-pill {
+  z-index: 2000; display: inline-flex; align-items: center; gap: 10px; height: 46px; box-sizing: border-box; padding: 0 8px 0 6px;
+  border: 1px solid #dadce0; border-radius: 24px; background: #fff; color: #202124; font-family: Arial, sans-serif; white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+/* The jump icon: the logo in the pill's place while no run is shown; a click scrolls to the panel */
+.smin-jump {
+  z-index: 2000; width: 28px; height: 28px; box-sizing: border-box; padding: 0; border: 1px solid #dadce0; border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08); cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+}
+.smin-jump img { width: 16px; height: 16px; display: block; }
+.smin-jump:hover { box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2); }
+html[dark="true"] .smin-jump { background: #303134; border-color: rgba(255, 255, 255, 0.2); box-shadow: none; }
+html[dark="true"] .smin-jump:hover { border-color: rgba(255, 255, 255, 0.45); }
+.smin-pill-note { position: absolute; left: 0; right: 0; top: calc(100% + 5px); text-align: center; font-size: 11.5px; line-height: 1.2; color: #70757a; cursor: help; white-space: nowrap; }
+.smin-pill-note i { display: inline-block; width: 13px; height: 13px; margin-left: 5px; border: 1px solid #bdc1c6; border-radius: 50%; font-size: 9.5px; line-height: 13px; font-style: normal; text-align: center; vertical-align: 1px; }
+html[dark="true"] .smin-pill-note { color: #bdc1c6; }
+html[dark="true"] .smin-pill-note i { border-color: rgba(255, 255, 255, 0.3); }
+.smin-pill-ring { position: relative; width: 36px; height: 36px; flex: none; }
+.smin-pill-ring svg { width: 36px; height: 36px; transform: rotate(-90deg); display: block; }
+.smin-pill-ring circle { fill: none; stroke-width: 3; }
+.smin-pill-bg { stroke: #e3e3e3; }
+.smin-pill-fg { stroke: #dc7824; stroke-linecap: round; }
+.smin-pill-ring img { position: absolute; left: 8px; top: 8px; width: 20px; height: 20px; }
+.smin-pill-text { display: flex; flex-direction: column; line-height: 1.25; }
+.smin-pill-text b { font-size: 13.5px; font-weight: bold; }
+.smin-pill-text span { font-size: 12px; color: #70757a; }
+.smin-pill-text span:empty { display: none; }
+.smin-pill-stop {
+  width: 26px; height: 26px; margin: 0 0 0 2px; padding: 0; border-radius: 50%; border: 1px solid #dadce0; background: transparent;
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex: none;
+}
+.smin-pill-stop i { width: 9px; height: 9px; border-radius: 2px; background: #70757a; display: block; }
+.smin-pill-stop:hover i { background: #202124; }
+html[dark="true"] .smin-pill { background: #303134; border-color: rgba(255, 255, 255, 0.2); color: #e8eaed; box-shadow: none; }
+html[dark="true"] .smin-pill-bg { stroke: rgba(255, 255, 255, 0.18); }
+html[dark="true"] .smin-pill-fg { stroke: #e8893c; }
+html[dark="true"] .smin-pill-text span { color: #bdc1c6; }
+html[dark="true"] .smin-pill-stop { border-color: rgba(255, 255, 255, 0.3); }
+html[dark="true"] .smin-pill-stop i { background: #bdc1c6; }
+html[dark="true"] .smin-pill-stop:hover i { background: #fff; }
+.smin-serp-widget-rank-open { margin-left: auto; font-size: 12px; }
+.smin-serp-widget-rank-open, .smin-serp-widget-rank-open:visited { color: inherit; text-decoration: underline; }

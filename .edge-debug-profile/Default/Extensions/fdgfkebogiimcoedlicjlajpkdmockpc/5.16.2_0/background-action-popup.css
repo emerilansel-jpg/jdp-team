@@ -1,0 +1,100 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  width: 320px;
+  color: #1c1e21;
+  background: #fff;
+}
+
+main {
+  padding: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #65676b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #0866ff;
+}
+
+h1 {
+  margin: 10px 0 6px;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+p {
+  margin: 0;
+  color: #65676b;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+#error {
+  margin-top: 8px;
+  color: #b42318;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+button {
+  min-height: 32px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#secondary {
+  color: #1c1e21;
+  background: #e4e6eb;
+}
+
+#primary {
+  color: #fff;
+  background: #0866ff;
+}
+
+button:focus-visible {
+  outline: 2px solid #0866ff;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+[hidden] {
+  display: none;
+}

@@ -1,0 +1,32 @@
+{
+   "action": {
+      "default_icon": "public/icon-48.png",
+      "default_popup": "popup/index.html"
+   },
+   "background": {
+      "service_worker": "background/index.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "all_frames": false,
+      "css": [  ],
+      "js": [ "content/index.js" ],
+      "matches": [ "http://*/*", "https://*/*", "\u003Call_urls>" ],
+      "run_at": "document_start"
+   } ],
+   "description": "The Easiest All-In-One Screenshot & Screen Recorder",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "public/icon-128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5ABJ2BIh8ASLhdLobbjq6+rI4B/ybOitDYkEu1QLKFLKyQdMYktFYzKoG+wDG3m35DQSZGJqVYOMzKBgmF1NeaedGWSOatBW2xuT+lwscZFl8/RyJ9jliqxoVWDeShCjwdHsU7/IUFQ0HzTlj2tLI9NKSmMetxPut3+7i/8+QvKQ6rhIX9FehsQuzejgrDZWsbtZ0b1vfch/pEKYAhpbt4J6dFWFBnnio5GVWpxis/+q2LNipG7UdPBG7dvfirsUTEo+eacUfnM/bQlwG3FWG2yfU4Jboc5gZulT73ufTlAKicJOA4Wit2it0Ro3D7JNKQb6nXvn5qYdqMs/ItNvfwIDAQAB",
+   "manifest_version": 3,
+   "name": "Screenshot & Screen Recorder w/ Webcam-Droplr",
+   "permissions": [ "desktopCapture", "activeTab", "webRequest", "tabs", "activeTab", "scripting", "storage", "notifications", "clipboardWrite" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "4.0.4",
+   "web_accessible_resources": [ {
+      "matches": [ "chrome-extension://*/*", "http://*/*", "https://*/*", "\u003Call_urls>" ],
+      "resources": [ "public/*", "assets/*", "content/*" ]
+   } ]
+}

@@ -1,0 +1,205 @@
+/* For span[data-magical-placeholder-destination-id] styling */
+@import url(../../../shared-ui-components/variable-highlight.css);
+
+.snippet {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.snippet hr {
+  margin-bottom: 0px;
+}
+
+.snippet-body {
+  margin-top: 5px;
+  border: 1px solid #6F747C;
+  border-radius: 5px;
+  padding: 10px;
+  overflow-y: scroll;
+  height: 240px;
+  line-height: 30px;
+}
+
+
+/* CREATE SNIPPETS */
+.snippet-name {
+  border: 1px solid var(--magical-gray-20);
+  border-radius: 8px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 6px 12px;
+}
+
+.snippet-name-prompt {
+  font-size: 10.5px;
+  line-height: 1em;
+  font-weight: 700;
+}
+
+.snippet-name-label {
+  color: var(--magical-gray-60);
+}
+
+.snippet-name input {
+  background: none;
+  border: none;
+  color: var(--magical-gray-80);
+  font-size: var(--magical-font-size-small);
+  line-height: 1.25em;
+  margin-left: -4px;
+  outline: none;
+  padding: 2px 4px 0px 4px;
+  width: 90%;
+}
+
+.snippet-name ::placeholder {
+  color: var(--magical-gray-50);
+}
+
+.snippet-name-error {
+  border: 1px solid var(--magical-red-60);
+}
+
+.snippet-name-error-message {
+  color: var(--magical-red-60);
+}
+
+.trigger-input-container-teams input {
+  padding: 4px 0;
+  border: none;
+  background-color: transparent;
+}
+
+.trigger-container:hover .trigger-visible-container {
+  visibility: visible;
+}
+
+.trigger-visible-container {
+  visibility: hidden;
+}
+
+.trigger-visible-container svg {
+  fill: var(--magical-gray-60);
+}
+
+.trigger-container {
+  display: flex;
+}
+
+.trigger-container input {
+  flex: 1;
+}
+
+.trigger-visible-container {
+  flex: 0;
+}
+
+.trigger-visible-container:not(.enabled) .trigger-visible-disable {
+  display: none;
+}
+
+.trigger-visible-container.enabled .trigger-visible-enable {
+  display: none;
+}
+
+.trigger-visible-container > div {
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trigger-visible-container > div:hover {
+  background: var(--magical-primary-10);
+  cursor: pointer;
+}
+
+.body-field {
+  border: 1px solid var(--magical-gray-20);
+  border-radius: 8px;
+  background-color: white;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  flex-grow: 1;
+  display: flex;
+}
+
+/* LIST SNIPPETS */
+
+.shortcut-view .list li:hover .snippet-title,
+.shortcut-view .list li:hover .snippet-body-preview {
+  color: var(--magical-primary-50);
+}
+
+.shortcut-view .list li:hover .snippet-body-sample {
+  color: #0000FF;
+}
+
+.shortcut-view .snippet-icon {
+  width: 16px;
+  padding: 0 15px 0 5px;
+}
+
+.shortcut-view .list li .delete-container {
+  display: flex;
+  justify-content: flex-end;
+  opacity: 0;
+  margin-left: auto;
+  margin-right: 8px;
+  height: 24px;
+  width: 24px;
+}
+
+.shortcut-view .list li:is(:hover, :focus-within) .delete-container {
+  /* Show the icon upon hovering the row or tabbing inside */
+  opacity: 1;
+}
+
+.shortcut-view .list li .delete-icon {
+  margin-right: 4px;
+  margin-left: 2px;
+}
+
+.shortcut-view .pending-deletion {
+  /* retain vertical height in the confirmation message without taking up
+  horizontal space */
+  visibility: hidden;
+  width: 0 !important;
+  margin: 0 !important;
+  padding: 0;
+}
+
+
+/* NO SNIPPETS BOTTOM TEXT */
+.no-snippets .snippet-features {
+  column-count: 2;
+  padding-inline-start: 0;
+  column-gap: 0;
+}
+
+.no-snippets .snippet-features > li {
+  list-style: none;
+  color: var(--magical-gray-60);
+}
+
+.no-snippets .snippet-features > li:last-child {
+  margin-top: 16px;
+  column-span: all;
+}
+
+.no-snippets .snippet-features > li > svg {
+  margin-right: 8px;
+}
+
+.snippet-name-disabled {
+  background: var(--magical-gray-00);
+}
+
+.trigger-field-disabled {
+  color: var(--magical-gray-40) !important;
+}

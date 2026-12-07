@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "Se ændringslog"
+   },
+   "about_donate": {
+      "message": "Giv mig en kop kaffe"
+   },
+   "about_eyebrow": {
+      "message": "En hilsen fra udvikleren · siden 2011"
+   },
+   "about_featMarksDesc": {
+      "message": "Valgfrie initialer vist før hvert søgemaskinenavn."
+   },
+   "about_featMarksTitle": {
+      "message": "Mærker med 2 bogstaver"
+   },
+   "about_featReplaceDesc": {
+      "message": "Find/erstat + regex-transformationer før søgning."
+   },
+   "about_featReplaceTitle": {
+      "message": "Teksterstatning"
+   },
+   "about_featSidePanelDesc": {
+      "message": "Altid åbent panel med Søg overalt."
+   },
+   "about_featSidePanelTitle": {
+      "message": "Sidepanel"
+   },
+   "about_featSyncDesc": {
+      "message": "Browserens indbyggede synkronisering; går aldrig gennem vores servere."
+   },
+   "about_featSyncTitle": {
+      "message": "Synkronisering på tværs af browsere"
+   },
+   "about_footerTagline": {
+      "message": "bygget med vedholdende tålmodighed"
+   },
+   "about_p1": {
+      "message": "Hej! I mere end et årti har jeg holdt denne udvidelse gratis ved ren kærlighed til kodning. Et lille tegn på påskønnelse (som en kop kaffe!) ville virkelig motivere denne hobbyprogrammør. 🥸☕️🙌💻"
+   },
+   "about_p2": {
+      "message": "Jeg oprettede denne udvidelse i 2011 for at hjælpe mig med at søge på nettet mere effektivt ved kun at bruge musen. Jeg var nybagte far og surfede på nettet fra sofaen med én hånd, mens jeg holdt mit barn i den anden arm, og det var meget langsomt og besværligt. Jeg ledte efter noget der kunne hjælpe og fandt intet. Så oprettede jeg denne udvidelse."
+   },
+   "about_p3": {
+      "message": "v3 er en fuldstændig omskrivning fra bunden — den tog langt længere tid end jeg gerne vil indrømme. Den rydder op i en bunke gamle fejl og bringer endelig de ting du har bedt om: indlejrede mapper, flere sæt og grundlaget for synkronisering og et sidepanel."
+   },
+   "about_p5": {
+      "message": "Her er den ene reelle ændring i historien: fra og med v3.1 introducerer jeg Pro. Det er sådan projektet endelig betaler for sin egen kaffe — de servere som synkronisering og sidepanelet er afhængige af, plus den løbende vedligeholdelse som hver browseropdatering kræver. Gratisplanen beholder alt det den kan i dag, og dine søgemaskiner og dine data forbliver dine — intet bliver nogensinde solgt. Når brugsdata er slået til, rapporterer udvidelsen til Google Analytics (Google): domænet på den søgemaskine du brugte — kun værten, som duckduckgo.com, aldrig din søgning, den markerede tekst, den fulde adresse eller søgemaskinens navn (og en privat vært eller intranetvært kan i sig selv afsløre en intern tjeneste); en optælling af hvilke handlinger der skete — en søgning, åbning af indstillingssiden, panelet eller pop op-vinduet, eller tilføjelse af en søgemaskine fra kataloget (som også registrerer hvilken katalogpost det var); dit browsersprog; hvilken browserfamilie den kører i (Chrome, Firefox eller Edge), udvidelsens version og din plan (gratis eller Pro); og en vedvarende tilfældig identifikator gemt på din enhed, sammen med et sessions-id, som forbinder disse hændelser på tværs af genstarter og sessioner. Det omfatter aldrig hvad du søger efter, eller hvilke sider du besøger — men fordi den identifikator er vedvarende, er disse data pseudonyme, ikke anonyme. Og hvis du ikke vil have eller har brug for Pro, kan du stadig give mig en kop kaffe — det holder virkelig hjulene i gang. ☕️"
+   },
+   "about_title": {
+      "message": "Om denne udvidelse"
+   },
+   "about_v31Title": {
+      "message": "Hvad v3.1 bringer"
+   },
+   "advanced_eyebrow": {
+      "message": "Global adfærd"
+   },
+   "advanced_groupNewTab": {
+      "message": "Adfærd for ny fane"
+   },
+   "advanced_groupReliability": {
+      "message": "Pålidelighed"
+   },
+   "advanced_groupRightClick": {
+      "message": "Højrekliksmenu"
+   },
+   "advanced_proPreviewNote": {
+      "message": "Gratis i v3.0 som et smugkig — bliver Pro i v3.1."
+   },
+   "advanced_sub": {
+      "message": "Standardindstillinger der gælder på tværs af alle søgemaskiner i alle sæt."
+   },
+   "background_openOnNewTab": {
+      "message": "Åbn resultater i ny fane"
+   },
+   "background_options": {
+      "message": "Indstillinger"
+   },
+   "background_searchEverywhere": {
+      "message": "Søg overalt"
+   },
+   "background_searchStringOn": {
+      "message": "Søg '%s' med "
+   },
+   "background_selectActiveSet": {
+      "message": "Vælg aktivt sæt"
+   },
+   "catalog_addSelected": {
+      "message": "Tilføj valgte"
+   },
+   "catalog_addedMessageMany": {
+      "message": "%s søgemaskiner tilføjet til sæt"
+   },
+   "catalog_addedMessageOne": {
+      "message": "1 søgemaskine tilføjet til sæt"
+   },
+   "catalog_addedTitle": {
+      "message": "Søgemaskiner tilføjet"
+   },
+   "catalog_alreadyAdded": {
+      "message": "Allerede tilføjet"
+   },
+   "catalog_browseButton": {
+      "message": "Gennemse katalog"
+   },
+   "catalog_colName": {
+      "message": "Navn"
+   },
+   "catalog_featured": {
+      "message": "Fremhævet"
+   },
+   "catalog_filterLanguage": {
+      "message": "Sprog"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "Filtrer efter navn eller URL"
+   },
+   "catalog_filterType": {
+      "message": "Type"
+   },
+   "catalog_loadError": {
+      "message": "Fejl ved indlæsning af katalog"
+   },
+   "catalog_loading": {
+      "message": "Indlæser katalog…"
+   },
+   "catalog_noResults": {
+      "message": "Ingen søgemaskiner matcher dine filtre."
+   },
+   "catalog_presetCount": {
+      "message": "%s søgemaskiner"
+   },
+   "catalog_selectedCount": {
+      "message": "%s valgt"
+   },
+   "catalog_title": {
+      "message": "Gennemse katalog"
+   },
+   "common_active": {
+      "message": "Aktiv"
+   },
+   "common_cancel": {
+      "message": "Annullér"
+   },
+   "common_confirm": {
+      "message": "Bekræft"
+   },
+   "common_delete": {
+      "message": "Slet"
+   },
+   "common_enterKey": {
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "Navn"
+   },
+   "common_ok": {
+      "message": "OK"
+   },
+   "common_preview": {
+      "message": "Forhåndsvisning"
+   },
+   "common_save": {
+      "message": "Gem"
+   },
+   "common_searchEngines": {
+      "message": "Søgemaskiner"
+   },
+   "common_setIsEmpty": {
+      "message": "Sæt er tomt"
+   },
+   "common_unknownError": {
+      "message": "Ukendt fejl"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "Træk af %s annulleret."
+   },
+   "dnd_dropFailed": {
+      "message": "Kunne ikke flytte %s."
+   },
+   "dnd_dropped": {
+      "message": "%s sluppet."
+   },
+   "dnd_droppedInto": {
+      "message": "%s flyttet til %s."
+   },
+   "dnd_instructions": {
+      "message": "Tryk på mellemrum eller enter på trækhåndtaget for at samle en søgemaskine eller mappe op. Brug pil op og pil ned til at vælge en position, og pil venstre og pil højre til at ændre indlejringsniveau. Tryk på mellemrum eller enter igen for at slippe, eller escape for at annullere."
+   },
+   "dnd_overInto": {
+      "message": "Position %s i %s."
+   },
+   "dnd_overRoot": {
+      "message": "Position %s på øverste niveau."
+   },
+   "dnd_pickedUp": {
+      "message": "Samlede %s op."
+   },
+   "dnd_roleDescription": {
+      "message": "kan trækkes"
+   },
+   "engineList_dropInside": {
+      "message": "Slip indeni →"
+   },
+   "engineList_emptyFolder": {
+      "message": "Tom mappe. Brug ⋯-menuen til at tilføje en søgemaskine."
+   },
+   "engineList_emptyTopLevel": {
+      "message": "Ingen søgemaskiner endnu. Brug knapperne ovenfor eller nedenfor til at tilføje en."
+   },
+   "engineList_maxDepthReached": {
+      "message": "Maksimal mappedybde nået"
+   },
+   "error_boundaryBody": {
+      "message": "Siden stødte på en uventet fejl. Genindlæs for at fortsætte — dine gemte indstillinger er i sikkerhed."
+   },
+   "error_boundaryReload": {
+      "message": "Genindlæs"
+   },
+   "error_boundaryTitle": {
+      "message": "Noget gik galt"
+   },
+   "error_genericTitle": {
+      "message": "Fejl"
+   },
+   "error_retry": {
+      "message": "Prøv igen"
+   },
+   "error_validationTitle": {
+      "message": "Valideringsfejl"
+   },
+   "extDescription": {
+      "message": "Markér tekst, højreklik, søg — på de søgemaskiner du vælger. Gruppér dem, skift sæt, eller kør dem alle på én gang."
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "Træk mappe for at ændre rækkefølge"
+   },
+   "group_folderActions": {
+      "message": "Mappehandlinger"
+   },
+   "help_createUrlIntro": {
+      "message": "Følg disse trin for at oprette en søge-URL:"
+   },
+   "help_createUrlOutro": {
+      "message": "Nu vil \"%s\" dynamisk blive erstattet med den tekst, du har fremhævet."
+   },
+   "help_createUrlStep1": {
+      "message": "Besøg din foretrukne søgemaskine eller hjemmeside, hvor du ønsker at foretage søgninger."
+   },
+   "help_createUrlStep2": {
+      "message": "I søgefeltet, skriv udtrykket \"TESTSEARCH\" og start søgningen."
+   },
+   "help_createUrlStep3": {
+      "message": "Når søgeresultaterne er indlæst, kopiér URL'en fra adresselinjen. Den bør indeholde \"TESTSEARCH\"."
+   },
+   "help_createUrlStep4": {
+      "message": "Erstat \"TESTSEARCH\" i URL'en med \"%s\". Denne pladsholder erstattes med dine faktiske søgetermer."
+   },
+   "help_createUrlStep5": {
+      "message": "Indsæt denne ændrede URL i søgemakinekonfigurationen, hvor der står \"Søge-URL\"."
+   },
+   "help_createUrlStep6": {
+      "message": "Giv denne søgemaskine et navn, der hjælper dig med at identificere den i menuen."
+   },
+   "help_createUrlTitle": {
+      "message": "Hvordan opretter man en søge-URL?"
+   },
+   "help_exampleCopied": {
+      "message": "du kopierede"
+   },
+   "help_exampleLabel": {
+      "message": "Eksempel"
+   },
+   "help_exampleSaved": {
+      "message": "du gemmer"
+   },
+   "help_eyebrow": {
+      "message": "Sådan lykkes det"
+   },
+   "help_howToHeadline": {
+      "message": "Find pladsholderen. Erstat den med"
+   },
+   "help_permAlarms": {
+      "message": "Alarmer"
+   },
+   "help_permClipboard": {
+      "message": "Udklipsholder (kun Firefox)"
+   },
+   "help_permContextMenus": {
+      "message": "Kontekstmenuer"
+   },
+   "help_permHostPermissions": {
+      "message": "Værstilladelser"
+   },
+   "help_permStorage": {
+      "message": "Lager"
+   },
+   "help_permissionsIntro": {
+      "message": "Denne udvidelse kræver følgende tilladelser for at fungere:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "Du kan læse mere om tilladelser ved at følge"
+   },
+   "help_permissionsThisLink": {
+      "message": "dette link."
+   },
+   "help_permissionsTitle": {
+      "message": "Forstå tilladelser"
+   },
+   "help_sub": {
+      "message": "Hele udvidelsen hviler på ét trick: en søge-URL med en pladsholder. Når du har lavet én, falder resten på plads."
+   },
+   "help_title": {
+      "message": "Hjælp"
+   },
+   "importExport_backupDescription": {
+      "message": "Vi opretter en lokal backup før hver import."
+   },
+   "importExport_backupSavedAt": {
+      "message": "Seneste backup"
+   },
+   "importExport_backupTitle": {
+      "message": "Sikkerhedskopiering og gendannelse"
+   },
+   "importExport_copied": {
+      "message": "JSON kopieret til udklipsholder"
+   },
+   "importExport_copyFailed": {
+      "message": "Kunne ikke kopiere til udklipsholder"
+   },
+   "importExport_copyJson": {
+      "message": "Kopiér JSON"
+   },
+   "importExport_description": {
+      "message": "Download din konfiguration eller importér en JSON-fil. Vi registrerer automatisk ældre eller nyt format."
+   },
+   "importExport_downloadBackup": {
+      "message": "Download backup"
+   },
+   "importExport_downloadJson": {
+      "message": "Download JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "Gem en kopi af din aktuelle v3-konfiguration."
+   },
+   "importExport_exportTitle": {
+      "message": "Eksportér konfiguration"
+   },
+   "importExport_eyebrow": {
+      "message": "Flyt dine data"
+   },
+   "importExport_fileReadFailed": {
+      "message": "Kunne ikke læse den valgte fil."
+   },
+   "importExport_fileTooLarge": {
+      "message": "Den fil er for stor til at være en indstillingseksport (maks. 5 MB)."
+   },
+   "importExport_fixErrors": {
+      "message": "Ret valideringsfejlene og prøv igen."
+   },
+   "importExport_fixInEditor": {
+      "message": "Ret problemerne i din fil og prøv igen."
+   },
+   "importExport_formatLegacy": {
+      "message": "Ældre (v2.x) format"
+   },
+   "importExport_formatNew": {
+      "message": "Nyt v3-format"
+   },
+   "importExport_importButton": {
+      "message": "Validér og importér"
+   },
+   "importExport_importDescription": {
+      "message": "Indsæt eller upload JSON. Ældre v2-eksporter konverteres automatisk."
+   },
+   "importExport_importFailed": {
+      "message": "Import mislykkedes — dine nuværende indstillinger blev ikke ændret."
+   },
+   "importExport_importSuccess": {
+      "message": "Import fuldført. Din konfiguration er blevet opdateret."
+   },
+   "importExport_importTitle": {
+      "message": "Importér konfiguration"
+   },
+   "importExport_invalidJson": {
+      "message": "Kunne ikke analysere JSON. Kontrollér syntaksen."
+   },
+   "importExport_noBackup": {
+      "message": "Ingen backup gemt endnu"
+   },
+   "importExport_problemTitle": {
+      "message": "Handling påkrævet"
+   },
+   "importExport_restoreBackup": {
+      "message": "Gendan backup"
+   },
+   "importExport_restoreFailed": {
+      "message": "Kunne ikke gendanne backup. Øjebliksbilledet er ugyldigt."
+   },
+   "importExport_restoreSuccess": {
+      "message": "Backup gendannet."
+   },
+   "importExport_successTitle": {
+      "message": "Alt er godt"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "Indsæt konfigurationsJSON her"
+   },
+   "importExport_title": {
+      "message": "Importér og eksportér indstillinger"
+   },
+   "importExport_unknownFormat": {
+      "message": "Ukendt format. Forventer v3-sæt eller ældre searchEngines-array."
+   },
+   "importExport_uploadJson": {
+      "message": "Upload JSON-fil"
+   },
+   "importExport_validationErrors": {
+      "message": "Valideringsfejl"
+   },
+   "migration_failedBody": {
+      "message": "Dine tidligere indstillinger er i sikkerhed. Åbn udvidelsens indstillinger for at gendanne dem."
+   },
+   "migration_failedTitle": {
+      "message": "Migrering mislykkedes"
+   },
+   "migration_successBody": {
+      "message": "Dine indstillinger blev opgraderet til det nye format."
+   },
+   "migration_successTitle": {
+      "message": "Migrering fuldført"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "Dine indstillinger blev opgraderet, men nogle poster kunne ikke overføres. Åbn udvidelsens indstillinger for at gennemgå det oversprungne."
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "Migrering fuldført — nogle elementer blev sprunget over"
+   },
+   "nav_about": {
+      "message": "Om"
+   },
+   "nav_advancedSettings": {
+      "message": "Avancerede indstillinger"
+   },
+   "nav_colorSchemeDark": {
+      "message": "Mørk"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "Farvetema"
+   },
+   "nav_colorSchemeLight": {
+      "message": "Lys"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "Skift farvetema (aktuelt: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "System"
+   },
+   "nav_copyrightLabel": {
+      "message": "Ophavsret"
+   },
+   "nav_feedbackLabel": {
+      "message": "Feedback"
+   },
+   "nav_help": {
+      "message": "Hjælp"
+   },
+   "nav_importExportSettings": {
+      "message": "Importér og eksportér indstillinger"
+   },
+   "nav_loadingColorScheme": {
+      "message": "Indlæser farvetemasskifter"
+   },
+   "nav_migrationRecovery": {
+      "message": "Problemer med at skifte til v3.0?"
+   },
+   "nav_proCardBody": {
+      "message": "Gratisplanen beholder alle dine data."
+   },
+   "nav_proCardTitle": {
+      "message": "Pro lander i v3.1."
+   },
+   "nav_searchEngines": {
+      "message": "Søgemaskiner"
+   },
+   "nav_searchSettings": {
+      "message": "Søg i indstillinger..."
+   },
+   "nav_sectionCore": {
+      "message": "Kerne"
+   },
+   "nav_sectionData": {
+      "message": "Data & hjælp"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "Sidepanel"
+   },
+   "nav_sync": {
+      "message": "Synkronisering"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "Udvidelseswebsted"
+   },
+   "options_addFolder": {
+      "message": "Tilføj mappe"
+   },
+   "options_addSearchEngine": {
+      "message": "Tilføj søgemaskine"
+   },
+   "options_advancedOptions": {
+      "message": "Avancerede indstillinger"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 Avanceret teksttransformation"
+   },
+   "options_captureGroups": {
+      "message": "Indfangningsgrupper"
+   },
+   "options_clearSeparator": {
+      "message": "Ryd separator"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "Er du sikker på at du vil slette gruppen \"%s\"?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "Er du sikker på at du vil slette gruppen \"%s\"?\nDette vil også slette alle underordnede elementer i denne gruppe."
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "Er du sikker på at du vil slette \"%s\"?"
+   },
+   "options_deleteGroup": {
+      "message": "Slet gruppe"
+   },
+   "options_deleteGroupTitle": {
+      "message": "Slet gruppe"
+   },
+   "options_deleteSearchEngine": {
+      "message": "Slet søgemaskine"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "Slet søgemaskine"
+   },
+   "options_editSearchEngine": {
+      "message": "Rediger søgemaskine"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "Aktivér 'Søg overalt'"
+   },
+   "options_enterName": {
+      "message": "Indtast navn"
+   },
+   "options_enterRegexPattern": {
+      "message": "Indtast regex-mønster"
+   },
+   "options_enterTextToTest": {
+      "message": "Indtast tekst til test mod det regulære udtryk"
+   },
+   "options_example": {
+      "message": "Eksempel"
+   },
+   "options_findAndReplaceText": {
+      "message": "Find og erstat tekst"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "Ret venligst syntaksfejlene i dit regulære udtryk."
+   },
+   "options_focusNewTab": {
+      "message": "Fokuser ny fane ved åbning"
+   },
+   "options_focusNewTabDesc": {
+      "message": "Når slået fra, åbnes resultater stille i baggrunden."
+   },
+   "options_from": {
+      "message": "fra"
+   },
+   "options_howItOpens": {
+      "message": "Sådan åbnes den"
+   },
+   "options_incognitoMode": {
+      "message": "Inkognitotilstand"
+   },
+   "options_invalidRegex": {
+      "message": "Ugyldig regulært udtryk"
+   },
+   "options_invalidRegularExpression": {
+      "message": "Ugyldigt regulært udtryk"
+   },
+   "options_keepAlive": {
+      "message": "Hold service worker i live"
+   },
+   "options_keepAliveDesc": {
+      "message": "Slået til som standard. Den holder udvidelsens baggrundsproces vågen, så den første søgning lige efter at browseren har været inaktiv, virker ved første klik. Slår du den fra, kan det første klik blive slugt — du skal klikke igen — mod en lille besparelse på baggrundsstrøm."
+   },
+   "options_matchText": {
+      "message": "Søgetekst"
+   },
+   "options_matchTextDescription": {
+      "message": "Teksten eller mønsteret der skal søges efter i din valgte tekst."
+   },
+   "options_matchTextExample": {
+      "message": "Eksempel"
+   },
+   "options_matchTextExampleResult": {
+      "message": "fjerner [DRAFT] og eventuelle efterfølgende mellemrum."
+   },
+   "options_matchTextRegexOff": {
+      "message": "Hvis Brug regex er slukket, er dette en simpel streng."
+   },
+   "options_matchTextRegexOn": {
+      "message": "Hvis Brug regex er tændt, er dette et regulært udtryk."
+   },
+   "options_nameRequired": {
+      "message": "Navn er påkrævet"
+   },
+   "options_newTabPosition": {
+      "message": "Position for ny fane:"
+   },
+   "options_openInIncognito": {
+      "message": "Åbn i inkognitotilstand"
+   },
+   "options_openIncognito": {
+      "message": "Inkognito"
+   },
+   "options_openIncognitoSub": {
+      "message": "Åbn i et privat vindue. Browseren skal tillade det."
+   },
+   "options_openNewWindow": {
+      "message": "Åbn resultater i nyt vindue"
+   },
+   "options_openNewWindowDesc": {
+      "message": "Åbner hvert resultat i et separat browservindue i stedet for en fane. Har forrang over indstillingerne for ny fane ovenfor."
+   },
+   "options_openNormal": {
+      "message": "Normalt vindue"
+   },
+   "options_openNormalSub": {
+      "message": "Åbn resultater i dit nuværende vindue."
+   },
+   "options_openResultsInNewTab": {
+      "message": "Åbn resultater i ny fane"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "Fra → resultater erstatter den aktuelle fane."
+   },
+   "options_original": {
+      "message": "Original"
+   },
+   "options_pattern": {
+      "message": "Mønster"
+   },
+   "options_positionEnd": {
+      "message": "Slut på fanebaren"
+   },
+   "options_positionNext": {
+      "message": "Ved siden af aktuel fane"
+   },
+   "options_positionStart": {
+      "message": "Start på fanebaren"
+   },
+   "options_preview": {
+      "message": "Forhåndsvisning"
+   },
+   "options_regexNotSupported": {
+      "message": "Dette mønster understøttes ikke af udvidelsens regex-motor (RE2). Tilbagereferencer (\\1) og lookarounds ((?=…), (?\u003C=…)) er ikke tilgængelige — med dette mønster ville søgningen køre uden erstatningen."
+   },
+   "options_regularExpression": {
+      "message": "Regulært udtryk"
+   },
+   "options_renameGroup": {
+      "message": "Omdøb gruppe"
+   },
+   "options_replaceWith": {
+      "message": "Erstat med"
+   },
+   "options_replaceWithDescription": {
+      "message": "Hvad der skal indsættes i stedet for matchet."
+   },
+   "options_replaceWithEmpty": {
+      "message": "Lad det stå tomt for at fjerne den matchede tekst fuldstændigt."
+   },
+   "options_replaceWithGroups": {
+      "message": "Ved brug af regex kan du bruge $$1, $$2 osv. til at referere til indfangningsgrupper."
+   },
+   "options_replacementText": {
+      "message": "Erstatningstekst"
+   },
+   "options_result": {
+      "message": "Resultat"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "Giver mulighed for at søge med alle søgemaskiner i det aktuelle sæt på én gang"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "Tilføj også et \"Søg overalt\"-punkt i hver mappes undermenu."
+   },
+   "options_searchEverywhereItem": {
+      "message": "Vis \"Søg overalt\"-punktet"
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "Søger den valgte tekst i alle søgemaskiner i det aktive sæt på én gang. Slået til som standard for sæt med to eller flere søgemaskiner."
+   },
+   "options_searchEverywhereTitle": {
+      "message": "Søg overalt"
+   },
+   "options_selectNewTab": {
+      "message": "Vælg ny fane automatisk"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "Vis 'Søg overalt' for alle grupper"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "Vis sætskifter i kontekstmenu"
+   },
+   "options_tabPositionEnd": {
+      "message": "I slutningen"
+   },
+   "options_tabPositionNext": {
+      "message": "Efter aktuel fane"
+   },
+   "options_tabPositionPrevious": {
+      "message": "Før aktuel fane"
+   },
+   "options_tabPositionStart": {
+      "message": "I begyndelsen"
+   },
+   "options_tabSettings": {
+      "message": "Faneindstillinger"
+   },
+   "options_tabSettingsDescription": {
+      "message": "Konfigurér hvordan søgeresultater åbnes i browserfaner"
+   },
+   "options_tabSettingsTitle": {
+      "message": "Faneindstillinger"
+   },
+   "options_testText": {
+      "message": "Testtekst"
+   },
+   "options_textReplacement": {
+      "message": "Teksterstatning"
+   },
+   "options_textToMatch": {
+      "message": "Tekst der skal matche"
+   },
+   "options_transformationHelp": {
+      "message": "Transformationshjælp"
+   },
+   "options_transformed": {
+      "message": "Transformeret"
+   },
+   "options_updateRegex": {
+      "message": "Opdatér RegEx"
+   },
+   "options_urlDescription": {
+      "message": "Brug %s som pladsholder for søgeforespørgslen"
+   },
+   "options_urlPreviewLabel": {
+      "message": "Hvor din markering sendes hen"
+   },
+   "options_urlRequired": {
+      "message": "URL er påkrævet"
+   },
+   "options_urlValidOk": {
+      "message": "URL'en ser fin ud · indeholder pladsholderen %s"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "Vi erstattede %s med en eksempelværdi og resultatet er ikke en gyldig URL. Du kan stadig gemme, men søgningen kan mislykkes."
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "URL'en har ingen %s pladsholder, så søgeordet har intet sted at gå. Du kan stadig gemme denne søgemaskine, men den søger ikke efter noget."
+   },
+   "options_urlWarningTitle": {
+      "message": "Denne URL virker muligvis ikke"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "Denne URL bruger et andet skema end http eller https. Af hensyn til din sikkerhed blokeres den, når du kører søgningen."
+   },
+   "options_usePlusSign": {
+      "message": "Brug plustegn for mellemrum"
+   },
+   "options_useRegex": {
+      "message": "Brug regex"
+   },
+   "options_useRegexDescription": {
+      "message": "Aktivér dette for at tillade regulære udtryk i Søgetekst. Nyttigt til fleksible match og udtrækning af dele af en streng."
+   },
+   "options_useRegexForReplacement": {
+      "message": "Brug regex til teksterstatning"
+   },
+   "options_validateAndTestRegex": {
+      "message": "Validér og test RegEx"
+   },
+   "options_validateRegex": {
+      "message": "Validér RegEx"
+   },
+   "options_wordSeparator": {
+      "message": "Ordseparator"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "Tegn der bruges i stedet for mellemrum i søge-URL'en (f.eks. '+', '-', '_'). Lad stå tomt for ingen."
+   },
+   "options_wordSeparatorError": {
+      "message": "Ordseparator skal være et enkelt tegn"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "Fejl ved tilføjelse af søgemaskine"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "Fejl ved tilføjelse af mappe"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "Kan ikke tilføje mappe"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "Kan ikke flytte mappe"
+   },
+   "panel_discardChanges": {
+      "message": "Kassér ændringer"
+   },
+   "panel_editing": {
+      "message": "Redigerer"
+   },
+   "panel_maxDepthReached": {
+      "message": "Maksimal indlejringsdybde (%s) nået"
+   },
+   "panel_newFolderName": {
+      "message": "Ny mappe"
+   },
+   "panel_parentNotFound": {
+      "message": "Overordnet mappe ikke fundet"
+   },
+   "panel_retrySave": {
+      "message": "Forsøg gem igen"
+   },
+   "panel_saveErrorTitle": {
+      "message": "Gemfejl"
+   },
+   "panel_savedAt": {
+      "message": "gemt %s"
+   },
+   "panel_setNotFound": {
+      "message": "Sæt ikke fundet"
+   },
+   "popup_activeInMenu": {
+      "message": "Aktiv i menuen"
+   },
+   "popup_emptySetDisabled": {
+      "message": "Dette sæt er tomt — tilføj en søgemaskine for at bruge det"
+   },
+   "popup_enginesSuffix": {
+      "message": "søgemaskiner"
+   },
+   "popup_openSettings": {
+      "message": "Åbn indstillinger"
+   },
+   "popup_openSidepanel": {
+      "message": "Åbn sidepanel"
+   },
+   "popup_selectActiveSet": {
+      "message": "Vælg aktivt sæt"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "Tilføjet · globalt"
+   },
+   "preview_eyebrow": {
+      "message": "Hvad menuen viser"
+   },
+   "preview_folders": {
+      "message": "mapper"
+   },
+   "preview_inMenuNow": {
+      "message": "I menuen nu"
+   },
+   "preview_items": {
+      "message": "punkter"
+   },
+   "preview_notRealMenu": {
+      "message": "Forhåndsvisning · ikke en rigtig menu"
+   },
+   "preview_searchEverywhere": {
+      "message": "Søg overalt"
+   },
+   "preview_switchSet": {
+      "message": "Skift aktivt sæt"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · SMUGKIG"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · SNART"
+   },
+   "pro_learnMore": {
+      "message": "Læs om Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "Luk"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "Dine oprindelige indstillinger er sikre. Åbn gendannelse for at få dem tilbage."
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "Opgraderingen til v3.0 blev ikke fuldført"
+   },
+   "recovery_bannerOpen": {
+      "message": "Åbn gendannelse"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "Dine indstillinger blev opgraderet, men nogle få elementer blev sprunget over. Åbn gendannelse for at gennemgå dem."
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "Nogle elementer blev sprunget over under opgraderingen"
+   },
+   "recovery_contact": {
+      "message": "Kontakt support"
+   },
+   "recovery_description": {
+      "message": "Dine oprindelige indstillinger opbevares altid sikkert. Hvis opgraderingen til v3.0 ikke fik alt med, kan du gendanne det her."
+   },
+   "recovery_downloadQuarantine": {
+      "message": "Hent fravalgte data"
+   },
+   "recovery_emptyBody": {
+      "message": "Der er intet at gendanne — enten er dine indstillinger allerede opgraderet korrekt, eller også er dette en ny installation. Oprindelige data slettes aldrig."
+   },
+   "recovery_emptyTitle": {
+      "message": "Ingen tidligere data fundet"
+   },
+   "recovery_eyebrow": {
+      "message": "Gendannelse"
+   },
+   "recovery_failedBody": {
+      "message": "Dine v3.0-indstillinger kunne ikke bygges ud fra dine gamle data, så intet blev ændret. Dine oprindelige indstillinger vises nedenfor — følg trinnene for at få dem tilbage."
+   },
+   "recovery_failedReasonLabel": {
+      "message": "Detaljer"
+   },
+   "recovery_failedTitle": {
+      "message": "Opgraderingen til v3.0 blev ikke fuldført"
+   },
+   "recovery_legacyBody": {
+      "message": "Dette er din oprindelige v2-konfiguration, bevaret præcis som den var. Kopiér eller hent den, før du gendanner, så du altid har en sikkerhedskopi."
+   },
+   "recovery_legacyEmpty": {
+      "message": "Dine oprindelige indstillinger har ingen gemte søgemaskiner."
+   },
+   "recovery_legacyTitle": {
+      "message": "Dine oprindelige indstillinger"
+   },
+   "recovery_openImport": {
+      "message": "Åbn Import / Eksport"
+   },
+   "recovery_quarantineBody": {
+      "message": "En tidligere v3.0-konfiguration virkede ugyldig og blev lagt til side i stedet for at blive slettet. Hent den for at gennemse eller gendanne den."
+   },
+   "recovery_quarantineTitle": {
+      "message": "En kopi af dine v3.0-data blev lagt til side"
+   },
+   "recovery_quotaBody": {
+      "message": "Dine oprindelige indstillinger er større end den lagerplads, browseren tillader denne udvidelse. v3.0 kunne ikke bygges uden at overskride den grænse, så intet blev ændret. Sikkerhedskopiér dine oprindelige data nedenfor, og fjern derefter nogle søgemaskiner eller grupper for at komme under grænsen, før du importerer."
+   },
+   "recovery_quotaTitle": {
+      "message": "Dine indstillinger er for store til at migrere"
+   },
+   "recovery_startFreshBody": {
+      "message": "Som sidste udvej kan du opsætte et par søgemaskiner fra bunden, eksportere resultatet og sammenligne det med dine oprindelige data ovenfor for at genopbygge resten manuelt."
+   },
+   "recovery_startFreshTitle": {
+      "message": "Start forfra og sammenlign"
+   },
+   "recovery_step1Body": {
+      "message": "Brug Kopiér eller Hent ovenfor til at gemme dine oprindelige data et sikkert sted."
+   },
+   "recovery_step1Title": {
+      "message": "1 · Sikkerhedskopiér dine oprindelige indstillinger"
+   },
+   "recovery_step2Body": {
+      "message": "Åbn Import / Eksport og indsæt eller upload dine oprindelige data for at få dem ind i v3.0."
+   },
+   "recovery_step2Title": {
+      "message": "2 · Prøv import"
+   },
+   "recovery_step3Body": {
+      "message": "Hvis importen melder problemer, viser validatoren præcis, hvilke poster der skal rettes, før de kan importeres."
+   },
+   "recovery_step3Title": {
+      "message": "3 · Tjek, hvad der gik galt"
+   },
+   "recovery_step4Body": {
+      "message": "Send os dine oprindelige indstillinger via kontaktformularen, så hjælper vi dig med at gendanne dem."
+   },
+   "recovery_step4Title": {
+      "message": "4 · Stadig i tvivl? Kontakt os"
+   },
+   "recovery_stepsTitle": {
+      "message": "Sådan gendanner du"
+   },
+   "recovery_title": {
+      "message": "Problemer med at skifte til v3.0?"
+   },
+   "recovery_warningsBody": {
+      "message": "Dine indstillinger blev opgraderet, men disse elementer kunne ikke overføres. Gennemgå dem nedenfor — du kan tilføje det, du stadig har brug for, igen."
+   },
+   "recovery_warningsTitle": {
+      "message": "Nogle elementer blev sprunget over under opgraderingen"
+   },
+   "row_dragToReorder": {
+      "message": "Træk for at ændre rækkefølge"
+   },
+   "row_engineActions": {
+      "message": "Søgemaskinehandlinger"
+   },
+   "row_incognitoTitle": {
+      "message": "Åbner i inkognitotilstand"
+   },
+   "row_regexModeTitle": {
+      "message": "Regex-tilstand aktiv"
+   },
+   "row_textReplacementTitle": {
+      "message": "Teksterstatning aktiv"
+   },
+   "save_error": {
+      "message": "Gemfejl"
+   },
+   "save_saved": {
+      "message": "Gemt"
+   },
+   "save_saving": {
+      "message": "Gemmer…"
+   },
+   "save_unsaved": {
+      "message": "Ikke gemt"
+   },
+   "searchEngines_eyebrow": {
+      "message": "Søgemaskiner · din liste"
+   },
+   "searchEngines_hidePreview": {
+      "message": "Skjul forhåndsvisning"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "Dette sæt har %s søgemaskiner. Overvej at opdele dem i separate sæt — så forbliver din højrekliksmenu kort, og du skifter sæt fra pop op-vinduet."
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "Det er mange søgemaskiner"
+   },
+   "searchEngines_showPreview": {
+      "message": "Vis forhåndsvisning"
+   },
+   "searchEngines_sub": {
+      "message": "Byg listen over destinationer der vises i højrekliksmenuen. Træk for at ændre rækkefølgen, og indlejr mapper op til 5 niveauer dybt."
+   },
+   "searchEngines_togglePreview": {
+      "message": "Slå forhåndsvisning til/fra"
+   },
+   "sets_activeSetTooltip": {
+      "message": "Dette er det aktive sæt — det er det der indlæses i kontekstmenuen. For at ændre det, brug pop op-vinduet eller sætskifteren i kontekstmenuen."
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "Kan ikke slette aktivt sæt"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "Kan ikke slette sæt"
+   },
+   "sets_clearColor": {
+      "message": "Ingen farve"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "Er du sikker på at du vil slette sæt \"%s\"?"
+   },
+   "sets_createNewSet": {
+      "message": "Opret nyt sæt"
+   },
+   "sets_deleteSet": {
+      "message": "Slet sæt"
+   },
+   "sets_deleteSetTitle": {
+      "message": "Slet sæt"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "Du kan ikke slette det aktuelt aktive sæt. Skift til et andet sæt først."
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "Du kan ikke slette det sidste tilbageværende sæt."
+   },
+   "sets_eyebrow": {
+      "message": "Sæt"
+   },
+   "sets_inMenu": {
+      "message": "I menuen"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "Nyt sætnavn"
+   },
+   "sets_proLimitNote": {
+      "message": "Fra v3.1 kan gratisplaner bruge op til 2 sæt — dine ekstra sæt bliver, men kun til visning."
+   },
+   "sets_renameSet": {
+      "message": "Omdøb sæt"
+   },
+   "sets_seePro": {
+      "message": "Se Pro"
+   },
+   "sets_setColor": {
+      "message": "Sætfarve"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "Altid åbent panel"
+   },
+   "sidepanelPage_footnote": {
+      "message": "Søgemaskiner og sæt administreres på siden $ENGINES$ — panelet opfanger ændringer, efterhånden som du laver dem.",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "Søgemaskiner"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "Sådan virker det"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "Rullemenuen øverst skifter mellem de samme sæt, som du bruger i pop op-vinduet."
+   },
+   "sidepanelPage_step1Title": {
+      "message": "Vælg et sæt"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "Du behøver ikke markere noget på siden — panelet søger på det, du skriver."
+   },
+   "sidepanelPage_step2Title": {
+      "message": "Skriv din søgning"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "Enter (eller søgeknappen) sender din søgning til alle søgemaskiner i sættet — hver åbner i sin egen fane. Klik på en enkelt søgemaskine i listen for kun at søge med den."
+   },
+   "sidepanelPage_step3Title": {
+      "message": "Tryk $KEY$ for at søge med alle",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "En fastgjort søgeflade der ligger ved siden af det, du læser."
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "Åbner i inkognitotilstand"
+   },
+   "sidepanel_previewBanner": {
+      "message": "Gratis at prøve indtil v3.1"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "Regex-tilstand aktiv"
+   },
+   "sidepanel_searchAll": {
+      "message": "Søg alt"
+   },
+   "sidepanel_searchHint": {
+      "message": "Tryk Enter for at søge med alle søgemaskiner, eller klik på én nedenfor."
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "Søg…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "Søg med denne søgemaskine"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "Teksterstatning aktiv"
+   },
+   "sync_bannerBody": {
+      "message": "Synkronisering er tilgængelig og aktuelt slukket for denne enhed. Slå den til for at spejle indstillinger til andre enheder logget ind på din browser."
+   },
+   "sync_bannerTitle": {
+      "message": "Browsersynkronisering tilgængelig"
+   },
+   "sync_deviceCardBody": {
+      "message": "Når aktiveret, sendes gem til browser.storage.sync efter en kort forsinkelse uden at blokere lokale gem."
+   },
+   "sync_deviceCardTitle": {
+      "message": "Synkronisér denne enhed"
+   },
+   "sync_howBody": {
+      "message": "Synkronisering bruger din browsers indbyggede kontosynkronisering. Lokale gem sker først (500ms debounce). Hvis synkronisering er slået til, kører et separat push ~5s efter det seneste gem."
+   },
+   "sync_howTitle": {
+      "message": "Sådan fungerer det"
+   },
+   "sync_intro": {
+      "message": "Synkronisering gemmer en komprimeret kopi af dine indstillinger i browser.storage.sync. Lokal lagring forbliver kilden til sandheden; synkronisering er valgfri per enhed."
+   },
+   "sync_lastPush": {
+      "message": "Seneste push $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "Seneste push mislykkedes: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "Dine søgemaskiner, mapper og sæt, spejlet på tværs af alle browsere du logger ind på — via din browsers indbyggede kontosynkronisering. Ingen server, intet kompromis med dit privatliv."
+   },
+   "sync_lockCta": {
+      "message": "Læs om Pro"
+   },
+   "sync_lockTitle": {
+      "message": "Synkronisering kommer med Pro i v3.1"
+   },
+   "sync_pushButton": {
+      "message": "Push til alle enheder"
+   },
+   "sync_pushHint": {
+      "message": "Overskriver straks den synkroniserede kopi med denne enheds indstillinger."
+   },
+   "sync_sizeLabel": {
+      "message": "Størrelse:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / $LIMIT$ grænse",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "Deaktiveret"
+   },
+   "sync_statusEnabled": {
+      "message": "Aktiveret"
+   },
+   "sync_statusFailed": {
+      "message": "Seneste push mislykkedes"
+   },
+   "sync_statusLabel": {
+      "message": "Status:"
+   },
+   "sync_statusPending": {
+      "message": "Afventer"
+   },
+   "sync_statusTooLarge": {
+      "message": "For stor til synkronisering"
+   },
+   "sync_title": {
+      "message": "Synkronisering"
+   },
+   "sync_toastSkippedBody": {
+      "message": "Indstillinger gemt. Synkronisering sprunget over — konfiguration er for stor til browsersynkronisering."
+   },
+   "sync_toastSkippedTitle": {
+      "message": "Synkronisering sprunget over"
+   },
+   "sync_tooLargeHint": {
+      "message": "Din konfiguration overskrider synkroniseringens størrelsesgrænse. Fjern nogle søgemaskiner eller mapper for at genoptage synkroniseringen."
+   }
+}

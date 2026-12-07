@@ -1,0 +1,27 @@
+.variable-pill {
+  max-width: 176px;
+  padding: 2px 8px;
+  background-color: var(--magical-secondary-10);
+  border: 1px dashed var(--magical-secondary-60);
+  border-radius: 6px;
+  color: var(--magical-secondary-70);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.variable-pill--with-click {
+  cursor: pointer;
+}
+
+.variable-pill--with-click:hover,
+.variable-pill--with-click:focus {
+  background-color: var(--magical-secondary-20);
+  border-color: var(--magical-secondary-70);
+  color: var(--magical-secondary-80);
+}
+
+.variable-pill--with-click:active {
+  background-color: var(--magical-secondary-30);
+  border-color: var(--magical-secondary-70);
+  color: var(--magical-secondary-80);
+}

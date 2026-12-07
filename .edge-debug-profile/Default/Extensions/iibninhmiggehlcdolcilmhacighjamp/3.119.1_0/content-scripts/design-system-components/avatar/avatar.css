@@ -1,0 +1,58 @@
+.avatar {
+  border-radius: 99999px;
+  background-color: var(--magical-gray-20);
+  color: var(--magical-gray-60);
+  display: inline-flex;
+  text-align: center;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar--small {
+  height: 18px;
+  width: 18px;
+  /* 
+    This is necessary to prevent the avatar from getting
+    squashed inside of a flex layout.
+  */
+  min-width: 18px;
+}
+
+.avatar--medium {
+  height: 28px;
+  width: 28px;
+  min-width: 28px;
+}
+
+.avatar--large {
+  height: 38px;
+  width: 38px;
+  min-width: 38px;
+}
+
+.avatar--selected {
+  background-color: var(--magical-primary-20);
+  color: var(--magical-primary-60);
+}
+
+.avatar img {
+  height: 100%;
+  width: auto;
+}
+
+.avatar svg {
+  height: inherit;
+}
+
+.avatar__emoji--small {
+  font-size: var(--magical-font-size-xsmall);
+}
+
+.avatar__emoji--medium {
+  font-size: var(--magical-font-size-xsmall);
+}
+
+.avatar__emoji--large {
+  font-size: var(--magical-font-size-medium);
+}

@@ -1,0 +1,63 @@
+/* The settings page (12.0.0): the site's account layout on css/ke-ui.css. Mockup /mockups/extension-ui/settings.html
+   (approved 2026-10-31). Replaces the Tailwind build (options_tw.css). */
+.links { display: flex; gap: 4px 18px; flex-wrap: wrap; font-size: 14px; margin-top: 14px; }
+.links a { color: var(--muted); }
+.links a:hover { color: var(--ink); }
+.subnav .mid { padding: 0 24px; }
+.card .head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.card .head .check.all { font-size: 13.5px; color: var(--muted); }
+#status { margin: 0; }
+#status:empty { display: none; }
+#status .status-notice { margin-bottom: 0; }
+
+/* the account card */
+.acctband { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+.acctband .who { font-size: 17px; font-weight: 600; color: var(--ink); word-break: break-all; }
+.acctband .m { color: var(--muted); font-size: 14px; }
+.acctband .btns { margin-left: auto; }
+#plan-row { margin-bottom: 18px; }
+#plan-row:not(:has(.mini:not(.hidden))) { display: none; }
+.mini .plan-line { display: inline-flex; align-items: center; gap: 8px; }
+.mini .plan-line img { width: 22px; height: 22px; border-radius: 50%; }
+.mini .plan-line img[src=""] { display: none; }
+.mini label.k { margin: 0; }
+#plan-buttons { margin-bottom: 18px; }
+#plan-buttons:not(:has(.btn:not(.hidden))) { display: none; }
+#account .account-state[data-state="signed-out"] { margin-bottom: 18px; }
+#account .account-state[data-state="signed-out"] .note { max-width: 420px; }
+#signin-notice { margin-bottom: 12px; }
+#metricsList { grid-template-columns: repeat(4, minmax(0, 1fr)); }   /* the four metrics on one line */
+
+/* help icons + the one tooltip (options.js "help icons"): the old help blocks, shown on hover, focus or tap */
+.hi { display: inline-flex; vertical-align: -3px; margin-left: 3px; width: 16px; height: 16px; color: var(--muted); cursor: help; border-radius: 50%; outline: 0; }
+.hi svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.hi:hover, .hi:focus-visible, .hi.on { color: var(--ink); }
+.hi:focus-visible { box-shadow: 0 0 0 2px var(--line); }
+h2 .hi { width: 18px; height: 18px; vertical-align: -1px; margin-left: 5px; }
+h2 .hi svg { width: 18px; height: 18px; }
+.check.top .t .hi { vertical-align: -3px; }
+#tip { position: absolute; z-index: 20; max-width: min(640px, calc(100vw - 32px)); background: var(--ink); color: var(--ground); font-size: 13.5px; line-height: 1.5; font-weight: 400; padding: 10px 14px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); display: none; pointer-events: none; }
+#tip.show { display: block; }
+
+/* highlighting rows */
+.swatch { display: flex; align-items: center; gap: 12px; font-size: 14px; margin-bottom: 14px; }
+.swatch .lbl { margin: 0; }
+.swatch input[type="color"] { width: 44px; height: 30px; border: 1px solid var(--line); border-radius: 7px; padding: 2px; background: var(--card); cursor: pointer; }
+.hlrows { display: flex; flex-direction: column; gap: 6px; }
+.group-row { margin-top: 8px; }
+.hlrow { display: none; grid-template-columns: 70px 110px 40px 70px 110px; gap: 8px; align-items: center; font-size: 14px; padding: 2px 0 6px 26px; }
+.hlrow.open { display: grid; }
+.hlrow .and { text-align: center; color: var(--muted); font-size: 13px; }
+.hlrow .field.xs { width: 100%; }
+
+/* the current settings JSON (owner 2026-11-01) */
+#current-settings .lead { margin-top: 6px; }
+#settings-json { margin: 0; font-family: var(--fm); font-size: 12.5px; line-height: 1.5; color: var(--ink); background: var(--ground); border: 1px solid var(--line-soft); border-radius: var(--r); padding: 14px 16px; white-space: pre-wrap; word-break: break-word; }
+
+@media (max-width: 720px) {
+  .two, .three { grid-template-columns: 1fr; }
+  .checks.two-col { grid-template-columns: 1fr; }
+  #metricsList { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hlrow { grid-template-columns: 60px 1fr; }
+  .hlrow .and { grid-column: 1 / -1; text-align: left; }
+}

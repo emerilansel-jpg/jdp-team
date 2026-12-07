@@ -1,0 +1,1 @@
+import{b as t}from"./chunk-mgcl-JUK3W5GD.js";import{xb as o}from"./chunk-mgcl-B3U3QKF6.js";if(o())throw new Error("Notification storage cannot be used outside of background, panel, or options files.");async function f(i){await t("notifications",a=>({...a??{},...i}))}export{f as a};

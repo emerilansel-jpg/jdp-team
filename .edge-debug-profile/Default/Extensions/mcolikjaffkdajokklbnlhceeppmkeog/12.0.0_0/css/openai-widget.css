@@ -1,0 +1,63 @@
+/* The prompt-templates panel (html/openai.html) in the host's type and greys, light and dark (12.0.0, mockup
+   /mockups/extension-ui/site-ai-chats.html approved 2026-11-07). <html source="openai|gemini|claude|deepsk" dark="true">
+   is set by openai-app.js from the frame's parameters. Labels muted 11.5 px, 34 px fields in the host's corner radius, the
+   prompt as a bordered text area, Execute as the filled chip (the text colour, no accent), Copy prompt beside it, the
+   frame line at the right of the same row. Content and behaviour unchanged. */
+:root { --p-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, arial, sans-serif; --p-text: #0d0d0d; --p-muted: #8f8f8f; --p-line: #e3e3e3; --p-bg: #fff; --p-field: #fff; --p-chip: #f4f4f4; --p-chiph: #ececec; --p-sel: #0d0d0d; --p-selt: #fff; --p-r: 8px; --p-rc: 999px; }
+html[dark=true] { --p-text: #ececec; --p-muted: #b4b4b4; --p-line: #424242; --p-bg: #212121; --p-field: #2f2f2f; --p-chip: #2f2f2f; --p-chiph: #424242; --p-sel: #ececec; --p-selt: #212121; }
+html[source=gemini] { --p-font: "Google Sans", Roboto, arial, sans-serif; --p-text: #1f1f1f; --p-muted: #444746; --p-line: #e3e3e3; --p-bg: #fff; --p-field: #f0f4f9; --p-chip: #f0f4f9; --p-chiph: #e1e7ee; --p-sel: #1f1f1f; --p-r: 12px; }
+html[source=gemini][dark=true] { --p-text: #e3e3e3; --p-muted: #c4c7c5; --p-line: #444746; --p-bg: #1b1c1d; --p-field: #282a2c; --p-chip: #282a2c; --p-chiph: #333537; --p-sel: #e3e3e3; --p-selt: #1b1c1d; }
+html[source=claude] { --p-font: "Anthropic Sans", -apple-system, "Segoe UI", Helvetica, arial, sans-serif; --p-text: #141413; --p-muted: #73726c; --p-line: #e8e6dc; --p-bg: #faf9f5; --p-field: #fff; --p-chip: #f0eee6; --p-chiph: #e8e6dc; --p-sel: #141413; --p-selt: #faf9f5; --p-r: 10px; --p-rc: 8px; }
+html[source=claude][dark=true] { --p-text: #f1efe8; --p-muted: #9c9a92; --p-line: #3d3b37; --p-bg: #262624; --p-field: #30302e; --p-chip: #30302e; --p-chiph: #3d3b37; --p-sel: #f1efe8; --p-selt: #262624; }
+html[source=deepsk] { --p-text: #262626; --p-muted: #8b8b8b; --p-line: #e5e5e5; --p-bg: #fff; --p-field: #f3f4f6; --p-chip: #f3f4f6; --p-chiph: #e5e7eb; --p-sel: #262626; --p-r: 12px; }
+html[source=deepsk][dark=true] { --p-text: #ececec; --p-muted: #9b9b9b; --p-line: #3a3a3a; --p-bg: #292a2d; --p-field: #36373a; --p-chip: #36373a; --p-chiph: #45464a; --p-sel: #ececec; --p-selt: #292a2d; }
+
+html, body { background: var(--p-bg); color: var(--p-text); }
+body { box-sizing: border-box; margin: 0; padding: 0 14px 12px; font: 13px/1.4 var(--p-font); }
+* { box-sizing: border-box; }
+.hidden { display: none !important; }
+.text-center { text-align: center; }
+.row { display: flex; flex-wrap: wrap; gap: 0 10px; }
+.grid { display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: auto; grid-column-gap: 10px; }
+.grid > div { min-width: 10px; }
+#section-templates > div, #section-global > div { flex: 1 1 0; min-width: 120px; margin: 0; }
+label { display: block; margin: 12px 0 4px; font: 500 11.5px/14px var(--p-font); color: var(--p-muted); letter-spacing: .01em; }
+label .help { vertical-align: -3px; margin-left: 2px; color: var(--p-muted); }
+label .help svg { width: 13px; height: 13px; }
+select, input[type=text], input[type=number] { display: block; width: 100%; min-width: 0; height: 34px; padding: 0 10px; border: 1px solid var(--p-line); border-radius: var(--p-r); background: var(--p-field); color: var(--p-text); font: 13px var(--p-font); outline: none; }
+select { padding-right: 26px; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238f8f8f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>"); background-repeat: no-repeat; background-position: right 9px center; }
+select:focus, input:focus, textarea:focus { border-color: var(--p-muted); }
+/* the height comes from the rows attribute (4 for an input, 8 for the prompt), as in 11.56: a 150 px minimum made templates with two inputs taller than the popup's 650 px and gave it a scroll bar (owner 2026-11-11) */
+textarea { display: block; width: 100%; min-height: 60px; padding: 8px 10px; border: 1px solid var(--p-line); border-radius: var(--p-r); background: var(--p-field); color: var(--p-text); font: 13px/1.45 var(--p-font); resize: vertical; outline: none; }
+#section-prompt textarea { margin-bottom: 0; }
+#section-prompt div { width: 100%; }
+button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 28px; padding: 0 12px; border: 1px solid var(--p-line); border-radius: var(--p-rc); background: var(--p-chip); color: var(--p-text); font: 400 12px/1 var(--p-font); cursor: pointer; white-space: nowrap; }
+button:hover { background: var(--p-chiph); }
+button:disabled { opacity: .5; cursor: default; }
+.button-item { margin-top: 30px; }
+.button-item button { display: inline-flex; }
+.spinner { width: 16px; height: 16px; vertical-align: middle; margin-left: 5px; }
+.input-clear { margin-left: 6px; font-size: 12px; color: var(--p-muted); cursor: pointer; }
+.input-clear:hover { color: var(--p-text); }
+.btn-close { position: absolute; display: inline-block; right: 5px; top: 5px; opacity: 0.5; cursor: pointer; }
+.btn-close:hover { opacity: 1; }
+.header-padding { height: 36px; }
+h2 svg { width: 21px; height: 21px; position: relative; top: 4px; fill: var(--p-text); stroke: var(--p-text); }
+.help { vertical-align: middle; }
+#section-description { margin-top: 10px; font-size: 12.5px; line-height: 18px; color: var(--p-muted); }
+#section-inputs.row { flex-wrap: wrap; }
+#section-inputs.row .flex-item { margin-right: 0; flex: 1 1 0; min-width: 120px; }
+#section-inputs .flex-full-width { flex: 1 0 100%; }
+#section-inputs div input[type=number] { width: 90px; }
+#section-inputs.grid div input[type=number] { width: 100%; }
+#section-inputs div input[type=text], #section-inputs div select { width: 100%; }
+#section-execute { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+#section-execute > button { margin-left: 0; }
+#executeTemplate { height: 32px; padding: 0 16px; background: var(--p-sel); color: var(--p-selt); border-color: var(--p-sel); font-weight: 500; }
+#executeTemplate:hover { background: var(--p-sel); opacity: .9; }
+#section-execute #section-footer { flex: 1 1 160px; min-width: 120px; margin-left: auto; }
+#section-footer iframe { display: block; width: 100%; height: 30px; overflow: hidden; border: none; }
+.xt-ke-tooltip { max-width: 600px !important; }
+#section-upgrade { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; margin: 16px 0; padding: 14px; border: 1px solid var(--p-line); border-radius: var(--p-r); text-align: center; font-size: 12.5px; }
+.upgrade-message { margin: 0; }
+#upgrade-action-btn { margin: 4px 0 0; }

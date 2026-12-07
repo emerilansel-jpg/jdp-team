@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "檢視更新紀錄"
+   },
+   "about_donate": {
+      "message": "請我喝杯咖啡"
+   },
+   "about_eyebrow": {
+      "message": "開發者的話 · 自 2011 年起"
+   },
+   "about_featMarksDesc": {
+      "message": "可選擇在每個搜尋引擎名稱前顯示縮寫。"
+   },
+   "about_featMarksTitle": {
+      "message": "雙字母標記"
+   },
+   "about_featReplaceDesc": {
+      "message": "搜尋前先進行尋找／取代與正規表示式轉換。"
+   },
+   "about_featReplaceTitle": {
+      "message": "文字取代"
+   },
+   "about_featSidePanelDesc": {
+      "message": "常駐停靠面板，可一次搜尋所有搜尋引擎。"
+   },
+   "about_featSidePanelTitle": {
+      "message": "側邊欄"
+   },
+   "about_featSyncDesc": {
+      "message": "使用瀏覽器原生同步；資料絕不經過我們的伺服器。"
+   },
+   "about_featSyncTitle": {
+      "message": "跨瀏覽器同步"
+   },
+   "about_footerTagline": {
+      "message": "以長久的耐心打造"
+   },
+   "about_p1": {
+      "message": "嗨！十多年來，我一直讓這個小小的擴充功能保持免費並持續更新——大多靠著夜晚、週末，以及對這門手藝的熱愛。💻"
+   },
+   "about_p2": {
+      "message": "這個擴充功能誕生於 2011 年，最初是為了讓我只用滑鼠就能更有效率地搜尋網路。當時我剛當上爸爸，一手抱著寶寶、一手窩在沙發上瀏覽網頁，既緩慢又辛苦。我找不到任何幫得上忙的工具，於是就自己做了這個擴充功能。"
+   },
+   "about_p3": {
+      "message": "v3 是一次徹底的重寫——花的時間比我願意承認的還久。它清掉了一堆陳年錯誤，也終於帶來大家一直期盼的功能：巢狀資料夾、多個集合，以及同步與側邊欄的基礎。"
+   },
+   "about_p5": {
+      "message": "故事裡真正的改變只有一個：從 v3.1 起我將推出 Pro。這是讓這個專案終於能自己付咖啡錢的方式——支付同步與側邊欄所依賴的伺服器，以及每次瀏覽器更新都免不了的持續維護。免費方案會保留現在的所有功能，你的搜尋引擎與資料仍然屬於你——絕不會被出售。當你開啟使用資料回報時，擴充功能會向 Google Analytics（Google）回報：你所使用搜尋引擎的網域——僅限主機名稱，例如 duckduckgo.com，絕不包含你的查詢內容、選取的文字、完整網址或該引擎的名稱（不過私人或內部網路的主機名稱本身就可能透露某個內部服務）；各類操作的發生次數——一次搜尋、開啟設定頁面、側邊欄或彈出視窗，或從目錄新增搜尋引擎（後者也會記錄新增的是我們目錄中的哪一個項目）；你的瀏覽器語言；執行所在的瀏覽器類型（Chrome、Firefox 或 Edge）、擴充功能版本，以及你的方案（免費或 Pro）；還有一組儲存在你裝置上的持久性隨機識別碼，連同一組工作階段 ID，用來將這些事件在重新啟動與不同工作階段之間串連起來。這些資料絕不包含你搜尋的內容或你造訪的網站——但由於該識別碼具持久性，這屬於假名資料，而非匿名資料。如果你不需要 Pro，也仍然可以請我喝杯咖啡——這真的能讓這盞燈繼續亮著。☕️"
+   },
+   "about_title": {
+      "message": "關於此擴充功能"
+   },
+   "about_v31Title": {
+      "message": "v3.1 將帶來什麼"
+   },
+   "advanced_eyebrow": {
+      "message": "全域行為"
+   },
+   "advanced_groupNewTab": {
+      "message": "新分頁行為"
+   },
+   "advanced_groupReliability": {
+      "message": "穩定性"
+   },
+   "advanced_groupRightClick": {
+      "message": "右鍵選單"
+   },
+   "advanced_proPreviewNote": {
+      "message": "在 v3.0 免費提供搶先體驗，v3.1 起將成為 Pro 功能。"
+   },
+   "advanced_sub": {
+      "message": "套用於所有集合中每個搜尋引擎的預設值。"
+   },
+   "background_openOnNewTab": {
+      "message": "在新分頁開啟結果"
+   },
+   "background_options": {
+      "message": "選項"
+   },
+   "background_searchEverywhere": {
+      "message": "全部搜尋"
+   },
+   "background_searchStringOn": {
+      "message": "搜尋「%s」，使用 "
+   },
+   "background_selectActiveSet": {
+      "message": "選擇使用中的集合"
+   },
+   "catalog_addSelected": {
+      "message": "新增所選項目"
+   },
+   "catalog_addedMessageMany": {
+      "message": "已將 %s 個搜尋引擎新增至集合"
+   },
+   "catalog_addedMessageOne": {
+      "message": "已將 1 個搜尋引擎新增至集合"
+   },
+   "catalog_addedTitle": {
+      "message": "已新增搜尋引擎"
+   },
+   "catalog_alreadyAdded": {
+      "message": "已新增"
+   },
+   "catalog_browseButton": {
+      "message": "瀏覽目錄"
+   },
+   "catalog_colName": {
+      "message": "名稱"
+   },
+   "catalog_featured": {
+      "message": "精選"
+   },
+   "catalog_filterLanguage": {
+      "message": "語言"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "依名稱或 URL 篩選"
+   },
+   "catalog_filterType": {
+      "message": "類型"
+   },
+   "catalog_loadError": {
+      "message": "無法載入目錄"
+   },
+   "catalog_loading": {
+      "message": "正在載入目錄…"
+   },
+   "catalog_noResults": {
+      "message": "沒有符合篩選條件的搜尋引擎。"
+   },
+   "catalog_presetCount": {
+      "message": "%s 個搜尋引擎"
+   },
+   "catalog_selectedCount": {
+      "message": "已選取 %s 個"
+   },
+   "catalog_title": {
+      "message": "瀏覽目錄"
+   },
+   "common_active": {
+      "message": "使用中"
+   },
+   "common_cancel": {
+      "message": "取消"
+   },
+   "common_confirm": {
+      "message": "確認"
+   },
+   "common_delete": {
+      "message": "刪除"
+   },
+   "common_enterKey": {
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "名稱"
+   },
+   "common_ok": {
+      "message": "OK"
+   },
+   "common_preview": {
+      "message": "預覽"
+   },
+   "common_save": {
+      "message": "儲存"
+   },
+   "common_searchEngines": {
+      "message": "搜尋引擎"
+   },
+   "common_setIsEmpty": {
+      "message": "集合是空的"
+   },
+   "common_unknownError": {
+      "message": "未知錯誤"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "已取消拖曳 %s。"
+   },
+   "dnd_dropFailed": {
+      "message": "無法移動 %s。"
+   },
+   "dnd_dropped": {
+      "message": "已放下 %s。"
+   },
+   "dnd_droppedInto": {
+      "message": "已將 %s 移入 %s。"
+   },
+   "dnd_instructions": {
+      "message": "若要拿起搜尋引擎或資料夾，請在其拖曳把手上按空白鍵或 Enter。使用上下方向鍵選擇位置，使用左右方向鍵變更巢狀層級。再按一次空白鍵或 Enter 即可放下，按 Esc 則取消。"
+   },
+   "dnd_overInto": {
+      "message": "將 %s 放置於 %s 內。"
+   },
+   "dnd_overRoot": {
+      "message": "將 %s 放置於最上層。"
+   },
+   "dnd_pickedUp": {
+      "message": "已拿起 %s。"
+   },
+   "dnd_roleDescription": {
+      "message": "可拖曳"
+   },
+   "engineList_dropInside": {
+      "message": "放入內部 →"
+   },
+   "engineList_emptyFolder": {
+      "message": "資料夾是空的。請使用 ⋯ 選單新增搜尋引擎。"
+   },
+   "engineList_emptyTopLevel": {
+      "message": "尚未新增任何搜尋引擎。請使用上方或下方的按鈕新增。"
+   },
+   "engineList_maxDepthReached": {
+      "message": "已達資料夾深度上限"
+   },
+   "error_boundaryBody": {
+      "message": "頁面發生未預期的錯誤。請重新載入以繼續——你已儲存的設定不受影響。"
+   },
+   "error_boundaryReload": {
+      "message": "重新載入"
+   },
+   "error_boundaryTitle": {
+      "message": "出了點問題"
+   },
+   "error_genericTitle": {
+      "message": "錯誤"
+   },
+   "error_retry": {
+      "message": "重試"
+   },
+   "error_validationTitle": {
+      "message": "驗證錯誤"
+   },
+   "extDescription": {
+      "message": "選取文字，按一下右鍵，即可用你選擇的搜尋引擎搜尋。可將引擎整理進資料夾、切換集合，或一次全部搜尋。"
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "拖曳資料夾以重新排序"
+   },
+   "group_folderActions": {
+      "message": "資料夾操作"
+   },
+   "help_createUrlIntro": {
+      "message": "請依照下列步驟建立搜尋 URL："
+   },
+   "help_createUrlOutro": {
+      "message": "之後當你搜尋時，「%s」會動態取代為你反白選取、想要搜尋的文字。"
+   },
+   "help_createUrlStep1": {
+      "message": "前往你偏好的搜尋引擎，或你想在其中進行搜尋的網站。"
+   },
+   "help_createUrlStep2": {
+      "message": "在搜尋列中輸入「TESTSEARCH」並開始搜尋。"
+   },
+   "help_createUrlStep3": {
+      "message": "搜尋結果載入後，從瀏覽器的網址列複製 URL，其中應包含「TESTSEARCH」。"
+   },
+   "help_createUrlStep4": {
+      "message": "將 URL 中的「TESTSEARCH」取代為「%s」。當你使用這個搜尋引擎時，這個佔位符會被取代為你實際輸入的搜尋字詞。"
+   },
+   "help_createUrlStep5": {
+      "message": "將修改後的 URL 貼到搜尋引擎設定中標示「搜尋 URL」的欄位。"
+   },
+   "help_createUrlStep6": {
+      "message": "為這個搜尋引擎取一個名稱，方便你在選單中辨識。"
+   },
+   "help_createUrlTitle": {
+      "message": "如何建立搜尋 URL？"
+   },
+   "help_exampleCopied": {
+      "message": "你複製的"
+   },
+   "help_exampleLabel": {
+      "message": "範例"
+   },
+   "help_exampleSaved": {
+      "message": "你儲存的"
+   },
+   "help_eyebrow": {
+      "message": "掌握要領"
+   },
+   "help_howToHeadline": {
+      "message": "找出佔位符，並將它取代為"
+   },
+   "help_permAlarms": {
+      "message": "鬧鐘"
+   },
+   "help_permClipboard": {
+      "message": "剪貼簿（僅限 Firefox）"
+   },
+   "help_permContextMenus": {
+      "message": "右鍵選單"
+   },
+   "help_permHostPermissions": {
+      "message": "主機權限"
+   },
+   "help_permStorage": {
+      "message": "儲存空間"
+   },
+   "help_permissionsIntro": {
+      "message": "此擴充功能需要下列權限才能運作："
+   },
+   "help_permissionsLearnMore": {
+      "message": "想進一步瞭解權限，請點選"
+   },
+   "help_permissionsThisLink": {
+      "message": "此連結。"
+   },
+   "help_permissionsTitle": {
+      "message": "瞭解權限"
+   },
+   "help_sub": {
+      "message": "整個擴充功能的關鍵只有一個：帶有佔位符的搜尋 URL。只要做出一個，其餘的自然水到渠成。"
+   },
+   "help_title": {
+      "message": "說明"
+   },
+   "importExport_backupDescription": {
+      "message": "每次匯入前都會自動在本機建立備份。"
+   },
+   "importExport_backupSavedAt": {
+      "message": "上次備份"
+   },
+   "importExport_backupTitle": {
+      "message": "備份與還原"
+   },
+   "importExport_copied": {
+      "message": "已將 JSON 複製到剪貼簿"
+   },
+   "importExport_copyFailed": {
+      "message": "無法複製到剪貼簿"
+   },
+   "importExport_copyJson": {
+      "message": "複製 JSON"
+   },
+   "importExport_description": {
+      "message": "下載你的設定，或匯入 JSON 檔案。系統會自動偵測舊版或新版格式。"
+   },
+   "importExport_downloadBackup": {
+      "message": "下載備份"
+   },
+   "importExport_downloadJson": {
+      "message": "下載 JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "儲存一份目前 v3 設定的副本。"
+   },
+   "importExport_exportTitle": {
+      "message": "匯出設定"
+   },
+   "importExport_eyebrow": {
+      "message": "搬移你的資料"
+   },
+   "importExport_fileReadFailed": {
+      "message": "無法讀取所選的檔案。"
+   },
+   "importExport_fileTooLarge": {
+      "message": "檔案過大，不像是設定匯出檔（上限 5 MB）。"
+   },
+   "importExport_fixErrors": {
+      "message": "請修正驗證錯誤後再試一次。"
+   },
+   "importExport_fixInEditor": {
+      "message": "請修正檔案中的問題後再試一次。"
+   },
+   "importExport_formatLegacy": {
+      "message": "舊版（v2.x）格式"
+   },
+   "importExport_formatNew": {
+      "message": "新版 v3 格式"
+   },
+   "importExport_importButton": {
+      "message": "驗證並匯入"
+   },
+   "importExport_importDescription": {
+      "message": "貼上或上傳 JSON。舊版 v2 匯出檔會自動轉換。"
+   },
+   "importExport_importFailed": {
+      "message": "匯入失敗——你目前的設定並未變更。"
+   },
+   "importExport_importSuccess": {
+      "message": "匯入完成，你的設定已更新。"
+   },
+   "importExport_importTitle": {
+      "message": "匯入設定"
+   },
+   "importExport_invalidJson": {
+      "message": "無法解析 JSON，請檢查語法。"
+   },
+   "importExport_noBackup": {
+      "message": "尚未儲存任何備份"
+   },
+   "importExport_problemTitle": {
+      "message": "需要處理"
+   },
+   "importExport_restoreBackup": {
+      "message": "還原備份"
+   },
+   "importExport_restoreFailed": {
+      "message": "無法還原備份，快照無效。"
+   },
+   "importExport_restoreSuccess": {
+      "message": "備份已還原。"
+   },
+   "importExport_successTitle": {
+      "message": "一切正常"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "在此貼上設定 JSON"
+   },
+   "importExport_title": {
+      "message": "匯入與匯出設定"
+   },
+   "importExport_unknownFormat": {
+      "message": "無法辨識的格式。應為 v3 集合或舊版 searchEngines 陣列。"
+   },
+   "importExport_uploadJson": {
+      "message": "上傳 JSON 檔案"
+   },
+   "importExport_validationErrors": {
+      "message": "驗證錯誤"
+   },
+   "migration_failedBody": {
+      "message": "你先前的設定安全無虞。請開啟擴充功能的設定進行還原。"
+   },
+   "migration_failedTitle": {
+      "message": "移轉失敗"
+   },
+   "migration_successBody": {
+      "message": "你的設定已升級為新格式。"
+   },
+   "migration_successTitle": {
+      "message": "移轉成功"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "你的設定已升級，但部分項目無法保留。請開啟擴充功能的設定，檢視哪些項目被略過。"
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "移轉完成——部分項目已略過"
+   },
+   "nav_about": {
+      "message": "關於"
+   },
+   "nav_advancedSettings": {
+      "message": "進階設定"
+   },
+   "nav_colorSchemeDark": {
+      "message": "深色"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "色彩模式"
+   },
+   "nav_colorSchemeLight": {
+      "message": "淺色"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "切換色彩配置（目前：%s）"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "系統"
+   },
+   "nav_copyrightLabel": {
+      "message": "版權"
+   },
+   "nav_feedbackLabel": {
+      "message": "意見回饋"
+   },
+   "nav_help": {
+      "message": "說明"
+   },
+   "nav_importExportSettings": {
+      "message": "匯入與匯出設定"
+   },
+   "nav_loadingColorScheme": {
+      "message": "正在載入色彩配置切換器"
+   },
+   "nav_migrationRecovery": {
+      "message": "移轉到 v3.0 時遇到問題嗎？"
+   },
+   "nav_proCardBody": {
+      "message": "免費方案會保留你的所有資料。"
+   },
+   "nav_proCardTitle": {
+      "message": "Pro 將於 v3.1 推出。"
+   },
+   "nav_searchEngines": {
+      "message": "搜尋引擎"
+   },
+   "nav_searchSettings": {
+      "message": "搜尋設定…"
+   },
+   "nav_sectionCore": {
+      "message": "核心"
+   },
+   "nav_sectionData": {
+      "message": "資料與說明"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "側邊欄"
+   },
+   "nav_sync": {
+      "message": "同步"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "擴充功能網站"
+   },
+   "options_addFolder": {
+      "message": "新增資料夾"
+   },
+   "options_addSearchEngine": {
+      "message": "新增搜尋引擎"
+   },
+   "options_advancedOptions": {
+      "message": "進階選項"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 進階文字轉換"
+   },
+   "options_captureGroups": {
+      "message": "擷取群組"
+   },
+   "options_clearSeparator": {
+      "message": "清除分隔符號"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "確定要刪除資料夾「%s」嗎？"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "確定要刪除資料夾「%s」嗎？\n這也會一併刪除此資料夾內的所有項目。"
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "確定要刪除「%s」嗎？"
+   },
+   "options_deleteGroup": {
+      "message": "刪除資料夾"
+   },
+   "options_deleteGroupTitle": {
+      "message": "刪除資料夾"
+   },
+   "options_deleteSearchEngine": {
+      "message": "刪除搜尋引擎"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "刪除搜尋引擎"
+   },
+   "options_editSearchEngine": {
+      "message": "編輯搜尋引擎"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "啟用「全部搜尋」"
+   },
+   "options_enterName": {
+      "message": "輸入名稱"
+   },
+   "options_enterRegexPattern": {
+      "message": "輸入正規表示式"
+   },
+   "options_enterTextToTest": {
+      "message": "輸入要以此正規表示式測試的文字"
+   },
+   "options_example": {
+      "message": "範例"
+   },
+   "options_findAndReplaceText": {
+      "message": "尋找並取代文字"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "請修正正規表示式中的語法錯誤。"
+   },
+   "options_focusNewTab": {
+      "message": "開啟新分頁時自動切換"
+   },
+   "options_focusNewTabDesc": {
+      "message": "關閉時，結果會在背景開啟，不會切換分頁。"
+   },
+   "options_from": {
+      "message": "來自"
+   },
+   "options_howItOpens": {
+      "message": "開啟方式"
+   },
+   "options_incognitoMode": {
+      "message": "無痕模式"
+   },
+   "options_invalidRegex": {
+      "message": "無效的正規表示式"
+   },
+   "options_invalidRegularExpression": {
+      "message": "無效的正規表示式"
+   },
+   "options_keepAlive": {
+      "message": "保持背景服務運作"
+   },
+   "options_keepAliveDesc": {
+      "message": "預設開啟。此選項會讓擴充功能的背景服務保持喚醒，確保瀏覽器閒置一段時間後的第一次搜尋能在第一次點擊就執行。關閉後可稍微節省背景耗電，但第一次點擊可能沒有反應，需要再點一次。"
+   },
+   "options_matchText": {
+      "message": "比對文字"
+   },
+   "options_matchTextDescription": {
+      "message": "要在你選取的文字中尋找的文字或模式。"
+   },
+   "options_matchTextExample": {
+      "message": "範例"
+   },
+   "options_matchTextExampleResult": {
+      "message": "會移除 [DRAFT] 及其後的空格。"
+   },
+   "options_matchTextRegexOff": {
+      "message": "若「使用正規表示式」為關閉，此處為純文字字串。"
+   },
+   "options_matchTextRegexOn": {
+      "message": "若「使用正規表示式」為開啟，此處為正規表示式。"
+   },
+   "options_nameRequired": {
+      "message": "名稱為必填"
+   },
+   "options_newTabPosition": {
+      "message": "新分頁位置"
+   },
+   "options_openInIncognito": {
+      "message": "以無痕模式開啟"
+   },
+   "options_openIncognito": {
+      "message": "無痕"
+   },
+   "options_openIncognitoSub": {
+      "message": "在無痕視窗中開啟。需要瀏覽器允許。"
+   },
+   "options_openNewWindow": {
+      "message": "在新視窗開啟結果"
+   },
+   "options_openNewWindowDesc": {
+      "message": "每個結果會在獨立的瀏覽器視窗中開啟，而非分頁。此選項優先於上方的新分頁選項。"
+   },
+   "options_openNormal": {
+      "message": "一般視窗"
+   },
+   "options_openNormalSub": {
+      "message": "在目前的視窗開啟結果。"
+   },
+   "options_openResultsInNewTab": {
+      "message": "在新分頁開啟結果"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "關閉時，結果會取代目前的分頁。"
+   },
+   "options_original": {
+      "message": "原始"
+   },
+   "options_pattern": {
+      "message": "模式"
+   },
+   "options_positionEnd": {
+      "message": "分頁列最後面"
+   },
+   "options_positionNext": {
+      "message": "目前分頁之後"
+   },
+   "options_positionStart": {
+      "message": "分頁列最前面"
+   },
+   "options_preview": {
+      "message": "預覽"
+   },
+   "options_regexNotSupported": {
+      "message": "擴充功能的正規表示式引擎（RE2）不支援此模式。反向參照（\\1）與環視（(?=…)、(?\u003C=…)）皆無法使用；若使用此模式，搜尋仍會執行，但不會套用取代。"
+   },
+   "options_regularExpression": {
+      "message": "正規表示式"
+   },
+   "options_renameGroup": {
+      "message": "重新命名資料夾"
+   },
+   "options_replaceWith": {
+      "message": "取代為"
+   },
+   "options_replaceWithDescription": {
+      "message": "用來取代符合文字的內容。"
+   },
+   "options_replaceWithEmpty": {
+      "message": "留空即可完全移除符合的文字。"
+   },
+   "options_replaceWithGroups": {
+      "message": "使用正規表示式時，可以用 $$1、$$2 等來參照擷取群組。"
+   },
+   "options_replacementText": {
+      "message": "取代文字"
+   },
+   "options_result": {
+      "message": "結果"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "讓你一次以目前集合中的所有搜尋引擎進行搜尋。"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "同時在每個資料夾的子選單中加入「全部搜尋」項目。"
+   },
+   "options_searchEverywhereItem": {
+      "message": "顯示「全部搜尋」項目"
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "一次在使用中集合的每個引擎中搜尋選取的文字。含兩個以上引擎的集合預設開啟。"
+   },
+   "options_searchEverywhereTitle": {
+      "message": "全部搜尋"
+   },
+   "options_selectNewTab": {
+      "message": "自動切換至新分頁"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "在所有資料夾顯示「全部搜尋」"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "在右鍵選單中顯示集合切換器"
+   },
+   "options_tabPositionEnd": {
+      "message": "最後面"
+   },
+   "options_tabPositionNext": {
+      "message": "目前分頁之後"
+   },
+   "options_tabPositionPrevious": {
+      "message": "目前分頁之前"
+   },
+   "options_tabPositionStart": {
+      "message": "最前面"
+   },
+   "options_tabSettings": {
+      "message": "分頁設定"
+   },
+   "options_tabSettingsDescription": {
+      "message": "設定搜尋結果在瀏覽器分頁中的開啟方式。"
+   },
+   "options_tabSettingsTitle": {
+      "message": "分頁設定"
+   },
+   "options_testText": {
+      "message": "測試文字"
+   },
+   "options_textReplacement": {
+      "message": "文字取代"
+   },
+   "options_textToMatch": {
+      "message": "要比對的文字"
+   },
+   "options_transformationHelp": {
+      "message": "轉換說明"
+   },
+   "options_transformed": {
+      "message": "轉換後"
+   },
+   "options_updateRegex": {
+      "message": "更新正規表示式"
+   },
+   "options_urlDescription": {
+      "message": "以 %s 作為搜尋字詞的佔位符"
+   },
+   "options_urlPreviewLabel": {
+      "message": "你選取的文字會送到這裡"
+   },
+   "options_urlRequired": {
+      "message": "URL 為必填"
+   },
+   "options_urlValidOk": {
+      "message": "URL 看起來沒問題 · 包含 %s 佔位符"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "我們以範例值代入 %s 後，結果不是有效的 URL。你仍然可以儲存，但實際搜尋時可能會失敗。"
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "這個 URL 沒有 %s 佔位符，搜尋字詞將無處可放。你仍然可以儲存這個引擎，但它不會搜尋任何內容。"
+   },
+   "options_urlWarningTitle": {
+      "message": "這個 URL 可能無法運作"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "這個 URL 使用的協定不是 http 或 https。為了你的安全，執行搜尋時將會被封鎖。"
+   },
+   "options_usePlusSign": {
+      "message": "以加號代替空格"
+   },
+   "options_useRegex": {
+      "message": "使用正規表示式"
+   },
+   "options_useRegexDescription": {
+      "message": "啟用後，「比對文字」欄位可使用正規表示式，適合彈性比對或擷取字串的部分內容。"
+   },
+   "options_useRegexForReplacement": {
+      "message": "文字取代使用正規表示式"
+   },
+   "options_validateAndTestRegex": {
+      "message": "驗證並測試正規表示式"
+   },
+   "options_validateRegex": {
+      "message": "驗證正規表示式"
+   },
+   "options_wordSeparator": {
+      "message": "字詞分隔符號"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "在搜尋 URL 中用來取代空格的字元（例如「+」、「-」、「_」）。留空則不使用。"
+   },
+   "options_wordSeparatorError": {
+      "message": "字詞分隔符號必須為單一字元"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "新增搜尋引擎失敗"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "新增資料夾失敗"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "無法新增資料夾"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "無法移動資料夾"
+   },
+   "panel_discardChanges": {
+      "message": "捨棄變更"
+   },
+   "panel_editing": {
+      "message": "編輯中"
+   },
+   "panel_maxDepthReached": {
+      "message": "已達巢狀深度上限（%s）"
+   },
+   "panel_newFolderName": {
+      "message": "新資料夾"
+   },
+   "panel_parentNotFound": {
+      "message": "找不到上層資料夾"
+   },
+   "panel_retrySave": {
+      "message": "重試儲存"
+   },
+   "panel_saveErrorTitle": {
+      "message": "儲存錯誤"
+   },
+   "panel_savedAt": {
+      "message": "已於 %s 儲存"
+   },
+   "panel_setNotFound": {
+      "message": "找不到集合"
+   },
+   "popup_activeInMenu": {
+      "message": "目前顯示於選單"
+   },
+   "popup_emptySetDisabled": {
+      "message": "這個集合是空的，請先新增引擎才能使用。"
+   },
+   "popup_enginesSuffix": {
+      "message": "個引擎"
+   },
+   "popup_openSettings": {
+      "message": "開啟設定"
+   },
+   "popup_openSidepanel": {
+      "message": "開啟側邊欄"
+   },
+   "popup_selectActiveSet": {
+      "message": "選擇使用中的集合"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "附加 · 全域"
+   },
+   "preview_eyebrow": {
+      "message": "選單將顯示的內容"
+   },
+   "preview_folders": {
+      "message": "個資料夾"
+   },
+   "preview_inMenuNow": {
+      "message": "目前在選單中"
+   },
+   "preview_items": {
+      "message": "個項目"
+   },
+   "preview_notRealMenu": {
+      "message": "預覽 · 非實際選單"
+   },
+   "preview_searchEverywhere": {
+      "message": "全部搜尋"
+   },
+   "preview_switchSet": {
+      "message": "切換使用中的集合"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · 預覽"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · 即將推出"
+   },
+   "pro_learnMore": {
+      "message": "了解 Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "關閉"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "你的原始設定安然無恙。開啟復原頁面即可將它們找回來。"
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "升級到 v3.0 未能完成"
+   },
+   "recovery_bannerOpen": {
+      "message": "開啟復原"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "你的設定已升級，但有少數項目被略過。開啟復原頁面即可檢視。"
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "升級過程中略過了部分項目"
+   },
+   "recovery_contact": {
+      "message": "聯絡支援"
+   },
+   "recovery_description": {
+      "message": "你的原始設定永遠會被妥善保存。如果升級到 v3.0 時沒有把所有內容帶過來，可以在這裡復原。"
+   },
+   "recovery_downloadQuarantine": {
+      "message": "下載另行保存的資料"
+   },
+   "recovery_emptyBody": {
+      "message": "沒有可復原的內容——你的設定可能已順利升級，或者這是全新安裝。任何原始資料都絕不會被刪除。"
+   },
+   "recovery_emptyTitle": {
+      "message": "找不到舊版資料"
+   },
+   "recovery_eyebrow": {
+      "message": "復原"
+   },
+   "recovery_failedBody": {
+      "message": "無法從你的舊資料建立 v3.0 設定，因此未做任何變更。你的原始設定顯示於下方——請依照步驟將它們找回來。"
+   },
+   "recovery_failedReasonLabel": {
+      "message": "詳細資訊"
+   },
+   "recovery_failedTitle": {
+      "message": "升級到 v3.0 未能完成"
+   },
+   "recovery_legacyBody": {
+      "message": "這是你原始的 v2 組態，內容原封不動。復原前請先複製或下載，確保你隨時都有備份。"
+   },
+   "recovery_legacyEmpty": {
+      "message": "你的原始設定中沒有已儲存的搜尋引擎。"
+   },
+   "recovery_legacyTitle": {
+      "message": "你的原始設定"
+   },
+   "recovery_openImport": {
+      "message": "開啟匯入／匯出"
+   },
+   "recovery_quarantineBody": {
+      "message": "先前的 v3.0 組態看起來無效，因此被另行保存而非刪除。你可以下載檢查或加以復原。"
+   },
+   "recovery_quarantineTitle": {
+      "message": "已另行保存一份你的 v3.0 資料副本"
+   },
+   "recovery_quotaBody": {
+      "message": "你的原始設定超過瀏覽器允許此擴充功能使用的儲存空間。建立 v3.0 設定勢必超出該上限，因此未做任何變更。請先在下方備份原始資料，然後移除部分搜尋引擎或資料夾，使其低於上限後再匯入。"
+   },
+   "recovery_quotaTitle": {
+      "message": "你的設定過大，無法移轉"
+   },
+   "recovery_startFreshBody": {
+      "message": "萬不得已時，可以從頭設定幾個搜尋引擎，匯出結果，再與上方的原始資料比對，手動重建其餘部分。"
+   },
+   "recovery_startFreshTitle": {
+      "message": "從頭開始並比對"
+   },
+   "recovery_step1Body": {
+      "message": "使用上方的「複製」或「下載」，把原始資料存放到安全的地方。"
+   },
+   "recovery_step1Title": {
+      "message": "1 · 備份你的原始設定"
+   },
+   "recovery_step2Body": {
+      "message": "開啟「匯入／匯出」，貼上或上傳你的原始資料，將它帶進 v3.0。"
+   },
+   "recovery_step2Title": {
+      "message": "2 · 嘗試匯入"
+   },
+   "recovery_step3Body": {
+      "message": "如果匯入時回報問題，驗證器會明確列出哪些項目需要修正後才能匯入。"
+   },
+   "recovery_step3Title": {
+      "message": "3 · 檢查問題所在"
+   },
+   "recovery_step4Body": {
+      "message": "透過聯絡表單把你的原始設定傳給我們，我們會協助你復原。"
+   },
+   "recovery_step4Title": {
+      "message": "4 · 還是卡住了？聯絡我們"
+   },
+   "recovery_stepsTitle": {
+      "message": "如何復原"
+   },
+   "recovery_title": {
+      "message": "移轉到 v3.0 時遇到問題嗎？"
+   },
+   "recovery_warningsBody": {
+      "message": "你的設定已升級，但下列項目無法一併帶過來。請在下方檢視——仍需要的項目可以重新新增。"
+   },
+   "recovery_warningsTitle": {
+      "message": "升級過程中略過了部分項目"
+   },
+   "row_dragToReorder": {
+      "message": "拖曳以重新排序"
+   },
+   "row_engineActions": {
+      "message": "搜尋引擎動作"
+   },
+   "row_incognitoTitle": {
+      "message": "以無痕模式開啟"
+   },
+   "row_regexModeTitle": {
+      "message": "正規表示式模式已啟用"
+   },
+   "row_textReplacementTitle": {
+      "message": "文字取代已啟用"
+   },
+   "save_error": {
+      "message": "儲存失敗"
+   },
+   "save_saved": {
+      "message": "已儲存"
+   },
+   "save_saving": {
+      "message": "儲存中…"
+   },
+   "save_unsaved": {
+      "message": "未儲存"
+   },
+   "searchEngines_eyebrow": {
+      "message": "搜尋引擎 · 你的清單"
+   },
+   "searchEngines_hidePreview": {
+      "message": "隱藏預覽"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "這個集合有 %s 個引擎。建議將它們拆分到不同的集合，讓右鍵選單保持精簡，需要時再從彈出視窗切換集合。"
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "引擎真不少"
+   },
+   "searchEngines_showPreview": {
+      "message": "顯示預覽"
+   },
+   "searchEngines_sub": {
+      "message": "建立會顯示在右鍵選單中的搜尋目的地清單。拖曳可重新排序，資料夾最多可巢狀 5 層。"
+   },
+   "searchEngines_togglePreview": {
+      "message": "切換預覽"
+   },
+   "sets_activeSetTooltip": {
+      "message": "這是使用中的集合——也就是目前載入右鍵選單的集合。若要切換，請使用彈出視窗或右鍵選單中的集合切換器。"
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "無法刪除使用中的集合"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "無法刪除集合"
+   },
+   "sets_clearColor": {
+      "message": "無顏色"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "確定要刪除「%s」集合嗎？"
+   },
+   "sets_createNewSet": {
+      "message": "建立新集合"
+   },
+   "sets_deleteSet": {
+      "message": "刪除集合"
+   },
+   "sets_deleteSetTitle": {
+      "message": "刪除集合"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "無法刪除目前使用中的集合，請先切換到其他集合。"
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "無法刪除最後一個集合。"
+   },
+   "sets_eyebrow": {
+      "message": "集合"
+   },
+   "sets_inMenu": {
+      "message": "顯示於選單"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "新集合名稱"
+   },
+   "sets_proLimitNote": {
+      "message": "自 v3.1 起，免費方案最多可使用 2 個集合——多出的集合仍會保留，但僅供檢視。"
+   },
+   "sets_renameSet": {
+      "message": "重新命名集合"
+   },
+   "sets_seePro": {
+      "message": "查看 Pro"
+   },
+   "sets_setColor": {
+      "message": "集合顏色"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "常駐面板"
+   },
+   "sidepanelPage_footnote": {
+      "message": "引擎和集合在$ENGINES$頁面管理——面板會即時套用你的變更。",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "搜尋引擎"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "使用方式"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "頂部的下拉選單可在與彈出視窗相同的集合之間切換。"
+   },
+   "sidepanelPage_step1Title": {
+      "message": "選擇集合"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "不必在頁面上選取任何內容——面板會搜尋你輸入的文字。"
+   },
+   "sidepanelPage_step2Title": {
+      "message": "輸入搜尋詞"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "按 Enter（或搜尋按鈕）會把搜尋詞送到集合中的每個引擎——每個引擎都會在單獨的分頁開啟。點選清單中的單一引擎則只用它搜尋。"
+   },
+   "sidepanelPage_step3Title": {
+      "message": "按 $KEY$ 搜尋全部",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "一個停駐在你正在閱讀的頁面旁、隨時可用的搜尋面板。"
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "以無痕模式開啟"
+   },
+   "sidepanel_previewBanner": {
+      "message": "v3.1 之前可免費試用"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "正規表示式模式已啟用"
+   },
+   "sidepanel_searchAll": {
+      "message": "全部搜尋"
+   },
+   "sidepanel_searchHint": {
+      "message": "按 Enter 以所有引擎搜尋，或點選下方任一引擎單獨搜尋。"
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "搜尋…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "以此搜尋引擎搜尋"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "文字取代已啟用"
+   },
+   "sync_bannerBody": {
+      "message": "此裝置可使用同步功能，目前為關閉狀態。開啟後即可將設定鏡射到其他登入相同瀏覽器帳戶的裝置。此偏好設定僅保存在這部裝置上。"
+   },
+   "sync_bannerTitle": {
+      "message": "可使用瀏覽器同步"
+   },
+   "sync_deviceCardBody": {
+      "message": "啟用後，每次儲存會在短暫延遲後推送至 browser.storage.sync，且不會阻擋本機儲存。"
+   },
+   "sync_deviceCardTitle": {
+      "message": "同步這部裝置"
+   },
+   "sync_howBody": {
+      "message": "同步使用瀏覽器內建的帳戶同步功能。本機儲存一律優先進行（500 毫秒緩衝）。若已開啟同步，系統會在最後一次儲存約 5 秒後另外執行同步推送，並在此分頁被隱藏時立即送出。同步絕不會阻擋本機儲存；若設定超過瀏覽器的儲存上限，則可能略過同步。"
+   },
+   "sync_howTitle": {
+      "message": "運作方式"
+   },
+   "sync_intro": {
+      "message": "同步會在 browser.storage.sync 中儲存一份壓縮後的設定鏡像。本機儲存仍是資料的最終依據；同步僅為盡力而為，可在每部裝置上個別選用。"
+   },
+   "sync_lastPush": {
+      "message": "上次推送：$TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "上次推送失敗：$REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "你的搜尋引擎、資料夾與集合，會透過瀏覽器內建的帳戶同步功能，鏡射到每一個你登入的瀏覽器——不經任何伺服器，也不犧牲隱私。"
+   },
+   "sync_lockCta": {
+      "message": "了解 Pro"
+   },
+   "sync_lockTitle": {
+      "message": "同步功能將隨 Pro 在 v3.1 推出"
+   },
+   "sync_pushButton": {
+      "message": "推送到所有裝置"
+   },
+   "sync_pushHint": {
+      "message": "立即以這部裝置的設定覆寫已同步的副本。"
+   },
+   "sync_sizeLabel": {
+      "message": "大小："
+   },
+   "sync_sizeValue": {
+      "message": "約 $USED$，上限 $LIMIT$",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "已停用"
+   },
+   "sync_statusEnabled": {
+      "message": "已啟用"
+   },
+   "sync_statusFailed": {
+      "message": "上次推送失敗"
+   },
+   "sync_statusLabel": {
+      "message": "狀態："
+   },
+   "sync_statusPending": {
+      "message": "等待中"
+   },
+   "sync_statusTooLarge": {
+      "message": "資料過大，無法同步"
+   },
+   "sync_title": {
+      "message": "同步"
+   },
+   "sync_toastSkippedBody": {
+      "message": "設定已儲存。因設定資料過大，超出瀏覽器同步限制，已略過同步。"
+   },
+   "sync_toastSkippedTitle": {
+      "message": "已略過同步"
+   },
+   "sync_tooLargeHint": {
+      "message": "你的設定超過同步大小上限。請移除部分搜尋引擎或資料夾以恢復同步。"
+   }
+}

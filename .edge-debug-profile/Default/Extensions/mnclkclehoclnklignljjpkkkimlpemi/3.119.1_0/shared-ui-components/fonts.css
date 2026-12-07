@@ -1,0 +1,54 @@
+/* Font families are prefix with 'Magical' so they don't conflict with variations being used by website under the unprefixed name */
+
+/* DM Sans */
+
+/* latin-ext */
+@font-face {
+  font-family: 'Magical DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(chrome-extension://__MSG_@@extension_id__/assets/fonts/DMSans400latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Magical DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(chrome-extension://__MSG_@@extension_id__/assets/fonts/DMSans400latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Magical DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(chrome-extension://__MSG_@@extension_id__/assets/fonts/DMSans700latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Magical DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(chrome-extension://__MSG_@@extension_id__/assets/fonts/DMSans700latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Urbanist Regular with weight 400 */
+@font-face {
+  font-family: 'Magical Urbanist Regular';
+  font-style: normal;
+  src: url(chrome-extension://__MSG_@@extension_id__/assets/fonts/Urbanist-Regular.woff2) format('woff2');
+}
+
+ /* Urbanist Bold with weight 700 */
+ @font-face {
+  font-family: 'Magical Urbanist Bold';
+  font-style: normal;
+  src: url(chrome-extension://__MSG_@@extension_id__/assets/fonts/Urbanist-Bold.woff2) format('woff2');
+}

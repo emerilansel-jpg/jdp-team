@@ -1,0 +1,4448 @@
+{
+   "aamConfirmButton": {
+      "message": "確認"
+   },
+   "aamEditButton": {
+      "message": "編集"
+   },
+   "aamFieldCityStatePostal": {
+      "message": "市区町村、都道府県、郵便番号"
+   },
+   "aamFieldCountry": {
+      "message": "国"
+   },
+   "aamFieldDateOfBirth": {
+      "message": "生年月日"
+   },
+   "aamFieldEmail": {
+      "message": "メールアドレス"
+   },
+   "aamFieldExternalId": {
+      "message": "外部ID"
+   },
+   "aamFieldFirstLastName": {
+      "message": "氏名"
+   },
+   "aamFieldGender": {
+      "message": "性別"
+   },
+   "aamFieldPhoneNumber": {
+      "message": "電話番号"
+   },
+   "aamInfoDescription": {
+      "message": "自動詳細マッチングでは、メールアドレスや電話番号など、提供された顧客データを使用して、Metaを使用している訪問者とマッチングします。"
+   },
+   "aamNoEditPermissionTooltip": {
+      "message": "編集のアクセス許可がありません。管理者にお問い合わせください"
+   },
+   "aamStepConfirmFieldsDescription": {
+      "message": "送信するフィールドを確認してください"
+   },
+   "aamStepUserActionRequired": {
+      "message": "ユーザーアクションが必要です"
+   },
+   "aboutAdvancedMatchingForWeb": {
+      "message": "ウェブ用の詳細マッチングについて"
+   },
+   "aboutEventSetupTool": {
+      "message": "イベント設定ツールについて"
+   },
+   "acceptedEventsEmpty": {
+      "message": "承認されたイベントはまだありません。"
+   },
+   "acceptedEventsTab": {
+      "message": "承認されたイベント"
+   },
+   "actionAddMissingEventsCtaLabel": {
+      "message": "設定する"
+   },
+   "actionAddMissingEventsDescription": {
+      "message": "足りないイベントを設定に追加することで、広告パフォーマンスと効果測定の精度を簡単に改善できます。"
+   },
+   "actionAddMissingEventsHeader": {
+      "message": "足りないイベントを追加"
+   },
+   "actionAutomatableValueLabel": {
+      "message": "自動化可能"
+   },
+   "actionBigCommerceSignalsSetupCtaLabel": {
+      "message": "開始する"
+   },
+   "actionBigCommerceSignalsSetupDescription": {
+      "message": "BigCommerceストアをMetaにリンクして、ピクセルイベントを送信します。自動化機能がストアにログインし、Metaピクセルをリンクして、イベントが発生していることを確認します。"
+   },
+   "actionBigCommerceSignalsSetupHeader": {
+      "message": "BigCommerceでMetaピクセルを設定"
+   },
+   "actionCAPIGTMProductRecommendationHeader": {
+      "message": "Googleタグマネージャーを通じてデータを安全に共有する"
+   },
+   "actionCAPIGTMSetupDescription": {
+      "message": "これにより、タグの展開と管理が効率化され、コードを変更せずに効率的なイベントトラッキングができるため、マーケティングパフォーマンスが向上します。"
+   },
+   "actionCAPIGTMSetupHeader": {
+      "message": "GoogleタグマネージャでコンバージョンAPIを設定"
+   },
+   "actionCAPIGeneralSetupDescription": {
+      "message": "ウェブサイトで測定されたデータを最大限に活用し、結果の単価を削減できます。"
+   },
+   "actionCAPIGeneralSetupHeader": {
+      "message": "コンバージョンAPIを設定"
+   },
+   "actionCAPISalesforceCRMSetupDescription": {
+      "message": "自動設定を利用すると、正確なリアルタイムのサーバー間イベントトラッキングをシームレスに有効にできるため、顧客インサイトやマーケティングを改善できます。"
+   },
+   "actionCAPISalesforceCRMSetupHeader": {
+      "message": "Salesforce CRMでコンバージョンAPIを設定"
+   },
+   "actionCardDatasetTooltip": {
+      "message": "このデータセットを表示するにはイベントマネージャに移動してください"
+   },
+   "actionCatalogUpsellCtaLabel": {
+      "message": "商品を追加"
+   },
+   "actionCatalogUpsellDescription": {
+      "message": "新しいオーディエンスを引きつけ、その行動や関心に基づいてパーソナライズされたショッピング体験を提供できます。さまざまな広告フォーマットで、検討から購入まで顧客を誘導します。"
+   },
+   "actionCatalogUpsellHeader": {
+      "message": "Metaカタログに商品を追加して、広告パフォーマンスを最大化しましょう"
+   },
+   "actionFixInvalidValueCurrencyDescription": {
+      "message": "ウェブサイト購入イベントの値と通貨のパラメーターが無効な場合、それらを修正することで、正確なレポートとキャンペーンの最適化が可能になります。"
+   },
+   "actionFixInvalidValueCurrencyHeader": {
+      "message": "無効な値と通貨のパラメーターを修正"
+   },
+   "actionFreeCAPIGOneClickDatasetDescription": {
+      "message": "このデータセットを、Metaを通じてコンバージョンAPIにリンクします。これにより、Metaピクセルと連携してウェブイベントをMetaサーバーサイドに送信し、より持続的なパフォーマンスを実現できます。"
+   },
+   "actionFreeCAPIGOneClickDescription": {
+      "message": "新しいデータセットと既存のデータセットをすべて、Metaを通じてコンバージョンAPIにリンクします。これにより、Metaピクセルと連携してウェブイベントをMetaサーバーサイドに送信し、より持続的なパフォーマンスを実現できます。"
+   },
+   "actionFreeCAPIGOneClickHeader": {
+      "message": "Metaを利用してコンバージョンAPIを設定する"
+   },
+   "actionFreeCAPIGOneClickTooltip": {
+      "message": "クリックすると、このビジネスでMetaのホスティングによるサーバーサイドイベント配信が有効になります。これは、後でイベントマネージャで変更できます。"
+   },
+   "actionFreeCAPIGOneClickTooltipAccountOwned": {
+      "message": "クリックすると、このデータセットでMetaのホスティングによるサーバーサイドイベント配信が有効になります。これは、後でイベントマネージャで変更できます。"
+   },
+   "actionFreeCAPIGOneClickValueLift": {
+      "message": "結果の単価を17.8%削減"
+   },
+   "actionFreeCAPIGOneClickViewDetails": {
+      "message": "詳細を見る"
+   },
+   "actionFreeCAPIGScopedOptInTooltip": {
+      "message": "クリックすると、該当するデータセットでMetaのホスティングによるサーバーサイドイベント配信が有効になります。これは、後でビジネスマネージャで変更できます。"
+   },
+   "actionInstallFacebookForWooCommerceCtaLabel": {
+      "message": "開始する"
+   },
+   "actionInstallFacebookForWooCommercePluginDescription": {
+      "message": "Meta for WooCommerceを使用すると、ストアとFacebook、Instagram、WhatsAppの同期が維持されます。管理の手間を減らして、ビジネスに時間を使えるようになります。"
+   },
+   "actionInstallFacebookForWooCommercePluginHeader": {
+      "message": "Meta for WooCommerceプラグインをインストール"
+   },
+   "actionInstallFacebookForWooCommercePluginSubtitle": {
+      "message": "時間を節約しながら、適切な人に適切な商品を表示できます。"
+   },
+   "actionSetupMamAamDescription": {
+      "message": "詳細マッチングにより広告のコンバージョンが増加し、リマーケティングキャンペーンでより多くの人にリーチできます。"
+   },
+   "actionSetupMamAamHeader": {
+      "message": "詳細マッチングを設定"
+   },
+   "actionShopifyProductSyncCtaLabel": {
+      "message": "開始する"
+   },
+   "actionShopifyProductSyncDescription": {
+      "message": "このページの一部のコンテンツIDは、カタログ内の商品と一致しません。Shopifyの商品同期を使用して、不足している商品を追加してください。"
+   },
+   "actionShopifyProductSyncHeader": {
+      "message": "不足している商品をShopifyから同期"
+   },
+   "actionSignalsGatewayGTMSetupDescription": {
+      "message": "これにより、サーバー間のイベントをリアルタイムかつ正確にトラッキングして、顧客インサイトとマーケティングを改善できます。"
+   },
+   "actionSignalsGatewayGTMSetupHeader": {
+      "message": "GoogleタグマネージャでSignals Gateway Pixelを設定"
+   },
+   "actionSurfaceCanceling": {
+      "message": "Meta広告データヘルプツールが自動化をキャンセルしています"
+   },
+   "actionSurfaceChooseOption": {
+      "message": "次へ進むには、サイドパネルでオプションを選択してください。"
+   },
+   "actionSurfaceChooseSalesforcePreference": {
+      "message": "Salesforceの機会の対応方法を選択してください。"
+   },
+   "actionSurfaceCompleteForm": {
+      "message": "次へ進むには、サイドパネルで必要な詳細を入力してください。"
+   },
+   "actionSurfaceEnterWordPressAdminUrl": {
+      "message": "次へ進むには、WordPress管理者URLを入力してください。"
+   },
+   "actionSurfaceFailed": {
+      "message": "Meta広告データヘルプツールの自動化でエラーが発生しました"
+   },
+   "actionSurfaceInputRequired": {
+      "message": "Meta広告データヘルプツールは一時停止されており、入力が必要です。クリックして、必要な入力を確認してください。"
+   },
+   "actionSurfaceInterrupted": {
+      "message": "Meta広告データヘルプツールの自動化が中断されました"
+   },
+   "actionSurfaceMapFields": {
+      "message": "次へ進むには、サイドパネルで必須項目をマッピングしてください。"
+   },
+   "actionSurfacePaused": {
+      "message": "Meta広告データヘルプツールの自動化は一時停止中です"
+   },
+   "actionSurfacePixelDetected": {
+      "message": "Metaピクセルが検出されました"
+   },
+   "actionSurfacePixelEvents": {
+      "message": "Metaピクセルイベントが検出されました: $1"
+   },
+   "actionSurfaceRetryRequired": {
+      "message": "Meta広告データヘルプツールで再試行またはキャンセルが必要です"
+   },
+   "actionSurfaceReviewOAuth": {
+      "message": "リンクを再試行するかキャンセルするかを選択してください。"
+   },
+   "actionSurfaceRunning": {
+      "message": "Meta広告データヘルプツールの自動化は実行中です"
+   },
+   "actionUpdateFacebookForWooCommerceCtaLabel": {
+      "message": "プラグインをアップデート"
+   },
+   "actionUpdateFacebookForWooCommercePluginDescription": {
+      "message": "今すぐアップデートすると、最新の改善を利用できます。また、引き続きストアをFacebook、Instagram、WhatsAppとスムーズに同期できます。"
+   },
+   "actionUpdateFacebookForWooCommercePluginHeader": {
+      "message": "Meta for WooCommerceプラグインをアップデート"
+   },
+   "actionUpdateFacebookForWooCommercePluginSubtitle": {
+      "message": "プラグインの新しいバージョンの準備ができました。"
+   },
+   "actionWixSignalsSetupCtaLabel": {
+      "message": "開始する"
+   },
+   "actionWixSignalsSetupDescription": {
+      "message": "WixウェブサイトをMetaにリンクして、ピクセルイベントを送信します。自動化機能がWixにログインし、ピクセルをリンクして、イベントが機能していることを確認します。"
+   },
+   "actionWixSignalsSetupHeader": {
+      "message": "WixでMetaピクセルを設定"
+   },
+   "actionWooCommerceSetupDescription": {
+      "message": "Meta for WooCommerceプラグインをインストールまたはアップデートすると、WooCommerceストアをMetaにリンクして商品を同期できます。"
+   },
+   "actionWooCommerceSetupHeader": {
+      "message": "Meta for WooCommerceを設定する"
+   },
+   "addMissingEventsAddEventsButton": {
+      "message": "イベントを追加"
+   },
+   "addMissingEventsCancel": {
+      "message": "キャンセル"
+   },
+   "addMissingEventsCardConsent": {
+      "message": "有効にすると、Metaがあなたのウェブサイトで[標準イベント]($1)を自動的に追加・管理することに同意するものとします。イベントの確認やこの機能のオフは[こちら]($2)でいつでもできます。"
+   },
+   "addMissingEventsCardConsentMiddle": {
+      "message": "ウェブサイトに追加します。イベントの確認やこの機能のオフはいつでもできます"
+   },
+   "addMissingEventsCardConsentPrefix": {
+      "message": "オンにすると、次のイベントの追加と管理をAIに許可するものとします:"
+   },
+   "addMissingEventsCardDatasetLabel": {
+      "message": "データセット:"
+   },
+   "addMissingEventsCardDetectionDescription": {
+      "message": "この機能は、ウェブサイトで標準イベントを検出して、Metaにこれらのイベントを安全に送信します。"
+   },
+   "addMissingEventsCardEditButton": {
+      "message": "編集"
+   },
+   "addMissingEventsCardEnableAllButton": {
+      "message": "オンにする"
+   },
+   "addMissingEventsCardEnableButton": {
+      "message": "有効にする"
+   },
+   "addMissingEventsCardEnabledSuccessTitle": {
+      "message": "自動イベントが有効になりました"
+   },
+   "addMissingEventsCardEnablingLoadingTitle": {
+      "message": "自動イベントを有効にしています…"
+   },
+   "addMissingEventsCardHeader": {
+      "message": "自動イベントを有効にして、広告の結果を改善しましょう"
+   },
+   "addMissingEventsCardHereLink": {
+      "message": "こちら"
+   },
+   "addMissingEventsCardRecommendedHeader": {
+      "message": "推奨イベントを自動的に追加する"
+   },
+   "addMissingEventsCardReviewAllEventsLink": {
+      "message": "$1イベントをすべて確認"
+   },
+   "addMissingEventsCardReviewAllEventsSuffix": {
+      "message": "イベントマネージャで"
+   },
+   "addMissingEventsCardReviewButton": {
+      "message": "確認"
+   },
+   "addMissingEventsCardStandardEventsLink": {
+      "message": "標準イベント"
+   },
+   "addMissingEventsCardSuggestedEventsMore": {
+      "message": "他$1件"
+   },
+   "addMissingEventsCardSuggestedEventsTooltipHeader": {
+      "message": "おすすめのイベント"
+   },
+   "addMissingEventsDescription": {
+      "message": "自動イベントは、ウェブサイトで標準イベントを検出して、Metaにこれらのイベントを安全に送信します。"
+   },
+   "addMissingEventsHeader": {
+      "message": "足りないイベントを追加"
+   },
+   "addMissingEventsMoreDatasets": {
+      "message": "他$1件のデータセット"
+   },
+   "addMissingEventsNextSteps": {
+      "message": "次のステップ"
+   },
+   "addMissingEventsPotentialBadge": {
+      "message": "CPRの1%削減の可能性"
+   },
+   "addMissingEventsReviewConfirmButton": {
+      "message": "確認して設定"
+   },
+   "addMissingEventsReviewConsent": {
+      "message": "自動イベントを有効にすると、Metaがあなたのウェブサイトで[標準イベント]($1)を自動的に追加・管理することに同意するものとします。イベントの確認やこの機能のオフは[こちら]($2)でいつでもできます。"
+   },
+   "addMissingEventsReviewDatasetsHeader": {
+      "message": "適用するデータセットを選択"
+   },
+   "addMissingEventsReviewEnableError": {
+      "message": "選択されたデータセットで自動イベントをオンにできませんでした。もう一度実行してください。"
+   },
+   "addMissingEventsReviewTitle": {
+      "message": "推奨イベントを自動的に承認する"
+   },
+   "addMissingEventsSetUpForMe": {
+      "message": "自動で設定"
+   },
+   "addMissingEventsSubtitle": {
+      "message": "足りないピクセルイベントを追加して、コンバージョンイベントのトラッキングと最適化を開始し、広告の成果を改善しましょう。"
+   },
+   "addMissingEventsTimeEstimate": {
+      "message": "\u003C 1分未満"
+   },
+   "add_more_label": {
+      "message": "さらに追加"
+   },
+   "additionalRecommendation": {
+      "message": "その他のおすすめ"
+   },
+   "additionalRecommendations": {
+      "message": "その他のおすすめ"
+   },
+   "agenticActionAskUserSelect": {
+      "message": "選択を求める"
+   },
+   "agenticActionBcVerifyPixelFire": {
+      "message": "ピクセルが機能していることを確認します"
+   },
+   "agenticActionBcVerifyPixelFireActive": {
+      "message": "ピクセルが機能していることを確認しています"
+   },
+   "agenticActionBcVerifyPixelFirePast": {
+      "message": "ピクセルが機能していることを確認しました"
+   },
+   "agenticActionCaptureDropdown": {
+      "message": "$1からドロップダウンオプションをキャプチャ"
+   },
+   "agenticActionCaptureDropdownActive": {
+      "message": "$1からドロップダウンオプションをキャプチャしています"
+   },
+   "agenticActionCaptureDropdownPast": {
+      "message": "$1からドロップダウンオプションをキャプチャしました"
+   },
+   "agenticActionCaptureStoreAsDetail": {
+      "message": "$1として保存"
+   },
+   "agenticActionClick": {
+      "message": "$1をクリック"
+   },
+   "agenticActionClickActive": {
+      "message": "$1をクリックしています"
+   },
+   "agenticActionClickPast": {
+      "message": "$1をクリックしました"
+   },
+   "agenticActionCloseTab": {
+      "message": "タブ$1を閉じる"
+   },
+   "agenticActionCloseTabActive": {
+      "message": "$1を閉じています"
+   },
+   "agenticActionCloseTabPast": {
+      "message": "$1を閉じました"
+   },
+   "agenticActionCopyMatchDetail": {
+      "message": "$1と一致"
+   },
+   "agenticActionCopyMatchingText": {
+      "message": "一致するテキストをキャッシュ$1にコピー"
+   },
+   "agenticActionCopyMatchingTextActive": {
+      "message": "一致するテキストをキャッシュ$1にコピー中です"
+   },
+   "agenticActionCopyMatchingTextPast": {
+      "message": "一致するテキストをキャッシュ$1にコピーしました"
+   },
+   "agenticActionCopyTextFromTarget": {
+      "message": "$1のテキストをキャッシュ$2にコピー"
+   },
+   "agenticActionCopyTextFromTargetActive": {
+      "message": "$1のテキストをキャッシュ$2にコピー中です"
+   },
+   "agenticActionCopyTextFromTargetPast": {
+      "message": "$1のテキストをキャッシュ$2にコピーしました"
+   },
+   "agenticActionCopyVisibleText": {
+      "message": "表示されているテキストをキャッシュ$1にコピー"
+   },
+   "agenticActionCopyVisibleTextActive": {
+      "message": "表示されているテキストをキャッシュ$1にコピー中です"
+   },
+   "agenticActionCopyVisibleTextPast": {
+      "message": "表示されているテキストをキャッシュ$1にコピーしました"
+   },
+   "agenticActionGetDropdownOptions": {
+      "message": "$1からオプションを読み取る"
+   },
+   "agenticActionGoToUrl": {
+      "message": "$1に移動"
+   },
+   "agenticActionHover": {
+      "message": "$1にポインターを重ねる"
+   },
+   "agenticActionLcGenerateCapiAccessToken": {
+      "message": "アクセストークンを生成"
+   },
+   "agenticActionLcGenerateCapiAccessTokenActive": {
+      "message": "アクセストークンの生成"
+   },
+   "agenticActionLcGenerateCapiAccessTokenPast": {
+      "message": "アクセストークンを生成しました"
+   },
+   "agenticActionMultiClick": {
+      "message": "$1件の要素をクリック"
+   },
+   "agenticActionMultiClickActive": {
+      "message": "$1件の要素をクリックしています"
+   },
+   "agenticActionMultiClickPast": {
+      "message": "$1件の要素をクリックしました"
+   },
+   "agenticActionNeededTitle": {
+      "message": "アクションが必要"
+   },
+   "agenticActionOpenNewTab": {
+      "message": "新しいタブを開く"
+   },
+   "agenticActionOpenPage": {
+      "message": "新しいページを開く"
+   },
+   "agenticActionOpenPageActive": {
+      "message": "新しいページを開いています"
+   },
+   "agenticActionOpenPagePast": {
+      "message": "新しいページを開きました"
+   },
+   "agenticActionOpenRelativePath": {
+      "message": "相対パスを開く"
+   },
+   "agenticActionOpenRelativePathActive": {
+      "message": "相対パスを開いています"
+   },
+   "agenticActionOpenRelativePathPast": {
+      "message": "相対パスを開きました"
+   },
+   "agenticActionOpenTab": {
+      "message": "タブを開いて$1にアクセス"
+   },
+   "agenticActionOpenTabActive": {
+      "message": "新しいタブを開いています"
+   },
+   "agenticActionOpenTabDestinationDetail": {
+      "message": "リンク先: $1"
+   },
+   "agenticActionOpenTabPast": {
+      "message": "新しいタブを開きました"
+   },
+   "agenticActionPaste": {
+      "message": "$1に貼り付け"
+   },
+   "agenticActionPasteSourceDetail": {
+      "message": "ソースキャッシュ: $1"
+   },
+   "agenticActionPasteText": {
+      "message": "保存済みのテキストを$1に貼り付け"
+   },
+   "agenticActionPasteTextActive": {
+      "message": "保存済みのテキストを$1に貼り付けています"
+   },
+   "agenticActionPasteTextPast": {
+      "message": "保存済みテキストを$1に貼り付けました"
+   },
+   "agenticActionReloadPage": {
+      "message": "ページを再読み込み"
+   },
+   "agenticActionReloadPageActive": {
+      "message": "ページを再読み込みしています"
+   },
+   "agenticActionReloadPagePast": {
+      "message": "ページを再読み込みしました"
+   },
+   "agenticActionScrollBottom": {
+      "message": "下までスクロール"
+   },
+   "agenticActionScrollBottomActive": {
+      "message": "ページの一番下までスクロールしています"
+   },
+   "agenticActionScrollBottomPast": {
+      "message": "ページの一番下までスクロールしました"
+   },
+   "agenticActionScrollElementPercent": {
+      "message": "$1を$2%までスクロール"
+   },
+   "agenticActionScrollIntoViewDetail": {
+      "message": "画面外の要素に対してアクションを実行する前にスクロールします。"
+   },
+   "agenticActionScrollPercent": {
+      "message": "$1%までスクロール"
+   },
+   "agenticActionScrollPercentActive": {
+      "message": "$1を$2までスクロールしています"
+   },
+   "agenticActionScrollPercentPage": {
+      "message": "ページ"
+   },
+   "agenticActionScrollPercentPast": {
+      "message": "$1を$2までスクロールしました"
+   },
+   "agenticActionScrollTo": {
+      "message": "$1までスクロール"
+   },
+   "agenticActionScrollToActive": {
+      "message": "$1までスクロールしています"
+   },
+   "agenticActionScrollToPast": {
+      "message": "$1までスクロールしました"
+   },
+   "agenticActionScrollTop": {
+      "message": "トップにスクロール"
+   },
+   "agenticActionScrollTopActive": {
+      "message": "ページの一番上までスクロールしています"
+   },
+   "agenticActionScrollTopPast": {
+      "message": "ページの一番上までスクロールしました"
+   },
+   "agenticActionSelect": {
+      "message": "$2で$1を選択"
+   },
+   "agenticActionSelectActive": {
+      "message": "$2で$1を選択しています"
+   },
+   "agenticActionSelectPast": {
+      "message": "$2で$1を選択しました"
+   },
+   "agenticActionSfAskOpportunityPreference": {
+      "message": "商談トラッキングについて尋ねる"
+   },
+   "agenticActionSfAskOpportunityPreferenceActive": {
+      "message": "商談トラッキングについて尋ねています"
+   },
+   "agenticActionSfAskOpportunityPreferencePast": {
+      "message": "商談トラッキングについて尋ねました"
+   },
+   "agenticActionSfConfirmFieldMappings": {
+      "message": "フィールドのマッピングを確認"
+   },
+   "agenticActionSfConfirmFieldMappingsActive": {
+      "message": "フィールドのマッピングを確認しています"
+   },
+   "agenticActionSfConfirmFieldMappingsPast": {
+      "message": "フィールドマッピングを確認しました"
+   },
+   "agenticActionSfGetFieldMappings": {
+      "message": "おすすめのフィールドマッピングを取得"
+   },
+   "agenticActionSfGetFieldMappingsActive": {
+      "message": "おすすめのフィールドマッピングを取得しています"
+   },
+   "agenticActionSfGetFieldMappingsPast": {
+      "message": "おすすめのフィールドマッピングを取得しました"
+   },
+   "agenticActionSfMutateWebhookIntegration": {
+      "message": "Webhook連携を設定"
+   },
+   "agenticActionSfMutateWebhookIntegrationActive": {
+      "message": "Webhook連携を設定しています"
+   },
+   "agenticActionSfMutateWebhookIntegrationPast": {
+      "message": "Webhook連携を設定"
+   },
+   "agenticActionSwitchTab": {
+      "message": "タブ$1に切り替える"
+   },
+   "agenticActionSwitchTabActive": {
+      "message": "$1に切り替えています"
+   },
+   "agenticActionSwitchTabPast": {
+      "message": "$1に切り替えました"
+   },
+   "agenticActionTypeInto": {
+      "message": "$1に入力"
+   },
+   "agenticActionTypeIntoActive": {
+      "message": "$1に入力しています"
+   },
+   "agenticActionTypeIntoPast": {
+      "message": "$1に入力しました"
+   },
+   "agenticActionWaitForPageUpdate": {
+      "message": "ページが更新されるまで待機"
+   },
+   "agenticActionWcClickGetStarted": {
+      "message": "利用開始"
+   },
+   "agenticActionWcEnsureWordpressAdminUrl": {
+      "message": "WordPress管理者URLを確認"
+   },
+   "agenticActionWcOAuthStatus": {
+      "message": "リンクステータスを確認"
+   },
+   "agenticActionWcOpenWordpressAdminTab": {
+      "message": "WordPress管理画面を開きます"
+   },
+   "agenticActionWcPluginStatus": {
+      "message": "プラグインのステータスを確認"
+   },
+   "agenticActionWcStartFbeOauthAndWait": {
+      "message": "Metaアセットのリンクを開始"
+   },
+   "agenticActionWcWaitFbeOauthComplete": {
+      "message": "接続が完了するまで待機"
+   },
+   "agenticActionWixVerifyPixelFire": {
+      "message": "ピクセルが機能していることを確認します"
+   },
+   "agenticActionWixVerifyPixelFireActive": {
+      "message": "ピクセルが機能していることを確認しています"
+   },
+   "agenticActionWixVerifyPixelFirePast": {
+      "message": "ピクセルが機能していることを確認しました"
+   },
+   "agenticAskUserSelectDescriptionFallback": {
+      "message": "次へ進むにはオプションを選択してください。"
+   },
+   "agenticAskUserSelectFieldLabel": {
+      "message": "オプション"
+   },
+   "agenticAskUserSelectPlaceholder": {
+      "message": "オプションを選択"
+   },
+   "agenticConnectionFailed": {
+      "message": "再接続できません。ページを更新してください。"
+   },
+   "agenticConnectionReconnecting": {
+      "message": "接続が切断されました。再接続中です...($1/$2)"
+   },
+   "agenticDefaultWaitPrompt": {
+      "message": "リクエストされたアクションを完了してください。"
+   },
+   "agenticElementNameOnly": {
+      "message": "「$1」"
+   },
+   "agenticElementNounAccordion": {
+      "message": "アコーディオン"
+   },
+   "agenticElementNounBanner": {
+      "message": "バナー"
+   },
+   "agenticElementNounButton": {
+      "message": "ボタン"
+   },
+   "agenticElementNounCard": {
+      "message": "カード"
+   },
+   "agenticElementNounCell": {
+      "message": "セル"
+   },
+   "agenticElementNounCheckbox": {
+      "message": "チェックボックス"
+   },
+   "agenticElementNounChip": {
+      "message": "チップ"
+   },
+   "agenticElementNounDialog": {
+      "message": "ダイアログ"
+   },
+   "agenticElementNounDropdown": {
+      "message": "ドロップダウン"
+   },
+   "agenticElementNounElement": {
+      "message": "要素"
+   },
+   "agenticElementNounFileInput": {
+      "message": "ファイル入力"
+   },
+   "agenticElementNounImage": {
+      "message": "画像"
+   },
+   "agenticElementNounInputField": {
+      "message": "入力フィールド"
+   },
+   "agenticElementNounItem": {
+      "message": "アイテム"
+   },
+   "agenticElementNounLink": {
+      "message": "リンク"
+   },
+   "agenticElementNounMenu": {
+      "message": "メニュー"
+   },
+   "agenticElementNounOption": {
+      "message": "オプション"
+   },
+   "agenticElementNounPanel": {
+      "message": "パネル"
+   },
+   "agenticElementNounRadioButton": {
+      "message": "ラジオボタン"
+   },
+   "agenticElementNounRow": {
+      "message": "行"
+   },
+   "agenticElementNounStep": {
+      "message": "ステップ"
+   },
+   "agenticElementNounSubmitButton": {
+      "message": "送信ボタン"
+   },
+   "agenticElementNounTab": {
+      "message": "タブ"
+   },
+   "agenticElementNounTextArea": {
+      "message": "テキストエリア"
+   },
+   "agenticElementNounTile": {
+      "message": "タイル"
+   },
+   "agenticElementNounToggle": {
+      "message": "切り替え"
+   },
+   "agenticElementWithName": {
+      "message": "「$1」$2"
+   },
+   "agenticErrorApi": {
+      "message": "AIサービスに接続できません。再試行しますか？"
+   },
+   "agenticErrorProhibitedSite": {
+      "message": "この自動化をこのウェブサイトで続けることができません。ページコンテンツは送信されませんでした。"
+   },
+   "agenticErrorRateLimit": {
+      "message": "AIサービスは混雑中です。しばらくしてから、もう一度お試しください。"
+   },
+   "agenticErrorTimeout": {
+      "message": "AIの応答に、通常より時間がかかっています。再試行しますか？"
+   },
+   "agenticErrorTitle": {
+      "message": "エラー"
+   },
+   "agenticErrorUnknown": {
+      "message": "エラーが発生しました。再試行しますか？"
+   },
+   "agenticErrorUrlCheckUnavailable": {
+      "message": "ウェブサイトのセーフティチェックを完了できませんでした。もう一度実行してください。"
+   },
+   "agenticNavigationPageLoadFailed": {
+      "message": "ページを読み込めませんでした。再試行中..."
+   },
+   "agenticNavigationReorienting": {
+      "message": "ページが予期せず移動しました。方向を再設定しています..."
+   },
+   "agenticPleaseCompleteAction": {
+      "message": "次へ進むにはアクションを完了してください"
+   },
+   "agenticReconnectNow": {
+      "message": "今すぐ再接続"
+   },
+   "agenticResyncWithPage": {
+      "message": "ページと再同期"
+   },
+   "agenticScrollPercentFallback": {
+      "message": "リクエストされたポイント"
+   },
+   "agenticSessionCanceled": {
+      "message": "キャンセル済み"
+   },
+   "agenticSetupIncompleteDescription": {
+      "message": "設定は完了前に停止されました。自動化の概要をチェックして、設定が完了している項目を確認してください。"
+   },
+   "agenticStartSetupAgain": {
+      "message": "設定を再開"
+   },
+   "agenticTabFallbackById": {
+      "message": "タブ$1"
+   },
+   "agenticTabFallbackSelected": {
+      "message": "選択済みのタブ"
+   },
+   "agenticThinking": {
+      "message": "考え中…"
+   },
+   "agenticTryAgain": {
+      "message": "もう一度実行"
+   },
+   "agenticVerbClick": {
+      "message": "クリック"
+   },
+   "agenticVerbCopyText": {
+      "message": "テキストをコピー"
+   },
+   "agenticVerbEnterText": {
+      "message": "テキストを入力"
+   },
+   "agenticVerbPasteText": {
+      "message": "テキストを貼り付け"
+   },
+   "agenticVerbReadDropdown": {
+      "message": "ドロップダウンオプションを読み取る"
+   },
+   "agenticVerbScrollToElement": {
+      "message": "要素までスクロール"
+   },
+   "agenticVerbSelectOption": {
+      "message": "オプションを選択"
+   },
+   "agenticViewHelpArticle": {
+      "message": "ヘルプ記事を見る"
+   },
+   "agenticWaitingForAction": {
+      "message": "アクションの完了待ち…"
+   },
+   "allRecommendationsHeader": {
+      "message": "すべての推奨事項"
+   },
+   "attentionCardBody": {
+      "message": "対応するまで、自動化は一時停止されます。"
+   },
+   "attentionCardTitle": {
+      "message": "Meta広告データヘルプツールに情報を入力する必要があります"
+   },
+   "automatableBadge": {
+      "message": "自動"
+   },
+   "automationDismiss": {
+      "message": "閉じる"
+   },
+   "automationFlowCompleteTitle": {
+      "message": "Googleタグマネージャーを設定"
+   },
+   "automationHydrationCanceled": {
+      "message": "この自動化は、完了前にキャンセルされました。"
+   },
+   "automationHydrationChecking": {
+      "message": "自動化ステータスをチェックしています…"
+   },
+   "automationHydrationComplete": {
+      "message": "この自動化は完了しました。保存されたレポートはMeta広告データヘルプツールで引き続き利用できます。"
+   },
+   "automationHydrationFailed": {
+      "message": "この自動化は、完了前に停止しました。"
+   },
+   "automationHydrationInterrupted": {
+      "message": "この自動化は中断されました。再試行する前に、最新の進捗状況をご確認ください。"
+   },
+   "automationHydrationNeedsConfirmation": {
+      "message": "この自動化は、外部サービスを変更した可能性のあるステップ中に中断されました。再開する前にサービスを確認してください。"
+   },
+   "automationHydrationRestoring": {
+      "message": "最新の自動化の進捗状況を復元しています…"
+   },
+   "automationHydrationRetryable": {
+      "message": "この自動化は変更が行われる前に中断されました。再開できます。"
+   },
+   "automationHydrationSucceeded": {
+      "message": "この自動化は正常に完了しました。"
+   },
+   "automationReportUnavailable": {
+      "message": "この自動化のレポートは利用できなくなりました。"
+   },
+   "automationReviewDetails": {
+      "message": "詳細を見る"
+   },
+   "automationRunningElsewhereDescription": {
+      "message": "そのウィンドウでMeta広告データヘルプツールを開き、進捗を確認するか、対応してください。"
+   },
+   "automationRunningElsewhereTitle": {
+      "message": "自動化は別のウィンドウで実行中です"
+   },
+   "automationSuccessFeedbackCommentPlaceholder": {
+      "message": "任意: コメントを追加"
+   },
+   "automationSuccessFeedbackFallbackName": {
+      "message": "自動化"
+   },
+   "automationSuccessFeedbackPromptTitle": {
+      "message": "この結果はどうだった？"
+   },
+   "automationSuccessFeedbackStarLabel": {
+      "message": "星評価"
+   },
+   "automationSuccessFeedbackSubmitError": {
+      "message": "フィードバックを送信できませんでした"
+   },
+   "automationSuccessNegativeFeedbackTitle": {
+      "message": "ご意見をお聞かせください"
+   },
+   "automationSuccessPositiveFeedbackTitle": {
+      "message": "レビューを書く"
+   },
+   "automationSuccessReviewOnChromeWebStoreLink": {
+      "message": "Chromeウェブストアでレビュー"
+   },
+   "automationSuccessReviewOnEdgeAddOnsLink": {
+      "message": "Microsoft Edgeアドオンでレビュー"
+   },
+   "automationSuccessSentimentNegativeLabel": {
+      "message": "うまくいかなかった"
+   },
+   "automationSuccessSentimentPositiveLabel": {
+      "message": "うまくいった"
+   },
+   "automationSuccessSentimentQuestion": {
+      "message": "どうでしたか？"
+   },
+   "automationSuccessWriteFeedbackLink": {
+      "message": "ご意見・ご感想をお聞かせください"
+   },
+   "automationTabGroupClosed": {
+      "message": "[自動化]タブグループが閉じられたため、自動化が停止されました。"
+   },
+   "backgroundPopupActionFailed": {
+      "message": "そのアクションを完了できませんでした。もう一度実行してください。"
+   },
+   "backgroundPopupGoToAutomation": {
+      "message": "サイドパネルを開く"
+   },
+   "backgroundPopupInputBody": {
+      "message": "サイドパネルで対応するまで、自動化は一時停止されます。"
+   },
+   "backgroundPopupNeedsInput": {
+      "message": "一時停止 – あなたの入力待ち"
+   },
+   "backgroundPopupNotNow": {
+      "message": "後で"
+   },
+   "bigCommerceIntroStep1SubA": {
+      "message": "**login.bigcommerce.com**でBigCommerceのログインページを開きます"
+   },
+   "bigCommerceIntroStep1SubB": {
+      "message": "ストアのBigCommerce管理画面にログインします"
+   },
+   "bigCommerceIntroStep1Title": {
+      "message": "BigCommerceにログイン"
+   },
+   "bigCommerceIntroStep2SubA": {
+      "message": "**[設定]**、**[データソリューション]**の順に移動します"
+   },
+   "bigCommerceIntroStep2SubB": {
+      "message": "**[Metaピクセル]**の横にある**[リンクする]**をクリックします"
+   },
+   "bigCommerceIntroStep2SubC": {
+      "message": "ビジネス、広告アカウント、ピクセルを選択して、**[完了]**をクリックします"
+   },
+   "bigCommerceIntroStep2Title": {
+      "message": "Metaピクセルをリンク"
+   },
+   "bigCommercePreflightAdAccountLabel": {
+      "message": "広告アカウント"
+   },
+   "bigCommercePreflightAlreadyRunning": {
+      "message": "別のウィンドウで設定がすでに実行中です。別の設定を開始する前に、最初の設定を完了するかキャンセルしてください。"
+   },
+   "bigCommercePreflightBusinessLabel": {
+      "message": "ビジネス"
+   },
+   "bigCommercePreflightConfirmHeading": {
+      "message": "設定を確認"
+   },
+   "bigCommercePreflightContinueNoLaunch": {
+      "message": "この設定はアクティブではなくなりました。もう一度最初から実行してください。"
+   },
+   "bigCommercePreflightDatasetLabel": {
+      "message": "データセット"
+   },
+   "bigCommercePreflightPartialChoices": {
+      "message": "一部のMetaアセットを読み込めなかったため、一部の選択肢が表示されていません。続ける場合は、残りを後で設定します。"
+   },
+   "bigCommercePreflightStartCta": {
+      "message": "BigCommerceの設定を開始"
+   },
+   "bigCommercePreflightUnavailable": {
+      "message": "設定の選択内容を読み込めませんでした。この設定をキャンセルして、もう一度お試しください。"
+   },
+   "business_scope_selector_ad_account_id": {
+      "message": "広告アカウントID: $1"
+   },
+   "business_scope_selector_business_assets": {
+      "message": "ビジネスアセット"
+   },
+   "business_scope_selector_business_id": {
+      "message": "ビジネスID: $1"
+   },
+   "business_scope_selector_child_error": {
+      "message": "このビジネスの広告アカウントを読み込めませんでした。"
+   },
+   "business_scope_selector_empty_assets": {
+      "message": "このビジネスには利用可能な広告アカウントがありません。"
+   },
+   "business_scope_selector_empty_root": {
+      "message": "利用可能なビジネスまたは広告アカウントがありません。"
+   },
+   "business_scope_selector_empty_search": {
+      "message": "一致するビジネスまたは広告アカウントは見つかりません"
+   },
+   "business_scope_selector_label": {
+      "message": "ビジネスまたは広告アカウント"
+   },
+   "business_scope_selector_placeholder": {
+      "message": "ビジネスまたは広告アカウントを選択"
+   },
+   "business_scope_selector_retry": {
+      "message": "もう一度試す"
+   },
+   "business_scope_selector_root_error": {
+      "message": "ビジネスと広告アカウントを読み込めませんでした。"
+   },
+   "business_scope_selector_search_placeholder": {
+      "message": "ビジネスと広告アカウントを検索"
+   },
+   "buttonLoading": {
+      "message": "読み込み中"
+   },
+   "buttonStartEventSetupTool": {
+      "message": "イベントを設定"
+   },
+   "buttonTroubleshootPixel": {
+      "message": "ピクセルのトラブルシューティング"
+   },
+   "cancelAutomationCancelButton": {
+      "message": "自動化をキャンセル"
+   },
+   "cancelAutomationCancellingButton": {
+      "message": "キャンセル中..."
+   },
+   "cancelAutomationFeedbackOtherPlaceholder": {
+      "message": "さらに詳しく入力してください"
+   },
+   "cancelAutomationFeedbackQuestion": {
+      "message": "停止した理由をお聞かせください。"
+   },
+   "cancelAutomationFeedbackReasonChangesOrDataAccess": {
+      "message": "変更やデータへのアクセスが心配"
+   },
+   "cancelAutomationFeedbackReasonContinueLater": {
+      "message": "後で続ける"
+   },
+   "cancelAutomationFeedbackReasonNeedsAccessOrApproval": {
+      "message": "アクセス許可または承認が必要"
+   },
+   "cancelAutomationFeedbackReasonNoLongerNeedsSetup": {
+      "message": "この設定は必要なくなった"
+   },
+   "cancelAutomationFeedbackReasonOther": {
+      "message": "その他"
+   },
+   "cancelAutomationFeedbackReasonPreferManualControl": {
+      "message": "手動で設定したい"
+   },
+   "cancelAutomationFeedbackReasonSomethingNotWorking": {
+      "message": "エラーが発生した"
+   },
+   "cancelAutomationFeedbackReasonTakingTooLong": {
+      "message": "時間がかかりすぎる"
+   },
+   "cancelAutomationFeedbackSkipButton": {
+      "message": "スキップ"
+   },
+   "cancelAutomationFromVerificationCancelButton": {
+      "message": "自動化をキャンセル"
+   },
+   "cancelAutomationFromVerificationMessage": {
+      "message": "このアクションのステータスを確認できませんでした。自動化をキャンセルして手動で設定してください。"
+   },
+   "cancelAutomationFromVerificationTitle": {
+      "message": "自動化をキャンセル"
+   },
+   "cancelAutomationFromVerificationTryAgainButton": {
+      "message": "もう一度実行"
+   },
+   "cancelAutomationResumeButton": {
+      "message": "自動化を再開"
+   },
+   "cancelAutomationTitle": {
+      "message": "自動化を閉じてキャンセルしますか？"
+   },
+   "cancelSetupCancelButton": {
+      "message": "設定をキャンセル"
+   },
+   "cancelSetupResumeButton": {
+      "message": "設定を再開"
+   },
+   "cancelSetupTitle": {
+      "message": "設定を閉じてキャンセルしますか？"
+   },
+   "capiFieldCity": {
+      "message": "市区町村"
+   },
+   "capiFieldClickId": {
+      "message": "クリックID"
+   },
+   "capiFieldCountry": {
+      "message": "国"
+   },
+   "capiFieldDateOfBirth": {
+      "message": "生年月日"
+   },
+   "capiFieldEmail": {
+      "message": "メールアドレス"
+   },
+   "capiFieldEventName": {
+      "message": "イベント名"
+   },
+   "capiFieldEventTime": {
+      "message": "イベント時間"
+   },
+   "capiFieldExternalId": {
+      "message": "外部ID"
+   },
+   "capiFieldFirstName": {
+      "message": "名"
+   },
+   "capiFieldGender": {
+      "message": "性別"
+   },
+   "capiFieldLastName": {
+      "message": "姓"
+   },
+   "capiFieldLeadId": {
+      "message": "MetaリードID"
+   },
+   "capiFieldPhone": {
+      "message": "電話番号"
+   },
+   "capiFieldState": {
+      "message": "都道府県"
+   },
+   "capiFieldZipCode": {
+      "message": "郵便番号"
+   },
+   "catalogConnectedTo": {
+      "message": "$1とリンク済み"
+   },
+   "catalogConnections": {
+      "message": "リンク"
+   },
+   "catalogCsvHeaderHowToFix": {
+      "message": "修正方法"
+   },
+   "catalogCsvHeaderIssueType": {
+      "message": "問題の種類"
+   },
+   "catalogCsvHeaderMoreInfo": {
+      "message": "詳細"
+   },
+   "catalogCsvHeaderSampleType": {
+      "message": "サンプルタイプ"
+   },
+   "catalogCsvHeaderSampleValue": {
+      "message": "サンプル値"
+   },
+   "catalogCsvHeaderTotalReceived": {
+      "message": "受信合計数"
+   },
+   "catalogCsvHowToFixText": {
+      "message": "カタログに商品を追加する方法についてはこちら: https://www.facebook.com/business/help/384041892421495?id=725943027795860"
+   },
+   "catalogCsvMoreInfoText": {
+      "message": "これらのコンテンツIDに対応する商品をカタログに追加するか、イベントで正しいコンテンツIDを送信していることを確認してください。"
+   },
+   "catalogCsvUnmatchedEvents": {
+      "message": "一致しないイベント"
+   },
+   "catalogEventNameAddToCart": {
+      "message": "カートに追加"
+   },
+   "catalogEventNameAddToWishlist": {
+      "message": "ウィッシュリストに追加"
+   },
+   "catalogEventNameInitiateCheckout": {
+      "message": "チェックアウト開始"
+   },
+   "catalogEventNameLead": {
+      "message": "リード"
+   },
+   "catalogEventNamePurchase": {
+      "message": "購入"
+   },
+   "catalogEventNameSearch": {
+      "message": "検索"
+   },
+   "catalogEventNameSubscribe": {
+      "message": "サブスクリプション"
+   },
+   "catalogEventNameViewContent": {
+      "message": "ページビュー"
+   },
+   "catalogFooterManageConnection": {
+      "message": "リンクを管理"
+   },
+   "catalogFooterViewInCommerceManager": {
+      "message": "コマースマネージャで見る"
+   },
+   "catalogLiveMatchCount": {
+      "message": "$2件中$1件の商品が一致しました"
+   },
+   "catalogLoadError": {
+      "message": "カタログデータを読み込めませんでした"
+   },
+   "catalogManageCatalogConnections": {
+      "message": "カタログのリンクを管理"
+   },
+   "catalogMatchRate": {
+      "message": "カタログマッチレート$1%"
+   },
+   "catalogMatchRateAdsImpactedBody": {
+      "message": "$1%では、広告のターゲット設定に利用できる商品が限られています。これによりオーディエンスの縮小、コストの上昇、売上の減少につながる可能性があります。"
+   },
+   "catalogMatchRateAdsImpactedFollowup": {
+      "message": "マッチレートを改善する方法については、以下をご覧ください。"
+   },
+   "catalogMatchRateAdsImpactedTitle": {
+      "message": "広告に影響が生じる可能性があります"
+   },
+   "catalogMatchRateByEventHeader": {
+      "message": "イベント別の商品マッチレート"
+   },
+   "catalogMatchRateDescription": {
+      "message": "(アクションが行われた全商品に対する割合)が、このカタログ内の商品と一致しています"
+   },
+   "catalogMatchRateHeader": {
+      "message": "カタログマッチレート"
+   },
+   "catalogMatchRateImproveStep1Body": {
+      "message": "すべての商品がカタログに含まれていることを確認します。"
+   },
+   "catalogMatchRateImproveStep1Title": {
+      "message": "同期された商品を確認"
+   },
+   "catalogMatchRateImproveStep2Body": {
+      "message": "商品IDはカタログと完全に一致している必要があります。"
+   },
+   "catalogMatchRateImproveStep2Title": {
+      "message": "商品IDを確認"
+   },
+   "catalogMatchRateImproveStep3Body": {
+      "message": "ピクセルとコンバージョンイベントが正しく動作していることを確認します。"
+   },
+   "catalogMatchRateImproveStep3Title": {
+      "message": "イベント設定を確認"
+   },
+   "catalogMatchRateImproveTitle": {
+      "message": "商品マッチレートを改善"
+   },
+   "catalogMatchRateLearnMore": {
+      "message": "詳しくはこちら"
+   },
+   "catalogMatchRateMissing": {
+      "message": "なし"
+   },
+   "catalogMatchRateTimeframe": {
+      "message": "すべてのリンク済みウェブサイト(過去28日間)"
+   },
+   "catalogMatchRateWarning": {
+      "message": "カタログマッチレートは90%以上に維持することをおすすめします。"
+   },
+   "catalogMenuCopyCatalogId": {
+      "message": "カタログIDをコピー"
+   },
+   "catalogMenuGiveFeedback": {
+      "message": "フィードバックを送信"
+   },
+   "catalogMenuGoToCatalog": {
+      "message": "カタログに移動"
+   },
+   "catalogMenuMoreOptions": {
+      "message": "その他のオプション"
+   },
+   "catalogMoreCatalogs": {
+      "message": "他$1件以上のカタログ"
+   },
+   "catalogOnboardingBannerLearnMore": {
+      "message": "表示する"
+   },
+   "catalogOnboardingBannerText": {
+      "message": "カタログをピクセルと一緒に表示できるようになりました。同じヘルスチェックと警告が使用されます。"
+   },
+   "catalogPixelAssociatedWebsites": {
+      "message": "関連ウェブサイト"
+   },
+   "catalogPixelConnectionDetailsHeader": {
+      "message": "ピクセルのリンクの詳細"
+   },
+   "catalogPixelProducts": {
+      "message": "商品"
+   },
+   "catalogProductImageAlt": {
+      "message": "商品画像"
+   },
+   "catalogProductMatchedBadge": {
+      "message": "一致"
+   },
+   "catalogProductNotMatchedBadge": {
+      "message": "一致せず"
+   },
+   "catalogProductsSectionTitle": {
+      "message": "このページの商品"
+   },
+   "catalogUnmatchedAddProductsDescription": {
+      "message": "ピクセルにリンクされているどのカタログとも一致しない商品に利用者がウェブサイトでアクションを実行しています。ウェブサイトのすべての商品がカタログに追加されていることを確認してください"
+   },
+   "catalogUnmatchedAddProductsLink": {
+      "message": "商品を追加する方法を見る"
+   },
+   "catalogUnmatchedAddProductsTitle": {
+      "message": "アクションが実行された商品をカタログに追加してください"
+   },
+   "catalogUnmatchedContentIdColumnHeader": {
+      "message": "コンテンツID"
+   },
+   "catalogUnmatchedDescription": {
+      "message": "これらのコンテンツIDに対応する商品をカタログに追加するか、イベントで正しいコンテンツIDを送信していることを確認してください。"
+   },
+   "catalogUnmatchedDownloadList": {
+      "message": "リストをダウンロード"
+   },
+   "catalogUnmatchedOtherWaysHeader": {
+      "message": "この問題を解決する他の方法"
+   },
+   "catalogUnmatchedRecommendationsHeader": {
+      "message": "おすすめ"
+   },
+   "catalogUnmatchedSendContentIdDescription": {
+      "message": "このカタログ内の商品またはピクセルにリンクされているカタログ内の商品に対応する正しいコンテンツIDを送信していることを確認してください。"
+   },
+   "catalogUnmatchedSendContentIdTitle": {
+      "message": "対応するコンテンツIDを送信してください"
+   },
+   "catalogUnmatchedTitle": {
+      "message": "一部のコンテンツIDがどのカタログとも一致しません"
+   },
+   "catalogUnmatchedTopInteractionsHeader": {
+      "message": "問題のある上位のインタラクション"
+   },
+   "catalogUnmatchedTotalReceivedColumnHeader": {
+      "message": "受信数合計"
+   },
+   "catalogWarningsFromPixel": {
+      "message": "$1から"
+   },
+   "catalogWarningsHeader": {
+      "message": "警告"
+   },
+   "catalogWarningsUnmatchedProductsDescription": {
+      "message": "コンテンツIDがどのカタログとも一致しません"
+   },
+   "catalogWarningsUnmatchedProductsHeader": {
+      "message": "一致しない商品"
+   },
+   "confirmEventsToSetUpHeader": {
+      "message": "設定するイベントを確認してください"
+   },
+   "continueButton": {
+      "message": "次へ"
+   },
+   "continueToNextDatasetButton": {
+      "message": "次のデータセットに進む"
+   },
+   "copyToClipboardCopied": {
+      "message": "コピーされました"
+   },
+   "copyToClipboardTitle": {
+      "message": "クリップボードにコピー"
+   },
+   "copyWebhookUrlTitle": {
+      "message": "これはPOST専用のWebhookエンドポイントです。ここをクリックしてSalesforceの設定にコピーしてください。ブラウザーでは開かないでください。"
+   },
+   "create_new_asset_already_added": {
+      "message": "追加済み"
+   },
+   "create_new_asset_button": {
+      "message": "新規作成"
+   },
+   "customConversionActionSourceLabel": {
+      "message": "アクションソース"
+   },
+   "customConversionEventLabel": {
+      "message": "イベント"
+   },
+   "customConversionNameLabel": {
+      "message": "名前"
+   },
+   "customConversionRulesLabel": {
+      "message": "ルール"
+   },
+   "customConversionValueFormat": {
+      "message": "$$1"
+   },
+   "customConversionValueLabel": {
+      "message": "デフォルト値"
+   },
+   "datasetIdPrefix": {
+      "message": "ID: $1"
+   },
+   "datasetsAffected": {
+      "message": "影響を受けたデータセット$1件"
+   },
+   "debug_gtm_pixel_verification_button": {
+      "message": "GTMピクセルの認証をプレビュー"
+   },
+   "debug_gtm_pixel_verification_label": {
+      "message": "GTMピクセル認証: データセットID"
+   },
+   "debug_gtm_pixel_verification_placeholder": {
+      "message": "データセットID..."
+   },
+   "disconnectEventAction": {
+      "message": "リンクを解除"
+   },
+   "disconnectedEventsEmpty": {
+      "message": "リンクが解除されたイベントはありません。"
+   },
+   "disconnectedEventsTab": {
+      "message": "リンクが解除されたイベント"
+   },
+   "dismissEventAction": {
+      "message": "閉じる"
+   },
+   "dismissedEventsEmpty": {
+      "message": "却下したイベントはありません。"
+   },
+   "dismissedEventsTab": {
+      "message": "却下したイベント"
+   },
+   "dropdownSearchPlaceholder": {
+      "message": "検索"
+   },
+   "dropdownTagIdentifier": {
+      "message": "識別情報"
+   },
+   "dropdownTagRecommended": {
+      "message": "推奨事項"
+   },
+   "duplicateEventMessage": {
+      "message": "イベント「$1」が同一のデータで$2回発生しました。これによりトラッキングエラーが発生する可能性があります"
+   },
+   "duplicateEventRecommendation": {
+      "message": "ピクセルが意図せず複数回実行されていないかを確認してください。これは同じイベントコードが複数回実行された場合や、ピクセルが複数回初期化された場合によく発生します。"
+   },
+   "emptyActionsStateDescriptionPart1": {
+      "message": "パフォーマンス向上の機会を確認するには、"
+   },
+   "emptyActionsStateDescriptionPart2": {
+      "message": "にアクセスしてください"
+   },
+   "emptyActionsStateEventsManagerLink": {
+      "message": "イベントマネージャ"
+   },
+   "emptyActionsStateTitle": {
+      "message": "利用できるアクションがありません"
+   },
+   "enableFreeCAPIGButton": {
+      "message": "設定する"
+   },
+   "error_generic": {
+      "message": "エラーが発生しました"
+   },
+   "estLaunchFailedError": {
+      "message": "イベント設定を開始できませんでした。もう一度実行してください。"
+   },
+   "estLaunchMountTimeoutError": {
+      "message": "このページでイベント設定を開けませんでした。"
+   },
+   "estLaunchPixelNotFoundError": {
+      "message": "このページでこのデータセットのピクセルが見つかりませんでした。ページを再読み込みしてから、もう一度実行してください。"
+   },
+   "estOpenInEventsManagerButton": {
+      "message": "イベントマネージャを開く"
+   },
+   "estPixelInIframeNotice": {
+      "message": "このMetaピクセルはこのページの埋め込みフレーム内で動作しているため、イベント設定がここで開かない場合があります。開かない場合は、イベントマネージャからイベントを設定してください。"
+   },
+   "estPixelNotFiredNotice": {
+      "message": "このMetaピクセルはこのページでまだ実行されていません。このページでCookieへの同意を求められた場合は、同意して再読み込みしてからイベントを設定してください。"
+   },
+   "estRetryInNewTabButton": {
+      "message": "新しいタブで試す"
+   },
+   "estSuccessCardLabel": {
+      "message": "自動イベントを有効にしました"
+   },
+   "eventDeduplicated": {
+      "message": "重複除外済み"
+   },
+   "eventDetailsAdvancedMatchingHeader": {
+      "message": "詳細マッチングのパラメーターが送信されました"
+   },
+   "eventDetailsBrowserOnlyAriaLabel": {
+      "message": "ブラウザーデータのみでのパラメーター"
+   },
+   "eventDetailsBrowserOnlyBadge": {
+      "message": "ブラウザーのみ"
+   },
+   "eventDetailsCustomParamsHeader": {
+      "message": "カスタムパラメーター"
+   },
+   "eventDetailsDpoHeader": {
+      "message": "データ処理パラメーターが送信されました"
+   },
+   "eventDetailsDpoWarning": {
+      "message": "データ処理オプションが送信されるため、カスタムコンバージョンやカタログのフィードバックが機能しない可能性があります。"
+   },
+   "eventDetailsEventIdLabel": {
+      "message": "イベントID"
+   },
+   "eventDetailsEventInfoHeader": {
+      "message": "イベント情報"
+   },
+   "eventDetailsFrameIFrame": {
+      "message": "IFrame"
+   },
+   "eventDetailsFrameLabel": {
+      "message": "フレーム"
+   },
+   "eventDetailsFrameWindow": {
+      "message": "ウィンドウ"
+   },
+   "eventDetailsLoadTimeLabel": {
+      "message": "読み込み時間"
+   },
+   "eventDetailsPixelCodeLabel": {
+      "message": "ピクセルコード"
+   },
+   "eventDetailsPixelLocationLabel": {
+      "message": "ピクセルの場所"
+   },
+   "eventDetailsServerOnlyAriaLabel": {
+      "message": "サーバーデータのみでのパラメーター"
+   },
+   "eventDetailsServerOnlyBadge": {
+      "message": "サーバーのみ"
+   },
+   "eventDetailsSetupMethodAutomatic": {
+      "message": "自動"
+   },
+   "eventDetailsSetupMethodLabel": {
+      "message": "設定方法"
+   },
+   "eventDetailsSetupMethodManual": {
+      "message": "手動"
+   },
+   "eventDetailsUrlCalledLabel": {
+      "message": "呼び出されたURL"
+   },
+   "eventsHeader": {
+      "message": "イベント"
+   },
+   "eventsOnThisPageHeader": {
+      "message": "このページのイベント"
+   },
+   "extensionDescription": {
+      "message": "Meta広告データヘルプツールは、ウェブサイトとマーケティングデータをMetaに自動的にリンクすることで広告パフォーマンスの改善を図ります。開発者の作業は必要ありません。"
+   },
+   "extensionName": {
+      "message": "Meta広告データヘルプツール"
+   },
+   "feedbackAddButton": {
+      "message": "追加"
+   },
+   "feedbackAttachScreenshots": {
+      "message": "スクリーンショットを添付"
+   },
+   "feedbackAutomaticScreenshot": {
+      "message": "自動スクリーンショット"
+   },
+   "feedbackDeleteAttachment": {
+      "message": "添付を削除"
+   },
+   "feedbackDescriptionPlaceholder": {
+      "message": "フィードバックの内容を詳しく入力してください"
+   },
+   "feedbackDropdownLabel": {
+      "message": "フィードバックを送信"
+   },
+   "feedbackErrorScreenshotLabel": {
+      "message": "エラー画面のスクリーンショット"
+   },
+   "feedbackPageDescription": {
+      "message": "サービスの向上のため、問題の報告やご意見・ご感想をお願いたします。"
+   },
+   "feedbackPagePrivacyLink": {
+      "message": "このデータの使用方法についてご確認ください。"
+   },
+   "feedbackPageTitle": {
+      "message": "フィードバックを送信する"
+   },
+   "feedbackReceivedSubTitle": {
+      "message": "機能の改善にご協力いただき、ありがとうございます。"
+   },
+   "feedbackReceivedTitle": {
+      "message": "フィードバックが送信されました"
+   },
+   "feedbackReturnToPreviousPage": {
+      "message": "前のページに戻る"
+   },
+   "feedbackSelectorTypeBug": {
+      "message": "不具合"
+   },
+   "feedbackSelectorTypeFeatureRequest": {
+      "message": "機能リクエスト"
+   },
+   "feedbackSelectorTypeGeneralFeedback": {
+      "message": "一般的なフィードバック"
+   },
+   "feedbackSelectorTypeQuestion": {
+      "message": "フィードバックの種類"
+   },
+   "feedbackStoredLocally": {
+      "message": "ローカルに保存されます"
+   },
+   "feedbackSubmitButton": {
+      "message": "送信"
+   },
+   "feedbackSubmitDisabledTooltip": {
+      "message": "フィードバックを送信するには、すべての必須フィールドに入力してください"
+   },
+   "feedbackSubmittingButton": {
+      "message": "送信中…"
+   },
+   "feedbackTitleLabel": {
+      "message": "フィードバックのタイトル"
+   },
+   "feedbackUploadButton": {
+      "message": "アップロード"
+   },
+   "fieldItemCopyTooltip": {
+      "message": "$1をコピーします"
+   },
+   "fieldItemHide": {
+      "message": "非表示にする"
+   },
+   "fieldItemShow": {
+      "message": "表示"
+   },
+   "freeCapigCardPillFree": {
+      "message": "無料"
+   },
+   "freeCapigCardPillOneClickSetup": {
+      "message": "ワンクリックで設定"
+   },
+   "freeCapigCardPillSupportedByMeta": {
+      "message": "Metaがサポート"
+   },
+   "freeCapigL2AppliesToPrefix": {
+      "message": "適用対象"
+   },
+   "freeCapigL2BusinessDescription": {
+      "message": "これにより、ビジネスポートフォリオ内の新規および既存のデータセットがすべてMetaのコンバージョンAPIにリンクされます。"
+   },
+   "freeCapigL2ConnectsBusinessNote": {
+      "message": "これにより、ビジネスマネージャIDに含まれるすべての既存および今後のデータセットが、ウェブ用コンバージョンAPIにリンクされます。"
+   },
+   "freeCapigL2DisableNote": {
+      "message": "これはイベントマネージャからいつでも無効にできます。"
+   },
+   "freeCapigL2MoreDatasets": {
+      "message": "他$1件"
+   },
+   "freeCapigL2OverlayHeader": {
+      "message": "Metaを利用してコンバージョンAPIにリンク"
+   },
+   "freeCapigL2ReturnHome": {
+      "message": "ホームに戻る"
+   },
+   "freeCapigL2SeeTermsLabel": {
+      "message": "利用規約を確認"
+   },
+   "freeCapigL2SetupDetailsHeader": {
+      "message": "Metaが行うこと"
+   },
+   "freeCapigL2SetupStep1": {
+      "message": "Metaがバックグラウンドでサーバーサイドのリンクを設定します。"
+   },
+   "freeCapigL2SetupStep2": {
+      "message": "ピクセルイベントはコンバージョンAPIに自動的にミラーリングされます"
+   },
+   "freeCapigL2SetupStep3": {
+      "message": "サーバーサイドトラッキングの信頼性が向上します。"
+   },
+   "freeCapigL2SuccessExplainerEMLink": {
+      "message": "イベントマネージャ"
+   },
+   "freeCapigL2SuccessExplainerPrefix": {
+      "message": "変更は7日以内に反映される予定です。変更の確認と編集は、"
+   },
+   "freeCapigL2SuccessExplainerSuffix": {
+      "message": "でいつでもできます。"
+   },
+   "freeCapigL2SuccessOverlayExplainerPrefix": {
+      "message": "$1の変更は7日以内に開始されます。変更の確認と編集は、"
+   },
+   "freeCapigL2SuccessOverlayScopeAfterLabel": {
+      "message": "7日以内に開始されます。変更の確認と編集は、"
+   },
+   "freeCapigL2SuccessOverlayScopePrefix": {
+      "message": "変更:"
+   },
+   "freeCapigL2SuccessTitle": {
+      "message": "コンバージョンAPIが有効になりました"
+   },
+   "freeCapigL2TermsBusinessToolsTermsLink": {
+      "message": "ビジネスツール利用規約"
+   },
+   "freeCapigL2TermsDisclosureMiddle": {
+      "message": "および"
+   },
+   "freeCapigL2TermsDisclosurePrefix": {
+      "message": "次に進むことで、Metaがあなたに代わってMeta対応のコンバージョンAPI連携を設定することを承認して指示するものとし、連携の使用にあたってMetaの以下に同意するものとします:"
+   },
+   "freeCapigL2TermsPlatformTermsLink": {
+      "message": "プラットフォーム利用規約"
+   },
+   "freeCapigManagementAccountPrefix": {
+      "message": "このデータセットのリンクはいつでも解除できます。解除するには、"
+   },
+   "freeCapigManagementBusinessManagerLink": {
+      "message": "ビジネスマネージャ"
+   },
+   "freeCapigManagementDatasetSettingsLink": {
+      "message": "データセットの設定"
+   },
+   "freeCapigManagementLearnHowItWorksLink": {
+      "message": "しくみを確認"
+   },
+   "freeCapigManagementOr": {
+      "message": "または"
+   },
+   "freeCapigManagementPrefix": {
+      "message": "次の場所から、いつでも個別のデータセットのリンクを解除したり、ポートフォリオ全体のリンクをオフにしたりできます:"
+   },
+   "freeCapigOptInErrorMessage": {
+      "message": "コンバージョンAPIを有効にできませんでした。もう一度実行するか、イベントマネージャで設定してください。"
+   },
+   "freeCapigOptInLoadingLabel": {
+      "message": "有効にしています…"
+   },
+   "freeCapigOptInSuccessTitle": {
+      "message": "コンバージョンAPIが有効になりました"
+   },
+   "freeCapigSetupCompleteTitle": {
+      "message": "コンバージョンAPIとMetaの設定"
+   },
+   "ga_account_creation_title": {
+      "message": "Googleアナリティクスアカウント"
+   },
+   "ga_account_display_name_label": {
+      "message": "アカウント名"
+   },
+   "ga_property_creation_title": {
+      "message": "Googleアナリティクスプロパティ"
+   },
+   "ga_property_display_name_label": {
+      "message": "プロパティ名"
+   },
+   "ga_property_time_zone_label": {
+      "message": "時間帯"
+   },
+   "ga_stream_creation_title": {
+      "message": "Googleアナリティクスウェブストリーム"
+   },
+   "ga_stream_display_name_label": {
+      "message": "ストリーム名"
+   },
+   "ga_stream_url_label": {
+      "message": "ウェブサイトのURL"
+   },
+   "go_back": {
+      "message": "戻る"
+   },
+   "gtmAccountSelectorLabel": {
+      "message": "Googleタグマネージャーのアカウント"
+   },
+   "gtmAccountSelectorPlaceholder": {
+      "message": "アカウントを選択"
+   },
+   "gtmChooseHostingProvider": {
+      "message": "ホスティングプロバイダーを選択:"
+   },
+   "gtmCreateNewServerContainer": {
+      "message": "新しいサーバーコンテナを作成"
+   },
+   "gtmHostingGoogleBullet1": {
+      "message": "開発者は必要ありません"
+   },
+   "gtmHostingGoogleBullet2": {
+      "message": "30分以内"
+   },
+   "gtmHostingGoogleBullet3": {
+      "message": "有料のクラウドリソース"
+   },
+   "gtmHostingGoogleBullet4": {
+      "message": "完全なカスタマイズが可能"
+   },
+   "gtmHostingGoogleDescription": {
+      "message": "Googleタグマネージャーと直接連携することで、タグを効率的に管理できます。Googleのネイティブツールでタグを管理したい場合におすすめです。"
+   },
+   "gtmHostingGoogleLabel": {
+      "message": "Google"
+   },
+   "gtmHostingStapeBullet1": {
+      "message": "開発者は必要ありません"
+   },
+   "gtmHostingStapeBullet2": {
+      "message": "15分以内"
+   },
+   "gtmHostingStapeBullet3": {
+      "message": "基本無料プランあり"
+   },
+   "gtmHostingStapeBullet4": {
+      "message": "サブスクリプションベースの価格設定"
+   },
+   "gtmHostingStapeDescription": {
+      "message": "Stapeはサーバーコンテナの設定を簡略化し、ホスティングを代理で管理します。無料プランも利用できます。"
+   },
+   "gtmHostingStapeLabel": {
+      "message": "Stape"
+   },
+   "gtmInvalidUrlError": {
+      "message": "有効なURLを入力してください。"
+   },
+   "gtmServerConnectionOptionGoogleTagManager": {
+      "message": "Googleタグマネージャー"
+   },
+   "gtmServerConnectionOptionMetaEnabledCapig": {
+      "message": "Meta対応のコンバージョンAPI(推奨)"
+   },
+   "gtmServerConnectionOptionNone": {
+      "message": "なし"
+   },
+   "gtmServerConnectionSelectorLabel": {
+      "message": "サーバー接続"
+   },
+   "gtmServerContainerLabel": {
+      "message": "サーバーコンテナ"
+   },
+   "gtmServerContainerNotProvisionedWarning": {
+      "message": "このサーバーはプロビジョニングされていません"
+   },
+   "gtmServerContainerPlaceholder": {
+      "message": "サーバーコンテナを選択"
+   },
+   "gtmStepAnalyticsStream": {
+      "message": "アナリティクスストリーム"
+   },
+   "gtmStepGtmAccount": {
+      "message": "GTMアカウント"
+   },
+   "gtmStepPreExistingTooltip": {
+      "message": "このアセットは既存、またはAPIで自動化されました。"
+   },
+   "gtmStepProvisionedServerContainer": {
+      "message": "プロビジョニング済みのサーバーコンテナ"
+   },
+   "gtmStepPublished": {
+      "message": "公開済み"
+   },
+   "gtmStepServerContainer": {
+      "message": "サーバーコンテナ"
+   },
+   "gtmStepWebContainer": {
+      "message": "ウェブコンテナ"
+   },
+   "gtmTaggingServerUrlLabel": {
+      "message": "タグ設定サーバーのURL"
+   },
+   "gtmTaggingServerUrlPlaceholder": {
+      "message": "https://your-tagging-server.example.com"
+   },
+   "gtm_account_creation_title": {
+      "message": "Googleタグマネージャーのアカウント"
+   },
+   "gtm_account_name_label": {
+      "message": "アカウント名"
+   },
+   "gtm_action_needed": {
+      "message": "アクションが必要"
+   },
+   "gtm_ai_setup_loading": {
+      "message": "設定を完了しています…"
+   },
+   "gtm_api_fetch_accounts_error": {
+      "message": "アカウントを取得できませんでした。もう一度実行するか、Googleタグマネージャーのアクセス許可を確認してください。"
+   },
+   "gtm_api_fetch_containers_error": {
+      "message": "アカウント$1のコンテナを取得できませんでした。もう一度実行するか、Googleタグマネージャーのアクセス許可を確認してください。"
+   },
+   "gtm_api_fetch_data_streams_error": {
+      "message": "プロパティ$1のデータストリームを取得できませんでした"
+   },
+   "gtm_api_fetch_ga_accounts_error": {
+      "message": "Googleアナリティクスアカウントを取得できませんでした"
+   },
+   "gtm_api_fetch_ga_properties_error": {
+      "message": "Googleアナリティクスのプロパティを取得できませんでした。もう一度実行するか、Googleアナリティクスのアクセスを確認してください。"
+   },
+   "gtm_api_get_token_error": {
+      "message": "トークンを取得できませんでした"
+   },
+   "gtm_api_invalid_token_response": {
+      "message": "トークンの応答が無効です"
+   },
+   "gtm_automatic_advanced_matching_label": {
+      "message": "広告配信を改善するため、ウェブサイトからメールアドレスや電話番号といった重要な顧客情報を自動的にマッチングします。"
+   },
+   "gtm_availability_load_error": {
+      "message": "Googleタグマネージャーのアセットを読み込めませんでした"
+   },
+   "gtm_availability_no_account_error": {
+      "message": "Googleタグマネージャーのアカウントが見つかりませんでした。"
+   },
+   "gtm_availability_no_web_container_error": {
+      "message": "Googleタグマネージャーにウェブコンテナがありません。"
+   },
+   "gtm_capi_token_error": {
+      "message": "コンバージョンAPIのアクセストークンを生成できませんでした。あなたがこのピクセルのビジネス管理者であることを確認してください。"
+   },
+   "gtm_dataset_label": {
+      "message": "データセット"
+   },
+   "gtm_fetch_accounts_fallback_error": {
+      "message": "アカウントを取得できませんでした"
+   },
+   "gtm_fetch_containers_fallback_error": {
+      "message": "コンテナを取得できませんでした"
+   },
+   "gtm_fetch_google_analytics_accounts_fallback_error": {
+      "message": "Googleアナリティクスアカウントを取得できませんでした"
+   },
+   "gtm_fetch_google_analytics_properties_fallback_error": {
+      "message": "Googleアナリティクスのプロパティを取得できませんでした"
+   },
+   "gtm_fetch_google_analytics_web_streams_fallback_error": {
+      "message": "Googleアナリティクスのウェブストリームを取得できませんでした"
+   },
+   "gtm_fetch_server_containers_fallback_error": {
+      "message": "Googleタグマネージャーのサーバーコンテナを取得できませんでした"
+   },
+   "gtm_ga4_data_stream_label": {
+      "message": "Googleアナリティクスデータストリーム"
+   },
+   "gtm_ga4_web_stream_toggle_label": {
+      "message": "Googleアナリティクスイベントを転送"
+   },
+   "gtm_ga_account_label": {
+      "message": "Googleアナリティクスアカウント"
+   },
+   "gtm_ga_account_placeholder": {
+      "message": "Googleアナリティクスアカウントを選択"
+   },
+   "gtm_ga_data_stream_placeholder": {
+      "message": "データストリームを選択"
+   },
+   "gtm_google_auth_warning_body": {
+      "message": "設定中にGoogleセッションがアイドルになったようです。再ログインして中断したところから再開してください。"
+   },
+   "gtm_google_auth_warning_primary_cta": {
+      "message": "ログイン"
+   },
+   "gtm_google_auth_warning_title": {
+      "message": "次へ進むにはGoogleに再ログインしてください"
+   },
+   "gtm_next_step_back_aria_label": {
+      "message": "戻る"
+   },
+   "gtm_next_step_confirm_button": {
+      "message": "確認"
+   },
+   "gtm_next_step_event_setup_description": {
+      "message": "イベント設定ツールを使用すると、購入やカートへの追加などのコンバージョンイベントをウェブサイトのページから直接選択し、Metaに安全に送信できます。"
+   },
+   "gtm_next_step_event_setup_error": {
+      "message": "イベント設定を開始できませんでした。もう一度実行するか、手動設定を選択してください。"
+   },
+   "gtm_next_step_event_setup_title": {
+      "message": "重要なコンバージョンイベントをMetaに送信する"
+   },
+   "gtm_next_step_eyebrow": {
+      "message": "アクションが必要"
+   },
+   "gtm_next_step_manual_setup_title": {
+      "message": "手動設定"
+   },
+   "gtm_next_step_missing_pixel_error": {
+      "message": "次に進むにはデータセットIDを選択してください"
+   },
+   "gtm_next_step_missing_url_error": {
+      "message": "次へ進むにはウェブサイトのURLを入力してください"
+   },
+   "gtm_next_step_mount_timeout_error": {
+      "message": "このページでイベント設定を開けませんでした。もう一度実行するか、手動設定を選択してください。"
+   },
+   "gtm_next_step_nav_title": {
+      "message": "データを安全にリンク"
+   },
+   "gtm_next_step_pixel_not_found_error": {
+      "message": "このページで選択されたデータセットIDが見つかりませんでした。ウェブサイトURLを確認するか、手動設定を選択してください。"
+   },
+   "gtm_next_step_title": {
+      "message": "データを安全にリンク"
+   },
+   "gtm_next_step_website_url_label": {
+      "message": "ウェブサイトのURL"
+   },
+   "gtm_next_step_website_url_placeholder": {
+      "message": "ウェブサイトURLを入力"
+   },
+   "gtm_pixel_business_fetch_error": {
+      "message": "ピクセル$1のピクセル情報を取得できません。このピクセルへのアクセス許可がない可能性があります。詳細: $2"
+   },
+   "gtm_pixel_business_load_error": {
+      "message": "データセット$1を読み込めませんでした。データセットIDが正しいことと、閲覧のアクセス許可があることをご確認ください。"
+   },
+   "gtm_pixel_business_no_business_error": {
+      "message": "ピクセル$1に、所有しているビジネスがありません。コンバージョンAPIアクセストークンを生成するには、ピクセルがビジネスに取得される必要があります。"
+   },
+   "gtm_pixel_creation_accepting_terms_status": {
+      "message": "必須の利用規約に同意しています..."
+   },
+   "gtm_pixel_creation_ad_account_limit_error": {
+      "message": "この広告アカウントにはすでにピクセルがあります。"
+   },
+   "gtm_pixel_creation_adding_to_picker_status": {
+      "message": "選択ツールにピクセルを追加中..."
+   },
+   "gtm_pixel_creation_back": {
+      "message": "戻る"
+   },
+   "gtm_pixel_creation_business_limit_error": {
+      "message": "このビジネスはピクセルの上限に達しています。"
+   },
+   "gtm_pixel_creation_cancel": {
+      "message": "キャンセル"
+   },
+   "gtm_pixel_creation_check_failed_error": {
+      "message": "このピクセルの作成が可能かどうかを確認できませんでした。もう一度実行してください。"
+   },
+   "gtm_pixel_creation_checking_eligibility_status": {
+      "message": "この所有者がピクセルを作成できるか確認中..."
+   },
+   "gtm_pixel_creation_checking_name_status": {
+      "message": "このピクセル名が利用可能か確認しています..."
+   },
+   "gtm_pixel_creation_create": {
+      "message": "作成"
+   },
+   "gtm_pixel_creation_create_new": {
+      "message": "新規作成"
+   },
+   "gtm_pixel_creation_creating_status": {
+      "message": "ピクセルを作成中..."
+   },
+   "gtm_pixel_creation_failed_error": {
+      "message": "ピクセルを作成できませんでした。もう一度実行してください。"
+   },
+   "gtm_pixel_creation_help_center_link": {
+      "message": "ヘルプセンター"
+   },
+   "gtm_pixel_creation_logged_out_error": {
+      "message": "ピクセルを作成するにはFacebookにログインしてください。"
+   },
+   "gtm_pixel_creation_name_label": {
+      "message": "ピクセル名"
+   },
+   "gtm_pixel_creation_name_placeholder": {
+      "message": "ピクセル名を入力"
+   },
+   "gtm_pixel_creation_name_required_error": {
+      "message": "ピクセル名を入力してください。"
+   },
+   "gtm_pixel_creation_name_too_long_error": {
+      "message": "ピクセル名が長すぎます。"
+   },
+   "gtm_pixel_creation_name_unavailable_error": {
+      "message": "この名前のピクセルはすでに存在します。別の名前を入力してください。"
+   },
+   "gtm_pixel_creation_permission_error": {
+      "message": "この選択についてピクセルを作成するためのアクセス許可がありません。"
+   },
+   "gtm_pixel_creation_privacy_disclosure": {
+      "message": "弊社のポリシーを遵守して利用者のプライバシーを保護するため、Metaビジネスツールとの連携時に、直接的間接的を問わず、健康状態に関する情報、金融情報、消費者レポートの情報など、デリケートな情報が含まれるかそれに基づくデータは共有しないでください。禁止されている情報について詳しくは$1をご覧ください。"
+   },
+   "gtm_pixel_creation_registration_failed_error": {
+      "message": "ピクセルは作成されましたが、選択ツールに追加できませんでした。後ほどもう一度追加してください。"
+   },
+   "gtm_pixel_creation_returning_status": {
+      "message": "Googleタグマネージャーの設定に戻ります..."
+   },
+   "gtm_pixel_creation_terms_disclosure": {
+      "message": "次に進むことで、$1に同意するものとします"
+   },
+   "gtm_pixel_creation_terms_failed_error": {
+      "message": "必須の利用規約に同意できませんでした。もう一度実行してください。"
+   },
+   "gtm_pixel_creation_terms_link": {
+      "message": "Metaビジネスツール利用規約。"
+   },
+   "gtm_pixel_creation_title": {
+      "message": "ピクセルを作成"
+   },
+   "gtm_pixel_creation_try_add_again": {
+      "message": "もう一度追加してみる"
+   },
+   "gtm_pixel_creation_try_again": {
+      "message": "もう一度実行"
+   },
+   "gtm_pixel_creation_unknown_outcome_error": {
+      "message": "ピクセルが作成されたかどうか確認できませんでした。別のピクセルを作成する前に、ピクセル選択ツールに戻って更新し、イベントマネージャをチェックしてください。"
+   },
+   "gtm_pixel_dataset_id_label": {
+      "message": "データセットID"
+   },
+   "gtm_pixel_detected_on_page": {
+      "message": "ページで検出"
+   },
+   "gtm_pixel_load_more": {
+      "message": "ピクセルをさらに読み込む..."
+   },
+   "gtm_pixel_no_pixels_detected": {
+      "message": "このページでピクセルが検出されませんでした。データセットIDを手入力してください。"
+   },
+   "gtm_pixel_no_pixels_found": {
+      "message": "ピクセルがありません"
+   },
+   "gtm_pixel_picker_dataset_id_numeric_error": {
+      "message": "データセットIDは数字で入力してください"
+   },
+   "gtm_pixel_picker_dataset_id_placeholder": {
+      "message": "データセットIDを入力"
+   },
+   "gtm_pixel_picker_enter_manually": {
+      "message": "手動で入力"
+   },
+   "gtm_pixel_search_placeholder": {
+      "message": "ピクセルを検索"
+   },
+   "gtm_pixel_select_placeholder": {
+      "message": "ピクセルを選択"
+   },
+   "gtm_pixel_your_pixels": {
+      "message": "使用中のピクセル"
+   },
+   "gtm_publish_asset_preparation_failed": {
+      "message": "アセットの準備ができませんでした"
+   },
+   "gtm_publish_asset_preparation_missing_ids": {
+      "message": "アセットの準備が完了しましたが公開できるIDがありません"
+   },
+   "gtm_publish_automatic_advanced_matching_progress": {
+      "message": "自動詳細マッチングを有効にしています..."
+   },
+   "gtm_publish_automatic_advanced_matching_warning": {
+      "message": "自動詳細マッチングを有効にできませんでしたが、Googleタグマネージャーのタグは公開されました。"
+   },
+   "gtm_publish_completed_with_warnings_title": {
+      "message": "警告付きで公開されました"
+   },
+   "gtm_publish_confirm_button": {
+      "message": "確認"
+   },
+   "gtm_publish_create_ga_account_and_property_progress": {
+      "message": "Googleアナリティクスアカウントとプロパティを作成中..."
+   },
+   "gtm_publish_create_ga_property_progress": {
+      "message": "Googleアナリティクスプロパティを作成中..."
+   },
+   "gtm_publish_create_ga_stream_progress": {
+      "message": "Googleアナリティクスウェブストリームを作成中..."
+   },
+   "gtm_publish_create_gtm_account_and_web_container_progress": {
+      "message": "Googleタグマネージャーアカウントとウェブコンテナを作成中..."
+   },
+   "gtm_publish_create_server_container_progress": {
+      "message": "サーバーコンテナを作成中..."
+   },
+   "gtm_publish_create_version_error": {
+      "message": "$1コンテナバージョンを作成できませんでした"
+   },
+   "gtm_publish_create_web_container_progress": {
+      "message": "ウェブコンテナを作成中..."
+   },
+   "gtm_publish_failed_title": {
+      "message": "公開できませんでした"
+   },
+   "gtm_publish_fetch_pixel_business_progress": {
+      "message": "ピクセルのビジネス情報を取得中..."
+   },
+   "gtm_publish_free_capig_opt_in_progress": {
+      "message": "Metaが有効化したコンバージョンAPIを設定中..."
+   },
+   "gtm_publish_free_capig_opt_in_warning": {
+      "message": "Metaが有効にしたコンバージョンAPIを設定できませんでしたが、Googleタグマネージャーのタグは公開されました。"
+   },
+   "gtm_publish_ga_account_recipe_flow_error": {
+      "message": "Googleアナリティクスアカウントの作成にはレシピ駆動のフローが必要です"
+   },
+   "gtm_publish_generate_capi_token_progress": {
+      "message": "コンバージョンAPIアクセストークンを生成中..."
+   },
+   "gtm_publish_google_tag_manager_missing_ga_measurement_id": {
+      "message": "Googleアナリティクスの測定ID"
+   },
+   "gtm_publish_google_tag_manager_missing_requirements": {
+      "message": "Googleタグマネージャーのサーバー接続がありません: $1"
+   },
+   "gtm_publish_google_tag_manager_missing_server_container": {
+      "message": "Googleタグマネージャーのサーバーコンテナ"
+   },
+   "gtm_publish_google_tag_manager_missing_tagging_server_url": {
+      "message": "タグ付けサーバーのURL"
+   },
+   "gtm_publish_gtm_account_recipe_flow_error": {
+      "message": "Googleタグマネージャーアカウントの作成にはレシピ駆動のフローが必要です"
+   },
+   "gtm_publish_missing_ga_account_draft": {
+      "message": "Googleアナリティクスアカウントの下書きがありません"
+   },
+   "gtm_publish_missing_ga_account_for_property": {
+      "message": "プロパティ作成用のGoogleアナリティクスアカウントが選択されていません"
+   },
+   "gtm_publish_missing_ga_property_draft": {
+      "message": "Googleアナリティクスプロパティの下書きがありません"
+   },
+   "gtm_publish_missing_ga_property_for_stream": {
+      "message": "ストリーミング作成用のGoogleアナリティクスプロパティが選択されていません"
+   },
+   "gtm_publish_missing_ga_stream_draft": {
+      "message": "Googleアナリティクスストリームの下書きがありません"
+   },
+   "gtm_publish_missing_google_auth": {
+      "message": "Googleで認証されていません"
+   },
+   "gtm_publish_missing_gtm_account_draft": {
+      "message": "Googleタグマネージャーのアカウントの下書きがありません"
+   },
+   "gtm_publish_missing_gtm_account_for_server_container": {
+      "message": "サーバーコンテナ作成用のGoogleタグマネージャーアカウントが選択されていません"
+   },
+   "gtm_publish_missing_gtm_account_for_web_container": {
+      "message": "ウェブコンテナ作成用のGoogleタグマネージャーアカウントが選択されていません"
+   },
+   "gtm_publish_missing_pixel_id": {
+      "message": "データセットIDが選択されていません"
+   },
+   "gtm_publish_missing_required_asset": {
+      "message": "$1がありません。[新規作成]で追加するか、既存のものを選択してください。"
+   },
+   "gtm_publish_missing_required_assets_error": {
+      "message": "必要なアセットが不足しています: $1"
+   },
+   "gtm_publish_missing_requirements_title": {
+      "message": "要件を満たしていません:"
+   },
+   "gtm_publish_missing_server_container_draft": {
+      "message": "サーバーコンテナの下書きがありません"
+   },
+   "gtm_publish_missing_web_container_draft": {
+      "message": "ウェブコンテナの下書きがありません"
+   },
+   "gtm_publish_no_workspaces_error": {
+      "message": "$2の$1コンテナのワークスペースが見つかりませんでした。Googleタグマネージャーでワークスペースを作成してから、もう一度実行してください。"
+   },
+   "gtm_publish_pixel_label": {
+      "message": "データセットID: $1"
+   },
+   "gtm_publish_prepare_assets_progress": {
+      "message": "アセットを準備中..."
+   },
+   "gtm_publish_progress_complete": {
+      "message": "公開が完了しました。"
+   },
+   "gtm_publish_progress_creating_datalayer_variables": {
+      "message": "データレイヤー変数を作成中..."
+   },
+   "gtm_publish_progress_creating_pixel_template_tag": {
+      "message": "ピクセルテンプレートタグを作成中..."
+   },
+   "gtm_publish_progress_creating_server_action_source": {
+      "message": "サーバーサイドのアクションソース変数を作成中..."
+   },
+   "gtm_publish_progress_creating_server_tag": {
+      "message": "サーバーサイドタグを作成中..."
+   },
+   "gtm_publish_progress_creating_server_trigger": {
+      "message": "サーバーサイドトリガーを作成中..."
+   },
+   "gtm_publish_progress_creating_web_tags": {
+      "message": "ウェブタグを作成中..."
+   },
+   "gtm_publish_progress_creating_web_tags_web_only": {
+      "message": "ウェブタグを作成中..."
+   },
+   "gtm_publish_progress_creating_web_triggers": {
+      "message": "ウェブトリガーを作成中..."
+   },
+   "gtm_publish_progress_enabling_builtin_variables": {
+      "message": "ビルトイン変数を有効にしています..."
+   },
+   "gtm_publish_progress_getting_web_workspace": {
+      "message": "ウェブワークスペースを取得中..."
+   },
+   "gtm_publish_progress_getting_workspaces": {
+      "message": "ワークスペースを取得中..."
+   },
+   "gtm_publish_progress_importing_web_pixel_template": {
+      "message": "ウェブピクセルテンプレートをインポート中..."
+   },
+   "gtm_publish_progress_pixel_template_complete": {
+      "message": "ピクセルテンプレートの公開が完了しました。"
+   },
+   "gtm_publish_progress_publishing_server_container": {
+      "message": "サーバーコンテナを公開中..."
+   },
+   "gtm_publish_progress_publishing_web_container": {
+      "message": "ウェブコンテナを公開中..."
+   },
+   "gtm_publish_progress_setting_up_server_template": {
+      "message": "サーバーサイドテンプレートを設定中..."
+   },
+   "gtm_publish_progress_web_only_complete": {
+      "message": "ウェブのみの公開が完了しました。"
+   },
+   "gtm_publish_published_button": {
+      "message": "公開済み"
+   },
+   "gtm_publish_publishing_button": {
+      "message": "公開中…"
+   },
+   "gtm_publish_server_container_no_url_notice": {
+      "message": "サーバーコンテナは作成されますが、タグ設定サーバーのURLが利用可能になるまで、サーバーサイドのタグ設定は公開されません。"
+   },
+   "gtm_publish_success_message": {
+      "message": "タグが公開されました。"
+   },
+   "gtm_publish_unsupported_draft_asset": {
+      "message": "公開中に$1の下書きを作成することはまだサポートされていません"
+   },
+   "gtm_publish_web_only_notice": {
+      "message": "サーバーコンテナが選択されていません。ウェブのみの設定を公開します。サーバーコンテナは後で追加して公開できます。"
+   },
+   "gtm_reauthenticate": {
+      "message": "再認証"
+   },
+   "gtm_review_setup_and_publish": {
+      "message": "設定を確認して公開してください"
+   },
+   "gtm_setup_authenticate_button": {
+      "message": "認証してアカウントを取得"
+   },
+   "gtm_setup_button": {
+      "message": "設定"
+   },
+   "gtm_setup_complete_finish_button": {
+      "message": "完了"
+   },
+   "gtm_setup_complete_manual_setup_link": {
+      "message": "イベントを手動で設定"
+   },
+   "gtm_setup_header_title": {
+      "message": "データを安全にリンク"
+   },
+   "gtm_setup_prototype_entrypoint": {
+      "message": "GTM設定(プロトタイプ)"
+   },
+   "gtm_setup_required_message": {
+      "message": "次へ進むには、Googleタグマネージャーでウェブコンテナを設定する必要があります"
+   },
+   "gtm_setup_required_primary_cta": {
+      "message": "Googleタグマネージャーに移動"
+   },
+   "gtm_setup_required_secondary_cta": {
+      "message": "もう一度試す"
+   },
+   "gtm_setup_settings": {
+      "message": "設定"
+   },
+   "gtm_setup_summary_description": {
+      "message": "タグの展開と管理がシームレスになり、コードなしで効率的なイベントトラッキングができるため、広告の成果が向上します。"
+   },
+   "gtm_setup_warning_loading_label": {
+      "message": "読み込み中..."
+   },
+   "gtm_web_container_label": {
+      "message": "ウェブコンテナ"
+   },
+   "gtm_web_container_placeholder": {
+      "message": "ウェブコンテナを選択"
+   },
+   "guidanceEventsAffectedBadge": {
+      "message": "$1%のイベントに影響がありました"
+   },
+   "guidanceMoreIssuesPlural": {
+      "message": "他$1件の問題"
+   },
+   "guidanceMoreIssuesSingular": {
+      "message": "他$1件の問題"
+   },
+   "guidanceViewAllButton": {
+      "message": "すべて表示"
+   },
+   "guidanceViewButton": {
+      "message": "表示"
+   },
+   "highlightTooltipChooseAccount": {
+      "message": "ログインするアカウントを選択"
+   },
+   "highlightTooltipClickToContinue": {
+      "message": "次に進むには、こちらをクリックしてください"
+   },
+   "highlightTooltipSelectAll": {
+      "message": "すべて選択"
+   },
+   "idLabel": {
+      "message": "ID: $1"
+   },
+   "islandActionFailedMessage": {
+      "message": "続行するには手動でアクションを完了してください"
+   },
+   "islandActionRequiredMessage": {
+      "message": "続行するにはアクションを完了してください"
+   },
+   "islandContinueFailed": {
+      "message": "続行できませんでした。サイドパネルを開き、もう一度実行してください。"
+   },
+   "islandCurrentMilestoneLabel": {
+      "message": "現在のステップ"
+   },
+   "islandExpandAction": {
+      "message": "自動化ステータスを展開"
+   },
+   "islandFBEConfirmBusinessAssetsMessage": {
+      "message": "インストールを完了するには、ビジネスID、カタログ、ピクセルを確認し、ポップアップウィンドウでアクセス許可を承認してください。"
+   },
+   "islandMinimizeAction": {
+      "message": "最小化"
+   },
+   "islandPauseFailed": {
+      "message": "一時停止できませんでした。サイドパネルを開き、もう一度お試しください。"
+   },
+   "learnAboutManualAdvancedMatching": {
+      "message": "手動詳細マッチングについて"
+   },
+   "learnAboutValueAndCurrencyParameters": {
+      "message": "Metaピクセルで値と通貨を設定する"
+   },
+   "learnHowToSetupAdvancedMatchingManually": {
+      "message": "詳細マッチングの手動設定方法について"
+   },
+   "learnMoreLink": {
+      "message": "詳しくはこちら"
+   },
+   "loadingText": {
+      "message": "読み込み中..."
+   },
+   "madaConnectorUnavailableError": {
+      "message": "選択されたCRMは$1で利用できません。CRMの設定に戻って、もう一度実行してください。"
+   },
+   "madaImportDisclosureBody": {
+      "message": "このシートには、メールアドレスや電話番号などの顧客情報が含まれます。メールアドレスや電話番号などの個人情報は、Metaのシステムに取り込まれた際にハッシュ化され、リードのマッチングに使用されます。"
+   },
+   "madaInstallProviderTitle": {
+      "message": "$1プラグインをインストールする"
+   },
+   "madaRecipeTitle": {
+      "message": "CRMのリードステータス更新をMetaにリンク"
+   },
+   "madaReturnError": {
+      "message": "CRM設定に戻れませんでした。もう一度実行してください。"
+   },
+   "madaReturnToCRMSetup": {
+      "message": "CRMの設定に戻る"
+   },
+   "madaReturnToEventsManager": {
+      "message": "イベントマネージャに戻る"
+   },
+   "madaReturnToEventsManagerError": {
+      "message": "イベントマネージャに戻れませんでした。もう一度実行してください。"
+   },
+   "madaSetUpProviderTitle": {
+      "message": "$1プラグインを設定する"
+   },
+   "madaSetupCompleteBody": {
+      "message": "次に、イベントマネージャに戻ってこのシートをMetaに接続します。"
+   },
+   "madaSetupCompleteTitle": {
+      "message": "CRMデータが$1にインポートされました"
+   },
+   "madaStartingSetup": {
+      "message": "設定を開始しています…"
+   },
+   "madaSyncLeadsTitle": {
+      "message": "CRMリードを同期中"
+   },
+   "mamStepExampleLabel": {
+      "message": "例: $1"
+   },
+   "missingEventsActiveSessionTooltip": {
+      "message": "イベント設定はすでに進行中です"
+   },
+   "missingEventsTab": {
+      "message": "未対応のイベント"
+   },
+   "missingEventsTabSwitchTooltip": {
+      "message": "イベント設定を開始したタブに戻ってください"
+   },
+   "moreInformationHeader": {
+      "message": "詳細"
+   },
+   "moreLabel": {
+      "message": "他$1件"
+   },
+   "nextStepsHeader": {
+      "message": "次のステップ"
+   },
+   "noEventsOnThisPageMessage": {
+      "message": "このページにはイベントがありません。他のページのイベントを見るには、[すべてのイベントを表示]をクリックしてください。"
+   },
+   "noPixelEventsDisclaimer": {
+      "message": "トラッキングされ、Metaに送信されているピクセルイベントはありません。"
+   },
+   "noPixelEventsInfoButtonLabel": {
+      "message": "ピクセルイベントがトラッキングされていない理由"
+   },
+   "noPixelEventsTooltipDescription": {
+      "message": "ウェブサイトでアクティビティがあったとしても、このセッションではイベントデータがMetaに送信されていません。"
+   },
+   "noPixelEventsTooltipEventsManagerLink": {
+      "message": "イベントマネージャ"
+   },
+   "noPixelEventsTooltipFooter": {
+      "message": "イベントとデータセットの現在のステータスを確認するには、次にアクセスしてください:"
+   },
+   "noPixelEventsTooltipReasonCookies": {
+      "message": "このウェブページのCookieが却下されました"
+   },
+   "noPixelEventsTooltipReasonJavaScript": {
+      "message": "ブラウザのJavascriptがオフになっています"
+   },
+   "noPixelEventsTooltipReasonPermissions": {
+      "message": "アクセス許可が付与されませんでした"
+   },
+   "noPixelEventsTooltipReasonsHeader": {
+      "message": "よくある理由の例:"
+   },
+   "noPixelsFoundAdBlockerTooltip": {
+      "message": "ピクセルリクエストがブロックされている可能性があります。広告ブロックをすべて無効にして、ページを更新してください。"
+   },
+   "noPixelsFoundCSPTooltip": {
+      "message": "ウェブサイトのCSP設定がMetaピクセルのリクエストをブロックしている可能性があります。スクリプトではconnect.facebook.netが、ピクセルのリクエストではwww.facebook.comが許可されていることを確認してください。"
+   },
+   "noPixelsFoundCardHeader": {
+      "message": "このページにピクセルは見つかりません"
+   },
+   "noPixelsFoundCookiesTooltip": {
+      "message": "ユーザーの同意に基づいてピクセルが条件付きで読み込まれる場合(通常はページ読み込み時のバナー)、同意が得られていることを確認してください。"
+   },
+   "noPixelsFoundNotInstalledTooltip": {
+      "message": "このページにピクセルベースコードまたはfbq('track', 'PageView')呼び出しがない可能性があります。両方が正しく実装されていることを確認してください。"
+   },
+   "noPixelsFoundReasonAdBlocker": {
+      "message": "広告ブロックツールが干渉している可能性があります"
+   },
+   "noPixelsFoundReasonCSP": {
+      "message": "コンテンツセキュリティポリシー(CSP)がピクセルリクエストをブロックしている可能性があります"
+   },
+   "noPixelsFoundReasonCookies": {
+      "message": "このサイトのCookieを承認していない可能性があります"
+   },
+   "noPixelsFoundReasonNotInstalled": {
+      "message": "ピクセルがこのウェブサイトにインストールされていない可能性があります"
+   },
+   "noPixelsOrCatalogsDetected": {
+      "message": "ピクセルまたはカタログが検出されませんでした"
+   },
+   "onThisPageHeader": {
+      "message": "このページ"
+   },
+   "optionalLabel": {
+      "message": "· 任意"
+   },
+   "overlayActionCompletedTitle": {
+      "message": "アクションが完了しました"
+   },
+   "overlayCloseButton": {
+      "message": "閉じる"
+   },
+   "overlayDatasetCountPlural": {
+      "message": "複数のデータセット"
+   },
+   "overlayDatasetCountSingular": {
+      "message": "データセット1件"
+   },
+   "overlayDescriptionBusiness": {
+      "message": "あなたのビジネスの既存および今後のデータセットについて最適化が見つかりました:"
+   },
+   "overlayDescriptionPluralActions": {
+      "message": "実行できるアクション$1件"
+   },
+   "overlayDescriptionPluralPixelsPluralActions": {
+      "message": "このページにはピクセル$1件と、実行可能なアクション$2件があります。"
+   },
+   "overlayDescriptionPluralPixelsSingularAction": {
+      "message": "このページにはピクセル$1件と、実行可能なアクション1件があります。"
+   },
+   "overlayDescriptionSingularAction": {
+      "message": "おすすめの最適化が見つかりました:"
+   },
+   "overlayDescriptionSingularPixelPluralActions": {
+      "message": "このページにはピクセル1件と、実行可能なアクション$1件があります。"
+   },
+   "overlayDescriptionSingularPixelSingularAction": {
+      "message": "このページにはピクセル1件と、実行可能なアクション1件があります。"
+   },
+   "overlayFreeCapigEnabledLabel": {
+      "message": "有効"
+   },
+   "overlayGoBackButton": {
+      "message": "戻る"
+   },
+   "overlayGreetingAfternoon": {
+      "message": "こんにちは、$1さん"
+   },
+   "overlayGreetingEvening": {
+      "message": "こんばんは、$1さん"
+   },
+   "overlayGreetingMorning": {
+      "message": "おはようございます、$1さん"
+   },
+   "overlayGtmSetupForMeCta": {
+      "message": "自動で設定"
+   },
+   "overlayNotificationSettingsButton": {
+      "message": "お知らせの設定"
+   },
+   "overlayNotificationSettingsDescription": {
+      "message": "設定に関する通知を受け取る方法を選択してください。これは、サイドパネルでベルアイコンをクリックしていつでも管理できます。"
+   },
+   "overlayNotificationSettingsTitle": {
+      "message": "お知らせの設定"
+   },
+   "overlayNotificationsToggleDescription": {
+      "message": "ピクセルを使用しているページでお知らせを表示する"
+   },
+   "overlayNotificationsToggleLabel": {
+      "message": "お知らせ"
+   },
+   "overlayTitle": {
+      "message": "Meta広告データヘルプツール"
+   },
+   "overlayTitleRenameString": {
+      "message": "Meta広告データヘルプツール"
+   },
+   "overlayToggleDescription": {
+      "message": "閲覧中に、コンテキストとピクセルのステータスに基づいてアクションを表示します。"
+   },
+   "overlayToggleOff": {
+      "message": "コンテキスト通知がオフになっています"
+   },
+   "overlayToggleOn": {
+      "message": "コンテキスト通知がオンになっています"
+   },
+   "overlayViewAllButton": {
+      "message": "すべて見る"
+   },
+   "overlayViewDatasetButton": {
+      "message": "データセットを見る"
+   },
+   "overlayViewDatasetsButton": {
+      "message": "データセットを見る"
+   },
+   "pageIssueHeaderPlural": {
+      "message": "このページで$1件の警告が見つかりました"
+   },
+   "pageIssueHeaderSingular": {
+      "message": "このページで警告が見つかりました"
+   },
+   "pinExtensionBannerDescription": {
+      "message": "Meta広告データヘルプツールをピン留めすると、簡単にアクセスできます。"
+   },
+   "pixelBackButton": {
+      "message": "戻る"
+   },
+   "pixelCopyIdTitle": {
+      "message": "データセットIDをコピー"
+   },
+   "pixelCopyIdTooltip": {
+      "message": "データセットIDをコピー"
+   },
+   "pixelCustomConversionBadge": {
+      "message": "カスタムコンバージョン"
+   },
+   "pixelErrorCommonStep1": {
+      "message": "ウェブサイトのコードを開きます。"
+   },
+   "pixelErrorConflictingVersionsCardTitle": {
+      "message": "古いピクセルまたは競合しているピクセルを削除してください"
+   },
+   "pixelErrorConflictingVersionsExample": {
+      "message": "例: n.version='2.0'"
+   },
+   "pixelErrorConflictingVersionsMessage": {
+      "message": "古いピクセルまたは競合しているピクセルを削除してください"
+   },
+   "pixelErrorConflictingVersionsRecommendation": {
+      "message": "このページでバージョンが競合する複数のピクセルが検出されました。使用するMetaピクセルは1つのバージョンのみにしてください。"
+   },
+   "pixelErrorConflictingVersionsStep2": {
+      "message": "インストールされているピクセルのベースコードで**n.version='**を検索します"
+   },
+   "pixelErrorConflictingVersionsStep3": {
+      "message": "すべてのピクセルでバージョンが同じであることを確認します"
+   },
+   "pixelErrorDuplicatePixelIdCardTitle": {
+      "message": "重複したデータセットIDを削除してください"
+   },
+   "pixelErrorDuplicatePixelIdMessage": {
+      "message": "重複したデータセットIDを削除してください"
+   },
+   "pixelErrorDuplicatePixelIdRecommendation": {
+      "message": "データセットID「$1」が重複しています。データの重複を避けるために、各ピクセルは1ページで1回のみ初期化される必要があります。"
+   },
+   "pixelErrorDuplicatePixelIdStep2": {
+      "message": "インストールされているピクセルのベースコードで**fbq('init', $1)**を検索します"
+   },
+   "pixelErrorDuplicatePixelIdStep3": {
+      "message": "重複した**fbq('init', $1)**を削除します"
+   },
+   "pixelErrorFbqNoMethodNameCardTitle": {
+      "message": "fbq()呼び出しにメソッド名がありません"
+   },
+   "pixelErrorFbqNoMethodNameExample": {
+      "message": "例: fbq('track', 'PageView')"
+   },
+   "pixelErrorFbqNoMethodNameMessage": {
+      "message": "fbq{}に引数を指定してください"
+   },
+   "pixelErrorFbqNoMethodNameRecommendation": {
+      "message": "fbq()を呼び出す際は、メソッド名を指定してください。例: fbq('track', 'AddToCart')。"
+   },
+   "pixelErrorFbqNoMethodNameStep2": {
+      "message": "メソッド名がないfbq()呼び出しを見つけます。"
+   },
+   "pixelErrorFbqNoMethodNameStep3": {
+      "message": "最初の引数として「track」や「init」などの有効なメソッド名を追加します。"
+   },
+   "pixelErrorInvalidConsentActionCardTitle": {
+      "message": "有効な同意アクションを送信してください"
+   },
+   "pixelErrorInvalidConsentActionMessage": {
+      "message": "有効な同意アクションを送信してください"
+   },
+   "pixelErrorInvalidConsentActionRecommendation": {
+      "message": "「fbq('$1', ...);」は有効なfbq('consent',...)アクションではありません。有効な同意アクションは「grant」と「revoke」です。実装されている同意管理を確認してください。"
+   },
+   "pixelErrorInvalidConsentActionStep2": {
+      "message": "**fbq('$1', ...)**を検索します"
+   },
+   "pixelErrorInvalidConsentActionStep3": {
+      "message": "メソッド名を**revoke**または**grant**に変更します"
+   },
+   "pixelErrorInvalidEventIdFormatCardTitle": {
+      "message": "eventIDの文字列値を追加してください"
+   },
+   "pixelErrorInvalidEventIdFormatMessage": {
+      "message": "eventIDの文字列値を追加してください"
+   },
+   "pixelErrorInvalidEventIdFormatRecommendation": {
+      "message": "イベント「$2」のデータセットID「$1」のeventIDタイプが正しくありません。eventIDパラメーターは文字列である必要があります。例: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})。"
+   },
+   "pixelErrorInvalidEventIdFormatRecommendationGeneric": {
+      "message": "データセットID「$1」のeventIDタイプが正しくありません。eventIDパラメーターは文字列である必要があります。例: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})。"
+   },
+   "pixelErrorInvalidEventIdFormatStep2": {
+      "message": "**fbq('track', '$1', ..., {eventID: ...})**を検索し、eventIDが文字列かどうかを確認してください"
+   },
+   "pixelErrorInvalidEventIdFormatStep2Generic": {
+      "message": "**fbq('track', ..., {eventID: ...})**を検索し、eventIDが文字列かどうかを確認してください"
+   },
+   "pixelErrorInvalidEventIdFormatStep3": {
+      "message": "eventIDの値を文字列タイプに変換してください"
+   },
+   "pixelErrorInvalidFbqMethodCardTitle": {
+      "message": "fbq()呼び出しに無効なメソッドが使用されています"
+   },
+   "pixelErrorInvalidFbqMethodExample": {
+      "message": "有効なメソッド: 'init'、'track'、'trackCustom'、'trackSingle'、'trackSingleCustom'"
+   },
+   "pixelErrorInvalidFbqMethodMessage": {
+      "message": "有効なfbqコマンドを使用してください"
+   },
+   "pixelErrorInvalidFbqMethodParameterCardTitle": {
+      "message": "パラメーターのフォーマットを更新してください"
+   },
+   "pixelErrorInvalidFbqMethodParameterExample": {
+      "message": "例: fbq('init', '123456789', {em: 'user@example.com', ph: '1234567890'}); // user_dataはオブジェクトである必要があります"
+   },
+   "pixelErrorInvalidFbqMethodParameterMessage": {
+      "message": "パラメーターを目的のフォーマットに一致させてください"
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendation": {
+      "message": "「fbq('$1', $2);」の呼び出しで、パラメーター「$3」に無効な値「$4」が含まれています。"
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendationSimple": {
+      "message": "fbq()メソッドのパラメーターが無効です。"
+   },
+   "pixelErrorInvalidFbqMethodParameterStep2": {
+      "message": "**fbq('$1', $2);**を検索します"
+   },
+   "pixelErrorInvalidFbqMethodParameterStep3": {
+      "message": "**$1**を有効なパラメーター名に変更します"
+   },
+   "pixelErrorInvalidFbqMethodRecommendation": {
+      "message": "「fbq('$1', ...);」は有効なfbqコマンドではありません。「init」、「track」、「trackCustom」などの有効なfbqメソッドを使用してください。"
+   },
+   "pixelErrorInvalidFbqMethodStep2": {
+      "message": "無効なメソッド「$1」が指定されたfbq()呼び出しを探します。"
+   },
+   "pixelErrorInvalidFbqMethodStep3": {
+      "message": "「track」、「init」、「trackCustom」などの有効なメソッド名に置き換えます。"
+   },
+   "pixelErrorInvalidJsonLdCardTitle": {
+      "message": "JSON-LDフォーマットを更新してください"
+   },
+   "pixelErrorInvalidJsonLdMessage": {
+      "message": "JSON-LDのフォーマットが正しく、有効であることを確認してください"
+   },
+   "pixelErrorInvalidJsonLdRecommendation": {
+      "message": "JSON-LDタグを解析できません。フォーマットが無効なJSONが見つかりました: 「$1」。ピクセルに送信する前に、JSON-LDマークアップのフォーマットが適切かつ有効であることを確認してください。"
+   },
+   "pixelErrorInvalidJsonLdStep2": {
+      "message": "**$1**を検索します"
+   },
+   "pixelErrorInvalidJsonLdStep3": {
+      "message": "正しいフォーマットであり、有効なJSONであることを確認します"
+   },
+   "pixelErrorInvalidParamCardTitle": {
+      "message": "イベントの無効なパラメーターを変更してください"
+   },
+   "pixelErrorInvalidParamExample": {
+      "message": "例: fbq('track', 'Purchase', {currency: 'USD', value: 30.00})"
+   },
+   "pixelErrorInvalidParamFormatCardTitle": {
+      "message": "パラメーターのフォーマットを更新してください"
+   },
+   "pixelErrorInvalidParamFormatExample": {
+      "message": "一般的なパラメーター: value、currency、content_ids、content_typeなど。Wikiの全リスト: https://developers.facebook.com/docs/meta-pixel/reference/"
+   },
+   "pixelErrorInvalidParamFormatMessage": {
+      "message": "パラメーターのフォーマットを更新してください"
+   },
+   "pixelErrorInvalidParamFormatRecommendation": {
+      "message": "$1のパラメーターフォーマットが無効です。"
+   },
+   "pixelErrorInvalidParamFormatStep2": {
+      "message": "**$1**を検索します"
+   },
+   "pixelErrorInvalidParamMessage": {
+      "message": "イベントの無効なパラメーターを削除または変更してください"
+   },
+   "pixelErrorInvalidParamRecommendation": {
+      "message": "イベント「$2」ではパラメーター「$1」は無効です。"
+   },
+   "pixelErrorInvalidParamStep2": {
+      "message": "**fbq('track', $1, ...)**を検索します"
+   },
+   "pixelErrorInvalidParamStep3": {
+      "message": "$1を削除または変更します"
+   },
+   "pixelErrorInvalidPixelIdCardTitle": {
+      "message": "有効なデータセットIDを追加してください"
+   },
+   "pixelErrorInvalidPixelIdMessage": {
+      "message": "有効なデータセットIDを追加してください"
+   },
+   "pixelErrorInvalidPixelIdRecommendation": {
+      "message": "データセットID $1は無効です。MetaイベントマネージャでIDが正しいことを確認し、ピクセルコードを更新してください。"
+   },
+   "pixelErrorInvalidPixelIdStep2": {
+      "message": "ピクセルインストールのベースコード内で**fbq('init', $1)**を検索します"
+   },
+   "pixelErrorInvalidPixelIdStep3": {
+      "message": "「$1」を、Metaイベントマネージャに表示される有効な情報に置き換えます"
+   },
+   "pixelErrorMultiplePixelsCardTitle": {
+      "message": "単一のMetaピクセルに統合してください"
+   },
+   "pixelErrorMultiplePixelsMessage": {
+      "message": "単一のMetaピクセルに統合してください"
+   },
+   "pixelErrorMultiplePixelsRecommendation": {
+      "message": "このページで複数のピクセルが検出されました。複数のピクセルは設定に問題がある可能性を示すもので、シームレスなイベントトラッキングができない可能性があります。"
+   },
+   "pixelErrorMultiplePixelsStep2": {
+      "message": "ピクセルインストールのベースコード内で**fbq('init', ...)**を検索します"
+   },
+   "pixelErrorMultiplePixelsStep3": {
+      "message": "重複したピクセルが使用されている場合、1つだけ残して他をすべて削除し、キャンペーンを更新します"
+   },
+   "pixelErrorNegativeEventParamCardTitle": {
+      "message": "$1に正の値を追加してください"
+   },
+   "pixelErrorNegativeEventParamMessage": {
+      "message": "$1イベントデータを確認してください"
+   },
+   "pixelErrorNegativeEventParamRecommendation": {
+      "message": "イベント「$2」のパラメーター「$1」が負の値になっています。値、数量などのイベントパラメーターは負の値にできません。"
+   },
+   "pixelErrorNegativeEventParamStep2": {
+      "message": "**fbq('track', $1)**を検索"
+   },
+   "pixelErrorNegativeEventParamStep3": {
+      "message": "値を正の数に変更します"
+   },
+   "pixelErrorNoEventIdCardTitle": {
+      "message": "イベントIDを追加してください"
+   },
+   "pixelErrorNoEventIdMessage": {
+      "message": "トラッキングと重複除外のためにイベントIDを含めてください"
+   },
+   "pixelErrorNoEventIdRecommendation": {
+      "message": "データセットID「$1」の4番目のパラメーターからnullまたは空のeventIDが検出されました。event IDを追加してください。例: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})。"
+   },
+   "pixelErrorNoEventIdStep2": {
+      "message": "**fbq('track', ..., ..., ..., {})**を検索して、4番目のパラメーターが空であるか、eventIDが空である場所を探します"
+   },
+   "pixelErrorNoEventIdStep3": {
+      "message": "eventIDを指定するか、4番目のパラメーターを削除します"
+   },
+   "pixelErrorNoEventNameCardTitle": {
+      "message": "イベント名を追加してください"
+   },
+   "pixelErrorNoEventNameExample": {
+      "message": "例: fbq('track', 'AddToCart')"
+   },
+   "pixelErrorNoEventNameMessage": {
+      "message": "イベントをトラッキングするにはイベント名を追加してください"
+   },
+   "pixelErrorNoEventNameRecommendation": {
+      "message": "イベント名がありません。トラッキングイベントはイベント名fbq(\"track\", eventName) を使用して記録する必要があります。例: fbq('track', 'AddToCart')。"
+   },
+   "pixelErrorNoEventNameStep2": {
+      "message": "**fbq('track', '', ...)**または**fbq('track', ' ', ...)**を検索します"
+   },
+   "pixelErrorNoEventNameStep3": {
+      "message": "イベント名を追加します"
+   },
+   "pixelErrorNonstandardEventCardTitle": {
+      "message": "非標準イベントを更新してください"
+   },
+   "pixelErrorNonstandardEventMessage": {
+      "message": "trackCustomを使用して非標準イベントを送信してください"
+   },
+   "pixelErrorNonstandardEventRecommendation": {
+      "message": "非標準イベント「$1」を送信しています。これらのイベントはtrackCustomを使用して送信してください。代わりにfbq('trackCustom', ...)を呼び出してください。"
+   },
+   "pixelErrorNonstandardEventStep2": {
+      "message": "Search **fbq('track', $1)**"
+   },
+   "pixelErrorNonstandardEventStep3": {
+      "message": "**fbq('trackCustom', $1)**に置き換えます"
+   },
+   "pixelErrorPiiInvalidTypeCardTitle": {
+      "message": "無効な顧客情報を削除してください"
+   },
+   "pixelErrorPiiInvalidTypeExample": {
+      "message": "例: **em**、**ph**、**fn**、**ln**、**db**、**ge**、**ct**、**zp**、**external_id**など"
+   },
+   "pixelErrorPiiInvalidTypeMessage": {
+      "message": "無効な顧客情報を削除してください"
+   },
+   "pixelErrorPiiInvalidTypeRecommendation": {
+      "message": "「$2」に無効な「$1」が指定されました。このデータは、このピクセルのどのイベントとも送信されません。"
+   },
+   "pixelErrorPiiInvalidTypeStep2": {
+      "message": "**fbq('init', $1, {$2:...})**を検索します"
+   },
+   "pixelErrorPiiInvalidTypeStep3": {
+      "message": "**$1** を変更するか、有効な情報に置き換えます"
+   },
+   "pixelErrorPiiUnhashedPiiCardTitle": {
+      "message": "正しいキーフィールドを記載したメールを送信してください"
+   },
+   "pixelErrorPiiUnhashedPiiMessage": {
+      "message": "正しいキーフィールドを記載したメールを送信してください"
+   },
+   "pixelErrorPiiUnhashedPiiRecommendation": {
+      "message": "「$1」キー値がPIIのようです。このデータは、このピクセルでいずれのイベントとも送信されません。推奨される方法は、fbq('init', 'PIXEL_ID', {em: 'email@email.com', ...})を呼び出すことです。"
+   },
+   "pixelErrorPiiUnhashedPiiStep2": {
+      "message": "**$1**を検索し、メールアドレスに設定されている値があるかどうかを調べます"
+   },
+   "pixelErrorPiiUnhashedPiiStep3": {
+      "message": "**$1**を**em**に変更します"
+   },
+   "pixelErrorRequiredParamMissingCardTitle": {
+      "message": "足りないパラメーターを追加してください"
+   },
+   "pixelErrorRequiredParamMissingMessage": {
+      "message": "足りない必須パラメーターをイベントに追加してください"
+   },
+   "pixelErrorRequiredParamMissingRecommendation": {
+      "message": "イベント「$2」の必須パラメーター「$1」がありません。"
+   },
+   "pixelErrorRequiredParamMissingStep2": {
+      "message": "**fbq('track', $1, ...)**を検索します"
+   },
+   "pixelErrorRequiredParamMissingStep3": {
+      "message": "足りないパラメーターを追加します"
+   },
+   "pixelErrorRestrictedEventCardTitle": {
+      "message": "ブロックされているイベントを確認してください"
+   },
+   "pixelErrorRestrictedEventMessage": {
+      "message": "イベントマネージャにアクセスしてブロック済みのイベントを確認してください"
+   },
+   "pixelErrorRestrictedEventRecommendation": {
+      "message": "制限されているイベントを送信しようとしています。このイベントは抑制されました。"
+   },
+   "pixelErrorRestrictedEventStep1": {
+      "message": "イベントマネージャのデータセットの[設定]タブに移動します"
+   },
+   "pixelErrorRestrictedEventStep2": {
+      "message": "[トラフィックのアクセス許可 - ウェブサイト]セクションに移動します"
+   },
+   "pixelErrorRestrictedEventStep3": {
+      "message": "ブロックされたイベントを確認して更新するか、ウェブサイトからブロックされたイベントの送信を停止します。"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelCardTitle": {
+      "message": "ピクセルを初期化してください"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelMessage": {
+      "message": "メタデータを設定する前にピクセルを初期化してください"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendation": {
+      "message": "未初期化のデータセットID「$2」に引数「$1」を設定しようとしています。メタデータを設定する前にピクセルを初期化してください。まずfbq('init', '$3')を呼び出してください。"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendationSimple": {
+      "message": "未初期化のピクセルにメタデータを設定しようとしています。"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep2": {
+      "message": "**fbq()**を検索します"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep3": {
+      "message": "まず**fbq('init', 'PIXEL_ID')**を呼び出します"
+   },
+   "pixelErrorSiteCodelessOptOutCardTitle": {
+      "message": "コードレスイベント設定を有効にしてください"
+   },
+   "pixelErrorSiteCodelessOptOutMessage": {
+      "message": "コードレスイベント設定を有効にするか、手動でのピクセル連携を使用してください"
+   },
+   "pixelErrorSiteCodelessOptOutRecommendation": {
+      "message": "サイトがオプトアウトしているため、ピクセルのコードレスイベントインターフェイスを開けません。データセットID: $1。"
+   },
+   "pixelErrorSiteCodelessOptOutStep2": {
+      "message": "**fbq('set', 'codeless', 'false', $1)**を検索します"
+   },
+   "pixelErrorSiteCodelessOptOutStep3": {
+      "message": "この行を削除して再度有効にするか、明示的に**fbq('set', 'codeless', 'true', $1)を有効にします"
+   },
+   "pixelErrorUnableLoadFbqCardTitle": {
+      "message": "広告ブロッカーを削除してください"
+   },
+   "pixelErrorUnableLoadFbqMessage": {
+      "message": "ネットワーク接続とブラウザーのコンソールを確認してください"
+   },
+   "pixelErrorUnableLoadFbqRecommendation": {
+      "message": "fbqを読み込めません。広告ブロッカーによりピクセルが読み込まれない可能性もあります。"
+   },
+   "pixelErrorUnableLoadFbqStep1": {
+      "message": "ネットワーク接続を確認します"
+   },
+   "pixelErrorUnableLoadFbqStep2": {
+      "message": "広告ブロックがオフであることを確認します"
+   },
+   "pixelErrorUninitializedPixelCardTitle": {
+      "message": "ピクセルを初期化してください"
+   },
+   "pixelErrorUninitializedPixelMessage": {
+      "message": "ピクセルを初期化してください"
+   },
+   "pixelErrorUninitializedPixelRecommendation": {
+      "message": "ピクセル$1が見つかりません。他のfbqメソッドを呼び出す前に、fbq('init', 'PIXEL_ID')でピクセルを初期化してください。"
+   },
+   "pixelErrorUninitializedPixelStep1": {
+      "message": "イベントマネージャの[概要]タブに移動して、Metaピクセルのベースコードをコピーします"
+   },
+   "pixelErrorUninitializedPixelStep2": {
+      "message": "Metaピクセルコードをウェブページの\u003Chead>タグと\u003C/head>タグの間に貼り付けます"
+   },
+   "pixelErrorUnknownErrorMessage": {
+      "message": "不明なピクセルエラーが発生しました"
+   },
+   "pixelErrorUnknownErrorRecommendation": {
+      "message": "このエラーについて詳しくはブラウザーのコンソールを確認してください。"
+   },
+   "pixelErrorUnsupportedMetadataCardTitle": {
+      "message": "サポートされていないメタデータフィールドを削除または変更してください"
+   },
+   "pixelErrorUnsupportedMetadataMessage": {
+      "message": "サポートされていないメタデータフィールドを削除または変更してください"
+   },
+   "pixelErrorUnsupportedMetadataRecommendation": {
+      "message": "サポートされていないメタデータ引数: $1。有効なメタデータ引数は「agent」、「automaticMatchingConfig」、「codeless」、「trackSingleOnly」、「cbData.oneTrustId」です。"
+   },
+   "pixelErrorUnsupportedMetadataStep2": {
+      "message": "**fbq('set', $1)**を検索します"
+   },
+   "pixelErrorUnsupportedMetadataStep3": {
+      "message": "有効な引数に置き換えます"
+   },
+   "pixelErrorUnverifiedEventCardTitle": {
+      "message": "イベントを認証してください"
+   },
+   "pixelErrorUnverifiedEventMessage": {
+      "message": "イベントマネージャでイベントを確認してください"
+   },
+   "pixelErrorUnverifiedEventRecommendation": {
+      "message": "認証されていないイベントを送信しようとしています。このイベントは抑制されました。詳しくはイベントマネージャにアクセスしてください。"
+   },
+   "pixelErrorUnverifiedEventStep1": {
+      "message": "イベントマネージャのデータセットの[診断]タブに移動します"
+   },
+   "pixelErrorUnverifiedEventStep2": {
+      "message": "イベントを認証します"
+   },
+   "pixelErrorUnwantedCustomDataCardTitle": {
+      "message": "違反の可能性があるデータを削除してください"
+   },
+   "pixelErrorUnwantedCustomDataExample": {
+      "message": "例: fbq('track', 'Purchase', {...}) - ssn、credit_card、passwordフィールドを削除"
+   },
+   "pixelErrorUnwantedCustomDataMessage": {
+      "message": "違反の可能性のあるカスタムデータフィールドを削除してください"
+   },
+   "pixelErrorUnwantedCustomDataRecommendation": {
+      "message": "違反の可能性があるため、カスタムデータからパラメーターが削除されました。イベントマネージャに移動して確認してください。"
+   },
+   "pixelErrorUnwantedCustomDataStep2": {
+      "message": "パスワードや支払い情報を削除し、その他の違反の種類についてWikiで確認します"
+   },
+   "pixelErrorUnwantedEventNameCardTitle": {
+      "message": "イベント名を確認してください"
+   },
+   "pixelErrorUnwantedEventNameExample": {
+      "message": "例: 'CreditCardSubmit'、'PasswordEntered'、'SSNCollected'などの間違ったイベント名"
+   },
+   "pixelErrorUnwantedEventNameMessage": {
+      "message": "イベント名に使用禁止情報が含まれていないことを確認してください"
+   },
+   "pixelErrorUnwantedEventNameRecommendation": {
+      "message": "違反の可能性があるため、イベントがブロックされました。"
+   },
+   "pixelErrorUnwantedEventNameStep2": {
+      "message": "**fbq('track', ...)**を検索します"
+   },
+   "pixelErrorUnwantedEventNameStep3": {
+      "message": "イベント名に使用禁止情報(パスワード、SSN、クレジットカードなど)が含まれていないことを確認します"
+   },
+   "pixelErrorUnwantedUrlDataCardTitle": {
+      "message": "違反の可能性があるデータを確認してください"
+   },
+   "pixelErrorUnwantedUrlDataExample": {
+      "message": "Example:\n❌ 間違ったURL:\nhttps://example.com/checkout?email=user@test.com&ssn=123-45-6789\nhttps://example.com/login?password=secret123&credit_card=4111...\n\n✅ 正しいURL:\nhttps://example.com/checkout?order_id=12345\nhttps://example.com/login (機密性の高いクエリパラメーターなし)"
+   },
+   "pixelErrorUnwantedUrlDataMessage": {
+      "message": "URLデータをチェックして、使用禁止情報が含まれていないことを確認してください"
+   },
+   "pixelErrorUnwantedUrlDataRecommendation": {
+      "message": "違反の可能性があるため、URLクエリパラメーターが削除されました。"
+   },
+   "pixelErrorUnwantedUrlDataStep2": {
+      "message": "URLを監査します。現在のページ(dl)と参照元(rl)の両方をチェックして、機密情報がないことを確認します"
+   },
+   "pixelEventCountPlural": {
+      "message": "イベント$1件"
+   },
+   "pixelEventCountSingular": {
+      "message": "イベント$1件"
+   },
+   "pixelEventUnnamed": {
+      "message": "イベント(名称未設定)"
+   },
+   "pixelHeaderPlural": {
+      "message": "このページで$1件のピクセルが見つかりました"
+   },
+   "pixelHeaderSingular": {
+      "message": "このページでピクセルが見つかりました"
+   },
+   "pixelIdLabel": {
+      "message": "ID: $1"
+   },
+   "pixelLoadTime": {
+      "message": "$1ミリ秒"
+   },
+   "pixelMetaPixelTitle": {
+      "message": "Metaピクセル"
+   },
+   "pixelMissingFiresMessage": {
+      "message": "現在のページではピクセルが実行されていませんが、このウェブサイトの他のページではピクセルが実行されています"
+   },
+   "pixelMissingFiresRecommendation": {
+      "message": "このページにピクセルトラッキングイベントを追加するか、既存のピクセルが正しく機能しているかどうかを確認してください"
+   },
+   "pixelNoEventsRecorded": {
+      "message": "記録されたイベントはまだありません"
+   },
+   "pixelNotFiringMessage": {
+      "message": "ピクセル$1はインストールされていますが、最近は実行されていません"
+   },
+   "pixelStatusActive": {
+      "message": "有効"
+   },
+   "pixelStatusAutomaticallyDetected": {
+      "message": "自動検出"
+   },
+   "pixelStatusError": {
+      "message": "エラー"
+   },
+   "pixelStatusEventNotProcessed": {
+      "message": "イベントが処理されていません"
+   },
+   "pixelStatusEventReceived": {
+      "message": "イベントを受信しました"
+   },
+   "pixelStatusInactive": {
+      "message": "オフ"
+   },
+   "pixelStatusReceived": {
+      "message": "受信済み"
+   },
+   "pixelStatusSent": {
+      "message": "イベントが送信されました"
+   },
+   "pixelStatusWarning": {
+      "message": "警告"
+   },
+   "pixel_verification_action_needed": {
+      "message": "アクションが必要です"
+   },
+   "pixel_verification_browser_check_action_needed": {
+      "message": "**ウェブサイト**でCookieを許可します"
+   },
+   "pixel_verification_browser_check_checking": {
+      "message": "**ブラウザー**でリクエストを確認しています"
+   },
+   "pixel_verification_browser_check_not_started": {
+      "message": "**ブラウザー**でリクエストを確認します"
+   },
+   "pixel_verification_browser_check_passed": {
+      "message": "**ブラウザー**でリクエストを確認しました"
+   },
+   "pixel_verification_browser_check_unlock_store": {
+      "message": "**ストア**のロックを解除します"
+   },
+   "pixel_verification_card_title": {
+      "message": "設定を確認中"
+   },
+   "pixel_verification_checking_description": {
+      "message": "これは通常1分以内に完了し、ウェブサイトが正確にイベントを送信していることを確認します。"
+   },
+   "pixel_verification_checking_status": {
+      "message": "イベントを確認中"
+   },
+   "pixel_verification_complete_status": {
+      "message": "完了"
+   },
+   "pixel_verification_done_button": {
+      "message": "終了"
+   },
+   "pixel_verification_eyebrow_last_step": {
+      "message": "最後のステップ"
+   },
+   "pixel_verification_invalid_url_error": {
+      "message": "http://またはhttps://で始まる有効なウェブサイトURLを入力してください。"
+   },
+   "pixel_verification_meta_check_action_needed": {
+      "message": "**ウェブサイト**を更新します"
+   },
+   "pixel_verification_meta_check_checking": {
+      "message": "**Meta**がイベントを受信していることを確認しています"
+   },
+   "pixel_verification_meta_check_not_started": {
+      "message": "**Meta**がイベントを受信していることを確認します"
+   },
+   "pixel_verification_meta_check_passed": {
+      "message": "**Meta**がイベントを受信しました"
+   },
+   "pixel_verification_meta_not_received_fix": {
+      "message": "Metaはまだイベントを受信していません。ウェブサイトを開いたままページを更新してから、もう一度実行してください。"
+   },
+   "pixel_verification_missing_url_error": {
+      "message": "ウェブサイトのURLを入力してください。"
+   },
+   "pixel_verification_nav_title": {
+      "message": "イベントを認証してください"
+   },
+   "pixel_verification_no_events_sent_fix": {
+      "message": "ピクセルはページにありますが、イベントを送信していません。ウェブサイトでCookieバナーを承認してから、もう一度実行してください。"
+   },
+   "pixel_verification_open_description": {
+      "message": "ピクセルが実行されるようにウェブサイトを開いてください。Metaがイベントを受信しているか確認されます。"
+   },
+   "pixel_verification_open_error": {
+      "message": "ウェブサイトを開けませんでした。URLを確認して、もう一度お試しください。"
+   },
+   "pixel_verification_open_title": {
+      "message": "イベントが受信されているか確認"
+   },
+   "pixel_verification_open_website_button": {
+      "message": "ウェブサイトを開く"
+   },
+   "pixel_verification_site_blocked_shopify_password": {
+      "message": "ストアはパスワードで保護されています。ストアページのパスワードを入力するか、Shopifyでオフにするとピクセルを読み込めます。"
+   },
+   "pixel_verification_site_suffix": {
+      "message": "ウェブサイト"
+   },
+   "pixel_verification_skip_button": {
+      "message": "今はスキップ"
+   },
+   "pixel_verification_try_again_button": {
+      "message": "もう一度試す"
+   },
+   "pixel_verification_website_helper_shopify": {
+      "message": "Shopifyストアからの情報です。変更可能です。"
+   },
+   "pixel_verification_website_label": {
+      "message": "ウェブサイト"
+   },
+   "preflightCancel": {
+      "message": "キャンセル"
+   },
+   "preflightStepReview": {
+      "message": "開始前にご確認ください"
+   },
+   "recipeAddMoreFields": {
+      "message": "さらに追加"
+   },
+   "recipeCancelAutomation": {
+      "message": "自動化をキャンセル"
+   },
+   "recipeCompleteActionToContinue": {
+      "message": "続行するにはアクションを完了してください"
+   },
+   "recipeErrorBackButton": {
+      "message": "ホームページに移動"
+   },
+   "recipeErrorMessage": {
+      "message": "予期しないエラーが発生したため、自動化を開始できませんでした。インターネット接続を確認し、後ほどもう一度実行してください。"
+   },
+   "recipeErrorTitle": {
+      "message": "しばらくしてからもう一度お試しください。"
+   },
+   "recipeFailedStateDescription": {
+      "message": "このアクションを完了できませんでした。設定を続けるには、このアクションを手動で完了する必要があります。"
+   },
+   "recipeFbeOAuthPopupBlockedBody": {
+      "message": "ブラウザーによってMetaのリンクウィンドウがブロックされました。アドレスバーのポップアップアイコンを選択して、このサイトのポップアップを許可してから、[再試行]を選択してください。"
+   },
+   "recipeFbeOAuthPopupBlockedRetryButton": {
+      "message": "再試行"
+   },
+   "recipeFbeOAuthPopupBlockedTitle": {
+      "message": "ポップアップがブロックされました"
+   },
+   "recipeFieldIdentifierLabel": {
+      "message": "識別情報"
+   },
+   "recipeFieldMappingInfoBoxTextLead": {
+      "message": "続行するには、イベント名、イベント時間を確認し、1つ以上の識別情報フィールド(リードIDが推奨されます)を選択してください。"
+   },
+   "recipeFieldMappingInfoBoxTextOpportunity": {
+      "message": "続行するには、イベント名とイベント時間を確認してください。"
+   },
+   "recipeFieldOptionalLabel": {
+      "message": "任意"
+   },
+   "recipeFieldsDropdownNoResultsFound": {
+      "message": "見つかりませんでした"
+   },
+   "recipeFieldsEventNameTooltipContent": {
+      "message": "この名前はCRMファネルのリードにマッピングされます。更新時にすべてのステージを送信してください。"
+   },
+   "recipeFieldsEventNameTooltipExample": {
+      "message": "例:"
+   },
+   "recipeFieldsEventNameTooltipExample1": {
+      "message": "Metaからの未加工リード"
+   },
+   "recipeFieldsEventNameTooltipExample2": {
+      "message": "マーケティング対象リード"
+   },
+   "recipeFieldsEventNameTooltipExample3": {
+      "message": "販売機会"
+   },
+   "recipeFieldsEventNameTooltipExample4": {
+      "message": "顧客"
+   },
+   "recipeFieldsEventNameTooltipLearnMore": {
+      "message": "詳しくはこちら"
+   },
+   "recipeFieldsEventNameTooltipLearnMoreContinued": {
+      "message": "コンバージョンリードの連携について"
+   },
+   "recipeFileABug": {
+      "message": "不具合を報告"
+   },
+   "recipeFileAnotherBug": {
+      "message": "別の不具合を報告"
+   },
+   "recipeIntroStartAutomationButton": {
+      "message": "自動化を開始"
+   },
+   "recipeMaibaCallerIndicator": {
+      "message": "MAIBAに戻る"
+   },
+   "recipeMarkAsComplete": {
+      "message": "完了済みにする"
+   },
+   "recipeMilestoneActionNeededStatus": {
+      "message": "アクションが必要"
+   },
+   "recipeMilestoneCompleteStatus": {
+      "message": "完了"
+   },
+   "recipeMilestoneFailedStatus": {
+      "message": "失敗"
+   },
+   "recipeMilestoneInProgressStatus": {
+      "message": "進行中"
+   },
+   "recipeMilestonePausedStatus": {
+      "message": "一時停止中"
+   },
+   "recipeMilestoneStepFailedSuffix": {
+      "message": "・ステップ失敗"
+   },
+   "recipeOpportunityChoiceNo": {
+      "message": "いいえ"
+   },
+   "recipeOpportunityChoiceYes": {
+      "message": "はい"
+   },
+   "recipeOpportunityQuestionDropdownLabel": {
+      "message": "商談をお使いですか？"
+   },
+   "recipeOpportunityQuestionInfoText": {
+      "message": "商談は、Salesforceの商談ステータスをMetaに同期します。これにより、広告でリードだけでなく、実際の収益という成果に最適化できるようになります。"
+   },
+   "recipeOpportunityQuestionLearnMore": {
+      "message": "詳しくはこちら"
+   },
+   "recipeOpportunityQuestionNo": {
+      "message": "いいえ"
+   },
+   "recipeOpportunityQuestionYes": {
+      "message": "はい"
+   },
+   "recipePanelCloseWarningBody": {
+      "message": "このパネルを閉じると設定が停止されます。"
+   },
+   "recipePanelCloseWarningTitle": {
+      "message": "設定が完了するまでこのパネルを開いたままにしてください"
+   },
+   "recipePanelCloseWarningWithGrace": {
+      "message": "このパネルを閉じると、すぐに開き直さない限り、設定が停止されます。"
+   },
+   "recipePause": {
+      "message": "一時停止"
+   },
+   "recipeResume": {
+      "message": "再開"
+   },
+   "recipeRetry": {
+      "message": "再試行"
+   },
+   "recipeReturnToEventsManager": {
+      "message": "イベントマネージャに戻る"
+   },
+   "recipeReturnToMaiba": {
+      "message": "MAIBAに戻る"
+   },
+   "recipeReturnToTab": {
+      "message": "タブに戻る"
+   },
+   "recipeReturnToTabPrompt": {
+      "message": "この自動化が実行されていたタブに戻り、[次へ]をクリックしてください。"
+   },
+   "recipeStepFailed": {
+      "message": "失敗"
+   },
+   "recipeStepNumber": {
+      "message": "ステップ$1"
+   },
+   "recipeStepSkipped": {
+      "message": "スキップ済み"
+   },
+   "recipeStepSkippedTooltip": {
+      "message": "このステップは必要ではなくなったと判断されたため、スキップされました。"
+   },
+   "recipeStepUserActionRequired": {
+      "message": "アクションが必要"
+   },
+   "recipeSummaryHeaderTitle": {
+      "message": "サマリー"
+   },
+   "recipeSwitchToActiveTabHint": {
+      "message": "自動化を加速させるには、クリックしてアクティブなタブに切り替えてください。"
+   },
+   "recipeSwitchToTab": {
+      "message": "タブに切り替える"
+   },
+   "recipeThanksForFeedback": {
+      "message": "フィードバックありがとうございます"
+   },
+   "recipeVerifying": {
+      "message": "確認中..."
+   },
+   "recipeViewInEventsManager": {
+      "message": "イベントマネージャで見る"
+   },
+   "recipeViewReport": {
+      "message": "自動化の概要を見る"
+   },
+   "recipeWpAdminUrlInfoText": {
+      "message": "ストアフロントまたはWordPress管理画面のURLを入力してください。管理ダッシュボードが自動的に検索されます。"
+   },
+   "recipeWpAdminUrlInputLabel": {
+      "message": "WooCommerceストアのURLを入力してください"
+   },
+   "recipeWpAdminUrlInvalidError": {
+      "message": "有効なウェブサイトURLを入力して、もう一度実行してください。"
+   },
+   "recipeWpAdminUrlNotWordPressError": {
+      "message": "このURLのWordPressサイトを認証できませんでした。アドレスをご確認のうえ、もう一度実行してください。"
+   },
+   "recipeWpAdminUrlPlaceholder": {
+      "message": "https://yoursite.com"
+   },
+   "recipeYourActionIsRequired": {
+      "message": "対応が必要です"
+   },
+   "remove": {
+      "message": "削除"
+   },
+   "remove_asset_button_label": {
+      "message": "このアセットを削除"
+   },
+   "remove_asset_button_required_label": {
+      "message": "このアセットは必須であり、削除できません"
+   },
+   "reportAiGenerated": {
+      "message": "AI生成"
+   },
+   "reportAutomationCountPlural": {
+      "message": "自動化$1件"
+   },
+   "reportAutomationCountSingular": {
+      "message": "自動化$1件"
+   },
+   "reportAutomationPanelDescription": {
+      "message": "この自動化中のステータス、タイムライン、実行されたアクションを確認できます。"
+   },
+   "reportAutomationSummaryDescription": {
+      "message": "自動化体験の詳細な内訳です。プライバシー保護のため、これはMetaのプラットフォームに保存されません。"
+   },
+   "reportAutomationSummaryTitle": {
+      "message": "自動化の概要"
+   },
+   "reportCapturedDuringEmSelection": {
+      "message": "イベントマネージャの選択"
+   },
+   "reportCapturedDuringGaSetup": {
+      "message": "Googleアナリティクスの設定"
+   },
+   "reportCapturedDuringGtmSetup": {
+      "message": "GTMの設定"
+   },
+   "reportCapturedDuringSfWebhook": {
+      "message": "Salesforce Webフック連携"
+   },
+   "reportCapturedIdsCreatedDuringSession": {
+      "message": "セッション中に作成"
+   },
+   "reportCapturedIdsDescription": {
+      "message": "自動化中に次のIDにアクセスがありました。"
+   },
+   "reportCapturedIdsEmpty": {
+      "message": "この自動化中にアクセスされたIDはありません。"
+   },
+   "reportCapturedIdsExisting": {
+      "message": "既存"
+   },
+   "reportCapturedIdsHeading": {
+      "message": "アクセスされたID"
+   },
+   "reportClickToCopy": {
+      "message": "クリックしてコピー"
+   },
+   "reportCopied": {
+      "message": "コピーされました"
+   },
+   "reportCopyAll": {
+      "message": "すべてコピー"
+   },
+   "reportDiagnosticImagesOmitted": {
+      "message": "保存済みのレポートがストレージ上限を超えないよう、一部の診断画像とレポートの詳細は省略されました。"
+   },
+   "reportDomainEventsManager": {
+      "message": "イベントマネージャ"
+   },
+   "reportDomainGoogleAnalytics": {
+      "message": "Googleアナリティクス"
+   },
+   "reportDomainGoogleTagManager": {
+      "message": "Googleタグマネージャー"
+   },
+   "reportDomainSalesforce": {
+      "message": "Salesforce"
+   },
+   "reportDomainStape": {
+      "message": "Stape"
+   },
+   "reportExportPdf": {
+      "message": "概要をpdfファイルとしてエクスポート"
+   },
+   "reportExportPdfNote": {
+      "message": "エクスポートには最大で45秒かかる場合があります。"
+   },
+   "reportFlowAutomationName": {
+      "message": "自動化フロー"
+   },
+   "reportFlowIncompletePlural": {
+      "message": "自動化レポート$1件を含められなかったため、このフローレポートは不完全です。"
+   },
+   "reportFlowIncompleteSingular": {
+      "message": "自動化レポート1件を含められなかったため、このフローレポートは不完全です。"
+   },
+   "reportFlowSummaryDescription": {
+      "message": "このフロー内のあらゆる自動化でのステータス、タイムライン、実行されたアクションを確認できます。"
+   },
+   "reportFlowSummaryHeading": {
+      "message": "フローの概要"
+   },
+   "reportIdCountPlural": {
+      "message": "$1 ID"
+   },
+   "reportIdCountSingular": {
+      "message": "$1 ID"
+   },
+   "reportIdLabelAdAccountId": {
+      "message": "広告アカウントID"
+   },
+   "reportIdLabelBusinessId": {
+      "message": "ビジネスID"
+   },
+   "reportIdLabelCustom": {
+      "message": "カスタムID"
+   },
+   "reportIdLabelDatasetId": {
+      "message": "データセットID"
+   },
+   "reportIdLabelGaMeasurementId": {
+      "message": "Googleアナリティクスの測定ID"
+   },
+   "reportIdLabelGtmAccountId": {
+      "message": "Googleタグマネージャーのアカウント名"
+   },
+   "reportIdLabelGtmContainerId": {
+      "message": "GoogleタグマネージャーのコンテナID"
+   },
+   "reportIdLabelGtmServerContainerName": {
+      "message": "Googleタグマネージャーのサーバーコンテナ"
+   },
+   "reportIdLabelGtmWebContainerName": {
+      "message": "Googleタグマネージャーのウェブコンテナ"
+   },
+   "reportIdLabelSgwDataPlaneUrl": {
+      "message": "Signal GatewayデータプレーンURL"
+   },
+   "reportIdLabelSgwPixelId": {
+      "message": "Signal GatewayデータセットID"
+   },
+   "reportIdLabelWebhookIntegrationId": {
+      "message": "Webhook連携ID"
+   },
+   "reportIdLabelWebhookUrl": {
+      "message": "Webhook URL"
+   },
+   "reportInProgress": {
+      "message": "進行中"
+   },
+   "reportKeyScreenshotEndOfAutomation": {
+      "message": "自動化の終了"
+   },
+   "reportKeyScreenshotFinalState": {
+      "message": "自動化の最終状態"
+   },
+   "reportLabelActionsTaken": {
+      "message": "実施されたアクション"
+   },
+   "reportLabelAutomations": {
+      "message": "自動化"
+   },
+   "reportLabelDuration": {
+      "message": "期間"
+   },
+   "reportLabelStatus": {
+      "message": "ステータス"
+   },
+   "reportLabelTimeline": {
+      "message": "タイムライン"
+   },
+   "reportMilestoneComplete": {
+      "message": "完了"
+   },
+   "reportNavHowWeUseData": {
+      "message": "データの使用方法"
+   },
+   "reportNavIdsAccessed": {
+      "message": "アクセスされたID"
+   },
+   "reportNavPagesVisited": {
+      "message": "アクセスしたページとドメイン"
+   },
+   "reportNavPrivacySecurity": {
+      "message": "プライバシーとセキュリティ"
+   },
+   "reportNavSummary": {
+      "message": "概要"
+   },
+   "reportOverviewCapiGatewayDescription": {
+      "message": "この自動化により、サーバーサイドイベントトラッキング用にコンバージョンAPIゲートウェイが設定されました。ゲートウェイは、イベントデータをサーバーからMetaに直接送信することで、データの信頼性とマッチングの質を向上させます。"
+   },
+   "reportOverviewCapiGatewayTitle": {
+      "message": "コンバージョンAPIゲートウェイの設定"
+   },
+   "reportOverviewDefaultDescription": {
+      "message": "このレポートは、自動化プロセスで実行されたアクションをまとめています。"
+   },
+   "reportOverviewDefaultTitle": {
+      "message": "自動化完了"
+   },
+   "reportOverviewGtmServerDescription": {
+      "message": "この自動化により、Googleタグマネージャーを通じてサーバーサイドタグ設定が設定されました。サーバーサイドタグ設定は、ブラウザーではなくサーバーでタグを処理することで、データ品質、サイトのパフォーマンス、ユーザーのプライバシーを向上させます。"
+   },
+   "reportOverviewGtmServerTitle": {
+      "message": "Googleタグマネージャーのサーバーサイド設定"
+   },
+   "reportOverviewGtmWebDescription": {
+      "message": "この自動化により、Googleタグマネージャーウェブコンテナがセットアップされ、ウェブサイトに合わせて設定されました。このコンテナを利用することで、サイトコードを変更せずにマーケティングタグ、分析、トラッキングピクセルを管理できます。"
+   },
+   "reportOverviewGtmWebTitle": {
+      "message": "Googleタグマネージャーのウェブコンテナ設定"
+   },
+   "reportOverviewMetaPixelDescription": {
+      "message": "この自動化により、ウェブサイトにMetaピクセルがインストールされ、認証されました。ピクセルはビジターのアクティビティをトラッキングすることで、広告の効果測定、オーディエンスの構築、広告配信の最適化に役立ちます。"
+   },
+   "reportOverviewMetaPixelTitle": {
+      "message": "Metaピクセルのインストール"
+   },
+   "reportOverviewSalesforceDescription": {
+      "message": "この自動化により、SalesforceインスタンスのMeta CRM-CAPI Webhooksが設定されました。Webhook連携は、SalesforceからMetaへCRMイベントを直接送信し、サーバーサイドイベント共有を通じて広告のターゲット設定と効果測定を向上させます。"
+   },
+   "reportOverviewSalesforceTitle": {
+      "message": "Salesforce CRM-CAPI Webフックの設定"
+   },
+   "reportPagesDescription": {
+      "message": "自動化の利用中に次のページにアクセスがありました。"
+   },
+   "reportPagesDescriptionShort": {
+      "message": "自動化中に次のページにアクセスがありました。"
+   },
+   "reportPagesEmpty": {
+      "message": "この自動化中にアクセスされたページはありません。"
+   },
+   "reportPagesHeading": {
+      "message": "アクセスしたページとドメイン"
+   },
+   "reportRecipeNameGaCreateAccount": {
+      "message": "Googleアナリティクスアカウントを作成"
+   },
+   "reportRecipeNameGtmCreateAccount": {
+      "message": "GTMアカウントを作成"
+   },
+   "reportRecipeNameGtmProvisionServer": {
+      "message": "GTMサーバーコンテナをプロビジョニング"
+   },
+   "reportRecipeNameInstallFacebookForWoocommerce": {
+      "message": "Facebook for WooCommerceをインストール"
+   },
+   "reportRecipeNameSalesforceWebhook": {
+      "message": "Salesforce CRM Webhookを設定"
+   },
+   "reportRecipeNameSgwGtmSetup": {
+      "message": "GTMでSignals Gatewayを設定"
+   },
+   "reportRecipeNameShopifyProductSync": {
+      "message": "Shopify商品を同期"
+   },
+   "reportRecipeNameUpdateFacebookForWoocommerce": {
+      "message": "Facebook for WooCommerceをアップデート"
+   },
+   "reportStatusFailed": {
+      "message": "失敗"
+   },
+   "reportStatusSetupIncomplete": {
+      "message": "設定が完了していません"
+   },
+   "reportStatusSuccess": {
+      "message": "成功"
+   },
+   "reportSummaryDescription": {
+      "message": "自動化の利用中のステータス、タイムライン、実行されたアクションを確認できます。"
+   },
+   "reportSummaryFailureDescription": {
+      "message": "自動化は正常に完了しませんでした。タイムラインと、エラー前に作成されたリソースを確認してください。"
+   },
+   "reportSummaryHeading": {
+      "message": "概要"
+   },
+   "reportTimelineStarted": {
+      "message": "$1に開始"
+   },
+   "reportTitleFailure": {
+      "message": "自動化エラー: $1"
+   },
+   "reportTitleFlow": {
+      "message": "自動化フローの概要"
+   },
+   "reportTitleSuccess": {
+      "message": "自動化の概要: $1"
+   },
+   "required": {
+      "message": "必須"
+   },
+   "requiredLabel": {
+      "message": "·必須"
+   },
+   "resolutionStepAddingMissingEventsTitle": {
+      "message": "足りないイベントを追加する"
+   },
+   "resolutionStepClickToCopy": {
+      "message": "クリックしてコピー"
+   },
+   "resolutionStepConfirmNewEvents": {
+      "message": "新しいイベントを確認"
+   },
+   "resolutionStepEnableAAMEventsTitle": {
+      "message": "自動詳細マッチングを有効にする"
+   },
+   "resolutionStepEnableMAMEventsTitle": {
+      "message": "手動詳細マッチングを設定する"
+   },
+   "resolutionStepInvalidValueCurrencyTitle": {
+      "message": "値と通貨を更新する"
+   },
+   "resolutionStepLeaveTabOpen": {
+      "message": "このタブを開いたままにする"
+   },
+   "resolutionStepOpenEventSetupTool": {
+      "message": "ウェブサイトのイベント設定ツールを開く"
+   },
+   "resolutionStepOpenWebsiteCode": {
+      "message": "ウェブサイトのコードを開きます。"
+   },
+   "resolutionStepSearchFbqInit": {
+      "message": "**fbq('init'...)**を検索して、Metaピクセルを使用している場所を見つけます。"
+   },
+   "resolutionStepSearchFbqTrackPurchase": {
+      "message": "ピクセルでトラッキングされている購入イベントを検索します。"
+   },
+   "resolutionStepUpdateCodeBlock": {
+      "message": "コードブロックを更新して、3番目のパラメーターとして以下の詳細マッチングデータを追加します。"
+   },
+   "resolutionStepUpdateCurrencyField": {
+      "message": "通貨フィールドを更新します。"
+   },
+   "resolutionStepUpdateValueField": {
+      "message": "値フィールドを更新します。"
+   },
+   "resolutionStepUserActionRequired": {
+      "message": "ユーザーアクションが必要です"
+   },
+   "resolutionStepValueFieldInformation": {
+      "message": "値フィールドの情報:"
+   },
+   "resolutionStepValueFieldRequirement1": {
+      "message": "数値は0より大きい必要があります。"
+   },
+   "resolutionStepValueFieldRequirement2": {
+      "message": "小数点を含められます。例: 9.99、9."
+   },
+   "resolutionStepValueFieldRequirement3": {
+      "message": "通貨パラメーターには、余分な数字、特殊文字、記号を含めないでください。"
+   },
+   "resolutionStepsDefault": {
+      "message": "解決ステップ"
+   },
+   "restoreEventAction": {
+      "message": "復元"
+   },
+   "reviewSuggestionsEmpty": {
+      "message": "現在おすすめのイベントはありません。"
+   },
+   "reviewSuggestionsIneligible": {
+      "message": "このピクセルでは、おすすめのイベントはまだ利用できません。"
+   },
+   "reviewSuggestionsLoading": {
+      "message": "おすすめのイベントを読み込み中..."
+   },
+   "ruleOperator_eq": {
+      "message": "次と等しい"
+   },
+   "ruleOperator_gt": {
+      "message": "次より大きい:"
+   },
+   "ruleOperator_gte": {
+      "message": "が次の値以上:"
+   },
+   "ruleOperator_i_contains": {
+      "message": "が次を含む:"
+   },
+   "ruleOperator_i_greater_than_or_equal": {
+      "message": "が次の値以上:"
+   },
+   "ruleOperator_i_is_any": {
+      "message": "が次のいずれかと一致:"
+   },
+   "ruleOperator_i_less_than_or_equal": {
+      "message": "が次の値以下:"
+   },
+   "ruleOperator_i_not_contains": {
+      "message": "が次を含まない:"
+   },
+   "ruleOperator_lt": {
+      "message": "が次の値未満:"
+   },
+   "ruleOperator_lte": {
+      "message": "が次の値以下:"
+   },
+   "ruleOperator_neq": {
+      "message": "次と等しくない"
+   },
+   "ruleOperator_or": {
+      "message": "または"
+   },
+   "ruleOperator_regex_match": {
+      "message": "一致件数"
+   },
+   "screenshotGalleryDisclaimer": {
+      "message": "スクリーンショットはデバイスにのみ保存され、セッション終了時にクリアされます。"
+   },
+   "screenshotGalleryTimeDaysAgo": {
+      "message": "$1日前"
+   },
+   "screenshotGalleryTimeHoursAgo": {
+      "message": "$1時間前"
+   },
+   "screenshotGalleryTimeJustNow": {
+      "message": "数秒前"
+   },
+   "screenshotGalleryTimeMinutesAgo": {
+      "message": "$1分前"
+   },
+   "selector_load_more": {
+      "message": "さらに表示..."
+   },
+   "selector_no_options_available": {
+      "message": "利用できるオプションはありません"
+   },
+   "selector_no_results_found": {
+      "message": "結果が見つかりませんでした"
+   },
+   "selector_select_placeholder": {
+      "message": "-- 選択 --"
+   },
+   "server_container_creation_title": {
+      "message": "サーバーコンテナ"
+   },
+   "server_container_name_label": {
+      "message": "コンテナ名"
+   },
+   "server_container_tagging_url_label": {
+      "message": "タグ設定サーバーのURL"
+   },
+   "settingsDescription": {
+      "message": "あなたに代わって、Metaピクセルの設定を簡単に管理し、その機能を最適化します。"
+   },
+   "settingsErrorOccurred": {
+      "message": "エラーが発生しました"
+   },
+   "settingsGeneralDescription": {
+      "message": "Meta広告データヘルプツールの動作をカスタマイズできます。"
+   },
+   "settingsGeneralDescriptionRenameString": {
+      "message": "Meta広告データヘルプツールの動作をカスタマイズできます。"
+   },
+   "settingsOverlayNotificationsDescription": {
+      "message": "ピクセルを使用しているページのコンテキストオーバーレイ通知を表示します"
+   },
+   "settingsOverlayNotificationsTitle": {
+      "message": "オーバーレイ通知"
+   },
+   "settingsTitle": {
+      "message": "設定"
+   },
+   "settingsWaitSpeedFast": {
+      "message": "速い"
+   },
+   "settingsWaitSpeedFastDescription": {
+      "message": "1秒未満"
+   },
+   "settingsWaitSpeedMedium": {
+      "message": "中"
+   },
+   "settingsWaitSpeedMediumDescription": {
+      "message": "2～3秒"
+   },
+   "settingsWaitSpeedSlow": {
+      "message": "遅い"
+   },
+   "settingsWaitSpeedSlowDescription": {
+      "message": "5秒以上"
+   },
+   "settingsWaitTimeBetweenActionsTitle": {
+      "message": "アクション間の待機時間"
+   },
+   "setupAddingAllEventsLabel": {
+      "message": "すべてのイベントを追加中"
+   },
+   "setupAddingPixelEventsCardTitle": {
+      "message": "ピクセルイベントを追加中"
+   },
+   "setupComplete": {
+      "message": "設定が完了しました"
+   },
+   "setupDetailsHeader": {
+      "message": "設定の詳細"
+   },
+   "setupDetailsInfoTooltip": {
+      "message": "自動化が始まると、次のステップが実行されます。"
+   },
+   "setupHowItWorksDescription": {
+      "message": "Meta AIはウェブサイトをスキャンし、購入、カートへの追加、リードなどの主要なコンバージョンイベントを特定して自動的にピクセルイベントとして追加します。コーディングは必要ありません。"
+   },
+   "setupHowItWorksLabel": {
+      "message": "しくみ"
+   },
+   "setupPixelEventsAddedHeader": {
+      "message": "ピクセルイベントが追加されました"
+   },
+   "setupPixelEventsAddedSubtitle": {
+      "message": "後はキャンペーンのパフォーマンスが向上するのを待つだけです。"
+   },
+   "setupPixelEventsHeader": {
+      "message": "ピクセルイベントを設定"
+   },
+   "setupReturnToPreviousPage": {
+      "message": "前のページに戻る"
+   },
+   "setup_failed": {
+      "message": "設定できませんでした"
+   },
+   "setup_requirements": {
+      "message": "設定要件"
+   },
+   "shopifyCrossingHeading": {
+      "message": "Shopifyストアを選択して続ける"
+   },
+   "shopifyLoginManualContinuePrompt": {
+      "message": "Shopifyにログインしてください。あなたのShopifyのログイン情報を入力することはできません。終了したら、こちらの[次へ]をクリックしてください。"
+   },
+   "shopifyPreflightAdAccountLabel": {
+      "message": "広告アカウント"
+   },
+   "shopifyPreflightAlreadyRunning": {
+      "message": "別のウィンドウでShopifyの設定がすでに実行中です。別の設定を開始する前に、最初の設定を完了するかキャンセルしてください。"
+   },
+   "shopifyPreflightBusinessLabel": {
+      "message": "ビジネス"
+   },
+   "shopifyPreflightCatalogLabel": {
+      "message": "カタログ"
+   },
+   "shopifyPreflightConfirmHeading": {
+      "message": "設定を確定"
+   },
+   "shopifyPreflightConfirmSubheading": {
+      "message": "この設定のアセットとShopifyストアを確認してください。"
+   },
+   "shopifyPreflightContinueNoLaunch": {
+      "message": "Shopifyの設定を再開できませんでした。このパネルを閉じて、イベントマネージャからやり直してください。"
+   },
+   "shopifyPreflightDatasetLabel": {
+      "message": "データセット"
+   },
+   "shopifyPreflightDatasetUnknown": {
+      "message": "設定中に選択のお手伝いをします。"
+   },
+   "shopifyPreflightDeeplinkUnavailable": {
+      "message": "Shopifyを開いて設定を続けることができませんでした。もう一度お試しください。"
+   },
+   "shopifyPreflightPartialChoices": {
+      "message": "一部のMetaアセットを読み込めなかったため、一部の選択肢が表示されていません。続行する場合は、設定中に残りを設定します。"
+   },
+   "shopifyPreflightReopen": {
+      "message": "Shopifyをもう一度開く"
+   },
+   "shopifyPreflightSelectStoreRequired": {
+      "message": "次へ進むには、Shopifyストアを選択してください。"
+   },
+   "shopifyPreflightStatusConnected": {
+      "message": "リンク済み"
+   },
+   "shopifyPreflightStatusCurrent": {
+      "message": "現在"
+   },
+   "shopifyPreflightStatusInstalled": {
+      "message": "インストール済み"
+   },
+   "shopifyPreflightStoreLabel": {
+      "message": "Shopifyストア"
+   },
+   "shopifyPreflightTabClosed": {
+      "message": "Shopifyタブが閉じられました。続行するにはタブを再度開いてください。選択内容は保持されます。"
+   },
+   "shopifyPreflightTermsBusinessToolsLinkLabel": {
+      "message": "ビジネスツール利用規約"
+   },
+   "shopifyPreflightTermsConsentLabel": {
+      "message": "Metaの商品カタログ利用規約とビジネスツール利用規約に同意します"
+   },
+   "shopifyPreflightTermsProductCatalogLinkLabel": {
+      "message": "商品カタログ利用規約"
+   },
+   "shopifyPreflightUnavailable": {
+      "message": "設定の選択内容を読み込めませんでした。この設定をキャンセルして、もう一度お試しください。"
+   },
+   "shopifyProductSyncIntroStep1SubA": {
+      "message": "Shopify管理画面のログインページを開きます"
+   },
+   "shopifyProductSyncIntroStep1SubB": {
+      "message": "ストアのShopify管理画面にログインします"
+   },
+   "shopifyProductSyncIntroStep1Title": {
+      "message": "Shopify管理画面にログイン"
+   },
+   "shopifyProductSyncIntroStep2SubA": {
+      "message": "**[商品]**をクリックします"
+   },
+   "shopifyProductSyncIntroStep2SubB": {
+      "message": "**[すべて]**タブをクリックします"
+   },
+   "shopifyProductSyncIntroStep2SubC": {
+      "message": "すべての商品を選択"
+   },
+   "shopifyProductSyncIntroStep2Title": {
+      "message": "商品を特定"
+   },
+   "shopifyProductSyncIntroStep3SubA": {
+      "message": "**[その他のオプション]**をクリックします"
+   },
+   "shopifyProductSyncIntroStep3SubB": {
+      "message": "**[販売チャネルに含める]**をクリックします"
+   },
+   "shopifyProductSyncIntroStep3SubC": {
+      "message": "**[FacebookとInstagram]**を選択します"
+   },
+   "shopifyProductSyncIntroStep3SubD": {
+      "message": "**[商品を含める]**をクリックします"
+   },
+   "shopifyProductSyncIntroStep3Title": {
+      "message": "商品を含める"
+   },
+   "showAllEvents": {
+      "message": "すべてのイベントを表示"
+   },
+   "showAllPixels": {
+      "message": "すべてのピクセルを表示"
+   },
+   "showAllWarnings": {
+      "message": "すべての警告を表示"
+   },
+   "showLess": {
+      "message": "表示を減らす"
+   },
+   "showLessEvents": {
+      "message": "表示するイベントを減らす"
+   },
+   "showMore": {
+      "message": "表示を増やす"
+   },
+   "stepResumeTooltip": {
+      "message": "次に進む前に、上のアクションを手動で完了済みであることを確認してください。"
+   },
+   "storeReviewPromptDismiss": {
+      "message": "確認リクエストを閉じる"
+   },
+   "storeReviewPromptLink": {
+      "message": "レビューを投稿"
+   },
+   "storeReviewPromptText": {
+      "message": "Meta広告データヘルプツールは役に立ちましたか？"
+   },
+   "suggestionButtonTextLabel": {
+      "message": "ボタンのテキストが「$1」"
+   },
+   "suggestionExampleUrlsLabel": {
+      "message": "URLの例: $1"
+   },
+   "switcherCatalogSingular": {
+      "message": "カタログ$1件"
+   },
+   "switcherCatalogsPlural": {
+      "message": "カタログ$1件"
+   },
+   "switcherPixelsPlural": {
+      "message": "ピクセル$1件"
+   },
+   "switcherPixelsSingular": {
+      "message": "ピクセル$1件"
+   },
+   "testEventsHeader": {
+      "message": "テストイベント"
+   },
+   "topActionsSectionHeader": {
+      "message": "おすすめのアクション"
+   },
+   "topActionsSectionSubHeader": {
+      "message": "設定に基づく"
+   },
+   "topActionsSectionSubHeaderForBusinessPrefix": {
+      "message": "以下の設定に基づく"
+   },
+   "triggerEventDetection": {
+      "message": "おすすめのイベントを検出"
+   },
+   "useMetaEventSetupToolForWeb": {
+      "message": "ウェブ用Metaイベント設定ツールを使用する"
+   },
+   "verificationFailedCancelButton": {
+      "message": "自動化をキャンセル"
+   },
+   "verificationFailedMessage": {
+      "message": "このアクションのステータスを検出できませんでした。このエラーが引き続き発生する場合は、自動化をキャンセルして手動設定で続行できます。"
+   },
+   "verificationFailedTitle": {
+      "message": "もう一度実行してください"
+   },
+   "verificationFailedTryAgainButton": {
+      "message": "もう一度実行"
+   },
+   "verificationInProgressMessage": {
+      "message": "アクションが完了したかどうかを確認しています"
+   },
+   "warningsHeader": {
+      "message": "修正の必要あり"
+   },
+   "webEventsProcessedBody": {
+      "message": "$1件のイベントが見つかりました。設定ページで確認してください。"
+   },
+   "webEventsProcessedHeader": {
+      "message": "処理済みのウェブイベント"
+   },
+   "webEventsReviewCta": {
+      "message": "イベントを確認"
+   },
+   "web_container_creation_title": {
+      "message": "ウェブコンテナ"
+   },
+   "web_container_name_label": {
+      "message": "コンテナ名"
+   },
+   "what_we_will_create_title": {
+      "message": "作成されるもの"
+   },
+   "wixIntroStep1SubA": {
+      "message": "**users.wix.com**でWixのログインページを開きます"
+   },
+   "wixIntroStep1SubB": {
+      "message": "ウェブサイトのWixアカウントにログインします"
+   },
+   "wixIntroStep1Title": {
+      "message": "Wixにログイン"
+   },
+   "wixIntroStep2SubA": {
+      "message": "**[設定]**、**[マーケティングツール]**の順に移動します"
+   },
+   "wixIntroStep2SubB": {
+      "message": "**[Metaピクセル・コンバージョンAPI]**の横にある**[接続する]**をクリックします"
+   },
+   "wixIntroStep2SubC": {
+      "message": "ビジネスポートフォリオ、Facebookページ、データセットを選択して、**[完了]**をクリックします"
+   },
+   "wixIntroStep2Title": {
+      "message": "Metaピクセルをリンク"
+   },
+   "wixPreflightAlreadyRunning": {
+      "message": "別のウィンドウで設定がすでに実行中です。別の設定を開始する前に、最初の設定を完了するかキャンセルしてください。"
+   },
+   "wixPreflightBusinessLabel": {
+      "message": "ビジネス"
+   },
+   "wixPreflightConfirmHeading": {
+      "message": "設定を確認"
+   },
+   "wixPreflightContinueNoLaunch": {
+      "message": "この設定はアクティブではなくなりました。もう一度最初から実行してください。"
+   },
+   "wixPreflightDatasetLabel": {
+      "message": "データセット"
+   },
+   "wixPreflightPartialChoices": {
+      "message": "一部のMetaアセットを読み込めなかったため、一部の選択肢が表示されていません。続ける場合は、残りを後で設定します。"
+   },
+   "wixPreflightStartCta": {
+      "message": "Wixの設定を開始"
+   },
+   "wixPreflightUnavailable": {
+      "message": "設定の選択内容を読み込めませんでした。この設定をキャンセルして、もう一度お試しください。"
+   },
+   "wooCommerceIntroSetUpForMeButton": {
+      "message": "自動で設定する"
+   },
+   "wooCommerceIntroStep1SubA": {
+      "message": "WordPress管理者用パネルを開きます"
+   },
+   "wooCommerceIntroStep1SubB": {
+      "message": "WordPressアカウントにログインします"
+   },
+   "wooCommerceIntroStep1Title": {
+      "message": "WordPressにログイン"
+   },
+   "wooCommerceIntroStep2SubA": {
+      "message": "左側のパネルに移動して**[プラグイン]**を選択し、**[プラグインを追加]**を選択します"
+   },
+   "wooCommerceIntroStep2SubB": {
+      "message": "**[プラグインを追加]**をクリックします"
+   },
+   "wooCommerceIntroStep2SubC": {
+      "message": "ページ上部の検索バーに移動します"
+   },
+   "wooCommerceIntroStep2SubD": {
+      "message": "Meta for WooCommerceプラグインを検索します"
+   },
+   "wooCommerceIntroStep2SubE": {
+      "message": "Meta for WooCommerceプラグインまでスクロールして、**[今すぐインストール]**をクリックします"
+   },
+   "wooCommerceIntroStep2Title": {
+      "message": "プラグインをインストール"
+   },
+   "wooCommerceIntroStep3SubA": {
+      "message": "Meta for WooCommerceがインストールされたら、**[アクティブ化]**をクリックします"
+   },
+   "wooCommerceIntroStep3SubB": {
+      "message": "左側のパネルで**[プラグイン]**ページに移動します"
+   },
+   "wooCommerceIntroStep3SubC": {
+      "message": "Meta for WooCommerceプラグインまでスクロールして、**[設定]**をクリックします"
+   },
+   "wooCommerceIntroStep3SubD": {
+      "message": "設定画面で**[開始する]**をクリックします"
+   },
+   "wooCommerceIntroStep3Title": {
+      "message": "プラグインをアクティブ化"
+   },
+   "wooCommercePreflightAdAccountLabel": {
+      "message": "広告アカウント"
+   },
+   "wooCommercePreflightAdminUnreachable": {
+      "message": "WordPressのサイトが見つかりましたが、管理者ページを開くことができませんでした。ストアでカスタムログインページを使用している場合は、yourstore.com/my-loginのような形式でアドレスを入力してください。"
+   },
+   "wooCommercePreflightAlreadyRunning": {
+      "message": "別のウィンドウで設定がすでに進行中です。新しい設定を開始する前に、進行中の設定を完了するかキャンセルしてください。"
+   },
+   "wooCommercePreflightBusinessLabel": {
+      "message": "ビジネス"
+   },
+   "wooCommercePreflightCatalogLabel": {
+      "message": "カタログ"
+   },
+   "wooCommercePreflightConfirmHeading": {
+      "message": "設定を確認"
+   },
+   "wooCommercePreflightContinueNoLaunch": {
+      "message": "この設定はアクティブではなくなりました。もう一度最初から実行してください。"
+   },
+   "wooCommercePreflightDatasetLabel": {
+      "message": "データセット"
+   },
+   "wooCommercePreflightInvalidStoreUrl": {
+      "message": "このURLのWordPressサイトは見つかりませんでした。ストアのURLを確認してもう一度お試しください。"
+   },
+   "wooCommercePreflightPartialChoices": {
+      "message": "一部のMetaアセットを読み込めなかったため、一部の選択肢が表示されていません。続行する場合は、残りを後で設定します。"
+   },
+   "wooCommercePreflightStartCta": {
+      "message": "WooCommerceの設定を開始"
+   },
+   "wooCommercePreflightUnavailable": {
+      "message": "設定項目を読み込めませんでした。この設定をキャンセルして、もう一度お試しください。"
+   },
+   "wooCommerceUpdateIntroStep2SubA": {
+      "message": "[プラグインを追加]ページを開きます"
+   },
+   "wooCommerceUpdateIntroStep2SubB": {
+      "message": "Meta for WooCommerceプラグインまでスクロールします"
+   },
+   "wooCommerceUpdateIntroStep2SubC": {
+      "message": "**[今すぐアップデート]**をクリックします"
+   },
+   "wooCommerceUpdateIntroStep2Title": {
+      "message": "プラグインをアップデート"
+   }
+}

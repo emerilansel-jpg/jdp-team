@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Onboarding - JDP.team</title>
+  <meta name="description" content="Book a 15-minute intro call or connect with your dedicated project manager. Email info@jetdigitalpro.com and team@jdp.team.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/motion.css?v=20260924">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+              800: '#1e3a8a',
+              900: '#172554'
+            },
+            accent: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857'
+            },
+            surface: {
+              pure: '#ffffff',
+              subtle: '#f8fafc',
+              muted: '#f1f5f9',
+              border: '#e2e8f0',
+              borderHover: '#cbd5e1'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --dur-short: 200ms;
+      --dur-long: 400ms;
+    }
+    body {
+      background-color: #ffffff;
+      color: #0f172a;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+    .bg-dot-grid {
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .bg-mesh-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(29, 78, 216, 0.07) 0%, rgba(16, 185, 129, 0.03) 45%, transparent 70%);
+    }
+    .card-clean {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      transition: border-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+    }
+    .card-clean:hover {
+      border-color: #cbd5e1;
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+      transform: translateY(-2px);
+    }
+    .btn-motion {
+      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+    .btn-motion:hover {
+      transform: translateY(-2px);
+    }
+    .btn-motion:active {
+      transform: translateY(1px);
+    }
+    .faq-grid-wrapper {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 300ms var(--ease-out);
+    }
+    .faq-grid-wrapper.open {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-icon-rot {
+      transition: transform 250ms var(--ease-out);
+    }
+    .faq-icon-rot.rotated {
+      transform: rotate(45deg);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-white text-slate-900 selection:bg-brand-600 selection:text-white">
+  <!-- Reading Progress Bar -->
+  <div id="progress-bar"></div>
+
+  <!-- Top Announcement Bar -->
+  <aside aria-label="Announcement" class="bg-slate-950 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-accent-500 text-white uppercase tracking-wider">Live</span>
+        <span>Dedicated onboarding: <strong>Pod setup within 2 hours</strong> of intro call confirmation.</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-5 text-slate-400">
+        <span class="flex items-center gap-1"><span class="text-accent-400">✓</span> Slack / WhatsApp</span>
+        <span class="flex items-center gap-1"><span class="text-accent-400">✓</span> 100% White-Label</span>
+        <a href="mailto:team@jdp.team" class="text-brand-400 hover:text-white underline font-semibold">Email: team@jdp.team →</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-50 w-full border-b border-slate-200 bg-white/95 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between">
+      <!-- Logo -->
+      <a href="/" class="flex items-center gap-3 group py-1 min-touch select-none" aria-label="JDP.team Home">
+        <div class="relative flex items-center justify-center w-9 h-9 rounded-xl bg-slate-950 text-white shadow-md shadow-slate-950/20 group-hover:scale-105 transition-all overflow-hidden border border-slate-800">
+          <div class="absolute inset-0 bg-gradient-to-tr from-brand-600/40 via-transparent to-cyan-400/30 opacity-70 group-hover:opacity-100 transition-opacity"></div>
+          <svg class="w-5 h-5 relative z-10 text-white" viewBox="0 0 24 24" fill="none">
+            <path d="M5 6H19V8H5V6Z" fill="white" />
+            <path d="M11 8H13V15C13 16.6569 11.6569 18 10 18H7V16H10C10.5523 16 11 15.5523 11 15V8Z" fill="#38bdf8" />
+            <circle cx="17" cy="16.5" r="2.2" fill="#2563eb" />
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-baseline gap-1">
+            <span class="text-xl sm:text-[1.45rem] font-black tracking-[-0.055em] text-slate-950 font-sans leading-none">
+              jdp<span class="text-brand-600 font-black">.team</span>
+            </span>
+          </div>
+          <span class="text-[9px] font-extrabold uppercase tracking-[0.2em] text-slate-400 group-hover:text-brand-600 transition-colors mt-0.5 leading-none">
+            Wholesale Engine
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav with Clay.com Fluid Sliding Pill -->
+      <nav id="desktop-nav" class="nav-pill-wrapper hidden md:inline-flex items-center">
+        <div id="nav-pill-indicator"></div>
+        <a href="/" class="nav-pill-link">Home</a>
+        <a href="/services" class="nav-pill-link">Services & Pricing</a>
+        <a href="/calculator.html" class="nav-pill-link">ROI Calculator</a>
+        <a href="/proof.html" class="nav-pill-link">Proof & Reviews</a>
+        <a href="/contact.html" class="nav-pill-link is-active">Contact & FAQ</a>
+      </nav>
+
+      <!-- Desktop CTAs -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="#booking-form" class="px-4 py-2 rounded-lg text-xs font-bold text-slate-700 hover:text-slate-950 border border-slate-200 hover:border-slate-300 btn-motion">
+          Book Intro Call
+        </a>
+        <a href="/services#pricing" class="px-4 py-2 rounded-lg text-xs font-bold bg-brand-600 hover:bg-brand-700 text-white shadow-sm btn-motion">
+          Get Started
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobileMenuBtn" aria-label="Toggle Navigation" class="md:hidden p-2 rounded-lg text-slate-600 hover:text-slate-900 border border-slate-200">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-b border-slate-200 bg-white px-4 pt-3 pb-5 space-y-3 text-sm font-medium">
+      <a href="/" class="block py-1.5 text-slate-700 hover:text-brand-600">Home</a>
+      <a href="/services" class="block py-1.5 text-slate-700 hover:text-brand-600">Services & Pricing</a>
+      <a href="/calculator.html" class="block py-1.5 text-slate-700 hover:text-brand-600">ROI Calculator</a>
+      <a href="/proof.html" class="block py-1.5 text-slate-700 hover:text-brand-600">Proof & Reviews</a>
+      <a href="/contact.html" class="block py-1.5 font-bold text-brand-600">Contact & FAQ</a>
+      <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+        <a href="#booking-form" class="w-full py-2.5 rounded-lg text-xs font-bold text-slate-800 border border-slate-300 text-center">
+          Book Intro Call
+        </a>
+        <a href="/services#pricing" class="w-full py-2.5 rounded-lg text-xs font-bold bg-brand-600 text-white text-center">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-16 pb-12 md:pt-20 md:pb-16 overflow-hidden bg-mesh-glow border-b border-slate-200">
+    <div class="absolute inset-0 bg-dot-grid opacity-50 pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-slate-200 bg-white/95 text-slate-800 text-xs sm:text-sm font-semibold mb-6 shadow-sm">
+        <span class="w-2 h-2 rounded-full bg-accent-500"></span>
+        <span>Quick Discovery:</span>
+        <span class="text-brand-700 font-bold">15-Minute Intro & Scope Call</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-slate-950 leading-tight">
+        Connect & Onboard Your Pod
+      </h1>
+
+      <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-xl mx-auto leading-relaxed">
+        Speak directly with our operations lead or drop a line to launch your white-label fulfillment pod.
+      </p>
+    </div>
+  </section>
+
+<!-- Verified Authority Badges Bar (Real Official Visual Logos from JetDigitalPro) -->
+  <section class="py-6 bg-slate-900 border-b border-slate-800 text-white overflow-hidden" aria-label="Verified agency credentials">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs">
+        <a href="https://southsouthawards.com/2026/us/nationwide/best-seo-content-writing-service/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-3.5 py-1.5 rounded-xl bg-slate-800/90 border border-amber-500/30 hover:border-amber-400 transition" title="Winner: Best SEO Content Writing Service 2026">
+          <img src="/assets/img/badges/south-south-award.svg" alt="South-South Business Awards 2026" class="w-7 h-7 object-contain shrink-0 drop-shadow">
+          <div class="text-left">
+            <div class="text-[10px] font-black text-amber-300 leading-tight">Winner 2026</div>
+            <div class="text-[9px] text-slate-400">South-South Awards</div>
+          </div>
+        </a>
+
+        <a href="https://www.trustpilot.com/review/jetdigitalpro.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-slate-800/90 border border-emerald-500/30 hover:border-emerald-400 transition" title="JetDigitalPro on Trustpilot">
+          <div class="w-6 h-6 rounded-md bg-[#00b67a] text-white flex items-center justify-center font-black text-xs shadow-xs">★</div>
+          <div class="text-left">
+            <div class="text-[10px] font-black text-white leading-tight">TrustScore 4.2 / 5</div>
+            <div class="text-[9px] text-emerald-400">Verified Reviews</div>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-800/60 border border-slate-700/80">
+          <img src="/assets/img/badges/google-certified.png" alt="Google Certified" class="h-5 w-auto object-contain">
+          <span class="text-[10px] font-bold text-slate-300">Google Certified</span>
+        </div>
+
+        <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-800/60 border border-slate-700/80">
+          <img src="/assets/img/badges/hubspot-certified.png" alt="HubSpot Certified" class="h-5 w-auto object-contain">
+          <span class="text-[10px] font-bold text-slate-300">HubSpot Partner</span>
+        </div>
+
+        <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-800/60 border border-slate-700/80">
+          <img src="/assets/img/badges/legiit-certified.png" alt="Legiit Certified Agency" class="h-5 w-auto object-contain">
+          <span class="text-[10px] font-bold text-slate-300">Legiit Top-Rated</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact & Scheduler Section -->
+  <section id="booking-form" class="py-16 md:py-24 bg-white border-b border-slate-200 reveal-on-scroll">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Form Column (7 cols) -->
+        <div class="lg:col-span-7">
+          <div class="p-8 sm:p-10 rounded-3xl bg-surface-subtle border border-slate-200 shadow-lg">
+            <div class="mb-8">
+              <span class="text-xs uppercase tracking-widest font-bold text-brand-600">Onboarding Request</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-950 mt-1 tracking-tight">
+                Schedule a 15-Minute Intro Call
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2">
+                We will discuss your agency task volume, assign your Dedicated PM, and configure your preferred Slack or ClickUp channel.
+              </p>
+            </div>
+
+            <form id="contactPageForm" onsubmit="handleForm(event)" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Your Full Name</label>
+                  <input type="text" id="formName" required placeholder="Alex Morgan" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-brand-600 shadow-2xs">
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Agency Work Email</label>
+                  <input type="email" id="formEmail" required placeholder="alex@youragency.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-brand-600 shadow-2xs">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Company / Website URL</label>
+                  <input type="text" id="formUrl" placeholder="youragency.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-brand-600 shadow-2xs">
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Business Profile</label>
+                  <select id="formAudience" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-brand-600 shadow-2xs">
+                    <option value="Digital Agency">Digital Marketing / SEO Agency</option>
+                    <option value="Online Business">Online Business / E-Commerce Owner</option>
+                    <option value="Solo Founder">Solo Founder / Bootstrapper</option>
+                    <option value="Other">Other Operational Needs</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">What are you interested in?</label>
+                  <select id="formPlan" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-brand-600 shadow-2xs">
+                    <option value="Not sure yet / just exploring" selected>Not sure yet / just exploring</option>
+                    <option value="Junior 40 hr/mo ($182/mo)">Junior 40 hr/mo ($182/mo)</option>
+                    <option value="Junior 80 hr/mo ($318/mo)">Junior 80 hr/mo ($318/mo)</option>
+                    <option value="Junior 120 hr/mo ($414/mo)">Junior 120 hr/mo ($414/mo)</option>
+                    <option value="Junior 160 hr/mo ($480/mo)">Junior 160 hr/mo ($480/mo)</option>
+                    <option value="Senior 40 hr/mo ($304/mo)">Senior 40 hr/mo ($304/mo)</option>
+                    <option value="Senior 80 hr/mo ($529/mo)">Senior 80 hr/mo ($529/mo)</option>
+                    <option value="Senior 120 hr/mo ($690/mo)">Senior 120 hr/mo ($690/mo)</option>
+                    <option value="Senior 160 hr/mo ($800/mo)">Senior 160 hr/mo ($800/mo)</option>
+                    <option value="One-time task (a-la-carte)">One-time task (a-la-carte)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Preferred Communication Hub</label>
+                  <select id="formChannel" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-brand-600 shadow-2xs">
+                    <option value="Slack" selected>Private Slack Channel</option>
+                    <option value="WhatsApp">WhatsApp Business Group</option>
+                    <option value="ClickUp">ClickUp / Trello Board Integration</option>
+                    <option value="Email">Email / Ticketing</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">Primary Tasks You Want to Offload First</label>
+                <textarea id="formTasks" rows="3" placeholder="e.g. 15 hours of technical SEO fixes per month, 8 blog articles, and short-form video slicing for Reels." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-brand-600 shadow-2xs"></textarea>
+              </div>
+
+              <button type="submit" id="submitBtn" class="w-full py-4 rounded-xl font-black text-sm bg-brand-600 hover:bg-brand-500 text-white shadow-xl shadow-brand-600/30 btn-motion flex items-center justify-center gap-2 transition hover:scale-[1.01] active:scale-[0.99]">
+                <span id="submitBtnText">Submit White-Label Request</span>
+                <span>→</span>
+              </button>
+              <!-- Trust Guarantee Micro-Copy -->
+              <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs text-slate-500 font-semibold pt-2 text-center">
+                <span class="flex items-center gap-1">🔒 <span class="text-slate-700 font-bold">100% Confidential NDA</span></span>
+                <span class="text-slate-300 hidden sm:inline">•</span>
+                <span class="flex items-center gap-1">⏱️ <span class="text-slate-700 font-bold">2-Hour SLA Reply</span></span>
+                <span class="text-slate-300 hidden sm:inline">•</span>
+                <span class="flex items-center gap-1">💳 <span class="text-slate-700 font-bold">Zero Upfront Card Required</span></span>
+              </div>
+            </form>
+
+            <!-- Success Box -->
+            <div id="formFeedback" class="hidden text-center py-8">
+              <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center font-black text-2xl mx-auto mb-4">
+                ✓
+              </div>
+              <h3 class="text-xl font-bold text-slate-950">Intro Request Received</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-md mx-auto leading-relaxed">
+                Thank you! Our operations strategist will review your requirements and send a calendar booking link to your email within 2 business hours.
+              </p>
+              <div class="mt-4 p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs font-medium max-w-md mx-auto text-left">
+                ⚡ <strong>Need urgent pod dispatch today?</strong> Email our lead strategist directly with subject <span class="font-mono font-bold text-amber-800">[URGENT DISPATCH]</span> to <a href="mailto:team@jdp.team?subject=%5BURGENT%20DISPATCH%5D%20White-Label%20Fulfillment" class="text-brand-700 underline font-bold">team@jdp.team</a> for 15-minute priority onboarding.
+              </div>
+              <div class="mt-6">
+                <a href="/services" class="inline-block px-5 py-2.5 rounded-xl text-xs font-bold bg-slate-900 text-white hover:bg-slate-800 transition">
+                  Browse Services & Pricing in the Meantime →
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Channels & Authority Column (5 cols) -->
+        <div class="lg:col-span-5 space-y-6">
+
+          <!-- Direct Channels Box -->
+          <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm">
+            <h3 class="text-lg font-bold text-slate-950 mb-4">Direct Communication Channels</h3>
+
+            <div class="space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center font-bold text-base shrink-0">
+                  ✉️
+                </div>
+                <div>
+                  <div class="text-xs font-bold text-slate-950">Fulfillment Pod Inquiries</div>
+                  <a href="mailto:team@jdp.team" class="text-sm font-semibold text-brand-600 hover:underline">team@jdp.team</a>
+                  <div class="text-[11px] text-slate-400 mt-0.5">Average reply time: under 30 minutes</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-base shrink-0">
+                  💬
+                </div>
+                <div>
+                  <div class="text-xs font-bold text-slate-950">WhatsApp & Slack Booking</div>
+                  <div class="text-sm font-semibold text-slate-800">Available upon pod activation</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">Direct communication with your 1 Dedicated PM</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold text-base shrink-0">
+                  🏢
+                </div>
+                <div>
+                  <div class="text-xs font-bold text-slate-950">Parent Agency Headquarters</div>
+                  <a href="mailto:info@jetdigitalpro.com" class="text-sm font-semibold text-brand-600 hover:underline">info@jetdigitalpro.com</a>
+                  <div class="text-[11px] text-slate-400 mt-0.5">JetDigitalPro brand & operations</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Onboarding Speed SLA -->
+          <div class="p-8 rounded-3xl bg-slate-950 text-white shadow-xl border border-slate-800">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="w-2.5 h-2.5 rounded-full bg-accent-400"></span>
+              <span class="text-xs font-bold uppercase tracking-wider text-accent-300">Fast 2-Hour SLA</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">How Quickly Does My Pod Launch?</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Once you place your first order or subscription, your account manager generates your private Slack or ClickUp channel within 2 hours. You can drop your first task brief immediately.
+            </p>
+
+            <div class="mt-6 pt-5 border-t border-slate-800 space-y-2 text-xs text-slate-400">
+              <div class="flex items-center gap-2"><span class="text-accent-400 font-bold">✓</span> No complex contractor paperwork</div>
+              <div class="flex items-center gap-2"><span class="text-accent-400 font-bold">✓</span> Mutual NDA signed digitally in 60 seconds</div>
+              <div class="flex items-center gap-2"><span class="text-accent-400 font-bold">✓</span> 100% money-back satisfaction trial</div>
+            </div>
+          </div>
+
+          <!-- Founder Direct Trust -->
+          <div class="p-6 rounded-2xl bg-surface-subtle border border-slate-200 flex items-center gap-4">
+            <img src="/assets/img/nell-vh.png?v=2" alt="Nell VH" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'96\' height=\'96\' viewBox=\'0 0 96 96\'><rect width=\'96\' height=\'96\' rx=\'16\' fill=\'%230284c7\'/><text x=\'50%25\' y=\'54%25\' font-size=\'32\' font-family=\'sans-serif\' font-weight=\'bold\' fill=\'%23ffffff\' text-anchor=\'middle\' dominant-baseline=\'middle\'>NVH</text></svg>';" class="w-14 h-14 rounded-2xl object-cover border border-slate-300 shrink-0">
+            <div class="text-xs">
+              <div class="font-bold text-slate-900">Nell VH</div>
+              <div class="text-slate-500">Founder, JetDigitalPro</div>
+              <p class="text-[11px] text-slate-600 mt-1 leading-snug">
+                "We built JDP.team to give agencies the reliable fulfillment engine I wish I had when scaling."
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Comprehensive Onboarding & Policy FAQ Section -->
+  <section class="py-16 md:py-24 bg-surface-subtle border-b border-slate-200 reveal-on-scroll">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-xs uppercase tracking-widest font-bold text-brand-600">Clear Guidelines</span>
+        <h2 class="text-3xl font-extrabold text-slate-950 mt-1 tracking-tight">
+          Frequently Asked Questions on Onboarding
+        </h2>
+        <p class="text-sm text-slate-600 mt-2">
+          Everything you need to know about our communication pods, monthly subscriptions, and scope boundaries.
+        </p>
+      </div>
+
+      <div class="space-y-4" id="onboardingFaq">
+
+        <!-- FAQ 1 -->
+        <div class="card-clean rounded-2xl bg-white border-slate-200 overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center gap-4 focus:outline-none">
+            <span class="font-bold text-sm sm:text-base text-slate-950">What happens to unused subscription hours?</span>
+            <span class="faq-icon-rot text-lg font-bold text-slate-400">+</span>
+          </button>
+          <div class="faq-grid-wrapper">
+            <div class="faq-inner px-6 pb-6 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+              Unused subscription hours expire at the end of each 30-day billing cycle — subscriptions are designed for consistent monthly output. Need flexibility? A-la-carte tasks are one-time purchases you can place anytime.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="card-clean rounded-2xl bg-white border-slate-200 overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center gap-4 focus:outline-none">
+            <span class="font-bold text-sm sm:text-base text-slate-950">What communication channels can I use with my Dedicated PM?</span>
+            <span class="faq-icon-rot text-lg font-bold text-slate-400">+</span>
+          </button>
+          <div class="faq-grid-wrapper">
+            <div class="faq-inner px-6 pb-6 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+              We connect where your team already works: private Slack channels, WhatsApp Business groups, or direct integration into your ClickUp, Trello, or Asana task boards. You never have to log into a clunky proprietary ticketing system.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="card-clean rounded-2xl bg-white border-slate-200 overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center gap-4 focus:outline-none">
+            <span class="font-bold text-sm sm:text-base text-slate-950">What happens during the 7-day risk-free trial?</span>
+            <span class="faq-icon-rot text-lg font-bold text-slate-400">+</span>
+          </button>
+          <div class="faq-grid-wrapper">
+            <div class="faq-inner px-6 pb-6 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+              You can test our team on real tasks. Submit your briefs during the first 7 days. If the output speed, accuracy, or communication does not meet your agency standards, simply inform your PM or email us for a full refund of your subscription fee.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="card-clean rounded-2xl bg-white border-slate-200 overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center gap-4 focus:outline-none">
+            <span class="font-bold text-sm sm:text-base text-slate-950">What tasks are supported versus excluded?</span>
+            <span class="faq-icon-rot text-lg font-bold text-slate-400">+</span>
+          </button>
+          <div class="faq-grid-wrapper">
+            <div class="faq-inner px-6 pb-6 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+              <strong>Supported:</strong> SEO technical audits, content uploads, data entry, research, copy editing, CMS tweaks (WordPress, Shopify, Webflow), short-form video editing (Reels, TikToks, Shorts), and press release distributions.<br><br>
+              <strong>Excluded:</strong> Complex custom mobile app development, black-hat automated link spamming, or full-stack software architecture.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Consistent Footer -->
+  <footer class="border-t border-slate-200 bg-surface-subtle py-14 text-slate-600 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg bg-slate-950 text-white flex items-center justify-center font-black text-sm">
+              J
+            </div>
+            <span class="font-extrabold text-slate-950 text-base">JDP.team</span>
+          </div>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            Your secret remote team. 100% white-label fulfillment pod powered by JetDigitalPro.
+          </p>
+          <div class="text-xs text-slate-400 pt-2">
+            Founder: Nell VH • Legiit Level 4 Certified
+          </div>
+        </div>
+
+        <div>
+          <div class="font-bold text-slate-900 mb-3 text-xs uppercase tracking-wider">Platform</div>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/" class="hover:text-brand-600 transition">Home</a></li>
+            <li><a href="/services" class="hover:text-brand-600 transition">Services & Pricing</a></li>
+            <li><a href="/calculator.html" class="hover:text-brand-600 transition">ROI Calculator</a></li>
+            <li><a href="/proof.html" class="hover:text-brand-600 transition">Proof & Case Studies</a></li>
+            <li><a href="/contact.html" class="hover:text-brand-600 transition">Contact & FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="font-bold text-slate-900 mb-3 text-xs uppercase tracking-wider">Specialist Rates</div>
+          <ul class="space-y-2 text-xs text-slate-500">
+            <li>Junior Staff: from <strong class="text-slate-700">$3.00/hr</strong></li>
+            <li>Senior Specialist: from <strong class="text-slate-700">$5.00/hr</strong></li>
+            <li>Video Editor: <strong class="text-slate-700">$5.00/hr</strong></li>
+            <li>SEO Specialist: <strong class="text-slate-700">$7.00/hr</strong></li>
+            <li>SEO Content: <strong class="text-slate-700">from $15.00/art</strong></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="font-bold text-slate-900 mb-3 text-xs uppercase tracking-wider">Contact Channels</div>
+          <ul class="space-y-2 text-xs">
+            <li>Email: <a href="mailto:team@jdp.team" class="text-brand-600 hover:underline">team@jdp.team</a></li>
+            <li>Inquiries: <a href="mailto:info@jetdigitalpro.com" class="text-brand-600 hover:underline">info@jetdigitalpro.com</a></li>
+            <li>Trustpilot: <span class="font-semibold text-slate-900">4.2 / 5.0 Rating</span></li>
+            <li>Agency: <a href="https://jetdigitalpro.com" target="_blank" rel="noopener noreferrer" class="hover:text-brand-600">JetDigitalPro.com ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div>
+          &copy; 2026 JDP.team. A JetDigitalPro brand. All rights reserved.
+        </div>
+        <div class="flex items-center gap-4">
+          <span>Strict NDA Guaranteed</span>
+          <span>•</span>
+          <span>100% White-Label Delivery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    function toggleFaq(button) {
+      const wrapper = button.nextElementSibling;
+      const icon = button.querySelector('.faq-icon-rot');
+      const isOpen = wrapper.classList.contains('open');
+
+      document.querySelectorAll('.faq-grid-wrapper').forEach(w => w.classList.remove('open'));
+      document.querySelectorAll('.faq-icon-rot').forEach(i => i.classList.remove('rotated'));
+
+      if (!isOpen) {
+        wrapper.classList.add('open');
+        if (icon) icon.classList.add('rotated');
+      }
+    }
+
+    function handleForm(e) {
+      e.preventDefault();
+      const submitBtn = e.target.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Sending Booking Request...';
+        submitBtn.classList.add('opacity-75');
+      }
+      setTimeout(() => {
+        document.getElementById('contactPageForm').classList.add('hidden');
+        const feedback = document.getElementById('formFeedback');
+        if (feedback) {
+          feedback.classList.remove('hidden');
+          feedback.classList.add('reveal-on-scroll', 'is-revealed');
+        }
+      }, 400);
+    }
+
+    // Auto-select plan or pre-fill service from query string (CRO Zero-Friction)
+    const urlParams = new URLSearchParams(window.location.search);
+    const planParam = urlParams.get('plan');
+    const serviceParam = urlParams.get('service');
+
+    if (planParam) {
+      const select = document.getElementById('formPlan');
+      if (select) {
+        for (let i = 0; i < select.options.length; i++) {
+          if (select.options[i].text.toLowerCase().includes(planParam.toLowerCase())) {
+            select.selectedIndex = i;
+            break;
+          }
+        }
+      }
+    }
+
+    if (serviceParam) {
+      const cleanService = decodeURIComponent(serviceParam).replace(/[-_]/g, " ");
+      const tasksInput = document.getElementById('formTasks');
+      if (tasksInput && !tasksInput.value) {
+        tasksInput.value = "Requesting white-label wholesale scope for: " + cleanService + ". Please provide onboarding details and turnaround time.";
+      }
+      // Show service badge alert above form if present
+      const formHeader = document.querySelector('#contact-form') || document.querySelector('form');
+      if (formHeader) {
+        const alertDiv = document.createElement('div');
+        alertDiv.className = "mb-6 p-4 rounded-xl bg-brand-50 border border-brand-200 text-brand-900 text-xs font-semibold flex items-center justify-between";
+        alertDiv.innerHTML = "<span>🛒 Selected Service: <strong class='text-brand-700 font-bold'>" + cleanService + "</strong></span><span class='text-[10px] uppercase font-black px-2 py-0.5 rounded bg-brand-600 text-white'>White-Label Scope</span>";
+        formHeader.parentNode.insertBefore(alertDiv, formHeader);
+      }
+    }
+
+    /* BFCM promo coupon UI retired - campaign closed 2026-12-05 */
+  </script>
+  <!-- Hallmark & Taste Motion System Script -->
+  <script src="/motion.js?v=20260924" defer></script>
+</body>
+</html>

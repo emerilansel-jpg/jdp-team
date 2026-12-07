@@ -1,0 +1,82 @@
+body {
+  padding: 16px;
+  overflow: hidden;
+}
+
+h1 {
+  color: var(--magical-gray-80);
+  flex-grow: 1;
+  font-size: var(--magical-font-size-medium);
+  line-height: 22px;
+}
+
+p {
+  font-size: var(--magical-font-size-small);
+  margin: 0;
+}
+
+.right-rail-gif {
+  border-radius: 6px;
+}
+
+img {
+  max-width: 100%;
+}
+
+#variable-help-learn {
+  padding: 5px;
+  text-align: center;
+}
+
+.variables-insert-help-graphic {
+  padding: 10px 0;
+}
+
+.unsupported-site-graphic {
+  margin-bottom: 10px;
+}
+
+.transfer-remaining-graphic {
+  margin-bottom: 10px;
+}
+
+.transfer-remaining-graphic > svg {
+  transform: rotate(90deg);
+}
+
+.visit-community-button {
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+#autosuggest-shortcut-learn {
+  text-align: center;
+}
+
+.autosuggest-shortcut-graphic {
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.autosuggest-settings {
+  cursor: pointer;
+  color: var(--magical-primary-40);
+}
+
+.time-saved {
+  background: var(--magical-secondary-10);
+  border-radius: 8px;
+  color: var(--magical-secondary-80);
+  font-weight: 700;
+  font-size: var(--magical-font-size-small);
+  width: fit-content;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.time-saved > svg {
+  width: 20px;
+  height: 20px;
+  margin-right: 2px;
+}

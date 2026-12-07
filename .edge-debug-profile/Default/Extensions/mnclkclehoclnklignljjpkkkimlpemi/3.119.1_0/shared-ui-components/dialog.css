@@ -1,0 +1,89 @@
+dialog {
+  border-radius: 8px;
+  border: none;
+  max-height: 80vh;
+  min-width: min(400px, 100vw);
+  max-width: 60vw;
+  background: white;
+  margin: inherit;
+  position: fixed;
+  top: 33%;
+  padding: 24px;
+  left: 50%;
+  transform: translate3d(-50%, -33%, 0);
+  z-index: var(--magical-max-zindex);
+  overflow: auto;
+}
+
+.dialog--visible-overflow {
+  overflow: visible;
+}
+
+.dialog--no-padding {
+  padding: 0;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+dialog h2 {
+  color: var(--magical-gray-80);
+  margin-top: 0;
+}
+
+dialog p {
+  color: var(--magical-gray-60);
+}
+
+.close-dialog-button {
+  float: right;
+  /* TODO: move to flex positioning */
+  appearance: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  height: 24px;
+  width: 24px;
+  /* Keeps the close icon above elements that eclipse it in some basic use cases. */
+  z-index: 1;
+  position: relative;
+}
+
+.dialog--no-padding .close-dialog-button {
+  position: relative;
+  top: 24px;
+  right: 24px;
+}
+
+.grow-wrap::after,
+input,
+textarea {
+  border-radius: 8px;
+  color: var(--magical-gray-80);
+  font: inherit;
+  font-size: var(--magical-font-size-small);
+  padding: 8px 12px;
+}
+
+button {
+  font-family: 'Magical DM Sans', sans-serif;
+}
+
+button.secondary {
+  margin-left: 8px;
+}
+
+menu {
+  padding: 0;
+  margin-block: 0;
+}
+
+.dialog__header {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.dialog__content {
+  padding: 20px;
+}

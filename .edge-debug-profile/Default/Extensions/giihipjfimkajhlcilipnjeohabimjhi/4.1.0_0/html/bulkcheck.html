@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>SEO Minion: Bulk URL Checker</title>
+  <link rel="stylesheet" href="/css/sm-ui.css" />
+  <link rel="stylesheet" href="/css/bulkcheck.css" />
+</head>
+
+<body>
+  <!-- 4.0.0 (2026-11-02): the tool-page shell of the site's design (mockup /mockups/seominion-ui/bulkcheck.html); the ids the
+       script builds on are unchanged; the results table takes the full width, cells wrap, no horizontal scrolling -->
+  <div class="title"><div class="wrap">
+    <div class="brandline"><a class="brand sm" href="https://keywordseverywhere.com/seominion/" target="_blank"><img src="/img/logo_on.png" alt=""> SEO Minion</a></div>
+    <div class="row">
+      <div class="grow"><h1 data-i18n="BulkURLChecker">Bulk URL Checker</h1></div>
+      <div class="actions"><button class="btn ghost sm" id="btn-download" data-i18n="DownloadCSV" disabled>Download CSV</button><button class="btn ghost sm" id="btn-copy" data-i18n="Copy" disabled>Copy</button></div>
+    </div>
+    <p class="sub" id="bulk-hint"></p>
+  </div></div>
+
+  <main id="main" class="wrap">
+    <section id="input_section" class="card">
+      <textarea id="bulk-urls" class="field" rows="6" placeholder="https://example.com/page-1&#10;https://example.com/page-2" spellcheck="false"></textarea>
+      <div class="btns">
+        <button class="btn" id="btn-check" data-i18n="CheckURLs">Check URLs</button>
+        <button class="btn ghost" id="btn-stop" data-i18n="StopChecking" disabled>Stop</button>
+        <span class="note" id="bulk-status"></span>
+      </div>
+    </section>
+    <section id="results_section" class="hidden">
+      <div class="bulk">
+      <table id="results" class="tbl">
+        <colgroup><col style="width:3%"><col style="width:12%"><col style="width:6%"><col style="width:7%"><col style="width:11%"><col style="width:12%"><col style="width:13%"><col style="width:11%"><col style="width:7%"><col style="width:6%"><col style="width:6%"><col style="width:6%"></colgroup>
+        <thead>
+          <tr>
+            <th class="n">#</th>
+            <th data-i18n="URL">URL</th>
+            <th data-i18n="Status">Status</th>
+            <th data-i18n="Redirects">Redirects</th>
+            <th data-i18n="FinalURL">Final URL</th>
+            <th data-i18n="Title">Title</th>
+            <th data-i18n="Description">Description</th>
+            <th data-i18n="Canonical">Canonical</th>
+            <th data-i18n="MetaRobots">Meta Robots</th>
+            <th data-i18n="XRobotsTag">X-Robots-Tag</th>
+            <th>robots.<wbr>txt</th>
+            <th data-i18n="Indexable">Indexable</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      </div>
+    </section>
+    <div class="foot"><span id="version-foot"></span> &middot; <span data-i18n="BulkFootNote">The robots.txt of each site is read once per run.</span> &middot; <a href="https://keywordseverywhere.com/seominion/faq" target="_blank" data-i18n="HelpLink">Help</a></div>
+  </main>
+  <script type="text/javascript" src="/lib/jquery.min.js"></script>
+  <script type="text/javascript" src="/js/Localize.js"></script>
+  <script type="text/javascript" src="/js/Helpers.js"></script>
+  <script type="text/javascript" src="/js/CSV.js"></script>
+  <script type="text/javascript" src="/js/RobotsParser.js"></script>
+  <script type="text/javascript" src="/js/RobotsDirectives.js"></script>
+  <script type="text/javascript" src="/js/bulkcheck.js"></script>
+</body>
+
+</html>

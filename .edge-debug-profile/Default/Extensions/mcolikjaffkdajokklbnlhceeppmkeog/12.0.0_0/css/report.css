@@ -1,0 +1,86 @@
+/* The six report tabs in the site's design (css/ke-ui.css tokens; mockup /mockups/extension-ui/report-difficulty.html,
+   approved 2026-10-31). Loaded after css/style.css (the widgets' sheet, never edited for this): every rule here is
+   scoped to body.report and skins the markup the report scripts build. Columns, figures and behaviour are unchanged. */
+body.report { background: var(--ground); color: var(--text); font-family: var(--fb); font-size: 15px; padding: 0; margin: 0; }
+body.report a { color: var(--link); font-weight: 500; }
+body.report a:hover { color: var(--link-hover); }
+html[dark=true] body.report { background: var(--ground); color: var(--text); }   /* the YouTube flag of 11.x: the tokens decide */
+html[dark=true] body.report a, html[dark=true] body.report a:visited { color: var(--link); }
+
+/* the band */
+body.report .title { padding: 22px 0 18px; }
+body.report .title .brandline { margin-bottom: 8px; }
+body.report .title h1 { font-size: 24px; }
+body.report .title .sub { font-size: 15px; }
+body.report .title .actions .btn svg { width: 14px; height: 14px; }
+body.report .xt-ke-btn, body.report .xt-copy-csv, body.report .xt-export-csv { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 34px; padding: 0 12px; border-radius: var(--r); font-weight: 600; font-size: 13.5px; line-height: 1; background: var(--card); color: var(--ink); border: 1.5px solid var(--line); cursor: pointer; font-family: inherit; margin: 0; box-shadow: none; }
+body.report .xt-ke-btn:hover, body.report .xt-copy-csv:hover, body.report .xt-export-csv:hover { background: var(--ground); border-color: var(--ink); color: var(--ink); }
+body.report .xt-ke-btn svg { width: 14px; height: 14px; }
+
+/* the content */
+/* full width (owner 2026-11-01): the tables take the whole window and their cells wrap, so no horizontal scroll bar appears */
+body.report .wrap, body.report .content, body.report .foot, body.report .xt-tech-stack-report-page, body.report .xt-ke-page-wrapper, body.report .xt-ke-container { max-width: none; }
+body.report .content { margin: 0 auto; padding: 22px 24px 0; }
+body.report #main-line { font-size: 15px; color: var(--muted); margin: 0 0 14px; }
+body.report #main-line a { text-decoration: underline; text-underline-offset: 3px; }
+body.report .tblwrap, body.report #result:has(table) { overflow: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); }   /* the scripts append their table into #result: it scrolls inside the page */
+body.report #result #main-line { padding: 12px 12px 0; margin: 0; }
+body.report .table td { min-width: 0; }
+body.report .table td:nth-child(2), body.report .table td:nth-child(3) { width: 20%; }   /* soft widths: URL and title keep room beside the description; they shrink before anything overflows */
+body.report .table td.td-description { width: 26%; }
+body.report .tblwrap:empty, body.report #result:empty { display: none; }
+body.report table.table, body.report table.diff-table { width: 100%; border-collapse: collapse; font-size: 14px; color: var(--text); background: var(--card); margin: 0; }
+body.report .table th, body.report .table td { padding: 10px 12px; border-bottom: 1px solid var(--line-soft); text-align: left; vertical-align: top; font-size: 13.5px; line-height: 1.45; border-top: 0; }
+body.report .table thead th { font-size: 12.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; vertical-align: bottom; }
+body.report .table tbody tr:last-child td { border-bottom: 0; }
+body.report .table tbody tr:hover td { background: var(--ground); }
+body.report .table tbody th { font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; width: 1%; padding: 10px 12px; border-bottom: 1px solid var(--line-soft); }
+body.report .table td.right, body.report .table th.right { text-align: right; font-variant-numeric: tabular-nums; }
+body.report .table td.centered, body.report .table th.centered { text-align: center; }
+body.report .table td.first, body.report .table th.first { border-left: 1px solid var(--line-soft); }
+body.report .table td a.td-url { display: block; overflow-wrap: anywhere; }   /* wraps instead of clipping: the table never needs a scroll bar */
+body.report .table td.td-description { color: var(--muted); }
+body.report .table td.td-bolded { color: var(--ink); }
+body.report .table tr.tr-na td, body.report .tr-na { background: var(--ground); color: var(--muted); }
+body.report .table tr.tr-na a { color: var(--muted); }
+body.report [data-popover] { text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; cursor: pointer; color: var(--ink); }
+body.report .table .style-scope { opacity: .6; }
+
+/* the popover (the on-page breakdown, the difficulty hints) */
+body.report #xt-popover { background: var(--raise); color: var(--text); border: 1px solid var(--line); border-radius: var(--r); box-shadow: 0 8px 24px rgba(0,0,0,.18); padding: 12px 14px; font-family: var(--fb); font-size: 13px; min-width: 280px; max-width: 480px; }
+body.report #xt-popover table { border-collapse: collapse; width: 100%; }
+body.report #xt-popover td { padding: 4px 6px; border-bottom: 1px solid var(--line-soft); }
+body.report #xt-popover tr:last-child td { border-bottom: 0; }
+body.report #xt-popover .xt-ke-badge { background: var(--ground); color: var(--ink); border: 1px solid var(--line-soft); border-radius: 6px; padding: 1px 8px; font-family: var(--fm); font-size: 12.5px; }
+body.report #xt-popover .xt-widget-table { border: 0; margin: 0; }
+
+/* the foot line */
+body.report .foot { margin: 0 auto; padding: 18px 24px 40px; font-size: 13.5px; color: var(--muted); }
+body.report .foot a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* the tech stack report */
+body.report .xt-tech-stack-report-page { margin: 0 auto; padding: 22px 24px 64px; }
+body.report .xt-tech-stack-report-summary { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
+body.report .xt-tech-stack-report-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+body.report .xt-tech-stack-report-card { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card); box-shadow: none; }
+body.report .xt-tech-stack-report-card h2 { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 12px; color: var(--ink); font-size: 17px; }
+body.report .xt-tech-stack-report-count { display: inline-flex; align-items: center; border-radius: 999px; background: var(--ground); border: 1px solid var(--line); color: var(--ink); font-size: 12.5px; font-weight: 600; padding: 2px 9px; }
+body.report .xt-tech-stack-report-domains { display: flex; flex-wrap: wrap; gap: 6px; }
+body.report .xt-tech-stack-report-domain { display: inline-flex; align-items: center; border-radius: 999px; background: var(--ground); border: 1px solid var(--line-soft); color: var(--text); font-size: 13px; padding: 3px 10px; }
+
+/* the AI Overview analysis (its xt-ke-* layout classes come from style.css; the colours and type from here) */
+body.report .xt-ke-page-wrapper, body.report .xt-ke-container { background: transparent; color: var(--text); font-family: var(--fb); margin: 0 auto; padding: 0 24px; }
+body.report .xt-ke-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 18px 20px; margin-bottom: 16px; box-shadow: none; color: var(--text); }
+body.report .xt-ke-card:empty { display: none; }
+body.report .xt-ke-title-sm { font-family: var(--fh); color: var(--ink); font-size: 17px; font-weight: 700; }
+body.report .xt-aio-muted { color: var(--muted); }
+body.report .xt-aio-query-display { color: var(--ink); font-weight: 600; }
+body.report .xt-aio-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+body.report .xt-aio-th { font-size: 12.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+body.report .xt-aio-td { padding: 8px 10px; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+body.report .xt-aio-entities { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+body.report .xt-aio-entity { display: inline-flex; align-items: center; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--ink); font-size: 13px; padding: 3px 10px; }
+body.report .xt-aio-td a.td-url { display: block; max-width: 360px; overflow-wrap: anywhere; }
+
+/* narrow windows: tighter cells so the nine-column tables still fit without a scroll bar (last: it must win over the padding rule above) */
+@media (max-width: 900px) { body.report .table th, body.report .table td { padding: 8px 6px; } body.report .table thead th { font-size: 11px; letter-spacing: 0; } }

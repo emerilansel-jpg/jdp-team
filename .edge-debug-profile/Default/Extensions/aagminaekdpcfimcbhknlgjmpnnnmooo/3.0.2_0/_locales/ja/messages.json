@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "変更履歴を見る"
+   },
+   "about_donate": {
+      "message": "コーヒーをおごる"
+   },
+   "about_eyebrow": {
+      "message": "開発者からひとこと · 2011年より"
+   },
+   "about_featMarksDesc": {
+      "message": "各エンジン名の前に任意で表示されるイニシャル。"
+   },
+   "about_featMarksTitle": {
+      "message": "2文字のマークチップ"
+   },
+   "about_featReplaceDesc": {
+      "message": "検索前の検索/置換と正規表現による変換。"
+   },
+   "about_featReplaceTitle": {
+      "message": "テキスト置換"
+   },
+   "about_featSidePanelDesc": {
+      "message": "「すべてで検索」対応の常時表示ドック。"
+   },
+   "about_featSidePanelTitle": {
+      "message": "サイドパネル"
+   },
+   "about_featSyncDesc": {
+      "message": "ブラウザ標準の同期を使用。当方のサーバーを経由することはありません。"
+   },
+   "about_featSyncTitle": {
+      "message": "ブラウザ間の同期"
+   },
+   "about_footerTagline": {
+      "message": "たゆまぬ忍耐で作られています"
+   },
+   "about_p1": {
+      "message": "こんにちは！10年以上、純粋なコーディングへの愛情でこの拡張機能を無料で提供し続けています。感謝の小さなサイン（コーヒーなど！）は、このアマチュア開発者に素晴らしい励みになります。🥸☕️🙌💻"
+   },
+   "about_p2": {
+      "message": "この拡張機能を2011年に作成したのは、マウスだけを使ってウェブをより効率的に検索するためでした。赤ちゃんのパパとして、片手で赤ちゃんを抱えながらもう片手でソファでウェブを見ていましたが、非常に遅く不便でした。助けになるものを探しましたが見つかりませんでした。そこでこの拡張機能を作りました。"
+   },
+   "about_p3": {
+      "message": "v3はゼロから作り直した完全な書き直しで、白状したくないほど時間がかかりました。山積みだった古いバグを一掃し、皆さんがずっと求めていた機能をついに実現しました: ネストできるフォルダ、複数のセット、そして同期とサイドパネルの土台です。"
+   },
+   "about_p5": {
+      "message": "これまでの話の中で、本当に変わったことが一つだけあります: v3.1からProを始めます。これは、このプロジェクトがついに自分のコーヒー代をまかなうための仕組みです — 同期やサイドパネルが頼るサーバー、そしてブラウザが更新されるたびに必要になる地道なメンテナンスの費用です。無料プランは、今できることをすべてそのまま維持します。エンジンもデータもあなたのもののままで、何一つ売ることはありません。使用状況データがオンのとき、拡張機能は Google アナリティクス（Google）に次を送信します: 使った検索エンジンのドメイン — ホスト名だけ（例: duckduckgo.com）で、あなたの検索語、選択したテキスト、完全なアドレス、エンジン名は決して送りません（プライベートやイントラネットのホスト名は、それ自体が社内サービスを明かすことがあります）。どの操作が行われたかの回数 — 検索、設定ページ・パネル・ポップアップを開いたこと、カタログからエンジンを追加したこと（どのカタログ項目かも記録されます）。ブラウザーの言語。動作しているブラウザーの種類（Chrome、Firefox または Edge）、拡張機能のバージョン、お使いのプラン（無料または Pro）。そして端末に保存される永続的なランダム識別子とセッションIDで、これらは再起動やセッションをまたいでイベントを結び付けます。あなたが何を検索したか、どのサイトを見ているかは決して含みません — ただし、その識別子は永続的なので、これは匿名ではなく仮名のデータです。そして、Proが必要でなくても、欲しくなくても、コーヒーをおごっていただけます — それが本当に、この活動を続ける支えになるんです。☕️"
+   },
+   "about_title": {
+      "message": "この拡張機能について"
+   },
+   "about_v31Title": {
+      "message": "v3.1で追加されるもの"
+   },
+   "advanced_eyebrow": {
+      "message": "全体の動作"
+   },
+   "advanced_groupNewTab": {
+      "message": "新しいタブの動作"
+   },
+   "advanced_groupReliability": {
+      "message": "信頼性"
+   },
+   "advanced_groupRightClick": {
+      "message": "右クリックメニュー"
+   },
+   "advanced_proPreviewNote": {
+      "message": "v3.0ではプレビューとして無料 — v3.1でPro機能になります。"
+   },
+   "advanced_sub": {
+      "message": "すべてのセットのすべてのエンジンに適用されるデフォルト設定です。"
+   },
+   "background_openOnNewTab": {
+      "message": "新しいタブで結果を開く"
+   },
+   "background_options": {
+      "message": "オプション"
+   },
+   "background_searchEverywhere": {
+      "message": "すべてで検索"
+   },
+   "background_searchStringOn": {
+      "message": "「%s」を検索: "
+   },
+   "background_selectActiveSet": {
+      "message": "アクティブセットを選択"
+   },
+   "catalog_addSelected": {
+      "message": "選択したものを追加"
+   },
+   "catalog_addedMessageMany": {
+      "message": "セットに%s個のエンジンを追加しました"
+   },
+   "catalog_addedMessageOne": {
+      "message": "セットに1つのエンジンを追加しました"
+   },
+   "catalog_addedTitle": {
+      "message": "エンジンを追加しました"
+   },
+   "catalog_alreadyAdded": {
+      "message": "追加済み"
+   },
+   "catalog_browseButton": {
+      "message": "カタログを閲覧"
+   },
+   "catalog_colName": {
+      "message": "名前"
+   },
+   "catalog_featured": {
+      "message": "注目"
+   },
+   "catalog_filterLanguage": {
+      "message": "言語"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "名前またはURLでフィルター"
+   },
+   "catalog_filterType": {
+      "message": "タイプ"
+   },
+   "catalog_loadError": {
+      "message": "カタログの読み込みに失敗しました"
+   },
+   "catalog_loading": {
+      "message": "カタログを読み込み中…"
+   },
+   "catalog_noResults": {
+      "message": "フィルターに一致するエンジンはありません。"
+   },
+   "catalog_presetCount": {
+      "message": "エンジン%s個"
+   },
+   "catalog_selectedCount": {
+      "message": "%s 個選択中"
+   },
+   "catalog_title": {
+      "message": "カタログを閲覧"
+   },
+   "common_active": {
+      "message": "アクティブ"
+   },
+   "common_cancel": {
+      "message": "キャンセル"
+   },
+   "common_confirm": {
+      "message": "確認"
+   },
+   "common_delete": {
+      "message": "削除"
+   },
+   "common_enterKey": {
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "名前"
+   },
+   "common_ok": {
+      "message": "OK"
+   },
+   "common_preview": {
+      "message": "プレビュー"
+   },
+   "common_save": {
+      "message": "保存"
+   },
+   "common_searchEngines": {
+      "message": "検索エンジン"
+   },
+   "common_setIsEmpty": {
+      "message": "セットは空です"
+   },
+   "common_unknownError": {
+      "message": "不明なエラー"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "%s のドラッグをキャンセルしました。"
+   },
+   "dnd_dropFailed": {
+      "message": "%s を移動できませんでした。"
+   },
+   "dnd_dropped": {
+      "message": "%s をドロップしました。"
+   },
+   "dnd_droppedInto": {
+      "message": "%s を %s に移動しました。"
+   },
+   "dnd_instructions": {
+      "message": "検索エンジンやフォルダーを持ち上げるには、ドラッグハンドルでスペースキーまたは Enter キーを押します。上下の矢印キーで位置を選び、左右の矢印キーで入れ子の階層を変更します。もう一度スペースキーまたは Enter キーを押すとドロップし、Esc キーでキャンセルします。"
+   },
+   "dnd_overInto": {
+      "message": "位置 %s(%s 内)。"
+   },
+   "dnd_overRoot": {
+      "message": "最上位の位置 %s。"
+   },
+   "dnd_pickedUp": {
+      "message": "%s を持ち上げました。"
+   },
+   "dnd_roleDescription": {
+      "message": "ドラッグ可能"
+   },
+   "engineList_dropInside": {
+      "message": "中にドロップ →"
+   },
+   "engineList_emptyFolder": {
+      "message": "空のフォルダです。⋯ メニューでエンジンを追加してください。"
+   },
+   "engineList_emptyTopLevel": {
+      "message": "まだエンジンがありません。上または下のボタンで追加してください。"
+   },
+   "engineList_maxDepthReached": {
+      "message": "フォルダの最大深さに達しました"
+   },
+   "error_boundaryBody": {
+      "message": "ページで予期しないエラーが発生しました。再読み込みして続行してください — 保存済みの設定は無事です。"
+   },
+   "error_boundaryReload": {
+      "message": "再読み込み"
+   },
+   "error_boundaryTitle": {
+      "message": "問題が発生しました"
+   },
+   "error_genericTitle": {
+      "message": "エラー"
+   },
+   "error_retry": {
+      "message": "再試行"
+   },
+   "error_validationTitle": {
+      "message": "検証エラー"
+   },
+   "extDescription": {
+      "message": "テキストを選択して右クリック、選んだエンジンで検索。グループにまとめ、セットを切り替え、すべてを一度に検索。"
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "ドラッグしてフォルダを並べ替え"
+   },
+   "group_folderActions": {
+      "message": "フォルダのアクション"
+   },
+   "help_createUrlIntro": {
+      "message": "検索URLを作成するには、以下の手順に従ってください:"
+   },
+   "help_createUrlOutro": {
+      "message": "この検索エンジンを使用すると、「%s」はハイライトしたテキストに動的に置き換えられます。"
+   },
+   "help_createUrlStep1": {
+      "message": "検索を実行したいお気に入りの検索エンジンまたはウェブサイトにアクセスします。"
+   },
+   "help_createUrlStep2": {
+      "message": "検索バーに「TESTSEARCH」という用語を入力して検索を開始します。"
+   },
+   "help_createUrlStep3": {
+      "message": "検索結果が読み込まれたら、アドレスバーからURLをコピーします。「TESTSEARCH」が含まれているはずです。"
+   },
+   "help_createUrlStep4": {
+      "message": "URLの「TESTSEARCH」を「%s」に置き換えます。このプレースホルダーは実際の検索語に置き換えられます。"
+   },
+   "help_createUrlStep5": {
+      "message": "この変更されたURLを「検索URL」と書かれた検索エンジン設定に貼り付けます。"
+   },
+   "help_createUrlStep6": {
+      "message": "メニューで識別しやすいようにこの検索エンジンに名前を付けます。"
+   },
+   "help_createUrlTitle": {
+      "message": "検索URLの作り方"
+   },
+   "help_exampleCopied": {
+      "message": "コピーしたもの"
+   },
+   "help_exampleLabel": {
+      "message": "例"
+   },
+   "help_exampleSaved": {
+      "message": "保存するもの"
+   },
+   "help_eyebrow": {
+      "message": "正しく設定するには"
+   },
+   "help_howToHeadline": {
+      "message": "プレースホルダーを見つけて、これに置き換えます:"
+   },
+   "help_permAlarms": {
+      "message": "アラーム"
+   },
+   "help_permClipboard": {
+      "message": "クリップボード (Firefoxのみ)"
+   },
+   "help_permContextMenus": {
+      "message": "右クリックメニュー"
+   },
+   "help_permHostPermissions": {
+      "message": "ホスト権限"
+   },
+   "help_permStorage": {
+      "message": "ストレージ"
+   },
+   "help_permissionsIntro": {
+      "message": "この拡張機能が機能するために以下の権限が必要です:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "権限の詳細については"
+   },
+   "help_permissionsThisLink": {
+      "message": "このリンクをご覧ください。"
+   },
+   "help_permissionsTitle": {
+      "message": "権限について"
+   },
+   "help_sub": {
+      "message": "この拡張機能のすべては1つの仕組みにかかっています: プレースホルダー付きの検索URLです。1つ作れば、あとはすべて理解できます。"
+   },
+   "help_title": {
+      "message": "ヘルプ"
+   },
+   "importExport_backupDescription": {
+      "message": "インポート前にローカルバックアップを作成します。"
+   },
+   "importExport_backupSavedAt": {
+      "message": "最後のバックアップ"
+   },
+   "importExport_backupTitle": {
+      "message": "バックアップと復元"
+   },
+   "importExport_copied": {
+      "message": "JSONをクリップボードにコピーしました"
+   },
+   "importExport_copyFailed": {
+      "message": "クリップボードにコピーできませんでした"
+   },
+   "importExport_copyJson": {
+      "message": "JSONをコピー"
+   },
+   "importExport_description": {
+      "message": "設定をダウンロードするか、JSONファイルをインポートします。旧形式または新形式を自動検出します。"
+   },
+   "importExport_downloadBackup": {
+      "message": "バックアップをダウンロード"
+   },
+   "importExport_downloadJson": {
+      "message": "JSONをダウンロード"
+   },
+   "importExport_exportDescription": {
+      "message": "現在のv3設定のコピーを保存します。"
+   },
+   "importExport_exportTitle": {
+      "message": "設定をエクスポート"
+   },
+   "importExport_eyebrow": {
+      "message": "データの移動"
+   },
+   "importExport_fileReadFailed": {
+      "message": "選択したファイルを読み込めませんでした。"
+   },
+   "importExport_fileTooLarge": {
+      "message": "このファイルは設定のエクスポートとしては大きすぎます（最大5 MB）。"
+   },
+   "importExport_fixErrors": {
+      "message": "検証エラーを修正して再試行してください。"
+   },
+   "importExport_fixInEditor": {
+      "message": "ファイルの問題を修正して再試行してください。"
+   },
+   "importExport_formatLegacy": {
+      "message": "旧形式 (v2.x)"
+   },
+   "importExport_formatNew": {
+      "message": "新しいv3形式"
+   },
+   "importExport_importButton": {
+      "message": "検証してインポート"
+   },
+   "importExport_importDescription": {
+      "message": "JSONを貼り付けるかアップロードします。旧v2エクスポートは自動変換されます。"
+   },
+   "importExport_importFailed": {
+      "message": "インポートに失敗しました — 現在の設定は変更されていません。"
+   },
+   "importExport_importSuccess": {
+      "message": "インポート完了。設定が更新されました。"
+   },
+   "importExport_importTitle": {
+      "message": "設定をインポート"
+   },
+   "importExport_invalidJson": {
+      "message": "JSONを解析できませんでした。構文を確認してください。"
+   },
+   "importExport_noBackup": {
+      "message": "バックアップはまだありません"
+   },
+   "importExport_problemTitle": {
+      "message": "操作が必要です"
+   },
+   "importExport_restoreBackup": {
+      "message": "バックアップを復元"
+   },
+   "importExport_restoreFailed": {
+      "message": "バックアップを復元できませんでした。スナップショットが無効です。"
+   },
+   "importExport_restoreSuccess": {
+      "message": "バックアップが復元されました。"
+   },
+   "importExport_successTitle": {
+      "message": "問題ありません"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "設定JSONをここに貼り付け"
+   },
+   "importExport_title": {
+      "message": "設定のインポートとエクスポート"
+   },
+   "importExport_unknownFormat": {
+      "message": "不明な形式です。v3セットまたは旧来のsearchEngines配列を想定しています。"
+   },
+   "importExport_uploadJson": {
+      "message": "JSONファイルをアップロード"
+   },
+   "importExport_validationErrors": {
+      "message": "検証エラー"
+   },
+   "migration_failedBody": {
+      "message": "以前の設定は安全に保存されています。拡張機能の設定を開いて復元してください。"
+   },
+   "migration_failedTitle": {
+      "message": "移行に失敗しました"
+   },
+   "migration_successBody": {
+      "message": "設定が新しい形式にアップグレードされました。"
+   },
+   "migration_successTitle": {
+      "message": "移行が完了しました"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "設定はアップグレードされましたが、一部の項目は引き継げませんでした。拡張機能の設定を開いて、スキップされた内容を確認してください。"
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "移行が完了しました — 一部の項目はスキップされました"
+   },
+   "nav_about": {
+      "message": "情報"
+   },
+   "nav_advancedSettings": {
+      "message": "詳細設定"
+   },
+   "nav_colorSchemeDark": {
+      "message": "ダーク"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "カラースキーム"
+   },
+   "nav_colorSchemeLight": {
+      "message": "ライト"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "カラースキームを切り替え (現在: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "システム"
+   },
+   "nav_copyrightLabel": {
+      "message": "著作権"
+   },
+   "nav_feedbackLabel": {
+      "message": "フィードバック"
+   },
+   "nav_help": {
+      "message": "ヘルプ"
+   },
+   "nav_importExportSettings": {
+      "message": "設定のインポートとエクスポート"
+   },
+   "nav_loadingColorScheme": {
+      "message": "カラースキーム切り替えを読み込み中"
+   },
+   "nav_migrationRecovery": {
+      "message": "v3.0 への移行で問題がありますか？"
+   },
+   "nav_proCardBody": {
+      "message": "無料プランでもすべてのデータが保持されます。"
+   },
+   "nav_proCardTitle": {
+      "message": "Proはv3.1で登場します。"
+   },
+   "nav_searchEngines": {
+      "message": "検索エンジン"
+   },
+   "nav_searchSettings": {
+      "message": "設定を検索..."
+   },
+   "nav_sectionCore": {
+      "message": "基本"
+   },
+   "nav_sectionData": {
+      "message": "データとヘルプ"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "サイドパネル"
+   },
+   "nav_sync": {
+      "message": "同期"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "拡張機能のウェブサイト"
+   },
+   "options_addFolder": {
+      "message": "フォルダを追加"
+   },
+   "options_addSearchEngine": {
+      "message": "検索エンジンを追加"
+   },
+   "options_advancedOptions": {
+      "message": "詳細オプション"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 高度なテキスト変換"
+   },
+   "options_captureGroups": {
+      "message": "キャプチャグループ"
+   },
+   "options_clearSeparator": {
+      "message": "区切り文字をクリア"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "グループ \"%s\" を削除してもよいですか?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "グループ \"%s\" を削除してもよいですか?\nこれにより、このグループ内のすべての子項目も削除されます。"
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "\"%s\" を削除してもよいですか?"
+   },
+   "options_deleteGroup": {
+      "message": "グループを削除"
+   },
+   "options_deleteGroupTitle": {
+      "message": "グループを削除"
+   },
+   "options_deleteSearchEngine": {
+      "message": "検索エンジンを削除"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "検索エンジンを削除"
+   },
+   "options_editSearchEngine": {
+      "message": "検索エンジンを編集"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "「すべてで検索」を有効にする"
+   },
+   "options_enterName": {
+      "message": "名前を入力"
+   },
+   "options_enterRegexPattern": {
+      "message": "正規表現パターンを入力"
+   },
+   "options_enterTextToTest": {
+      "message": "正規表現でテストするテキストを入力"
+   },
+   "options_example": {
+      "message": "例"
+   },
+   "options_findAndReplaceText": {
+      "message": "テキストを検索して置換"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "正規表現の構文エラーを修正してください。"
+   },
+   "options_focusNewTab": {
+      "message": "開いたとき新しいタブにフォーカス"
+   },
+   "options_focusNewTabDesc": {
+      "message": "オフの場合、結果はバックグラウンドで静かに開きます。"
+   },
+   "options_from": {
+      "message": "から"
+   },
+   "options_howItOpens": {
+      "message": "開き方"
+   },
+   "options_incognitoMode": {
+      "message": "シークレットモード"
+   },
+   "options_invalidRegex": {
+      "message": "無効な正規表現"
+   },
+   "options_invalidRegularExpression": {
+      "message": "無効な正規表現"
+   },
+   "options_keepAlive": {
+      "message": "サービスワーカーを維持する"
+   },
+   "options_keepAliveDesc": {
+      "message": "既定でオンです。ブラウザーがしばらくアイドル状態だった直後の最初の検索が最初のクリックで動くように、拡張機能のバックグラウンド処理を起こしたままにします。オフにすると、その最初のクリックが取りこぼされて — もう一度クリックが必要になり — 代わりにバックグラウンドの電力をわずかに節約できます。"
+   },
+   "options_matchText": {
+      "message": "検索テキスト"
+   },
+   "options_matchTextDescription": {
+      "message": "選択したテキスト内で検索するテキストまたはパターン。"
+   },
+   "options_matchTextExample": {
+      "message": "例"
+   },
+   "options_matchTextExampleResult": {
+      "message": "[DRAFT] とその後のスペースを削除します。"
+   },
+   "options_matchTextRegexOff": {
+      "message": "正規表現を使用がオフの場合、これは通常の文字列です。"
+   },
+   "options_matchTextRegexOn": {
+      "message": "正規表現を使用がオンの場合、これは正規表現です。"
+   },
+   "options_nameRequired": {
+      "message": "名前は必須です"
+   },
+   "options_newTabPosition": {
+      "message": "新しいタブの位置:"
+   },
+   "options_openInIncognito": {
+      "message": "シークレットモードで開く"
+   },
+   "options_openIncognito": {
+      "message": "シークレットモード"
+   },
+   "options_openIncognitoSub": {
+      "message": "プライベートウィンドウで開きます。ブラウザ側での許可が必要です。"
+   },
+   "options_openNewWindow": {
+      "message": "新しいウィンドウで結果を開く"
+   },
+   "options_openNewWindowDesc": {
+      "message": "各結果をタブではなく別のブラウザウィンドウで開きます。上の新しいタブのオプションより優先されます。"
+   },
+   "options_openNormal": {
+      "message": "通常のウィンドウ"
+   },
+   "options_openNormalSub": {
+      "message": "現在のウィンドウで結果を開きます。"
+   },
+   "options_openResultsInNewTab": {
+      "message": "新しいタブで結果を開く"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "オフ → 結果は現在のタブで開きます。"
+   },
+   "options_original": {
+      "message": "元"
+   },
+   "options_pattern": {
+      "message": "パターン"
+   },
+   "options_positionEnd": {
+      "message": "タブバーの末尾"
+   },
+   "options_positionNext": {
+      "message": "現在のタブの隣"
+   },
+   "options_positionStart": {
+      "message": "タブバーの先頭"
+   },
+   "options_preview": {
+      "message": "プレビュー"
+   },
+   "options_regexNotSupported": {
+      "message": "このパターンは拡張機能の正規表現エンジン（RE2）ではサポートされていません。後方参照（\\1）や先読み・後読み（(?=…)、(?\u003C=…)）は利用できません — このパターンでは置換なしで検索が実行されます。"
+   },
+   "options_regularExpression": {
+      "message": "正規表現"
+   },
+   "options_renameGroup": {
+      "message": "グループの名前を変更"
+   },
+   "options_replaceWith": {
+      "message": "置換後の文字"
+   },
+   "options_replaceWithDescription": {
+      "message": "一致箇所の代わりに挿入するもの。"
+   },
+   "options_replaceWithEmpty": {
+      "message": "一致したテキストを完全に削除するには空白のままにします。"
+   },
+   "options_replaceWithGroups": {
+      "message": "正規表現使用時、キャプチャグループを参照するために $$1、$$2 などを使用できます。"
+   },
+   "options_replacementText": {
+      "message": "置換テキスト"
+   },
+   "options_result": {
+      "message": "結果"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "現在のセット内のすべてのエンジンで一度に検索できます"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "各フォルダのサブメニュー内にも「すべてで検索」項目を追加します。"
+   },
+   "options_searchEverywhereItem": {
+      "message": "「すべてで検索」項目を表示"
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "選択したテキストをアクティブセット内のすべてのエンジンで一度に検索します。エンジンが2つ以上あるセットではデフォルトでオンになります。"
+   },
+   "options_searchEverywhereTitle": {
+      "message": "すべてで検索"
+   },
+   "options_selectNewTab": {
+      "message": "新しいタブを自動的に選択"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "すべてのグループに「すべてで検索」を表示"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "右クリックメニューにセット切り替えを表示"
+   },
+   "options_tabPositionEnd": {
+      "message": "最後"
+   },
+   "options_tabPositionNext": {
+      "message": "現在のタブの後"
+   },
+   "options_tabPositionPrevious": {
+      "message": "現在のタブの前"
+   },
+   "options_tabPositionStart": {
+      "message": "最初"
+   },
+   "options_tabSettings": {
+      "message": "タブ設定"
+   },
+   "options_tabSettingsDescription": {
+      "message": "ブラウザのタブに検索結果がどのように開くかを設定します"
+   },
+   "options_tabSettingsTitle": {
+      "message": "タブ設定"
+   },
+   "options_testText": {
+      "message": "テストテキスト"
+   },
+   "options_textReplacement": {
+      "message": "テキスト置換"
+   },
+   "options_textToMatch": {
+      "message": "照合するテキスト"
+   },
+   "options_transformationHelp": {
+      "message": "変換ヘルプ"
+   },
+   "options_transformed": {
+      "message": "変換後"
+   },
+   "options_updateRegex": {
+      "message": "正規表現を更新"
+   },
+   "options_urlDescription": {
+      "message": "検索クエリのプレースホルダーとして %s を使用"
+   },
+   "options_urlPreviewLabel": {
+      "message": "選択したテキストの送信先"
+   },
+   "options_urlRequired": {
+      "message": "URLは必須です"
+   },
+   "options_urlValidOk": {
+      "message": "URLは問題ありません · %s プレースホルダーを含んでいます"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "%s をサンプル値に置き換えましたが、結果は有効なURLではありません。保存することはできますが、検索が失敗する可能性があります。"
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "URLに %s プレースホルダーがないため、検索語が入る場所がありません。このエンジンを保存することはできますが、何も検索されません。"
+   },
+   "options_urlWarningTitle": {
+      "message": "このURLは機能しない可能性があります"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "このURLはhttpまたはhttps以外のスキームを使用しています。安全のため、検索の実行時にはブロックされます。"
+   },
+   "options_usePlusSign": {
+      "message": "スペースにプラス記号を使用"
+   },
+   "options_useRegex": {
+      "message": "正規表現を使用"
+   },
+   "options_useRegexDescription": {
+      "message": "検索テキストで正規表現を使用するには有効にします。柔軟なマッチングや文字列の一部を抽出するのに便利です。"
+   },
+   "options_useRegexForReplacement": {
+      "message": "テキスト置換に正規表現を使用"
+   },
+   "options_validateAndTestRegex": {
+      "message": "正規表現を検証してテスト"
+   },
+   "options_validateRegex": {
+      "message": "正規表現を検証"
+   },
+   "options_wordSeparator": {
+      "message": "単語区切り文字"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "検索URLでスペースの代わりに使用する文字（例: '+'、'-'、'_'）。なしにする場合は空欄にします。"
+   },
+   "options_wordSeparatorError": {
+      "message": "単語区切り文字は1文字でなければなりません"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "検索エンジンの追加に失敗しました"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "フォルダの追加に失敗しました"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "フォルダを追加できません"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "フォルダを移動できません"
+   },
+   "panel_discardChanges": {
+      "message": "変更を破棄"
+   },
+   "panel_editing": {
+      "message": "編集中"
+   },
+   "panel_maxDepthReached": {
+      "message": "最大の深さ（%s）に達しました"
+   },
+   "panel_newFolderName": {
+      "message": "新しいフォルダ"
+   },
+   "panel_parentNotFound": {
+      "message": "親フォルダが見つかりません"
+   },
+   "panel_retrySave": {
+      "message": "保存を再試行"
+   },
+   "panel_saveErrorTitle": {
+      "message": "保存エラー"
+   },
+   "panel_savedAt": {
+      "message": "%s に保存"
+   },
+   "panel_setNotFound": {
+      "message": "セットが見つかりません"
+   },
+   "popup_activeInMenu": {
+      "message": "メニューでアクティブ"
+   },
+   "popup_emptySetDisabled": {
+      "message": "このセットは空です — 使用するにはエンジンを追加してください"
+   },
+   "popup_enginesSuffix": {
+      "message": "個のエンジン"
+   },
+   "popup_openSettings": {
+      "message": "設定を開く"
+   },
+   "popup_openSidepanel": {
+      "message": "サイドパネルを開く"
+   },
+   "popup_selectActiveSet": {
+      "message": "アクティブセットを選択"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "追加項目 · グローバル"
+   },
+   "preview_eyebrow": {
+      "message": "メニューに表示される内容"
+   },
+   "preview_folders": {
+      "message": "フォルダ"
+   },
+   "preview_inMenuNow": {
+      "message": "現在メニューに表示中"
+   },
+   "preview_items": {
+      "message": "項目"
+   },
+   "preview_notRealMenu": {
+      "message": "プレビュー · 実際のメニューではありません"
+   },
+   "preview_searchEverywhere": {
+      "message": "すべてで検索"
+   },
+   "preview_switchSet": {
+      "message": "アクティブセットを切り替え"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · プレビュー"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · 近日"
+   },
+   "pro_learnMore": {
+      "message": "Proについて詳しく"
+   },
+   "recovery_bannerDismiss": {
+      "message": "閉じる"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "元の設定は安全です。リカバリーを開いて元に戻せます。"
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "v3.0 へのアップグレードが完了しませんでした"
+   },
+   "recovery_bannerOpen": {
+      "message": "リカバリーを開く"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "設定はアップグレードされましたが、一部の項目がスキップされました。リカバリーを開いて確認できます。"
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "アップグレード中に一部の項目がスキップされました"
+   },
+   "recovery_contact": {
+      "message": "サポートに問い合わせる"
+   },
+   "recovery_description": {
+      "message": "元の設定は常に安全に保管されています。v3.0 へのアップグレードですべてが引き継がれなかった場合は、ここで復元できます。"
+   },
+   "recovery_downloadQuarantine": {
+      "message": "保留データをダウンロード"
+   },
+   "recovery_emptyBody": {
+      "message": "復元するものはありません。設定はすでに正常にアップグレードされたか、新規インストールです。元のデータが削除されることはありません。"
+   },
+   "recovery_emptyTitle": {
+      "message": "以前のデータは見つかりませんでした"
+   },
+   "recovery_eyebrow": {
+      "message": "リカバリー"
+   },
+   "recovery_failedBody": {
+      "message": "以前のデータから v3.0 の設定を作成できなかったため、何も変更されていません。元の設定を以下に表示します。手順に従って元に戻してください。"
+   },
+   "recovery_failedReasonLabel": {
+      "message": "詳細"
+   },
+   "recovery_failedTitle": {
+      "message": "v3.0 へのアップグレードが完了しませんでした"
+   },
+   "recovery_legacyBody": {
+      "message": "これは元の v2 設定で、そのまま保管されています。復元する前にコピーまたはダウンロードして、常にバックアップを用意しておきましょう。"
+   },
+   "recovery_legacyEmpty": {
+      "message": "元の設定には保存された検索エンジンがありません。"
+   },
+   "recovery_legacyTitle": {
+      "message": "元の設定"
+   },
+   "recovery_openImport": {
+      "message": "インポート / エクスポートを開く"
+   },
+   "recovery_quarantineBody": {
+      "message": "以前の v3.0 設定が無効に見えたため、削除せずに保留されました。ダウンロードして確認または復元できます。"
+   },
+   "recovery_quarantineTitle": {
+      "message": "v3.0 データのコピーが保留されました"
+   },
+   "recovery_quotaBody": {
+      "message": "元の設定が、ブラウザーがこの拡張機能に許可する保存容量を超えています。その上限を超えずに v3.0 を作成できなかったため、何も変更されていません。下で元のデータをバックアップし、いくつかの検索エンジンやグループを削除して上限内に収めてからインポートしてください。"
+   },
+   "recovery_quotaTitle": {
+      "message": "設定が大きすぎて移行できません"
+   },
+   "recovery_startFreshBody": {
+      "message": "最終手段として、いくつかの検索エンジンを最初から設定し、その結果をエクスポートして、上の元のデータと比較しながら残りを手作業で再構築します。"
+   },
+   "recovery_startFreshTitle": {
+      "message": "最初から設定して比較する"
+   },
+   "recovery_step1Body": {
+      "message": "上部の「コピー」または「ダウンロード」を使って、元のデータを安全な場所に保存します。"
+   },
+   "recovery_step1Title": {
+      "message": "1 · 元の設定をバックアップする"
+   },
+   "recovery_step2Body": {
+      "message": "「インポート / エクスポート」を開き、元のデータを貼り付けるかアップロードして v3.0 にインポートします。"
+   },
+   "recovery_step2Title": {
+      "message": "2 · インポートを試す"
+   },
+   "recovery_step3Body": {
+      "message": "インポートで問題が報告された場合、バリデーターがインポート前に修正が必要な項目を正確に表示します。"
+   },
+   "recovery_step3Title": {
+      "message": "3 · 問題の原因を確認する"
+   },
+   "recovery_step4Body": {
+      "message": "お問い合わせフォームから元の設定をお送りいただければ、復元をお手伝いします。"
+   },
+   "recovery_step4Title": {
+      "message": "4 · 解決しませんか？ お問い合わせください"
+   },
+   "recovery_stepsTitle": {
+      "message": "復元する方法"
+   },
+   "recovery_title": {
+      "message": "v3.0 への移行で問題がありますか？"
+   },
+   "recovery_warningsBody": {
+      "message": "設定はアップグレードされましたが、これらの項目は引き継げませんでした。以下で確認し、必要なものは再度追加できます。"
+   },
+   "recovery_warningsTitle": {
+      "message": "アップグレード中に一部の項目がスキップされました"
+   },
+   "row_dragToReorder": {
+      "message": "ドラッグして並べ替え"
+   },
+   "row_engineActions": {
+      "message": "エンジンのアクション"
+   },
+   "row_incognitoTitle": {
+      "message": "シークレットモードで開きます"
+   },
+   "row_regexModeTitle": {
+      "message": "正規表現モードが有効"
+   },
+   "row_textReplacementTitle": {
+      "message": "テキスト置換が有効"
+   },
+   "save_error": {
+      "message": "保存失敗"
+   },
+   "save_saved": {
+      "message": "保存済み"
+   },
+   "save_saving": {
+      "message": "保存中…"
+   },
+   "save_unsaved": {
+      "message": "未保存"
+   },
+   "searchEngines_eyebrow": {
+      "message": "エンジン · あなたのリスト"
+   },
+   "searchEngines_hidePreview": {
+      "message": "プレビューを非表示"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "このセットには%s個のエンジンがあります。複数のセットに分けることを検討してください — 右クリックメニューが短く保たれ、ポップアップからセットを切り替えられます。"
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "エンジンがかなり多いようです"
+   },
+   "searchEngines_showPreview": {
+      "message": "プレビューを表示"
+   },
+   "searchEngines_sub": {
+      "message": "右クリックメニューに表示される検索先のリストを作成します。ドラッグで並べ替え、フォルダは5階層までネストできます。"
+   },
+   "searchEngines_togglePreview": {
+      "message": "プレビューを切り替え"
+   },
+   "sets_activeSetTooltip": {
+      "message": "これはアクティブセットです — 右クリックメニューに読み込まれるものです。変更するにはポップアップウィンドウまたは右クリックメニューのセット切り替えを使用してください。"
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "アクティブセットは削除できません"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "セットを削除できません"
+   },
+   "sets_clearColor": {
+      "message": "色なし"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "セット \"%s\" を削除してもよいですか?"
+   },
+   "sets_createNewSet": {
+      "message": "新しいセットを作成"
+   },
+   "sets_deleteSet": {
+      "message": "セットを削除"
+   },
+   "sets_deleteSetTitle": {
+      "message": "セットを削除"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "現在アクティブなセットを削除できません。まず別のセットに切り替えてください。"
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "最後に残ったセットは削除できません。"
+   },
+   "sets_eyebrow": {
+      "message": "セット"
+   },
+   "sets_inMenu": {
+      "message": "メニューに表示中"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "新しいセット名"
+   },
+   "sets_proLimitNote": {
+      "message": "v3.1以降、無料プランで使えるセットは2つまでです — 超過分は閲覧専用のまま残ります。"
+   },
+   "sets_renameSet": {
+      "message": "セットの名前を変更"
+   },
+   "sets_seePro": {
+      "message": "Proを見る"
+   },
+   "sets_setColor": {
+      "message": "セットの色"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "常時表示パネル"
+   },
+   "sidepanelPage_footnote": {
+      "message": "エンジンとセットの管理は$ENGINES$ページで行います。変更はすぐにパネルへ反映されます。",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "検索エンジン"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "使い方"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "上部のドロップダウンで、ポップアップと同じセットを切り替えられます。"
+   },
+   "sidepanelPage_step1Title": {
+      "message": "セットを選ぶ"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "ページ上で何も選択する必要はありません。パネルは入力した内容を検索します。"
+   },
+   "sidepanelPage_step2Title": {
+      "message": "検索語を入力する"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "Enter（または検索ボタン）でセット内のすべてのエンジンに検索語を送り、それぞれが別のタブで開きます。リストのエンジンをクリックすると、そのエンジンだけで検索します。"
+   },
+   "sidepanelPage_step3Title": {
+      "message": "$KEY$ですべてを検索",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "読んでいるページの横に常駐する、ドッキングされた検索スペースです。"
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "シークレットモードで開きます"
+   },
+   "sidepanel_previewBanner": {
+      "message": "v3.1までは無料でお試しいただけます"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "正規表現モードが有効"
+   },
+   "sidepanel_searchAll": {
+      "message": "すべて検索"
+   },
+   "sidepanel_searchHint": {
+      "message": "Enterですべてのエンジンを検索します。下のエンジンをクリックすると個別に検索できます。"
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "検索…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "このエンジンで検索"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "テキスト置換が有効"
+   },
+   "sync_bannerBody": {
+      "message": "同期は利用可能ですが、現在このデバイスではオフになっています。ブラウザにサインインしている他のデバイスと設定を共有するためにオンにしてください。"
+   },
+   "sync_bannerTitle": {
+      "message": "ブラウザ同期が利用可能"
+   },
+   "sync_deviceCardBody": {
+      "message": "有効にすると、ローカルへの保存をブロックせずに、短い遅延後にbrowser.storage.syncへ保存が送信されます。"
+   },
+   "sync_deviceCardTitle": {
+      "message": "このデバイスを同期"
+   },
+   "sync_howBody": {
+      "message": "同期はブラウザの組み込みアカウント同期を使用します。ローカルへの保存が最初に行われます（500msデバウンス）。同期がオンの場合、最後の保存から約5秒後に別の同期プッシュが実行されます。"
+   },
+   "sync_howTitle": {
+      "message": "仕組み"
+   },
+   "sync_intro": {
+      "message": "同期は設定の圧縮コピーをbrowser.storage.syncに保存します。ローカルストレージが信頼できる情報源として残ります。同期はデバイスごとに任意です。"
+   },
+   "sync_lastPush": {
+      "message": "最後のプッシュ $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "最後のプッシュが失敗しました: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "エンジン、フォルダ、セットが、サインインしているすべてのブラウザ間でミラーリングされます — ブラウザ標準のアカウント同期を使用。サーバーなし、プライバシーの犠牲もありません。"
+   },
+   "sync_lockCta": {
+      "message": "Proについて詳しく"
+   },
+   "sync_lockTitle": {
+      "message": "同期はv3.1のProで登場します"
+   },
+   "sync_pushButton": {
+      "message": "すべてのデバイスにプッシュ"
+   },
+   "sync_pushHint": {
+      "message": "このデバイスの設定で同期されたコピーをすぐに上書きします。"
+   },
+   "sync_sizeLabel": {
+      "message": "サイズ:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / $LIMIT$ 制限",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "無効"
+   },
+   "sync_statusEnabled": {
+      "message": "有効"
+   },
+   "sync_statusFailed": {
+      "message": "最後のプッシュが失敗しました"
+   },
+   "sync_statusLabel": {
+      "message": "ステータス:"
+   },
+   "sync_statusPending": {
+      "message": "保留中"
+   },
+   "sync_statusTooLarge": {
+      "message": "同期するには大きすぎます"
+   },
+   "sync_title": {
+      "message": "同期"
+   },
+   "sync_toastSkippedBody": {
+      "message": "設定を保存しました。同期をスキップ — 設定がブラウザ同期には大きすぎます。"
+   },
+   "sync_toastSkippedTitle": {
+      "message": "同期をスキップ"
+   },
+   "sync_tooLargeHint": {
+      "message": "設定が同期サイズの制限を超えています。同期を再開するためにエンジンやフォルダを削除してください。"
+   }
+}

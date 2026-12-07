@@ -1,0 +1,63 @@
+{
+   "action": {
+      "default_popup": "popup.html",
+      "default_title": "MozBar"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "browser_specific_settings": {
+      "gecko": {
+         "data_collection_permissions": {
+            "optional": [ "technicalAndInteraction" ],
+            "required": [ "browsingActivity", "websiteActivity" ]
+         },
+         "id": "mozbar.firefox@moz.com",
+         "strict_min_version": "140.0"
+      },
+      "gecko_android": {
+         "strict_min_version": "142.0"
+      },
+      "safari": {
+         "strict_min_version": "14.0"
+      }
+   },
+   "content_scripts": [ {
+      "js": [ "content-scripts/content.js" ],
+      "matches": [ "*://*.bing.com/*", "*://*.duckduckgo.com/*", "*://*.google.ca/*", "*://*.google.co.uk/*", "*://*.google.com.au/*", "*://*.google.com/*", "*://*.search.yahoo.com/*" ],
+      "run_at": "document_idle"
+   }, {
+      "css": [ "content-scripts/serp.css" ],
+      "js": [ "content-scripts/serp.js" ],
+      "matches": [ "*://*.bing.com/search*", "*://*.duckduckgo.com/*", "*://*.google.ca/search*", "*://*.google.co.jp/search*", "*://*.google.co.uk/search*", "*://*.google.com.au/search*", "*://*.google.com.br/search*", "*://*.google.com/search*", "*://*.google.de/search*", "*://*.google.es/search*", "*://*.google.fr/search*", "*://*.google.it/search*", "*://*.search.yahoo.com/*" ],
+      "run_at": "document_idle"
+   }, {
+      "js": [ "content-scripts/toolbar.js" ],
+      "matches": [ "http://*/*", "https://*/*" ],
+      "run_at": "document_idle"
+   } ],
+   "description": "SEO Toolbar by Moz",
+   "host_permissions": [ "https://api.moz.com/*", "https://stage.api.moz.com/*", "https://staging.api.moz.com/*", "https://development.api.moz.com/*", "https://lsapi.seomoz.com/*", "https://moz.com/*", "https://*.moz.com/*", "http://localhost/*" ],
+   "icons": {
+      "128": "/icon/128.png",
+      "16": "/icon/16.png",
+      "32": "/icon/32.png",
+      "48": "/icon/48.png",
+      "96": "/icon/96.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC1xd1Cc09LGU/PAnE4SXgrrEZWJLUPkKHDgp4/CFc72gI8Nnu60ZOT5HwbrsE+eNYWN6pNWVRjlYJWjHjuiEP642fJWnmFXdzpLIRhZKJOAa+cdMsiYeIHA8YmcgV+5ApVUKVonsE0JfWM2n2G3vKfHS/ElxWf0hS7Ijg3C5OxawIDAQAB",
+   "manifest_version": 3,
+   "name": "MozBar",
+   "optional_host_permissions": [ "http://*/*", "https://*/*" ],
+   "optional_permissions": [ "webRequest" ],
+   "permissions": [ "tabs", "storage", "activeTab", "webNavigation", "cookies" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "5.0.18",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "icon/*.png", "assets/*" ]
+   }, {
+      "matches": [ "http://*/*", "https://*/*" ],
+      "resources": [ "content-scripts/toolbar.css" ]
+   } ]
+}

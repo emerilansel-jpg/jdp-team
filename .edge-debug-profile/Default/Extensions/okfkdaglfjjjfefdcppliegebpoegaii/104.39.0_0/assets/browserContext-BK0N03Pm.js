@@ -1,0 +1,1 @@
+import{c as t}from"./types-Cisa3OSh.js";t("browserContext/setTab"),t("browserContext/setWindow");const o=t("browserContext/setTotalTabCount"),e=t("browserContext/setBrowserContext");export{e as a,o as s};

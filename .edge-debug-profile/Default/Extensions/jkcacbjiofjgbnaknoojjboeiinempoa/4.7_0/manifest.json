@@ -1,0 +1,25 @@
+{
+   "action": {
+      "default_icon": "19x19.png",
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "default_locale": "en",
+   "description": "__MSG_chrome_extension_description__",
+   "host_permissions": [ "https://*.searchbyimage.com/*" ],
+   "icons": {
+      "128": "128x128.png",
+      "16": "16x16.png",
+      "48": "48x48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhrgDNlVgbphV9zKpisYvGOmdiPJqyC/8UkdhmfvOZtUmnkKNLY/YlE9hDZui/Sy7b4PxM8icJn4OGE9BNqJo70Xrn0DiJIUU9zjTtqG391CEX7lUk6dANFz8L1XHVM/0Zbx/C8bBbMAATUHtFWz5O+p/KLx7QPs32jxgX46hoCpTh8oH4e+5wobHD2kUpeCkByE08fJcIen1d3cMyMvWyuklr/0wXXUqopsuNwPEIIRfgqN76s3laM9DMFv+3S6j24BYyQewwV/maF6oHLdaiyNcGfpoVzMOcwueBlCKw9YF8Ve5qcwpNHngh5YEhK+bRZcM2iYnmqDyu3Hq3qA8gQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_chrome_extension_name__",
+   "permissions": [ "contextMenus" ],
+   "short_name": "__MSG_chrome_extension_short_name__",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "4.7"
+}

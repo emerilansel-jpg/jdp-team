@@ -1,0 +1,854 @@
+{
+   "accountMenuLabel": {
+      "description": "Accessible label for the account menu button",
+      "message": "Account menu"
+   },
+   "analyticsCopyProduct": {
+      "description": "Button opening the PDP tab with the auto-save marker in the analytics block",
+      "message": "Copy product"
+   },
+   "analyticsCreatedAt": {
+      "description": "Product created time label in the product card analytics block",
+      "message": "Created at"
+   },
+   "analyticsShop": {
+      "description": "Shop name/id label in the product card analytics block",
+      "message": "Shop"
+   },
+   "analyticsSoldMonthly": {
+      "description": "Monthly sales label in the product card analytics block",
+      "message": "Sold/month"
+   },
+   "analyticsSoldTotal": {
+      "description": "Total sales label in the product card analytics block",
+      "message": "Total sold"
+   },
+   "analyticsVotes": {
+      "description": "Rating count label in the product card analytics block",
+      "message": "Reviews"
+   },
+   "authenticatedStatus": {
+      "description": "Authenticated account status",
+      "message": "Signed in"
+   },
+   "brandName": {
+      "description": "Brand name",
+      "message": "ShipXanh"
+   },
+   "closePopupLabel": {
+      "description": "Accessible label for the button that closes the content-popup",
+      "message": "Close"
+   },
+   "copyProductOpenListingButton": {
+      "description": "Button opening an existing listing on the pending-publish page",
+      "message": "Open"
+   },
+   "copyProductOrManageAt": {
+      "description": "Connector text between the two links in the publish step",
+      "message": "or manage in"
+   },
+   "copyProductOverwrite": {
+      "description": "Option to overwrite existing product (configs.isOverwrite)",
+      "message": "Overwrite if exists"
+   },
+   "copyProductPendingListLink": {
+      "description": "Link to the pending-publish list on the web app",
+      "message": "Pending list"
+   },
+   "copyProductPublishNowLink": {
+      "description": "Link to publish product immediately on the web app",
+      "message": "Publish now"
+   },
+   "copyProductSaveButton": {
+      "description": "Label for the save product button (manual copy-import)",
+      "message": "Save to pending list"
+   },
+   "copyProductSaveError": {
+      "description": "Toast shown when saving the product fails",
+      "message": "Failed to save product"
+   },
+   "copyProductSaveSuccess": {
+      "description": "Toast shown when the product is saved successfully",
+      "message": "Product saved"
+   },
+   "copyProductSavedLabel": {
+      "description": "Label before the saved-platform icons in the Next step",
+      "message": "Saved"
+   },
+   "copyProductStepCustomize": {
+      "description": "Step 2 label — customize copy configs",
+      "message": "Customize"
+   },
+   "copyProductStepNext": {
+      "description": "Step 3 label — save product",
+      "message": "Next"
+   },
+   "copyProductStepPlatform": {
+      "description": "Step 1 label — pick target platforms for product copy",
+      "message": "Step 1: Select platforms"
+   },
+   "copyProductStepPublish": {
+      "description": "Step 1 label — pick target platforms for product copy",
+      "message": "Publish to ?"
+   },
+   "copyProductStepPublishTo": {
+      "description": "Step 4 label — links to publish product on target platforms",
+      "message": "Publish to platforms"
+   },
+   "copyProductStepSave": {
+      "description": "Step 2 label — save product to selected platforms",
+      "message": "Step 2: Save product"
+   },
+   "copyProductStepStart": {
+      "description": "Save step label — start saving selected products",
+      "message": "Start"
+   },
+   "copyProductUseSalePrice": {
+      "description": "Option to use sale price (configs.useSalePrice)",
+      "message": "Use sale price"
+   },
+   "copyProductWaitingData": {
+      "description": "Shown when page product data has not been captured yet",
+      "message": "Loading product data…"
+   },
+   "extActionTitle": {
+      "description": "Extension sidebar/action title",
+      "message": "ShipXanh"
+   },
+   "extDescription": {
+      "description": "Extension description shown in Chrome",
+      "message": "Copy products from Shopee TikTok Lazada 1688 Taobao. show e-com fees, monthly sales. Track returns, sync inventory, Flash Sale"
+   },
+   "extName": {
+      "description": "Extension name shown in Chrome",
+      "message": "Ship Xanh copies listings, clone shops, shows e-com fees, monthly sales"
+   },
+   "fallbackUserName": {
+      "description": "Fallback account name when displayName is missing",
+      "message": "ShipXanh user"
+   },
+   "languageGroupLabel": {
+      "description": "Accessible label for the language switcher group",
+      "message": "Language"
+   },
+   "loginStartButton": {
+      "description": "Initial login button",
+      "message": "Get started"
+   },
+   "loginTitle": {
+      "description": "Login screen title",
+      "message": "ShipXanh Extension"
+   },
+   "logoutMenuItem": {
+      "description": "Account menu sign-out item label",
+      "message": "Sign out"
+   },
+   "logoutSuccess": {
+      "description": "Message shown after signing out",
+      "message": "Signed out"
+   },
+   "mediaDownloadImagesButton": {
+      "description": "Button to download all product images as a zip",
+      "message": "Download product images"
+   },
+   "mediaDownloadImagesError": {
+      "description": "Toast when image zip download fails",
+      "message": "Image download failed"
+   },
+   "mediaDownloadImagesSuccess": {
+      "description": "Toast when image zip download succeeds",
+      "message": "Product images downloaded"
+   },
+   "mediaDownloadNoVideo": {
+      "description": "Toast when the product has no video to download",
+      "message": "Product has no video"
+   },
+   "mediaDownloadVideoButton": {
+      "description": "Button to download the product video",
+      "message": "Download product video"
+   },
+   "mediaDownloadVideoError": {
+      "description": "Toast when video download fails",
+      "message": "Video download failed"
+   },
+   "mediaDownloadVideoSuccess": {
+      "description": "Toast when video download succeeds",
+      "message": "Product video downloaded"
+   },
+   "menuBot": {
+      "description": "Nhãn menu điều hướng web app — menuBot",
+      "message": "Auto Bot"
+   },
+   "menuBotAutoDiscount": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoDiscount",
+      "message": "Discount Program"
+   },
+   "menuBotAutoFlashsale": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoFlashsale",
+      "message": "Auto Flash Sale"
+   },
+   "menuBotAutoPrintOrders": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoPrintOrders",
+      "message": "Auto Print Orders"
+   },
+   "menuBotAutoReply": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoReply",
+      "message": "Auto Reply"
+   },
+   "menuBotAutoRetryShip": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoRetryShip",
+      "message": "Auto Retry Ship"
+   },
+   "menuBotAutoShip": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoShip",
+      "message": "Auto Ship"
+   },
+   "menuBotBoostProductShopee": {
+      "description": "Nhãn menu điều hướng web app — menuBotBoostProductShopee",
+      "message": "Boost Shopee Products"
+   },
+   "menuCopyProduct": {
+      "description": "Nhãn menu điều hướng web app — menuCopyProduct",
+      "message": "Copy Product"
+   },
+   "menuCopyProductCompetitor": {
+      "description": "Nhãn menu điều hướng web app — menuCopyProductCompetitor",
+      "message": "From Competitor"
+   },
+   "menuCopyProductFromShop": {
+      "description": "Nhãn menu điều hướng web app — menuCopyProductFromShop",
+      "message": "From Your Shop"
+   },
+   "menuCopyProductWaiting": {
+      "description": "Nhãn menu điều hướng web app — menuCopyProductWaiting",
+      "message": "Waiting List"
+   },
+   "menuCustomers": {
+      "description": "Nhãn menu điều hướng web app — menuCustomers",
+      "message": "Customers"
+   },
+   "menuDeliveryReturnBills": {
+      "description": "Nhãn menu điều hướng web app — menuDeliveryReturnBills",
+      "message": "Delivery / Return Bills"
+   },
+   "menuImportOrder": {
+      "description": "Nhãn menu điều hướng web app — menuImportOrder",
+      "message": "Import Order"
+   },
+   "menuMembers": {
+      "description": "Nhãn menu điều hướng web app — menuMembers",
+      "message": "Members"
+   },
+   "menuOmnichannel": {
+      "description": "Nhãn menu điều hướng web app — menuOmnichannel",
+      "message": "Omnichannel"
+   },
+   "menuOrderPickList": {
+      "description": "Nhãn menu điều hướng web app — menuOrderPickList",
+      "message": "Pick List"
+   },
+   "menuOrderPosList": {
+      "description": "Nhãn menu điều hướng web app — menuOrderPosList",
+      "message": "All Orders"
+   },
+   "menuOrderPrintTasks": {
+      "description": "Nhãn menu điều hướng web app — menuOrderPrintTasks",
+      "message": "Print Tasks"
+   },
+   "menuOrderReturnList": {
+      "description": "Nhãn menu điều hướng web app — menuOrderReturnList",
+      "message": "Manage Returns"
+   },
+   "menuOrderSellList": {
+      "description": "Nhãn menu điều hướng web app — menuOrderSellList",
+      "message": "All Orders"
+   },
+   "menuOrdersEcommerce": {
+      "description": "Nhãn menu điều hướng web app — menuOrdersEcommerce",
+      "message": "E-commerce Orders"
+   },
+   "menuOrdersPos": {
+      "description": "Nhãn menu điều hướng web app — menuOrdersPos",
+      "message": "POS Orders"
+   },
+   "menuPosCreate": {
+      "description": "Nhãn menu điều hướng web app — menuPosCreate",
+      "message": "Create Order (POS)"
+   },
+   "menuPosCreateShip": {
+      "description": "Nhãn menu điều hướng web app — menuPosCreateShip",
+      "message": "Create Shipping Order"
+   },
+   "menuPrintProductsLabel": {
+      "description": "Nhãn menu điều hướng web app — menuPrintProductsLabel",
+      "message": "Print Labels"
+   },
+   "menuProductBulkUpdate": {
+      "description": "Nhãn menu điều hướng web app — menuProductBulkUpdate",
+      "message": "Bulk Edit"
+   },
+   "menuProductFolders": {
+      "description": "Nhãn menu điều hướng web app — menuProductFolders",
+      "message": "Product Locations"
+   },
+   "menuProductList": {
+      "description": "Nhãn menu điều hướng web app — menuProductList",
+      "message": "All Products"
+   },
+   "menuProducts": {
+      "description": "Nhãn menu điều hướng web app — menuProducts",
+      "message": "Inventory Products"
+   },
+   "menuRecorder": {
+      "description": "Nhãn menu điều hướng web app — menuRecorder",
+      "message": "Video Recording"
+   },
+   "menuRecorderList": {
+      "description": "Nhãn menu điều hướng web app — menuRecorderList",
+      "message": "Video List"
+   },
+   "menuRecorderRecord": {
+      "description": "Nhãn menu điều hướng web app — menuRecorderRecord",
+      "message": "Record"
+   },
+   "menuReport": {
+      "description": "Nhãn menu điều hướng web app — menuReport",
+      "message": "Reports"
+   },
+   "menuScan": {
+      "description": "Nhãn menu điều hướng web app — menuScan",
+      "message": "Scan QR/Barcode"
+   },
+   "menuScanCreateDeliveryBill": {
+      "description": "Nhãn menu điều hướng web app — menuScanCreateDeliveryBill",
+      "message": "Create delivery bill"
+   },
+   "menuScanCreateReturnBill": {
+      "description": "Nhãn menu điều hướng web app — menuScanCreateReturnBill",
+      "message": "Create return bill"
+   },
+   "menuScanPackage": {
+      "description": "Nhãn menu điều hướng web app — menuScanPackage",
+      "message": "Packing"
+   },
+   "menuScanReturn": {
+      "description": "Nhãn menu điều hướng web app — menuScanReturn",
+      "message": "Returns"
+   },
+   "menuShopEditProducts": {
+      "description": "Nhãn menu điều hướng web app — menuShopEditProducts",
+      "message": "Update Products"
+   },
+   "menuShopFrameCover": {
+      "description": "Nhãn menu điều hướng web app — menuShopFrameCover",
+      "message": "Marketing Frame"
+   },
+   "menuShopLinkSku": {
+      "description": "Nhãn menu điều hướng web app — menuShopLinkSku",
+      "message": "Link SKU"
+   },
+   "menuShopList": {
+      "description": "Nhãn menu điều hướng web app — menuShopList",
+      "message": "Shop List"
+   },
+   "menuShopSyncPrices": {
+      "description": "Nhãn menu điều hướng web app — menuShopSyncPrices",
+      "message": "Bulk Price Edit"
+   },
+   "menuShops": {
+      "description": "Nhãn menu điều hướng web app — menuShops",
+      "message": "Manage Shops"
+   },
+   "menuStockAdjustments": {
+      "description": "Nhãn menu điều hướng web app — menuStockAdjustments",
+      "message": "Stock Adjustments"
+   },
+   "menuStockWarning": {
+      "description": "Nhãn menu điều hướng web app — menuStockWarning",
+      "message": "Stock Warnings"
+   },
+   "openPanelButton": {
+      "description": "Nút mở sidepanel trên trang sản phẩm",
+      "message": "Open ShipXanh"
+   },
+   "openPopupLabel": {
+      "description": "Accessible label for the logo button that opens the content-popup",
+      "message": "Open ShipXanh"
+   },
+   "orderDetailAutoPrepareConfig": {
+      "description": "Button opening AI auto ship order config page (INSTANTS orders)",
+      "message": "Configure AI automation"
+   },
+   "orderDetailNotFound": {
+      "description": "Empty state when orderSn is not found on ShipXanh",
+      "message": "Order not found"
+   },
+   "orderDetailOpenOnApp": {
+      "description": "Tooltip of the open-on-web-app button on order detail page",
+      "message": "Open on ShipXanh"
+   },
+   "orderDetailPackageLabel": {
+      "description": "Package tab label when no packageNumber/trackingNumber",
+      "message": "Package {n}"
+   },
+   "orderDetailRecordVideoButton": {
+      "description": "Button opening recorder page to record packing video",
+      "message": "Record new packing video"
+   },
+   "orderDetailTabAutoPrepare": {
+      "description": "Auto prepare order tab (INSTANTS orders)",
+      "message": "Auto prepare order"
+   },
+   "orderDetailTabHistory": {
+      "description": "Order status history tab on order detail page",
+      "message": "History"
+   },
+   "orderDetailTabVideos": {
+      "description": "Packing videos tab + recorder page button label",
+      "message": "Packing videos"
+   },
+   "orderStatusChangeBy": {
+      "description": "Label of who/what performed the status change",
+      "message": "Change by"
+   },
+   "orderStatusFeeLabel": {
+      "description": "Label of platform fee line injected into order card",
+      "message": "Fee:"
+   },
+   "orderStatus_ADVANCE_FULFILMENT": {
+      "description": "Logistics/order status 'ADVANCE_FULFILMENT' on Seller Center order badge",
+      "message": "Advance Fulfillment"
+   },
+   "orderStatus_ADVANCE_FULFILMENT_SHIPPED": {
+      "description": "Logistics/order status 'ADVANCE_FULFILMENT_SHIPPED' on Seller Center order badge",
+      "message": "Advance Fulfillment Shipped"
+   },
+   "orderStatus_ALL": {
+      "description": "Logistics/order status 'ALL' on Seller Center order badge",
+      "message": "All"
+   },
+   "orderStatus_ALL_CANCELED": {
+      "description": "Logistics/order status 'ALL_CANCELED' on Seller Center order badge",
+      "message": "All Canceled"
+   },
+   "orderStatus_ALL_CANCELLED": {
+      "description": "Logistics/order status 'ALL_CANCELLED' on Seller Center order badge",
+      "message": "All Cancelled"
+   },
+   "orderStatus_CANCELLED": {
+      "description": "Logistics/order status 'CANCELLED' on Seller Center order badge",
+      "message": "Cancelled"
+   },
+   "orderStatus_COMPLETED": {
+      "description": "Logistics/order status 'COMPLETED' on Seller Center order badge",
+      "message": "Completed"
+   },
+   "orderStatus_DRAFT": {
+      "description": "Logistics/order status 'DRAFT' on Seller Center order badge",
+      "message": "Draft"
+   },
+   "orderStatus_FAILED_DELIVERY": {
+      "description": "Logistics/order status 'FAILED_DELIVERY' on Seller Center order badge",
+      "message": "Failed Delivery"
+   },
+   "orderStatus_FULFILED_BY_PLATFORM": {
+      "description": "Logistics/order status 'FULFILED_BY_PLATFORM' on Seller Center order badge",
+      "message": "Fulfilled by Platform"
+   },
+   "orderStatus_IN_CANCEL": {
+      "description": "Logistics/order status 'IN_CANCEL' on Seller Center order badge",
+      "message": "In Cancel"
+   },
+   "orderStatus_IN_EXCHANGE": {
+      "description": "Logistics/order status 'IN_EXCHANGE' on Seller Center order badge",
+      "message": "In Exchange"
+   },
+   "orderStatus_LOGISTICS_DELIVERY_DONE": {
+      "description": "Logistics/order status 'LOGISTICS_DELIVERY_DONE' on Seller Center order badge",
+      "message": "Delivered"
+   },
+   "orderStatus_LOGISTICS_DELIVERY_FAILED": {
+      "description": "Logistics/order status 'LOGISTICS_DELIVERY_FAILED' on Seller Center order badge",
+      "message": "Delivery Failed"
+   },
+   "orderStatus_LOGISTICS_INVALID": {
+      "description": "Logistics/order status 'LOGISTICS_INVALID' on Seller Center order badge",
+      "message": "Invalid"
+   },
+   "orderStatus_LOGISTICS_IN_RETURN": {
+      "description": "Logistics/order status 'LOGISTICS_IN_RETURN' on Seller Center order badge",
+      "message": "In Return"
+   },
+   "orderStatus_LOGISTICS_LOST": {
+      "description": "Logistics/order status 'LOGISTICS_LOST' on Seller Center order badge",
+      "message": "Lost"
+   },
+   "orderStatus_LOGISTICS_NOT_PACKAGED": {
+      "description": "Logistics/order status 'LOGISTICS_NOT_PACKAGED' on Seller Center order badge",
+      "message": "Not Packaged"
+   },
+   "orderStatus_LOGISTICS_NOT_START": {
+      "description": "Logistics/order status 'LOGISTICS_NOT_START' on Seller Center order badge",
+      "message": "Not Started"
+   },
+   "orderStatus_LOGISTICS_PACKAGED": {
+      "description": "Logistics/order status 'LOGISTICS_PACKAGED' on Seller Center order badge",
+      "message": "Packaged"
+   },
+   "orderStatus_LOGISTICS_PENDING_ARRANGE": {
+      "description": "Logistics/order status 'LOGISTICS_PENDING_ARRANGE' on Seller Center order badge",
+      "message": "Pending Arrange"
+   },
+   "orderStatus_LOGISTICS_PICKUP_DONE": {
+      "description": "Logistics/order status 'LOGISTICS_PICKUP_DONE' on Seller Center order badge",
+      "message": "Pickup Done"
+   },
+   "orderStatus_LOGISTICS_PICKUP_FAILED": {
+      "description": "Logistics/order status 'LOGISTICS_PICKUP_FAILED' on Seller Center order badge",
+      "message": "Pickup Failed"
+   },
+   "orderStatus_LOGISTICS_PICKUP_RETRY": {
+      "description": "Logistics/order status 'LOGISTICS_PICKUP_RETRY' on Seller Center order badge",
+      "message": "Pickup Retry"
+   },
+   "orderStatus_LOGISTICS_READY": {
+      "description": "Logistics/order status 'LOGISTICS_READY' on Seller Center order badge",
+      "message": "Ready"
+   },
+   "orderStatus_LOGISTICS_REQUEST_CANCELED": {
+      "description": "Logistics/order status 'LOGISTICS_REQUEST_CANCELED' on Seller Center order badge",
+      "message": "Request Canceled"
+   },
+   "orderStatus_LOGISTICS_REQUEST_CREATED": {
+      "description": "Logistics/order status 'LOGISTICS_REQUEST_CREATED' on Seller Center order badge",
+      "message": "Request Created"
+   },
+   "orderStatus_LOGISTICS_RETURNED_BY_SHIPPER": {
+      "description": "Logistics/order status 'LOGISTICS_RETURNED_BY_SHIPPER' on Seller Center order badge",
+      "message": "Returned by Shipper"
+   },
+   "orderStatus_LOGISTICS_RETURN_PACKAGE_RECEIVED": {
+      "description": "Logistics/order status 'LOGISTICS_RETURN_PACKAGE_RECEIVED' on Seller Center order badge",
+      "message": "Return Package Received"
+   },
+   "orderStatus_MATCHED": {
+      "description": "Logistics/order status 'MATCHED' on Seller Center order badge",
+      "message": "Matched (Advance Fulfillment)"
+   },
+   "orderStatus_MATCH_FAILED": {
+      "description": "Logistics/order status 'MATCH_FAILED' on Seller Center order badge",
+      "message": "Match Failed"
+   },
+   "orderStatus_MATCH_PENDING": {
+      "description": "Logistics/order status 'MATCH_PENDING' on Seller Center order badge",
+      "message": "Match Pending"
+   },
+   "orderStatus_MATCH_SUCCESSFUL": {
+      "description": "Logistics/order status 'MATCH_SUCCESSFUL' on Seller Center order badge",
+      "message": "Match Successful"
+   },
+   "orderStatus_NORMAL_SHIPPED": {
+      "description": "Logistics/order status 'NORMAL_SHIPPED' on Seller Center order badge",
+      "message": "Normal Shipped"
+   },
+   "orderStatus_PROCESSED": {
+      "description": "Logistics/order status 'PROCESSED' on Seller Center order badge",
+      "message": "Processed"
+   },
+   "orderStatus_READY_TO_SHIP": {
+      "description": "Logistics/order status 'READY_TO_SHIP' on Seller Center order badge",
+      "message": "Ready to Ship"
+   },
+   "orderStatus_RETRY_SHIP": {
+      "description": "Logistics/order status 'RETRY_SHIP' on Seller Center order badge",
+      "message": "Retry Ship"
+   },
+   "orderStatus_SHIPPED": {
+      "description": "Logistics/order status 'SHIPPED' on Seller Center order badge",
+      "message": "Shipped"
+   },
+   "orderStatus_TO_CONFIRM_RECEIVE": {
+      "description": "Logistics/order status 'TO_CONFIRM_RECEIVE' on Seller Center order badge",
+      "message": "To Confirm Receive"
+   },
+   "orderStatus_TO_RETURN": {
+      "description": "Logistics/order status 'TO_RETURN' on Seller Center order badge",
+      "message": "To Return"
+   },
+   "orderStatus_TO_RETURN_PROCESSING": {
+      "description": "Logistics/order status 'TO_RETURN_PROCESSING' on Seller Center order badge",
+      "message": "Waiting for return"
+   },
+   "orderStatus_TO_RETURN_REQUESTED": {
+      "description": "Logistics/order status 'TO_RETURN_REQUESTED' on Seller Center order badge",
+      "message": "To Return Requested"
+   },
+   "orderStatus_UNPAID": {
+      "description": "Logistics/order status 'UNPAID' on Seller Center order badge",
+      "message": "Unpaid"
+   },
+   "orderStatus_unknown": {
+      "description": "Logistics/order status 'unknown' on Seller Center order badge",
+      "message": "Unknown"
+   },
+   "overviewTitle": {
+      "description": "Overview page title",
+      "message": "Overview"
+   },
+   "pageShopeeProductTitle": {
+      "description": "Shopee product page title in content-popup",
+      "message": "Shopee Product"
+   },
+   "popupFooterVersion": {
+      "description": "Extension version in the popup footer",
+      "message": "Ver {version}"
+   },
+   "popupFooterWebsite": {
+      "description": "Web app link in the popup footer",
+      "message": "app.shipxanh.com"
+   },
+   "productDataNotFound": {
+      "description": "Shown when product data is still unavailable after the wait timeout",
+      "message": "Product data not found. Reload the page and try again."
+   },
+   "productSummaryColumnName": {
+      "description": "Variation name column header",
+      "message": "Variation"
+   },
+   "productSummaryColumnOriginalPrice": {
+      "description": "Original (before discount) price column header",
+      "message": "Original price"
+   },
+   "productSummaryColumnPrice": {
+      "description": "Current price column header",
+      "message": "Price"
+   },
+   "productSummaryColumnSold": {
+      "description": "Sold quantity column header",
+      "message": "Sold"
+   },
+   "productSummaryColumnStock": {
+      "description": "Stock column header",
+      "message": "Stock"
+   },
+   "productSummaryColumnTotalSold": {
+      "description": "Total sold value column header",
+      "message": "Total sold"
+   },
+   "productSummaryCreatedAt": {
+      "description": "Product created time label in the PDP summary table",
+      "message": "Created at"
+   },
+   "productTabCopy": {
+      "description": "Copy product tab label in product page",
+      "message": "Copy product"
+   },
+   "productTabMedia": {
+      "description": "Media download tab label",
+      "message": "Download media"
+   },
+   "rawTokenLabel": {
+      "description": "Raw token status label",
+      "message": "Raw token"
+   },
+   "rawTokenMissing": {
+      "description": "Raw token missing status",
+      "message": "Missing"
+   },
+   "rawTokenReceived": {
+      "description": "Raw token received status",
+      "message": "Received"
+   },
+   "searchItemsDrawerTitle": {
+      "description": "Bulk save drawer title on the search page",
+      "message": "Products on this search page"
+   },
+   "searchPageBulkButton": {
+      "description": "Button opening the select + bulk save drawer on the search page",
+      "message": "Bulk save"
+   },
+   "searchPageIntro": {
+      "description": "Hint shown when the search page has no captured product yet",
+      "message": "Tap Bulk save to auto-scroll and load every product on this page."
+   },
+   "searchPageItemCount": {
+      "description": "Number of products currently rendered on the search page",
+      "message": "{count} products on this page"
+   },
+   "searchPageLoadingAll": {
+      "description": "Button state while auto-scrolling the search page to load all products",
+      "message": "Loading products..."
+   },
+   "searchPageTitle": {
+      "description": "Popup section title on the Shopee search page",
+      "message": "Search results"
+   },
+   "shopItemsCheckingExisting": {
+      "description": "Small text shown while the exist-check API is running",
+      "message": "Checking saved products…"
+   },
+   "shopItemsDrawerTitle": {
+      "description": "Title of the product list drawer",
+      "message": "Shop products"
+   },
+   "shopItemsEmpty": {
+      "description": "Empty table state when the store has no data",
+      "message": "No products yet"
+   },
+   "shopItemsManageButton": {
+      "description": "Button reopening the product list modal after items have loaded",
+      "message": "Manage products"
+   },
+   "shopItemsSaveButton": {
+      "description": "Button saving the selected products in the drawer",
+      "message": "Save {count} products"
+   },
+   "shopItemsSelectAll": {
+      "description": "Item in the select-all dropdown of the table",
+      "message": "Select all"
+   },
+   "shopItemsSelectInStock": {
+      "description": "Dropdown item: select products that are not sold out",
+      "message": "In-stock products"
+   },
+   "shopItemsSelectInvert": {
+      "description": "Dropdown item: invert the current selection",
+      "message": "Invert selection"
+   },
+   "shopItemsSelectNone": {
+      "description": "Dropdown item: clear the whole selection",
+      "message": "Deselect"
+   },
+   "shopItemsSelectSaved": {
+      "description": "Dropdown item: select products already saved on target platforms",
+      "message": "Saved products"
+   },
+   "shopItemsSelectSoldOut": {
+      "description": "Dropdown item: select products that are sold out",
+      "message": "Sold-out products"
+   },
+   "shopItemsSelectUnsaved": {
+      "description": "Dropdown item: select products not yet on target platforms",
+      "message": "Unsaved products"
+   },
+   "shopItemsTableColumnPrice": {
+      "description": "Price column in the table",
+      "message": "Price"
+   },
+   "shopItemsTableColumnProduct": {
+      "description": "Column with product info in the table",
+      "message": "Product"
+   },
+   "shopItemsTableColumnSaved": {
+      "description": "Column showing which platforms already have the product (exist check)",
+      "message": "Saved"
+   },
+   "shopItemsTableColumnSold": {
+      "description": "Sold quantity column in the table",
+      "message": "Sold"
+   },
+   "shopItemsTableColumnState": {
+      "description": "Column for job status / sold-out state in the table",
+      "message": "Status"
+   },
+   "shopItemsVisibleCount": {
+      "description": "Count of products matching the filter out of the loaded total",
+      "message": "Showing {visible}/{loaded} products"
+   },
+   "shopPageCancelButton": {
+      "description": "Button to cancel the bulk save job",
+      "message": "Cancel saving"
+   },
+   "shopPageHideSoldOut": {
+      "description": "Switch hiding sold-out products",
+      "message": "Hide sold out"
+   },
+   "shopPageIntro": {
+      "description": "Description shown before the user loads the list",
+      "message": "Load the shop's product list to pick products and save them in bulk to the pending list."
+   },
+   "shopPageJobAllFailed": {
+      "description": "Toast when the job finishes but every product errored",
+      "message": "All products failed to save"
+   },
+   "shopPageJobCancelled": {
+      "description": "Toast when the user cancels the job",
+      "message": "Saving cancelled"
+   },
+   "shopPageJobDone": {
+      "description": "Toast when the bulk save job completes",
+      "message": "Finished saving the selected products"
+   },
+   "shopPageJobHalted": {
+      "description": "Toast when the job stops after consecutive blocks",
+      "message": "Shopee is blocking requests, paused. Try again in a few minutes."
+   },
+   "shopPageLoadButton": {
+      "description": "Button to load the shop product list",
+      "message": "Load product list"
+   },
+   "shopPageLoadError": {
+      "description": "Error when loading the product list",
+      "message": "Failed to load the product list"
+   },
+   "shopPageLoadedCount": {
+      "description": "Number of loaded products out of the shop total",
+      "message": "Loaded {loaded}/{total} products"
+   },
+   "shopPageNoRequest": {
+      "description": "Toast when no rcmd_items request is available to replay",
+      "message": "Shop data not captured yet. Reload the page and try again."
+   },
+   "shopPageProgress": {
+      "description": "Bulk save progress line",
+      "message": "{done}/{total} saved · {error} failed"
+   },
+   "shopPageReloadButton": {
+      "description": "Button to reload the shop product list",
+      "message": "Reload"
+   },
+   "shopPageRetryErrors": {
+      "description": "Button to retry failed products",
+      "message": "Retry {count} failed"
+   },
+   "shopPageSaveButton": {
+      "description": "Bulk save button",
+      "message": "Save {count} products to pending list"
+   },
+   "shopPageSearchPlaceholder": {
+      "description": "Placeholder for the list filter input",
+      "message": "Filter by product name"
+   },
+   "shopPageSelectedCount": {
+      "description": "Number of selected products",
+      "message": "{count} selected"
+   },
+   "shopPageSoldOutTag": {
+      "description": "Sold-out product tag",
+      "message": "Sold out"
+   },
+   "shopPageStartError": {
+      "description": "Toast when the bulk save job fails to start",
+      "message": "Couldn't start the save job. Try again in a moment."
+   },
+   "shopPageStopButton": {
+      "description": "Button to stop loading the list",
+      "message": "Stop"
+   },
+   "shopPageTitle": {
+      "description": "Shop page title when the shop name is unknown",
+      "message": "Shop products"
+   },
+   "shopPageVariations": {
+      "description": "Number of product variations",
+      "message": "{count} variations"
+   },
+   "startLoginError": {
+      "description": "Error message when the sign-in page cannot be opened",
+      "message": "Could not open ShipXanh sign-in page"
+   },
+   "supportChatButton": {
+      "description": "Facebook support chat button",
+      "message": "Chat support"
+   }
+}

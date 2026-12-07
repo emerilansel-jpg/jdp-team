@@ -1,0 +1,56 @@
+.tooltip {
+  min-width: 220px;
+  max-width: 480px;
+  max-height: 208px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: 'Magical DM Sans', sans-serif;
+}
+
+.body {
+  background: var(--magical-gray-00);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+  height: 52px;
+}
+
+.created-by {
+  width: 146px;
+  overflow: hidden;
+}
+
+.created-by-heading {
+  color: var(--magical-gray-40);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+.created-by-user {
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--magical-gray-80);
+  line-height: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.button-container {
+  gap: 8px;
+  display: flex;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 24px;
+}

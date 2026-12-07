@@ -1,0 +1,1313 @@
+{
+   "about_changelog": {
+      "message": "View changelog"
+   },
+   "about_donate": {
+      "message": "Buy me a coffee"
+   },
+   "about_eyebrow": {
+      "message": "A note from the dev · since 2011"
+   },
+   "about_featMarksDesc": {
+      "message": "Optional initials shown before each engine name."
+   },
+   "about_featMarksTitle": {
+      "message": "2-letter mark chips"
+   },
+   "about_featReplaceDesc": {
+      "message": "Find/replace + regex transforms before searching."
+   },
+   "about_featReplaceTitle": {
+      "message": "Text replacement"
+   },
+   "about_featSidePanelDesc": {
+      "message": "Always-on dock with search-everywhere."
+   },
+   "about_featSidePanelTitle": {
+      "message": "Side panel"
+   },
+   "about_featSyncDesc": {
+      "message": "Native browser-sync; never goes through our servers."
+   },
+   "about_featSyncTitle": {
+      "message": "Sync across browsers"
+   },
+   "about_footerTagline": {
+      "message": "built with sustained patience"
+   },
+   "about_p1": {
+      "message": "Hey there! For more than a decade I've kept this little extension free and alive — mostly on nights, weekends, and a genuine love for the craft. 💻"
+   },
+   "about_p2": {
+      "message": "I created this extension back in 2011 to help me search the web more efficiently using just the mouse. I was a father of a baby and browsing the web from my couch with one hand, while holding my baby in the other arm, was very slow and painful. I looked for something that would help me and couldn't find anything. So, I created this extension."
+   },
+   "about_p3": {
+      "message": "v3 is a complete, ground-up rewrite — it took far longer than I'd like to admit. It clears out a pile of old bugs and finally brings the things you've been asking for: nested folders, multiple sets, and the groundwork for sync and a side panel."
+   },
+   "about_p5": {
+      "message": "Here's the one real change to the story: starting with v3.1 I'm introducing Pro. It's how the project finally pays for its own coffee — the servers that sync and the side panel rely on, plus the steady upkeep every browser update demands. The free plan keeps everything it does today, and your engines and your data stay yours — nothing is ever sold. When usage data is on, the extension reports to Google Analytics (Google): the domain of the search engine you used — only the host, like duckduckgo.com, never your query, the selected text, the full address, or the engine's name (and a private or intranet host can by itself reveal an internal service); a count of which actions happened — a search, opening the settings page, the panel or the popup, or adding an engine from the catalog (which also records which of our catalog entries it was); your browser's language; which browser family it runs in (Chrome, Firefox or Edge), the extension version, and your plan (free or Pro); and a persistent random identifier stored on your device, together with a session id, that link those events across restarts and sessions. It never includes what you search or the sites you visit — but because that identifier is persistent, this is pseudonymous data, not anonymous. And if you don't want or need Pro, you can still buy me a coffee — it genuinely keeps the lights on. ☕️"
+   },
+   "about_title": {
+      "message": "About this extension"
+   },
+   "about_v31Title": {
+      "message": "What v3.1 brings"
+   },
+   "advanced_eyebrow": {
+      "message": "Global behavior"
+   },
+   "advanced_groupNewTab": {
+      "message": "New tab behavior"
+   },
+   "advanced_groupReliability": {
+      "message": "Reliability"
+   },
+   "advanced_groupRightClick": {
+      "message": "Right-click menu"
+   },
+   "advanced_proPreviewNote": {
+      "message": "Free in v3.0 as a preview — becomes Pro in v3.1."
+   },
+   "advanced_sub": {
+      "message": "Defaults that apply across every engine in every set."
+   },
+   "background_openOnNewTab": {
+      "message": "Open results in new tab"
+   },
+   "background_options": {
+      "message": "Options"
+   },
+   "background_searchEverywhere": {
+      "message": "Search Everywhere"
+   },
+   "background_searchStringOn": {
+      "description": "Context-menu title. %s is replaced by the user's selected text (Chrome/Firefox menus API) — keep it verbatim, quoted per locale convention. An engine name may be appended after the trailing space, so keep that space.",
+      "message": "Search '%s' with "
+   },
+   "background_selectActiveSet": {
+      "message": "Select active set"
+   },
+   "catalog_addSelected": {
+      "message": "Add selected"
+   },
+   "catalog_addedMessageMany": {
+      "message": "%s engines added to the set"
+   },
+   "catalog_addedMessageOne": {
+      "message": "1 engine added to the set"
+   },
+   "catalog_addedTitle": {
+      "message": "Engines added"
+   },
+   "catalog_alreadyAdded": {
+      "message": "Already added"
+   },
+   "catalog_browseButton": {
+      "message": "Browse catalog"
+   },
+   "catalog_colName": {
+      "message": "Name"
+   },
+   "catalog_featured": {
+      "message": "Featured"
+   },
+   "catalog_filterLanguage": {
+      "message": "Language"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "Filter by name or URL"
+   },
+   "catalog_filterType": {
+      "message": "Type"
+   },
+   "catalog_loadError": {
+      "message": "Failed to load catalog"
+   },
+   "catalog_loading": {
+      "message": "Loading catalog…"
+   },
+   "catalog_noResults": {
+      "message": "No engines match your filters."
+   },
+   "catalog_presetCount": {
+      "message": "%s engines"
+   },
+   "catalog_selectedCount": {
+      "message": "%s selected"
+   },
+   "catalog_title": {
+      "message": "Browse catalog"
+   },
+   "common_active": {
+      "message": "Active"
+   },
+   "common_cancel": {
+      "message": "Cancel"
+   },
+   "common_confirm": {
+      "message": "Confirm"
+   },
+   "common_delete": {
+      "message": "Delete"
+   },
+   "common_enterKey": {
+      "description": "Name of the Enter/Return key as printed on keyboards for this locale. Rendered inside a key-shaped chip (options Side panel page, step 3 title).",
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "Name"
+   },
+   "common_ok": {
+      "message": "OK"
+   },
+   "common_preview": {
+      "message": "Preview"
+   },
+   "common_save": {
+      "message": "Save"
+   },
+   "common_searchEngines": {
+      "message": "Engines"
+   },
+   "common_setIsEmpty": {
+      "message": "Set is empty"
+   },
+   "common_unknownError": {
+      "message": "Unknown error"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "description": "Screen-reader announcement when a drag is cancelled. %s = engine/folder name.",
+      "message": "Cancelled dragging %s."
+   },
+   "dnd_dropFailed": {
+      "description": "Screen-reader announcement when a drop is refused (config changed under the drag). %s = engine/folder name.",
+      "message": "Could not move %s."
+   },
+   "dnd_dropped": {
+      "description": "Screen-reader announcement when a drag ends outside a folder. %s = engine/folder name.",
+      "message": "Dropped %s."
+   },
+   "dnd_droppedInto": {
+      "description": "Screen-reader announcement when a drag ends inside a folder. First %s = dragged name, second %s = folder name.",
+      "message": "Moved %s into %s."
+   },
+   "dnd_instructions": {
+      "description": "Screen-reader instructions read when a drag handle receives focus.",
+      "message": "To pick up an engine or folder, press space or enter on its drag handle. Use the up and down arrow keys to choose a position, and the left and right arrow keys to change nesting level. Press space or enter again to drop, or press escape to cancel."
+   },
+   "dnd_overInto": {
+      "description": "Screen-reader live update while dragging. First %s = 1-based position, second %s = folder name.",
+      "message": "Position %s inside %s."
+   },
+   "dnd_overRoot": {
+      "description": "Screen-reader live update while dragging over the root level. %s = 1-based position.",
+      "message": "Position %s at top level."
+   },
+   "dnd_pickedUp": {
+      "description": "Screen-reader announcement when a drag starts. %s = engine/folder name.",
+      "message": "Picked up %s."
+   },
+   "dnd_roleDescription": {
+      "description": "aria-roledescription for drag handles; spoken verbatim by screen readers.",
+      "message": "draggable"
+   },
+   "engineList_dropInside": {
+      "message": "Drop inside →"
+   },
+   "engineList_emptyFolder": {
+      "message": "Empty folder. Use the ⋯ menu to add an engine."
+   },
+   "engineList_emptyTopLevel": {
+      "message": "No engines yet. Use the buttons above or below to add one."
+   },
+   "engineList_maxDepthReached": {
+      "message": "Maximum folder depth reached"
+   },
+   "error_boundaryBody": {
+      "message": "The page hit an unexpected error. Reload to continue — your saved settings are safe."
+   },
+   "error_boundaryReload": {
+      "message": "Reload"
+   },
+   "error_boundaryTitle": {
+      "message": "Something went wrong"
+   },
+   "error_genericTitle": {
+      "message": "Error"
+   },
+   "error_retry": {
+      "message": "Retry"
+   },
+   "error_validationTitle": {
+      "message": "Validation error"
+   },
+   "extDescription": {
+      "message": "Select text, right-click, search — on the engines you choose. Group them, switch sets, or fire them all at once."
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "Drag folder to reorder"
+   },
+   "group_folderActions": {
+      "message": "Folder actions"
+   },
+   "help_createUrlIntro": {
+      "message": "To create a search URL, follow these steps:"
+   },
+   "help_createUrlOutro": {
+      "message": "Now, when you use this in your searches, \"%s\" will be dynamically replaced with the text you've highlighted and chosen to search for."
+   },
+   "help_createUrlStep1": {
+      "message": "Visit your preferred search engine or website where you want to perform searches."
+   },
+   "help_createUrlStep2": {
+      "message": "In the search bar, enter the term \"TESTSEARCH\" and start the search."
+   },
+   "help_createUrlStep3": {
+      "message": "After the search results load, copy the URL from your browser's address bar. It should contain \"TESTSEARCH\" within it."
+   },
+   "help_createUrlStep4": {
+      "message": "Replace \"TESTSEARCH\" in the URL with \"%s\". This placeholder will be substituted with your actual search terms when you use the search engine."
+   },
+   "help_createUrlStep5": {
+      "message": "Paste this modified URL into the search engine configuration where it says \"Search URL\"."
+   },
+   "help_createUrlStep6": {
+      "message": "Assign a name to this search engine that will help you identify it in the menu."
+   },
+   "help_createUrlTitle": {
+      "message": "How to create a search URL?"
+   },
+   "help_exampleCopied": {
+      "message": "you copied"
+   },
+   "help_exampleLabel": {
+      "message": "Example"
+   },
+   "help_exampleSaved": {
+      "message": "you save"
+   },
+   "help_eyebrow": {
+      "message": "Getting it right"
+   },
+   "help_howToHeadline": {
+      "message": "Find the placeholder. Replace it with"
+   },
+   "help_permAlarms": {
+      "message": "Alarms"
+   },
+   "help_permClipboard": {
+      "message": "Clipboard (Firefox Only)"
+   },
+   "help_permContextMenus": {
+      "message": "Context Menus"
+   },
+   "help_permHostPermissions": {
+      "message": "Host Permissions"
+   },
+   "help_permStorage": {
+      "message": "Storage"
+   },
+   "help_permissionsIntro": {
+      "message": "This extension requires the following permissions to function:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "You can read more about permissions by following"
+   },
+   "help_permissionsThisLink": {
+      "message": "this link."
+   },
+   "help_permissionsTitle": {
+      "message": "Understand permissions"
+   },
+   "help_sub": {
+      "message": "The whole extension hinges on one trick: a search URL with a placeholder. Once you've made one, everything else clicks."
+   },
+   "help_title": {
+      "message": "Help"
+   },
+   "importExport_backupDescription": {
+      "message": "We create a local backup before every import."
+   },
+   "importExport_backupSavedAt": {
+      "message": "Last backup"
+   },
+   "importExport_backupTitle": {
+      "message": "Backup and restore"
+   },
+   "importExport_copied": {
+      "message": "Copied JSON to clipboard"
+   },
+   "importExport_copyFailed": {
+      "message": "Could not copy to clipboard"
+   },
+   "importExport_copyJson": {
+      "message": "Copy JSON"
+   },
+   "importExport_description": {
+      "message": "Download your configuration or import a JSON file. We auto-detect legacy vs new format."
+   },
+   "importExport_downloadBackup": {
+      "message": "Download backup"
+   },
+   "importExport_downloadJson": {
+      "message": "Download JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "Save a copy of your current v3 configuration."
+   },
+   "importExport_exportTitle": {
+      "message": "Export configuration"
+   },
+   "importExport_eyebrow": {
+      "message": "Move your data"
+   },
+   "importExport_fileReadFailed": {
+      "message": "Could not read the selected file."
+   },
+   "importExport_fileTooLarge": {
+      "message": "That file is too large to be a settings export (max 5 MB)."
+   },
+   "importExport_fixErrors": {
+      "message": "Fix the validation errors and try again."
+   },
+   "importExport_fixInEditor": {
+      "message": "Fix the issues in your file and try again."
+   },
+   "importExport_formatLegacy": {
+      "message": "Legacy (v2.x) format"
+   },
+   "importExport_formatNew": {
+      "message": "New v3 format"
+   },
+   "importExport_importButton": {
+      "message": "Validate and import"
+   },
+   "importExport_importDescription": {
+      "message": "Paste or upload JSON. Legacy v2 exports are converted automatically."
+   },
+   "importExport_importFailed": {
+      "message": "Import failed — your current settings were not changed."
+   },
+   "importExport_importSuccess": {
+      "message": "Import complete. Your configuration has been updated."
+   },
+   "importExport_importTitle": {
+      "message": "Import configuration"
+   },
+   "importExport_invalidJson": {
+      "message": "Could not parse JSON. Please check the syntax."
+   },
+   "importExport_noBackup": {
+      "message": "No backup saved yet"
+   },
+   "importExport_problemTitle": {
+      "message": "Action required"
+   },
+   "importExport_restoreBackup": {
+      "message": "Restore backup"
+   },
+   "importExport_restoreFailed": {
+      "message": "Could not restore backup. The snapshot is invalid."
+   },
+   "importExport_restoreSuccess": {
+      "message": "Backup restored."
+   },
+   "importExport_successTitle": {
+      "message": "All good"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "Paste configuration JSON here"
+   },
+   "importExport_title": {
+      "message": "Import and export settings"
+   },
+   "importExport_unknownFormat": {
+      "message": "Unknown format. Expecting v3 sets or legacy searchEngines array."
+   },
+   "importExport_uploadJson": {
+      "message": "Upload JSON file"
+   },
+   "importExport_validationErrors": {
+      "message": "Validation errors"
+   },
+   "migration_failedBody": {
+      "message": "Your previous settings are safe. Open the extension's settings to restore them."
+   },
+   "migration_failedTitle": {
+      "message": "Migration failed"
+   },
+   "migration_successBody": {
+      "message": "Your settings were upgraded to the new format."
+   },
+   "migration_successTitle": {
+      "message": "Migration successful"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "Your settings were upgraded, but some entries couldn't be carried over. Open the extension's settings to review what was skipped."
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "Migration finished — some items were skipped"
+   },
+   "nav_about": {
+      "message": "About"
+   },
+   "nav_advancedSettings": {
+      "message": "Advanced settings"
+   },
+   "nav_colorSchemeDark": {
+      "message": "Dark"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "Color scheme"
+   },
+   "nav_colorSchemeLight": {
+      "message": "Light"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "Switch color scheme (current: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "System"
+   },
+   "nav_copyrightLabel": {
+      "message": "Copyright"
+   },
+   "nav_feedbackLabel": {
+      "message": "Feedback"
+   },
+   "nav_help": {
+      "message": "Help"
+   },
+   "nav_importExportSettings": {
+      "message": "Import and export settings"
+   },
+   "nav_loadingColorScheme": {
+      "message": "Loading color scheme toggle"
+   },
+   "nav_migrationRecovery": {
+      "message": "Issues migrating to v3.0?"
+   },
+   "nav_proCardBody": {
+      "message": "Free plan keeps all your data."
+   },
+   "nav_proCardTitle": {
+      "message": "Pro lands in v3.1."
+   },
+   "nav_searchEngines": {
+      "message": "Engines"
+   },
+   "nav_searchSettings": {
+      "message": "Search settings..."
+   },
+   "nav_sectionCore": {
+      "message": "Core"
+   },
+   "nav_sectionData": {
+      "message": "Data & Help"
+   },
+   "nav_sectionPro": {
+      "description": "Options nav rail section label grouping the Pro features (Sync, Side panel). Just the tier name — the individual rows carry their own PRO / PRO · PREVIEW badges.",
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "Side panel"
+   },
+   "nav_sync": {
+      "message": "Sync"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "Extension website"
+   },
+   "options_addFolder": {
+      "message": "Add Folder"
+   },
+   "options_addSearchEngine": {
+      "message": "Add Search Engine"
+   },
+   "options_advancedOptions": {
+      "message": "Advanced Options"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 Advanced text transformation"
+   },
+   "options_captureGroups": {
+      "message": "Capture Groups"
+   },
+   "options_clearSeparator": {
+      "message": "Clear separator"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "Are you sure you want to delete the group \"%s\"?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "Are you sure you want to delete the group \"%s\"?\nThis will also delete all children items in this group."
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "Are you sure you want to delete \"%s\"?"
+   },
+   "options_deleteGroup": {
+      "message": "Delete group"
+   },
+   "options_deleteGroupTitle": {
+      "message": "Delete Group"
+   },
+   "options_deleteSearchEngine": {
+      "message": "Delete search engine"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "Delete Search Engine"
+   },
+   "options_editSearchEngine": {
+      "message": "Edit Search Engine"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "Enable 'Search everywhere'"
+   },
+   "options_enterName": {
+      "message": "Enter name"
+   },
+   "options_enterRegexPattern": {
+      "message": "Enter regex pattern"
+   },
+   "options_enterTextToTest": {
+      "message": "Enter text to test against the regex"
+   },
+   "options_example": {
+      "message": "Example"
+   },
+   "options_findAndReplaceText": {
+      "message": "Find and replace text"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "Please fix the syntax errors in your regular expression."
+   },
+   "options_focusNewTab": {
+      "message": "Focus new tab when opened"
+   },
+   "options_focusNewTabDesc": {
+      "message": "When off, results open silently in the background."
+   },
+   "options_from": {
+      "message": "from"
+   },
+   "options_howItOpens": {
+      "message": "How it opens"
+   },
+   "options_incognitoMode": {
+      "message": "Incognito mode"
+   },
+   "options_invalidRegex": {
+      "message": "Invalid regular expression"
+   },
+   "options_invalidRegularExpression": {
+      "message": "Invalid Regular Expression"
+   },
+   "options_keepAlive": {
+      "message": "Keep service worker alive"
+   },
+   "options_keepAliveDesc": {
+      "message": "On by default. It keeps the extension's background worker awake so the first search right after the browser has been idle fires on the first click. Turning it off can make that first click get swallowed — you'd need to click again — for a small saving in background power."
+   },
+   "options_matchText": {
+      "message": "Match text"
+   },
+   "options_matchTextDescription": {
+      "message": "The text or pattern to look for in your selected text."
+   },
+   "options_matchTextExample": {
+      "message": "Example"
+   },
+   "options_matchTextExampleResult": {
+      "message": "removes [DRAFT] and any trailing space."
+   },
+   "options_matchTextRegexOff": {
+      "message": "If Use regex is off, this is a plain string."
+   },
+   "options_matchTextRegexOn": {
+      "message": "If Use regex is on, this is a regular expression."
+   },
+   "options_nameRequired": {
+      "message": "Name is required"
+   },
+   "options_newTabPosition": {
+      "message": "New tab position"
+   },
+   "options_openInIncognito": {
+      "message": "Open in incognito"
+   },
+   "options_openIncognito": {
+      "message": "Incognito"
+   },
+   "options_openIncognitoSub": {
+      "message": "Open in a private window. Browser must allow it."
+   },
+   "options_openNewWindow": {
+      "message": "Open results in a new window"
+   },
+   "options_openNewWindowDesc": {
+      "message": "Opens each result in a separate browser window instead of a tab. Takes priority over the new-tab options above."
+   },
+   "options_openNormal": {
+      "message": "Normal window"
+   },
+   "options_openNormalSub": {
+      "message": "Open results in your current window."
+   },
+   "options_openResultsInNewTab": {
+      "message": "Open results in new tab"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "Off → results replace the current tab."
+   },
+   "options_original": {
+      "message": "Original"
+   },
+   "options_pattern": {
+      "message": "Pattern"
+   },
+   "options_positionEnd": {
+      "message": "End of tab bar"
+   },
+   "options_positionNext": {
+      "message": "Next to current tab"
+   },
+   "options_positionStart": {
+      "message": "Start of tab bar"
+   },
+   "options_preview": {
+      "message": "Preview"
+   },
+   "options_regexNotSupported": {
+      "description": "Error under the Match text field when a regex fails to compile on the shipped RE2 engine",
+      "message": "This pattern isn't supported by the extension's regex engine (RE2). Backreferences (\\1) and lookarounds ((?=…), (?\u003C=…)) are not available — with this pattern the search would run without the replacement."
+   },
+   "options_regularExpression": {
+      "message": "Regular expression"
+   },
+   "options_renameGroup": {
+      "message": "Rename group"
+   },
+   "options_replaceWith": {
+      "message": "Replace with"
+   },
+   "options_replaceWithDescription": {
+      "message": "What to insert in place of the match."
+   },
+   "options_replaceWithEmpty": {
+      "message": "Leave it blank to remove the matched text entirely."
+   },
+   "options_replaceWithGroups": {
+      "message": "When using regex, you can use $$1, $$2, etc. to refer to capture groups."
+   },
+   "options_replacementText": {
+      "message": "Replacement text"
+   },
+   "options_result": {
+      "message": "Result"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "Allows you to search with all engines in the current set at once"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "Also add a \"Search everywhere\" entry inside each folder's submenu."
+   },
+   "options_searchEverywhereItem": {
+      "message": "Show \"Search everywhere\" item"
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "Searches the selected text in every engine of the active set at once. Defaults on for sets with two or more engines."
+   },
+   "options_searchEverywhereTitle": {
+      "message": "Search Everywhere"
+   },
+   "options_selectNewTab": {
+      "message": "Select new tab automatically"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "Show 'Search everywhere' for all groups"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "Show set switcher in context menu"
+   },
+   "options_tabPositionEnd": {
+      "message": "At the end"
+   },
+   "options_tabPositionNext": {
+      "message": "Next to current tab"
+   },
+   "options_tabPositionPrevious": {
+      "message": "Previous to current tab"
+   },
+   "options_tabPositionStart": {
+      "message": "At the start"
+   },
+   "options_tabSettings": {
+      "message": "Tab Settings"
+   },
+   "options_tabSettingsDescription": {
+      "message": "Configure how search results open in browser tabs"
+   },
+   "options_tabSettingsTitle": {
+      "message": "Tab Settings"
+   },
+   "options_testText": {
+      "message": "Test Text"
+   },
+   "options_textReplacement": {
+      "message": "Text Replacement"
+   },
+   "options_textToMatch": {
+      "message": "Text to match"
+   },
+   "options_transformationHelp": {
+      "message": "Transformation help"
+   },
+   "options_transformed": {
+      "message": "Transformed"
+   },
+   "options_updateRegex": {
+      "message": "Update RegEx"
+   },
+   "options_urlDescription": {
+      "message": "Use %s as a placeholder for the search query"
+   },
+   "options_urlPreviewLabel": {
+      "message": "Where your selection goes"
+   },
+   "options_urlRequired": {
+      "message": "URL is required"
+   },
+   "options_urlValidOk": {
+      "message": "URL looks good · contains the %s placeholder"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "We replaced %s with a sample value and the result is not a valid URL. You can still save, but the search may fail at runtime."
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "The URL has no %s placeholder, so the search term has nowhere to go. You can still save this engine, but it will not search for anything."
+   },
+   "options_urlWarningTitle": {
+      "message": "This URL might not work"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "This URL uses a scheme other than http or https. For your safety it will be blocked when you run the search."
+   },
+   "options_usePlusSign": {
+      "message": "Use plus sign for spaces"
+   },
+   "options_useRegex": {
+      "message": "Use regex"
+   },
+   "options_useRegexDescription": {
+      "message": "Enable this to allow regular expressions in Match text. Useful for flexible matching and extracting parts of a string."
+   },
+   "options_useRegexForReplacement": {
+      "message": "Use regex for text replacement"
+   },
+   "options_validateAndTestRegex": {
+      "message": "Validate and Test RegEx"
+   },
+   "options_validateRegex": {
+      "message": "Validate RegEx"
+   },
+   "options_wordSeparator": {
+      "message": "Word separator"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "Character used instead of spaces in the search URL (e.g. '+', '-', '_'). Leave blank for none."
+   },
+   "options_wordSeparatorError": {
+      "message": "Word separator must be a single character"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "Failed to add search engine"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "Failed to add folder"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "Cannot add folder"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "Cannot move folder"
+   },
+   "panel_discardChanges": {
+      "message": "Discard changes"
+   },
+   "panel_editing": {
+      "message": "Editing"
+   },
+   "panel_maxDepthReached": {
+      "message": "Maximum nesting depth (%s) reached"
+   },
+   "panel_newFolderName": {
+      "message": "New Folder"
+   },
+   "panel_parentNotFound": {
+      "message": "Parent folder not found"
+   },
+   "panel_retrySave": {
+      "message": "Retry save"
+   },
+   "panel_saveErrorTitle": {
+      "message": "Save error"
+   },
+   "panel_savedAt": {
+      "message": "saved %s"
+   },
+   "panel_setNotFound": {
+      "message": "Set not found"
+   },
+   "popup_activeInMenu": {
+      "message": "Active in menu"
+   },
+   "popup_emptySetDisabled": {
+      "message": "This set is empty — add an engine to use it"
+   },
+   "popup_enginesSuffix": {
+      "message": "engines"
+   },
+   "popup_openSettings": {
+      "message": "Open settings"
+   },
+   "popup_openSidepanel": {
+      "message": "Open sidepanel"
+   },
+   "popup_selectActiveSet": {
+      "message": "Select active set"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "Appended · global"
+   },
+   "preview_eyebrow": {
+      "message": "What the menu will show"
+   },
+   "preview_folders": {
+      "message": "folders"
+   },
+   "preview_inMenuNow": {
+      "message": "In menu now"
+   },
+   "preview_items": {
+      "message": "items"
+   },
+   "preview_notRealMenu": {
+      "message": "Preview · not a real menu"
+   },
+   "preview_searchEverywhere": {
+      "message": "Search everywhere"
+   },
+   "preview_switchSet": {
+      "message": "Switch active set"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · PREVIEW"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · SOON"
+   },
+   "pro_learnMore": {
+      "message": "Learn about Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "Dismiss"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "Your original settings are safe. Open recovery to bring them back."
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "The upgrade to v3.0 didn't finish"
+   },
+   "recovery_bannerOpen": {
+      "message": "Open recovery"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "Your settings upgraded, but a few items were skipped. Open recovery to review them."
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "Some items were skipped during the upgrade"
+   },
+   "recovery_contact": {
+      "message": "Contact support"
+   },
+   "recovery_description": {
+      "message": "Your original settings are always kept safe. If the upgrade to v3.0 didn't bring everything over, recover it here."
+   },
+   "recovery_downloadQuarantine": {
+      "message": "Download set-aside data"
+   },
+   "recovery_emptyBody": {
+      "message": "There's nothing to recover — either your settings already upgraded cleanly, or this is a fresh install. Any original data is never deleted."
+   },
+   "recovery_emptyTitle": {
+      "message": "No legacy data found"
+   },
+   "recovery_eyebrow": {
+      "message": "Recovery"
+   },
+   "recovery_failedBody": {
+      "message": "Your v3.0 settings couldn't be built from your old data, so nothing was changed. Your original settings are shown below — follow the steps to bring them back."
+   },
+   "recovery_failedReasonLabel": {
+      "message": "Details"
+   },
+   "recovery_failedTitle": {
+      "message": "The upgrade to v3.0 didn't finish"
+   },
+   "recovery_legacyBody": {
+      "message": "This is your original v2 configuration, kept exactly as it was. Copy or download it before recovering, so you always have a backup."
+   },
+   "recovery_legacyEmpty": {
+      "message": "Your original settings have no saved search engines."
+   },
+   "recovery_legacyTitle": {
+      "message": "Your original settings"
+   },
+   "recovery_openImport": {
+      "message": "Open Import / Export"
+   },
+   "recovery_quarantineBody": {
+      "message": "A previous v3.0 configuration looked invalid and was set aside instead of being deleted. Download it to inspect or recover it."
+   },
+   "recovery_quarantineTitle": {
+      "message": "A copy of your v3.0 data was set aside"
+   },
+   "recovery_quotaBody": {
+      "message": "Your original settings are larger than the storage space the browser allows this extension. v3.0 couldn't be built without going over that limit, so nothing was changed. Back up your original data below, then remove some search engines or groups to bring it under the limit before importing."
+   },
+   "recovery_quotaTitle": {
+      "message": "Your settings are too large to migrate"
+   },
+   "recovery_startFreshBody": {
+      "message": "As a last resort, set up a couple of engines from scratch, export the result, and compare it against your original data above to rebuild the rest by hand."
+   },
+   "recovery_startFreshTitle": {
+      "message": "Start fresh and compare"
+   },
+   "recovery_step1Body": {
+      "message": "Use Copy or Download above to save your original data somewhere safe."
+   },
+   "recovery_step1Title": {
+      "message": "1 · Back up your original settings"
+   },
+   "recovery_step2Body": {
+      "message": "Open Import / Export and paste or upload your original data to bring it into v3.0."
+   },
+   "recovery_step2Title": {
+      "message": "2 · Try Import"
+   },
+   "recovery_step3Body": {
+      "message": "If Import reports problems, the validator lists exactly which entries need fixing before they can be imported."
+   },
+   "recovery_step3Title": {
+      "message": "3 · Check what went wrong"
+   },
+   "recovery_step4Body": {
+      "message": "Send us your original settings through the contact form and we'll help you recover them."
+   },
+   "recovery_step4Title": {
+      "message": "4 · Still stuck? Contact us"
+   },
+   "recovery_stepsTitle": {
+      "message": "How to recover"
+   },
+   "recovery_title": {
+      "message": "Issues migrating to v3.0?"
+   },
+   "recovery_warningsBody": {
+      "message": "Your settings upgraded, but these items couldn't be carried over. Review them below — you can re-add anything you still need."
+   },
+   "recovery_warningsTitle": {
+      "message": "Some items were skipped during the upgrade"
+   },
+   "row_dragToReorder": {
+      "message": "Drag to reorder"
+   },
+   "row_engineActions": {
+      "message": "Engine actions"
+   },
+   "row_incognitoTitle": {
+      "message": "Opens in incognito"
+   },
+   "row_regexModeTitle": {
+      "message": "Regex mode active"
+   },
+   "row_textReplacementTitle": {
+      "message": "Text replacement active"
+   },
+   "save_error": {
+      "message": "Save failed"
+   },
+   "save_saved": {
+      "message": "Saved"
+   },
+   "save_saving": {
+      "message": "Saving…"
+   },
+   "save_unsaved": {
+      "message": "Unsaved"
+   },
+   "searchEngines_eyebrow": {
+      "message": "Engines · your list"
+   },
+   "searchEngines_hidePreview": {
+      "message": "Hide preview"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "This set has %s engines. Consider splitting them into separate sets — your right-click menu stays short and you switch sets from the popup."
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "That's a lot of engines"
+   },
+   "searchEngines_showPreview": {
+      "message": "Show preview"
+   },
+   "searchEngines_sub": {
+      "message": "Build the list of destinations that appears in the right-click menu. Drag to reorder, nest folders up to 5 deep."
+   },
+   "searchEngines_togglePreview": {
+      "message": "Toggle preview"
+   },
+   "sets_activeSetTooltip": {
+      "message": "This is the active set — it's the one loaded in the context menu. To change it, use the popup window or the context menu's set switcher."
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "Cannot delete active set"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "Cannot Delete Set"
+   },
+   "sets_clearColor": {
+      "message": "No colour"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "Are you sure you want to delete \"%s\" set?"
+   },
+   "sets_createNewSet": {
+      "message": "Create new set"
+   },
+   "sets_deleteSet": {
+      "message": "Delete set"
+   },
+   "sets_deleteSetTitle": {
+      "message": "Delete Set"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "You cannot delete the currently active set. Please switch to another set first."
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "You cannot delete the last remaining set."
+   },
+   "sets_eyebrow": {
+      "message": "Sets"
+   },
+   "sets_inMenu": {
+      "message": "In menu"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "New set name"
+   },
+   "sets_proLimitNote": {
+      "message": "Free plans use up to 2 sets from v3.1 — your extras stay, view-only."
+   },
+   "sets_renameSet": {
+      "message": "Rename set"
+   },
+   "sets_seePro": {
+      "message": "See Pro"
+   },
+   "sets_setColor": {
+      "message": "Set colour"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "Always-on panel"
+   },
+   "sidepanelPage_footnote": {
+      "description": "Footnote under the how-it-works steps. $ENGINES$ is replaced by a link whose text is the nav_searchEngines label.",
+      "message": "Engines and sets are managed on the $ENGINES$ page — the panel picks up changes as you make them.",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "Engines"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "description": "Mono-caps subhead above the 3-step explanation on the options Side panel page.",
+      "message": "How it works"
+   },
+   "sidepanelPage_step1Body": {
+      "description": "Step 1 body — the set dropdown at the top of the panel mirrors the popup's sets.",
+      "message": "The dropdown at the top switches between the same sets you use in the popup."
+   },
+   "sidepanelPage_step1Title": {
+      "description": "Options Side panel page, how-it-works step 1 title.",
+      "message": "Pick a set"
+   },
+   "sidepanelPage_step2Body": {
+      "description": "Step 2 body — the panel searches typed text; no page selection needed.",
+      "message": "Nothing to select on the page — the panel searches whatever you type."
+   },
+   "sidepanelPage_step2Title": {
+      "description": "Options Side panel page, how-it-works step 2 title.",
+      "message": "Type your query"
+   },
+   "sidepanelPage_step3Body": {
+      "description": "Step 3 body — the contractual explanation of the Enter fan-out: every engine in the set, one tab per engine; clicking a single engine searches just that one.",
+      "message": "Enter (or the search button) sends your query to every engine in the set — each opens in its own tab. Click a single engine in the list to search just that one."
+   },
+   "sidepanelPage_step3Title": {
+      "description": "Options Side panel page, how-it-works step 3 title. $KEY$ is replaced at render time by a keyboard-key chip (common_enterKey) — keep the placeholder where the key name belongs.",
+      "message": "Press $KEY$ to search them all",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "A docked search surface that lives next to whatever you're reading."
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "Opens in incognito"
+   },
+   "sidepanel_previewBanner": {
+      "description": "Text of the Pro-preview banner in the side panel (and on the options Side panel page). Rendered next to a badge that already reads \"PRO · PREVIEW\", so it must not repeat those words. v3.1 gates the panel behind Pro; until then every user can use it.",
+      "message": "Free to try until v3.1"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "Regex mode active"
+   },
+   "sidepanel_searchAll": {
+      "message": "Search all"
+   },
+   "sidepanel_searchHint": {
+      "description": "Micro-hint under the side panel search input explaining the two ways to search: Enter fires the query at every engine in the active set; clicking a single engine row searches only that engine.",
+      "message": "Press Enter to search every engine, or click one below."
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "Search…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "Search with this engine"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "Text replacement active"
+   },
+   "sync_bannerBody": {
+      "message": "Sync is available and currently off for this device. Turn it on to mirror settings to other devices signed into your browser. This preference stays local to this device."
+   },
+   "sync_bannerTitle": {
+      "message": "Browser sync available"
+   },
+   "sync_deviceCardBody": {
+      "message": "When enabled, saves push to browser.storage.sync after a short delay without blocking local saves."
+   },
+   "sync_deviceCardTitle": {
+      "message": "Sync this device"
+   },
+   "sync_howBody": {
+      "message": "Sync uses your browser's built-in account sync. Local saves happen first (500ms debounce). If sync is on, a separate sync push runs ~5s after the last save and flushes when this tab is hidden. Sync never blocks local saves and may be skipped if the config exceeds the browser storage limit."
+   },
+   "sync_howTitle": {
+      "message": "How it works"
+   },
+   "sync_intro": {
+      "message": "Sync stores a compressed mirror of your settings in browser.storage.sync. Local storage remains the source of truth; sync is best-effort and optional per device."
+   },
+   "sync_lastPush": {
+      "message": "Last push $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "Last push failed: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "Your engines, folders and sets, mirrored across every browser you sign into — using your browser's native account sync. No server, no privacy trade-off."
+   },
+   "sync_lockCta": {
+      "message": "Learn about Pro"
+   },
+   "sync_lockTitle": {
+      "message": "Sync arrives with Pro in v3.1"
+   },
+   "sync_pushButton": {
+      "message": "Push to all devices"
+   },
+   "sync_pushHint": {
+      "message": "Overwrites the synced copy with this device's settings immediately."
+   },
+   "sync_sizeLabel": {
+      "message": "Size:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / $LIMIT$ limit",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "Disabled"
+   },
+   "sync_statusEnabled": {
+      "message": "Enabled"
+   },
+   "sync_statusFailed": {
+      "message": "Last push failed"
+   },
+   "sync_statusLabel": {
+      "message": "Status:"
+   },
+   "sync_statusPending": {
+      "message": "Pending"
+   },
+   "sync_statusTooLarge": {
+      "message": "Too large to sync"
+   },
+   "sync_title": {
+      "message": "Sync"
+   },
+   "sync_toastSkippedBody": {
+      "message": "Settings saved. Sync skipped — config is too large for browser sync."
+   },
+   "sync_toastSkippedTitle": {
+      "message": "Sync skipped"
+   },
+   "sync_tooLargeHint": {
+      "message": "Your config exceeds the sync size limit. Remove some engines or folders to resume sync."
+   }
+}

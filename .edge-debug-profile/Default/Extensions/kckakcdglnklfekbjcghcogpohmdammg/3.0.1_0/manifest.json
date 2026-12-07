@@ -1,0 +1,38 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icon-128.png",
+         "48": "icon-34.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "mode": "module",
+      "service_worker": "background.bundle.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content.bundle.js" ],
+      "matches": [ "http://*/*", "https://*/*", "file:///*" ],
+      "run_at": "document_idle"
+   } ],
+   "externally_connectable": {
+      "ids": [ "*" ]
+   },
+   "host_permissions": [ "https://app.attentioninsight.com/*", "https://dev.runwiththelions.eu/*", "https://*.sentry.io/*", "\u003Call_urls>" ],
+   "icons": {
+      "128": "icon-128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlNrWkAKfPD2dw0V0PxE16pC6wiuxm51CWgn7TwFFD8xP7pYeScjyL+3zRqny8pFaEDmB/c+taIP+mHyxcG4sGgqSlE1l5ZS7E0eyQczu8s51gBlF02fIcD6ehCox/cFx9AbrDLQ/IsDpTuLriorPKbE/REwFhRChxIG37JfL09pjzACyoRRM/shTDeW16nnUi3EgEgSIUwtqTkVSoJUCJprp2pnlxSVjT3V/rqV6p6/2uArI4NWOGbEo0HI9f1BRMboXh2yaveNw6lnzc6UvKGqJREQVmM2GMNwP5ystqnAIZBYsnPvgy7JTQDiDG6lnAFbXuugXyzumPxapdvmUMQIDAQAB",
+   "manifest_version": 3,
+   "name": "Attention Insight",
+   "permissions": [ "tabs", "storage", "activeTab", "downloads", "sidePanel" ],
+   "side_panel": {
+      "default_path": "sidepanel.html"
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "3.0.1",
+   "web_accessible_resources": [ {
+      "matches": [ "http://*/*", "https://*/*", "file://*/*" ],
+      "resources": [ "ai_logo.png", "icon-34.png", "icon_more_insights.png", "icon_alert.svg", "f_logo_RGB-White_58.png", "results.html", "content.css", "Montserrat.ttf", "Montserrat-Regular.ttf", "Montserrat-Medium.ttf", "Montserrat-SemiBold.ttf", "Montserrat-Bold.ttf", "sidepanel.html" ]
+   } ]
+}

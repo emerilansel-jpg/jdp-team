@@ -1,0 +1,43 @@
+{
+   "action": {
+      "default_icon": "icons/logo.png",
+      "default_popup": "popup.html",
+      "default_title": "LeadRocks for Chrome: Linkedin Profiles Scanner"
+   },
+   "author": "Leadrocks Team",
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "css": [ "widget.css" ],
+      "js": [ "linkedin.js" ],
+      "matches": [ "https://www.linkedin.com/*" ]
+   }, {
+      "all_frames": true,
+      "js": [ "leadrocks.js" ],
+      "matches": [ "https://leadrocks.io/*" ]
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "description": "LeadRocks for Chrome is a tool to find emails, phone numbers, and to export LinkedIn profiles data",
+   "externally_connectable": {
+      "matches": [ "https://leadrocks.io/*" ]
+   },
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAixk2kveO9JjUO6p2uq42W8WrOpKNBhUOLW7ijMTBy623FvjEgLMhS3c6J/IfCAdx9AbRZuUW7oj23CzEXJtQYHyFjieX0BrC5pxjipKvnkWwhly3amubLJ+DICEA3LFZ9GS1kC7jt5doNmAOsEa4u4BoD2m0RicbqOZWTqL4XIjLtr3wk+OxGcGxATptQ8FogDckCaCAM7wZTWmaLDwFNNKCILKNFi3JuT6EX9qb3Z/H8H6WQ3fNsBHPnjE29Tlq0ZIwyH+CvPvV30oq0u4CURq+SJ0ZolC6kTv/vaY+zix7UArmdRrLPL2v7h96GvK1NNT8N8OGCVrjB2Zfz5dKvwIDAQAB",
+   "manifest_version": 3,
+   "name": "LeadRocks for LinkedIn: Profiles Scanner",
+   "permissions": [ "storage", "tabs" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.5.2",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "components/*", "images/*", "icons/*", "pages/*" ]
+   } ]
+}

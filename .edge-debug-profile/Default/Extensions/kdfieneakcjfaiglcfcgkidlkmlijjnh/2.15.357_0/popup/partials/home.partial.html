@@ -1,0 +1,382 @@
+<div class="popup-home">
+    <div ng-class="{'popup-campaign':main.hasActiveCampaign}">
+        <div class="popup-home__head-container">
+            <div class="popup-home__logo"><img src="../assets/ginger-logo.svg" alt=""></div>
+            <div class="popup-home__profile-wrapper"
+                 ng-class="{'popup-home__profile-wrapper_open':main.ui.userListOpen}"
+                 mouseaway="main.ui.setUserListOpen(false)">
+
+                <a title="Get Premium" target="_blank" ng-if="session.license !== undefined && session.license!==2"
+                   href="{{config.urlBase}}/online_store/ginger_upgrade?cp=GingerExtension-TopButton-MiniWriter&autk={{session.token}}"
+                   class="popup-home__premium" ng-click="main.reportPremiumClicked()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M9.10452 4.84833C9.35003 4.58125 9.49992 4.22488 9.49992 3.8335C9.49992 3.00507 8.82835 2.3335 7.99992 2.3335C7.17149 2.3335 6.49992 3.00507 6.49992 3.8335C6.49992 4.22488 6.64981 4.58125 6.89532 4.84833L5.96501 7.26715L4.33304 6.52535C4.33318 6.51697 4.33325 6.50857 4.33325 6.50016C4.33325 5.67174 3.66168 5.00016 2.83325 5.00016C2.00482 5.00016 1.33325 5.67174 1.33325 6.50016C1.33325 7.17138 1.77412 7.73963 2.38209 7.93113L2.92562 9.8335L13.0742 9.8335L13.6178 7.93113C14.2257 7.73963 14.6666 7.17138 14.6666 6.50016C14.6666 5.67174 13.995 5.00016 13.1666 5.00016C12.3382 5.00016 11.6666 5.67174 11.6666 6.50016C11.6666 6.50857 11.6667 6.51697 11.6668 6.52535L10.0348 7.26715L9.10452 4.84833ZM12.7885 10.8335L3.21134 10.8335L3.62316 12.2749C3.74582 12.7042 4.13821 13.0002 4.58469 13.0002L11.4152 13.0002C11.8616 13.0002 12.254 12.7042 12.3767 12.2749L12.7885 10.8335Z"
+                              fill="#664E00"/>
+                    </svg>
+                    Get Premium
+                </a>
+
+                <div role="button" class="popup-home__profile-container" ng-if="session && !session.isAnonym"
+                     ng-click="main.ui.setUserListOpen()">
+                    <span class="popup-home__profile-icon">
+                        <img src="../assets/user-icon.svg" alt="">
+                        <svg ng-if="session.license ===2" class="popup-home__icon-profile-premium" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M7.96685 4.24199C8.18167 4.00829 8.31283 3.69646 8.31283 3.354C8.31283 2.62913 7.7252 2.0415 7.00033 2.0415C6.27545 2.0415 5.68783 2.62913 5.68783 3.354C5.68783 3.69646 5.81898 4.00829 6.03381 4.24199L5.21978 6.35845L3.79181 5.70937C3.79193 5.70204 3.79199 5.6947 3.79199 5.68734C3.79199 4.96246 3.20437 4.37484 2.47949 4.37484C1.75462 4.37484 1.16699 4.96246 1.16699 5.68734C1.16699 6.27465 1.55275 6.77187 2.08472 6.93943L2.56032 8.604L11.4403 8.60401L11.9159 6.93943C12.4479 6.77187 12.8337 6.27465 12.8337 5.68734C12.8337 4.96246 12.246 4.37484 11.5212 4.37484C10.7963 4.37484 10.2087 4.96246 10.2087 5.68734C10.2087 5.6947 10.2087 5.70204 10.2088 5.70938L8.78087 6.35845L7.96685 4.24199ZM11.1903 9.47901L2.81032 9.479L3.17066 10.7402C3.27799 11.1159 3.62133 11.3748 4.012 11.3748L9.98866 11.3748C10.3793 11.3748 10.7227 11.1159 10.83 10.7402L11.1903 9.47901Z" fill="#FFCA31"/>
+                        </svg>
+                    </span>
+                    <div class="popup-home__modal" ng-mouseover="main.ui.setUserListOpen(true)">
+                        <div class="popup-home__modal-item" ng-if="session.email">
+                            {{session.email}}
+                            <span class="popup-home__user-label"
+                                  ng-class="{'popup-home__user-label_premium': session.license===2}">
+                                {{session.license !==2 ? 'Free' : 'Premium'}}
+                            </span>
+                        </div>
+                        <a ng-click="main.ui.logout()" class="popup-home__modal-item popup-home__modal-item_logout">Log
+                            out</a>
+                    </div>
+                </div>
+
+                <a class="popup-home__profile-container" ng-if="!session || session.isAnonym" ng-click="main.ui.openAuthPage(); main.reporterGA4({
+                        event: gaFields.GAEvent.loginClick,
+                        category: gaFields.GACategory.Login,
+                        trigger: gaFields.GATrigger.headerIcon,
+                        interface: gaFields.GAInterface.miniWriter,
+                    })">
+                    <span class="popup-home__profile-icon popup-home__profile-icon_anonymous">
+                        <img src="../assets/user-icon-anonymous.svg" alt="">
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="popup-body">
+            <div class="settings" ng-class="{'settings_light' : main.ui.rephraseOpen}">
+                <div class="settings__container" ng-if="main.currentHost.indexOf('0000000000')===-1">
+                    <div
+                            class="settings__item enable-corrections"
+                            ng-class="{'settings__item_lighter' : !session || session.isAnonym}"
+                            ng-mouseenter="(!session || session.isAnonym) ? main.ui.signInTooltip(true) : main.ui.signInTooltip(false)"
+                            ng-mouseleave="main.ui.signInTooltip(false)"
+                    >
+                        <div class="popup-body-row-input">
+                            <span ginger-switch ng-value="main.isGingerEnabled"
+                                  ng-disabled="!main.isSiteSupported || !session || session.isAnonym"></span>
+                        </div>
+                        <div class="settings__tooltip" ng-if="main.showSignInToolbarForEnable">
+                            Register for free to enable/disable Ginger on specific websites
+                        </div>
+                        <div class="settings__label settings__label_corrections">
+                        <span ng-if="main.isSiteSupported">
+                            Enable corrections on <img class="popup-body-favicon" ng-if="main.faviconUrl"
+                                                       ng-src="{{main.faviconUrl}}"> <b>{{main.currentHost}}</b>
+                        </span>
+                            <span class="popup-body-not-supported" ng-if="!main.isSiteSupported">
+                                <span><b>{{main.currentHostName}}</b> not yet supported</span>
+
+                                <a class="popup-body-download-app" target="_blank"
+                                   ng-mouseenter="main.ui.openCloseTooltip(true)"
+                                   ng-mouseleave="main.ui.openCloseTooltip(false)"
+                                   href="{{config.urlBase}}/download?platform={{isMac ? 'Macintosh' : 'Windows'}}&utm_campaign=extension&utm_medium=&utm_source=link_miniwriter"
+                                >
+                                    Download Ginger for {{isMac ? 'Mac' : 'Windows'}}
+                                    <span class="popup-body-download-app-icon">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                             xmlns="http://www.w3.org/2000/svg">
+                                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                                  d="M9.16673 9.65483L9.16673 3.33333C9.16673 2.8731 9.53983 2.5 10.0001 2.5C10.4603 2.5 10.8334 2.8731 10.8334 3.33333V9.65483L11.9108 8.57741C12.2362 8.25197 12.7639 8.25197 13.0893 8.57741C13.4148 8.90285 13.4148 9.43048 13.0893 9.75592L10.6777 12.1675C10.3035 12.5418 9.69667 12.5418 9.32242 12.1675L6.91081 9.75592C6.58537 9.43048 6.58537 8.90285 6.91081 8.57741C7.23625 8.25198 7.76389 8.25198 8.08932 8.57741L9.16673 9.65483ZM4.36885 12.5249C4.81534 12.6365 5.08681 13.089 4.97519 13.5354L4.65958 14.7979C4.52809 15.3238 4.92589 15.8333 5.46803 15.8333H14.5321C15.0742 15.8333 15.472 15.3238 15.3406 14.7979L15.0249 13.5354C14.9133 13.089 15.1848 12.6365 15.6313 12.5249C16.0778 12.4133 16.5302 12.6847 16.6419 13.1312L16.9575 14.3937C17.3519 15.9715 16.1585 17.5 14.5321 17.5H5.46803C3.8416 17.5 2.64821 15.9715 3.04267 14.3937L3.35828 13.1312C3.46991 12.6847 3.92235 12.4133 4.36885 12.5249Z"
+                                                  fill="#1DA0B2"/>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="popup-body-download-toolbar" ng-if="main.showDownloadToolbar">
+                        After installing the app, all you have to do is to select any text and click <b>{{isMac ? 'Cmd'
+                        : 'Ctrl'}}+C+C</b> to check it.
+                    </div>
+                </div>
+
+                <div class="settings__item double-click"
+                     ng-class="{'settings__item_lighter' : !session || session.isAnonym}"
+                     ng-mouseenter="(!session || session.isAnonym) ? main.ui.signInTooltipForDblClick(true) : main.ui.signInTooltipForDblClick(false)"
+                     ng-mouseleave="main.ui.signInTooltipForDblClick(false)"
+                >
+                    <div class="popup-body-row-input">
+                        <span ginger-switch ng-disabled="!session || session.isAnonym"
+                              ng-value="main.settings.enableDefinitionsAndSynonyms"></span>
+                    </div>
+                    <div class="settings__label">
+                        Double-click for synonyms and definitions (all sites)
+                    </div>
+                    <div class="settings__tooltip"
+                         ng-if="main.showSignInToolbarForDblClick">
+                        Register for free to enable/disable synonyms and definitions
+                    </div>
+                </div>
+
+                <div class="dialect">
+                    <div class="dialect__label dialect__label_flag">
+                        <img ng-if="main.settings.dialect === 'indifferent'" src="../assets/us-uk-flag.svg" alt="">
+                        <img ng-if="main.settings.dialect === 'US'" src="../assets/us-flag.svg" alt="">
+                        <img ng-if="main.settings.dialect === 'UK'" src="../assets/uk-flag.svg" alt="">
+                    </div>
+                    <div class="dialect__select" ng-class="{'dialect__select_open':main.ui.dialectListOpen}"
+                         mouseaway="main.ui.setDialectListOpen(false)">
+                        <button class="dialect__select-button" ng-click="main.ui.setDialectListOpen()">
+                            <span class="dialect__label dialect__label_selected"
+                                  ng-if="main.settings.dialect !== 'indifferent'">English ({{main.settings.dialect}})</span>
+                            <span class="dialect__label"
+                                  ng-if="main.settings.dialect === 'indifferent'">Select English dialect preference</span>
+
+                            <svg class="dialect__chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                 viewBox="0 0 16 16" fill="none">
+                                <path d="M3.49284 6.42356C3.24392 6.17464 3.24392 5.77106 3.49284 5.52214C3.74176 5.27322 4.14535 5.27322 4.39427 5.52214C4.39458 5.52246 4.3949 5.52277 4.39521 5.52309L7.99996 9.12784L11.6057 5.52214C11.8546 5.27322 12.2582 5.27322 12.5071 5.52214C12.756 5.77106 12.756 6.17464 12.5071 6.42356L8.45067 10.48C8.20175 10.7289 7.79817 10.7289 7.54925 10.48L3.49284 6.42356Z"
+                                      fill="#108C9E"/>
+                            </svg>
+                        </button>
+                        <div class="dialect__modal" ng-mouseover="main.ui.setDialectListOpen(true)">
+                            <button class="dialect__item" ng-click="main.dialectChanged('UK')">
+                                English UK
+                            </button>
+                            <button class="dialect__item" ng-click="main.dialectChanged('US')">
+                                English US
+                            </button>
+                            <button class="dialect__item" ng-click="main.dialectChanged('indifferent')">
+                                Indifferent
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!--DomProg Premium banner-->
+            <div ng-if="main.premiumBanner.isShow"
+                 class="popup-body-row popup-body__premium-banner">
+
+                <span class="popup-body__premium-banner__close" ng-click="main.premiumBanner.hide()">✕</span>
+
+                <span class="popup-body__premium-banner__icon">
+                    <svg width="22" height="20" viewBox="0 0 22 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.886355 15.3004L0.88635 15.3004L0.885134 15.3025C0.647489 15.7235 0.5 16.1878 0.5 16.6799C0.5 17.4454 0.77155 18.1549 1.28171 18.675C1.79417 19.1974 2.51921 19.5 3.37008 19.5H18.6299C19.4808 19.5 20.2058 19.1974 20.7183 18.675C21.2285 18.1549 21.5 17.4454 21.5 16.6799C21.5 16.2063 21.3817 15.729 21.1215 15.2876L13.4795 1.93229C13.4794 1.93201 13.4792 1.93174 13.4791 1.93146C12.9461 0.993153 11.9666 0.5 11.0049 0.5C10.0345 0.5 9.05429 0.992268 8.52085 1.93161C8.52072 1.93184 8.5206 1.93207 8.52047 1.93229L0.886355 15.3004ZM10.718 11.8493L10.7179 11.8458L10.582 6.67658C10.582 6.6761 10.582 6.67563 10.582 6.67515C10.58 6.55751 10.6207 6.47894 10.6753 6.42717C10.7324 6.37288 10.8347 6.32092 10.9951 6.32092C11.2866 6.32092 11.421 6.49754 11.418 6.68474C11.418 6.68519 11.418 6.68564 11.418 6.68608L11.2821 11.8458H11.2821L11.282 11.8495C11.2788 12.0193 11.2331 12.0777 11.2173 12.0936C11.2032 12.1077 11.1538 12.1482 11.0049 12.1482C10.8459 12.1482 10.7952 12.1052 10.7818 12.0916C10.7658 12.0753 10.7212 12.0168 10.718 11.8493ZM11.0049 15.3336C10.6736 15.3336 10.4267 15.0679 10.4267 14.8162C10.4267 14.5492 10.67 14.2892 11.0049 14.2892C11.3556 14.2892 11.5928 14.5454 11.5928 14.8162C11.5928 15.0717 11.352 15.3336 11.0049 15.3336Z"
+                          fill="#E63939" stroke="white"/>
+                    </svg>
+                </span>
+
+                <div class="popup-body__premium-banner__text" ng-switch="session.falsePremium">
+                    <span ng-switch-when="1">
+                        We haven't received your payment in the past 90 days. Please purchase a new subscription of Ginger <strong>within 14 days</strong> to keep your premium benefits.
+                    </span>
+
+                    <span ng-switch-when="2">
+                        <strong>Your Ginger Premium subscription has expired.</strong> Please purchase a new subscription <strong>within 14 days</strong> to keep your premium benefits.
+                    </span>
+
+                    <span ng-switch-default>
+                        <strong>Your Ginger Premium subscription will be expiring soon.</strong> We have completely redesigned Ginger Writer and are certain you will enjoy the premium benefits we offer now, more than ever. We would like to thank you for being a loyal customer by offering you a special discount of 60% off our Premium plans. Please purchase a new subscription of Ginger <strong>within 14 days</strong> to keep your premium benefits.
+                    </span>
+
+                </div>
+
+                <div class="popup-body__premium-banner__button"
+                     ng-switch="session.falsePremium">
+
+
+                    <a target="_blank"
+                       ng-switch-when="3"
+                       href="{{config.urlBase}}/online_store/ginger_upgrade?cp=new-hp-store-topnav"
+                       ng-click="main.reportPremiumClicked()"
+                    >Purchase 60% off Premium</a>
+
+                    <a target="_blank"
+                       ng-switch-when="2"
+                       href="{{config.urlBase}}/online_store/ginger_upgrade?cp=new-hp-store-topnav"
+                       ng-click="main.reportPremiumClicked()"
+                    >Purchase new subscription</a>
+
+                    <a target="_blank"
+                       ng-switch-default
+                       href="{{config.urlBase}}/online_store/ginger_upgrade?cp=new-hp-store-topnav"
+                       ng-click="main.reportPremiumClicked()"
+                    >Purchase new subscription</a>
+                </div>
+
+                <div class="popup-body__premium-banner__bottom-text">
+                    If you have any questions or believe you received this message in error, please
+                    <a target="_blank"
+                       href="{{config.urlBase}}/contactus"
+                    >contact us</a>.
+                </div>
+            </div>
+
+
+            <div class="popup-body-row" ng-class="{'rephrase' : main.ui.rephraseOpen}">
+                <div class="popup-body-editor-wrapper"
+                     ng-class="{'rephrase-open': main.ui.rephraseOpen, 'small': !main.ui.rephraseOpen && (!session || session.isAnonym || main.premiumBanner.isShow)}">
+                    <div class="popup-body-editor-clear" ng-if="!main.ui.rephraseOpen && main.ui.showCopyButton"
+                         ng-click="main.ui.clearText()">
+                        &#10005;
+                    </div>
+
+                    <div class="popup-body-editor-buttons">
+                        <a ng-click="main.ui.copyText()" ng-if="main.ui.showCopyButton"
+                           class="popup-body-editor-button copy">
+                            <span class="copy" ng-if="!main.ui.showCopySuccess"><i class="gingericon-duplicate"></i> Copy text</span>
+                            <span class="copied" ng-if="main.ui.showCopySuccess"><i class="gingericon-check"></i> Copied</span>
+                        </a>
+                    </div>
+                    <div ng-if="!main.ui.rephraseOpen" class="popup-body-floatingG" rel="noopener">
+                        <span></span>
+                    </div>
+
+                    <div ng-show="!main.ui.rephraseOpen"
+                         ginger-widget-mode="contenteditable"
+                         class="popup-body-editor"
+                         id="mini-writer"
+                         contenteditable="true"
+                         spellcheck="false"
+                         placeholder="Type, paste or select text from any website"></div>
+                    <div ng-show="main.ui.rephraseOpen"
+                         class="popup-body-editor rephrase"
+                         contenteditable="false"
+                         id="rephraser"
+                         spellcheck="false"
+                         placeholder="No sentences to rephrase..."></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="popup-rephrase" ng-if="main.ui.rephraseOpen">
+            <div class="popup-rephrase-header">
+                <h3>Rephrase</h3>
+                <div class="popup-rephrase-header-controls">
+                    <a ng-class="{'disabled': main.ui.previousDisabled}"
+                       ng-click="main.rephrase.step('backward')"><i
+                            class="gingericon-caret-left"></i>&nbsp; Previous</a><a
+                        ng-class="{'disabled': main.ui.nextDisabled}" ng-click="main.rephrase.step('forward')">Next
+                    &nbsp;<i class="gingericon-caret-right"></i></a><a ng-click="main.ui.closeRephrase()">Done</a>
+                </div>
+            </div>
+            <div class="popup-rephrase-body"
+                 ng-class="{'loading': main.rephrase.loading, 'limited' : main.rephrase.limited}">
+                <div class="popup-rephrase-body-limit" ng-if="main.rephrase.limited">
+                    <div class="popup-rephrase-body-limit-left">
+                        <div class="popup-rephrase-body-limit-title">
+                            Unlimited Rephrasing
+                        </div>
+                        <p>
+                            Inspiring alternatives to boost your<br>
+                            creativity, clarity and style.
+                        </p>
+                    </div>
+                    <a ng-click="main.reporterGA4({event: gaFields.GAEvent.premiumClick, category: gaFields.GACategory.Premium, trigger: gaFields.GATrigger.limitReachedRephrase, interface: gaFields.GAInterface.miniWriter})"
+                       href="{{config.urlBase}}/online_store/ginger_upgrade?cp=GingerExtension-LimitReachedRephrase-MiniWriter&autk={{main.session.token}}"
+                       target="_blank"
+                       class="popup-rephrase-body-limit-button">
+                        Go Premium
+                    </a>
+                </div>
+                <ul ng-if="main.rephrase.result.length">
+                    <li ng-repeat="result in main.rephrase.result" ng-click="main.rephrase.use($index)"
+                        ng-class="{'active':($index===main.rephrase.selectedIndex)}">
+                        <a class="popup-rephrase-body-element">
+                            <div class="popup-rephrase-body-element-fragments">
+                                <span ng-repeat="fragment in result.fragments"
+                                      ng-class="{'popup-rephrase-body-element-changed':fragment.changed}">{{fragment.text}}</span>
+                            </div>
+                            <div class="popup-rephrase-body-element-master">
+                                {{main.rephrase.masterPhrase}}
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+                <div class="popup-rephrase-body-empty"
+                     ng-if="!main.rephrase.result.length && !main.rephrase.loading">
+                    No alternatives found (text too short, too long or too complex)
+                </div>
+            </div>
+        </div>
+
+        <div class="popup-foot" ng-if="!main.ui.rephraseOpen">
+            <div class="popup-foot-row mute">
+                <div class="popup-body-counter" ng-if="!main.ui.rephraseOpen"
+                     ng-class="{'popup-body-counter-limited': main.charcount>main.charLimit}"
+                     id="popup-body-counter">
+                    <span>{{main.charcount || 0}}</span>/{{main.charLimit}} Characters
+                    <span class="popup-body-words">{{main.wordsCount}} Words</span></br>
+                    <span class="popup-body-counter-warning">Your text was partially checked.</span>
+                    <div ng-if="session.license !== undefined && session.license!==2"
+                         class="popup-body-counter-premium">
+                        <!-- GACall -->
+                        <a ng-click="main.reporterGA4({event: gaFields.GAEvent.premiumClick, category: gaFields.GACategory.Premium, trigger: gaFields.GATrigger.limitReachedText, interface: gaFields.GAInterface.miniWriter})"
+                           target="_blank"
+                           href="{{config.urlBase}}/online_store/ginger_upgrade?cp=GingerExtension-LimitReachedText-MiniWriter&autk={{session.token}}">Go
+                            Premium</a> to correct longer texts.
+                    </div>
+                </div>
+                <div class="popup-foot-buttons">
+                    <a ng-if="main.ui.showCopyButton"
+                       ng-mousedown="main.ui.openRephrase($event)"
+                       class="popup-body-editor-button rephrase"
+                       ng-class="{'rephrase_disabled': main.ui.rephraseDisabled}"
+                    >
+                        <span><img src="../assets/rephrase-new-white.svg" alt=""> Rephrase</span>
+                        <div class="popup-rephrase-tooltip" ng-if="main.ui.rephraseDisabled">
+                            AI-powered paraphrasing is available from 4 words
+                        </div>
+                    </a>
+                    <a class="popup-foot-button" ng-if="session && !session.isAnonym" title="Open writer"
+                       target="_blank" ng-click="main.ui.openBigWriter()" rel="noopener"><i
+                            class="gingericon-expand"></i></a>
+                </div>
+                <!--<a class="popup-foot-app" target="_blank" href="https://www.gingersoftware.com/myginger/apps"> <i class="gingericon-apps"></i> Ginger Apps</a>-->
+            </div>
+
+            <div ng-if="!session || session.isAnonym" class="popup-foot-row popup-foot-loggedout">
+                <div class="popup-foot-loggedout-left">
+                    Sign up <em>for free</em> to<br>
+                    unlock key features
+                </div>
+                <div class="popup-foot-loggedout-right">
+                    <ul>
+                        <li>
+                            Correct text as you type on any website
+                        </li>
+                        <li>
+                            Enable/Disable Ginger on preferred websites
+                        </li>
+                    </ul>
+                    <div class="popup-foot-loggedout-right-actions">
+                        <a ng-click="main.ui.openAuthPage('signUp')" class="btn">Sign up</a><span
+                            class="popup-foot-loggedout-right-actions-login">
+                        Already have an account?
+                        <a ng-click="main.ui.openAuthPage(); main.reporterGA4({
+                        event: gaFields.GAEvent.loginClick,
+                        category: gaFields.GACategory.Login,
+                        trigger: gaFields.GATrigger.banner,
+                        interface: gaFields.GAInterface.miniWriter,
+                    })">Log in</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="selection-popup" ng-if="main.ui.showSelectionPopup">
+            <!--<div class="selection-popup">-->
+            <div class="selection-popup-overlay" ng-click="main.rejectReplaceContentWithSelection()"></div>
+            <div class="selection-popup-body">
+                <b>Do you want to check the selected text for mistakes?</b>
+                <span>If you do so, you'll lose your current text.</span>
+                <button type="button" class="btn decline" ng-click="main.rejectReplaceContentWithSelection()">
+                    No
+                </button>
+                <button type="button" class="btn" ng-click="main.acceptReplaceContentWithSelection()">
+                    Yes
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

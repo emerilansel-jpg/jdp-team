@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "properties": {
+    "SuppressWelcomeTab": {
+      "type": "boolean",
+      "title": "Suppress Welcome Tab",
+      "description": "Prevents the welcome tab from opening on first install"
+    },
+    "SilentLoginEnabled": {
+      "type": "boolean",
+      "title": "Silent Login Enabled",
+      "description": "Enables silent authentication without user interaction"
+    },
+    "Domain": {
+      "type": "string",
+      "title": "Domain",
+      "description": "Your domain for authentication and authorization (e.g., company.com)",
+      "pattern": "^([a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,}$"
+    },
+    "CheckAuthIntervalHours": {
+      "type": "number",
+      "title": "Check Auth Interval",
+      "description": "Interval in hours for checking authentication status. Fractional values are allowed (e.g. 0.5 for 30 minutes, 0.1 for 6 minutes). Clamped by the extension to 0.1-24; bounds are not declared here because Chrome's managed-storage schema parser only accepts minimum/maximum on integer types and refuses to load the extension if they appear on a number."
+    },
+    "MinerVisibility": {
+      "type": "string",
+      "title": "Miner Visibility",
+      "description": "Controls extension UI visibility for background-capture users: 'full' (default), 'minimal', or 'headless'. Only honored when the user's JWT carries a background-capture product entitlement; otherwise ignored.",
+      "enum": ["full", "minimal", "headless"]
+    },
+    "pause_hours": {
+      "type": "array",
+      "title": "Pause Hours",
+      "description": "Background-capture pause durations offered to the user, in hours, matching the Enterprise Settings pause_hours field. Zero means indefinite. Timed values must be greater than zero and no more than 720 hours. Omit to hide pausing in minimal mode; the existing Options page retains its default choices. An empty array disables pausing everywhere. Invalid values are ignored; a non-empty array with no valid values is treated as omitted.",
+      "items": { "type": "number" }
+    },
+    "OptimizeCollectorAuthRecoveryEnabled": {
+      "type": "boolean",
+      "title": "Optimize Collector Auth Recovery Enabled",
+      "description": "Enables the rollout gate for on-demand and event-driven Optimize/DW collector auth recovery"
+    },
+    "OptimizeCollectorRefreshAwareRequestPathEnabled": {
+      "type": "boolean",
+      "title": "Optimize Collector Refresh-Aware Request Path Enabled",
+      "description": "Enables the rollout gate for refresh-aware Optimize/DW collector request paths"
+    },
+    "AllowedDomains": {
+      "type": "array",
+      "title": "Allowed Domains",
+      "description": "List of domains that users are allowed to authenticate to (e.g., [\"company.com\", \"subsidiary.com\"]). Users attempting to access workspaces with domains not in this list will be blocked and logged out immediately. An empty array will block all domains. Omit this field entirely to allow all domains.",
+      "items": {
+        "type": "string",
+        "pattern": "^([a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,}$"
+      }
+    }
+  }
+}

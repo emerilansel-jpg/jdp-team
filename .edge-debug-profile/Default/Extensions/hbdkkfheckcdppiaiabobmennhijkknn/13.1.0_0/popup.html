@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+<title>Open SEO Stats</title>
+<script type="text/javascript" src="jsr/lib/jquery-3.6.4.min.js"></script> 
+<script type="text/javascript" src="jsr/lib/jquery.lightbox_me.js"></script> 
+<script type="text/javascript" src="jsr/lib/bootstrap.bundle.min.js"></script> 
+<script type="text/javascript" src="jsr/public-chrome.js"></script> 
+<script type="text/javascript" src="jsr/config.js"></script> 
+<script type="text/javascript" src="jsr/check-sites.js"></script> 
+<script type="text/javascript" src="jsr/popup.js"></script> 
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+<link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<DIV id="whole">
+
+<div id="pop_history"></div>
+<div id="pop_donate"></div>
+<div id="pop_useraction"></div>
+<div id="pop_haveacode"></div>
+
+<!-- Title Area -->
+<div id="title">
+<table id="title_tbl">
+<tr>
+<td class="col_title1"><div id="title_logo"><a href="http://pagerank.chromefans.org/?ref=ext_pr" target=_blank title="Open SEO Stats"><img src="image/logo-64.png" class="icon_50" ALT="Open SEO Stats"></a></div></td>
+<td class="col_title2" id="title_info"></td>
+<td class="col_userbar ">
+<div id="navbar_items">
+  <ul class="navbar-nav navbar-align" id="title_userbar">
+    <!-- user menu -->
+  </ul>
+</div>
+</td>
+</tr>
+</table>
+</div>
+
+<!-- Main panel area -->
+<table id="mainpanel">
+<tr>
+<!-- Tab buttons -->
+<td id="mainmenu">
+
+<div id="div_tbl">
+<table id="tbl_btns">
+<tr id="btn_seostats"  class="active"><td class="hotline"></td><td class="img"><div id="img_seo" class="tab_icon"><svg xmlns="http://www.w3.org/2000/svg" width="1.25rem" height="1.25rem" fill="currentColor" class="bi bi-list-check" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M5 11.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5zM3.854 2.146a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708L2 3.293l1.146-1.147a.5.5 0 0 1 .708 0zm0 4a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708L2 7.293l1.146-1.147a.5.5 0 0 1 .708 0zm0 4a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 0 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0z"/></svg></div></td><td class="txt"><div id="lbl_seostats" ></div></td><td id="out1" class="out"></td></tr>
+<!-- <tr id="btn_traffic"   class="active"><td class="hotline"></td><td class="img"><div id="img_traffic"></div></td><td class="txt"><div id="lbl_traffic"></div></td><td id="out2" class="out"></td></tr> -->
+<tr id="btn_siteinfo"  class="active"><td class="hotline"></td><td class="img"><div id="img_site" class="tab_icon"><svg xmlns="http://www.w3.org/2000/svg" width="1.25rem" height="1.25rem" fill="currentColor" class="bi bi-house-up" viewBox="0 0 16 16"><path d="M7.293 1.5a1 1 0 0 1 1.414 0L11 3.793V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v3.293l2.354 2.353a.5.5 0 0 1-.708.708L8 2.207l-5 5V13.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 1 0 1h-4A1.5 1.5 0 0 1 2 13.5V8.207l-.646.647a.5.5 0 1 1-.708-.708L7.293 1.5Z"/><path d="M12.5 16a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm.354-5.854 1.5 1.5a.5.5 0 0 1-.708.708L13 11.707V14.5a.5.5 0 1 1-1 0v-2.793l-.646.647a.5.5 0 0 1-.708-.707l1.5-1.5a.5.5 0 0 1 .708 0Z"/></svg></div></td><td class="txt"><div id="lbl_siteinfo" ></div></td><td id="out2" class="out"></td></tr>
+<tr id="btn_pageinfo"  class="active"><td class="hotline"></td><td class="img"><div id="img_page" class="tab_icon"><svg xmlns="http://www.w3.org/2000/svg" width="1.25rem" height="1.25rem" fill="currentColor" class="bi bi-info-square" viewBox="0 0 16 16"><path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h12zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2z"/><path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533L8.93 6.588zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></div></td><td class="txt"><div id="lbl_pageinfo" ></div></td><td id="out3" class="out"></td></tr>
+<tr id="btn_links"  class="active"><td class="hotline"></td><td class="img"><div id="img_links" class="tab_icon"><svg xmlns="http://www.w3.org/2000/svg" width="1.25rem" height="1.25rem" fill="currentColor" class="bi bi-link-45deg" viewBox="0 0 16 16"><path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1.002 1.002 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4.018 4.018 0 0 1-.128-1.287z"/><path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243L6.586 4.672z"/></svg></div></td><td class="txt"><div id="lbl_links" ></div></td><td id="out4" class="out"></td></tr>
+<!-- <tr id="btn_pagespeed" class="active"><td class="hotline"></td><td class="img"><div id="img_speed"></div></td><td class="txt"><div id="lbl_pagespeed"></div></td><td id="out5" class="out"></td></tr> -->
+<tr id="btn_webtools"  class="active"><td class="hotline"></td><td class="img"><div id="img_tools" class="tab_icon"><svg xmlns="http://www.w3.org/2000/svg" width="1.25rem" height="1.25rem" fill="currentColor" class="bi bi-tools" viewBox="0 0 16 16"><path d="M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.27 3.27a.997.997 0 0 0 1.414 0l1.586-1.586a.997.997 0 0 0 0-1.414l-3.27-3.27a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3c0-.269-.035-.53-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814L1 0Zm9.646 10.646a.5.5 0 0 1 .708 0l2.914 2.915a.5.5 0 0 1-.707.707l-2.915-2.914a.5.5 0 0 1 0-.708ZM3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026L3 11Z"/></svg></div></td><td class="txt"><div id="lbl_webtools" ></div></td><td id="out5" class="out"></td></tr>
+<tr class="space"><td></td><td></td><td></td><td id="out6" class="out"></td></tr>
+<tr class="space"><td></td><td></td><td></td><td id="out7" class="out"></td></tr>
+<tr class="space"><td></td><td></td><td></td><td id="out8" class="out"></td></tr>
+<tr class="space"><td></td><td></td><td></td><td id="out9" class="out"></td></tr>
+</table>
+</div>
+
+<div id="tab_bottom">
+<!-- <div id="tab_space"><div id="space_out" class="shadow"></div></div> -->
+
+<table id="tbl_bottom">
+<tr id="btn_upgrade" class="upgrade"><td class="hotline"></td><td class="img"><div id="img_upgrade" class="tab_icon_up"><svg xmlns="http://www.w3.org/2000/svg" width="1.0rem" height="1.0rem" fill="currentColor" name="gg_award_star" viewBox="0 96 960 960"><path d="M481 1027 346 896H160V710L26 576l134-134V256h186l135-134 133 134h186v186l134 134-134 134v186H614l-133 131Zm0-452Zm0 368 107.917-107H740V685l109-109-109-109V316H589L481 207 371 316H220v151L111 576l109 109v151h150l111 107ZM363 746l117-71 117 71-31-133 104-90-137-11-53-126-53 126-137 11 104 90-31 133Z"/></svg></div></td><td class="txt_upgrade"><div id="lbl_upgrade" ></div></td><td id="out10" class="out"></td></tr>
+<tr id="btn_history" class="normal"><td class="hotline"></td><td class="img"><div id="img_history" class="tab_icon"><svg xmlns="http://www.w3.org/2000/svg" width="1.0rem" height="1.0rem" fill="currentColor" class="bi bi-arrow-repeat" viewBox="0 0 16 16"><path d="M11.534 7h3.932a.25.25 0 0 1 .192.41l-1.966 2.36a.25.25 0 0 1-.384 0l-1.966-2.36a.25.25 0 0 1 .192-.41zm-11 2h3.932a.25.25 0 0 0 .192-.41L2.692 6.23a.25.25 0 0 0-.384 0L.342 8.59A.25.25 0 0 0 .534 9z"/><path fill-rule="evenodd" d="M8 3c-1.552 0-2.94.707-3.857 1.818a.5.5 0 1 1-.771-.636A6.002 6.002 0 0 1 13.917 7H12.9A5.002 5.002 0 0 0 8 3zM3.1 9a5.002 5.002 0 0 0 8.757 2.182.5.5 0 1 1 .771.636A6.002 6.002 0 0 1 2.083 9H3.1z"/></svg></div></td><td class="txt"><div id="lbl_history" ></div></td><td id="out11" class="out"></td></tr>
+<tr id="btn_options" class="normal"><td class="hotline"></td><td class="img"><div id="img_options" class="tab_icon"><svg xmlns="http://www.w3.org/2000/svg" width="1.0rem" height="1.0rem" fill="currentColor" class="bi bi-gear" viewBox="0 0 16 16"><path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492zM5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0z"/><path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52l-.094-.319zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115l.094-.319z"/></svg></div></td><td class="txt"><div id="lbl_options" ></div></td><td id="out12" class="out"></td></tr>
+</table>
+</div>
+
+</td>
+
+<!-- Tab page -->
+<td id="tab_page">
+<div id="page_seostats"></div>
+<div id="page_siteinfo" class="noshow"></div>
+<div id="page_traffic" class="noshow"></div>
+<div id="page_pageinfo" class="noshow"></div>
+<div id="page_links" class="noshow"></div>
+<!-- <div id="page_pagespeed" class="noshow"></div> -->
+<div id="page_webtools" class="noshow"></div>
+</td>
+</tr></table>
+
+
+<!-- other resources -->
+<div id="other_res"></div>
+
+</body>
+</html>

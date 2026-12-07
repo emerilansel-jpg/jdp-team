@@ -1,0 +1,1 @@
+try{importScripts("/scripts/background-service-worker.js")}catch(s){console.error(s);}

@@ -1,0 +1,511 @@
+/* Preflight subset for AIPRM's own roots only (not [class*="AIPRM__"] - the watermark class is on shell messages), specificity 0 */
+:where(body.AIPRM__variant-unauth-mweb)
+  :where(
+    [id^='AIPRM'],
+    [id$='Modal'],
+    #templates-wrapper,
+    #language-select-wrapper,
+    #prompt-wrapper,
+    #includeMyProfileInfo,
+    #export-button,
+    #referral-button,
+    #AppName,
+    .save-prompt-button,
+    .AIPRM__watermarkToggle
+  ) {
+  &,
+  & :where(*) {
+    box-sizing: border-box;
+    border-width: 0;
+    border-style: solid;
+    border-color: #e5e7eb;
+  }
+
+  /* Headings take size and weight from AIPRM classes, as under the main app's preflight */
+  & :where(h1, h2, h3, h4, h5, h6) {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+
+  /* A named font keeps 1em (the generic monospace family alone shrinks it) */
+  & :where(code, kbd, samp, pre) {
+    font-family:
+      ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+      'Courier New', monospace;
+    font-size: 1em;
+  }
+
+  /* Text fields and selects without the browser look (checkboxes and radios keep it), full-opacity disabled selects, unpadded options */
+  &
+    :where(
+      select,
+      textarea,
+      input:is(
+        [type='text'],
+        [type='search'],
+        [type='url'],
+        [type='email'],
+        :not([type])
+      )
+    ) {
+    appearance: none;
+  }
+
+  /* Textareas resize vertically only, as on the merged web */
+  & :where(textarea) {
+    resize: vertical;
+  }
+
+  & :where(select:disabled) {
+    opacity: 1;
+  }
+
+  & :where(option) {
+    padding: 0;
+  }
+
+  /* Placeholders in the field's text color at half strength (the main app's are lighter than the browser's) */
+  & :where(input, textarea)::placeholder {
+    opacity: 1;
+    color: color-mix(in srgb, currentColor 50%, transparent);
+  }
+
+  &:where(button, input, optgroup, select, textarea),
+  & :where(button, input, optgroup, select, textarea) {
+    margin: 0;
+    color: inherit;
+    font-family: inherit;
+    font-size: 100%;
+    font-weight: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+  }
+
+  /* Select and text field padding comes from the form field base styles (loaded earlier, same specificity) */
+  &:where(button, optgroup, textarea),
+  & :where(button, optgroup, textarea) {
+    padding: 0;
+    line-height: inherit;
+  }
+
+  /* Same specificity as the shell's button rule (vertical-align: middle), loaded later */
+  &:is(button),
+  & button {
+    vertical-align: baseline;
+  }
+
+  &:where(
+    button,
+    input[type='button'],
+    input[type='reset'],
+    input[type='submit']
+  ),
+  &
+    :where(
+      button,
+      input[type='button'],
+      input[type='reset'],
+      input[type='submit']
+    ) {
+    appearance: button;
+    background-color: transparent;
+    background-image: none;
+  }
+
+  & :where(h1, h2, h3, h4, h5, h6, p, pre, blockquote, figure, dl, dd) {
+    margin: 0;
+  }
+
+  & :where(ol, ul, menu) {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  & :where(img, svg, video, canvas, audio, iframe, embed, object) {
+    display: block;
+    vertical-align: middle;
+  }
+}
+
+/* Shell elements are matched by AIPRM marker attributes (set from the remote config Runtime.Markers) or the current shell selector */
+
+/* Shell-specific component fixes */
+body.AIPRM__variant-unauth-mweb #AIPRM-NotificationContainer button {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  justify-content: center;
+}
+
+body.AIPRM__variant-unauth-mweb #AIPRM-NotificationMessage [role='alert'] {
+  min-width: min(480px, calc(100vw - 2rem)) !important;
+  max-width: calc(100vw - 2rem);
+  overflow-wrap: anywhere;
+}
+
+/* AIPRM outline icons under messages with the weight of the shell's filled icons next to them (about 1.75px at any size) */
+body.AIPRM__variant-unauth-mweb
+  :is(.AIPRM__watermarkToggle, .save-prompt-button)
+  svg[stroke-width] {
+  stroke-width: 1.75px;
+
+  & * {
+    vector-effect: non-scaling-stroke;
+  }
+}
+
+/* AIPRM sidebar links in the small-viewport drawer with the weight of the shell's larger drawer icons (rail links keep AIPRM's own weight, which matches the rail) */
+body.AIPRM__variant-unauth-mweb [AIPRM__drawer-link] svg[stroke-width] {
+  stroke-width: 2px;
+
+  & * {
+    vector-effect: non-scaling-stroke;
+  }
+}
+
+/* The shell's chrome layer passes clicks through on small viewports - not for AIPRM's sidebar icon and sidebar */
+body.AIPRM__variant-unauth-mweb :is(#AIPRM__sidebar-icon, #AIPRM__sidebar) {
+  pointer-events: auto;
+}
+
+/* Hosted in body (redesigned layout), where the shell leaves the page scrolled sideways - keep the open AIPRM sidebar in the viewport like the closed one */
+body.AIPRM__variant-unauth-mweb > #AIPRM__sidebar {
+  position: fixed;
+}
+
+/* The shell scrolls the document - keep the chat still while the AIPRM sidebar is open, so scrolling the sidebar does not scroll the chat too */
+html:has(
+  > body.AIPRM__variant-unauth-mweb #AIPRM__sidebar.AIPRM__translate-x-0
+) {
+  overflow: hidden;
+}
+
+/* The composer footer stacks above the pane holding the AIPRM sidebar - lower it while the sidebar is open */
+body.AIPRM__variant-unauth-mweb:has(#AIPRM__sidebar.AIPRM__translate-x-0)
+  :is([AIPRM__composer-footer], [data-octane-detail-footer]) {
+  z-index: 1;
+}
+
+/* Side sheets (e.g. map place details) open in the top layer, above any z-index - hide them while the sidebar is open, they come back when it closes (not modal sheets, which block the page) */
+body.AIPRM__variant-unauth-mweb:has(#AIPRM__sidebar.AIPRM__translate-x-0)
+  [AIPRM__side-sheet]:not(:modal) {
+  visibility: hidden;
+}
+
+/* AIPRM sidebar links with the metrics of the native sidebar items */
+body.AIPRM__variant-unauth-mweb
+  :is(
+    [AIPRM__sidebar-link],
+    [data-sidebar-scrollport] nav > a:not([data-octane-navigation-item])
+  ) {
+  gap: 6px;
+  margin-inline: 6px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: -0.2px;
+}
+
+/* The dictation overlay covers the whole composer - keep it on the prompt and toolbar rows below the AIPRM fields */
+body.AIPRM__variant-unauth-mweb
+  :is(
+    [AIPRM__composer-dictating] > [AIPRM__composer-dictation-bar],
+    form[data-mobile-composer][data-dictation-active]
+      > [data-composer-dictation-recording]
+  ) {
+  position: relative;
+  inset: auto;
+  grid-row: status / -1;
+  grid-column: 1 / -1;
+}
+
+/* The shell locks the composer to one row while dictating - keep the AIPRM rows inside it */
+body.AIPRM__variant-unauth-mweb [AIPRM__composer-dictating] {
+  height: auto;
+  max-height: none;
+}
+
+/* Keep Log in / Sign up clear of the AIPRM sidebar icon while it shows, 8px apart like the shell's buttons (the shell re-renders the header, so no added class) */
+body.AIPRM__variant-unauth-mweb:has(#AIPRM__sidebar-icon:not(.AIPRM__hidden))
+  :is([AIPRM__header-auth-actions], header [data-header-auth-actions]) {
+  margin-right: calc(5rem + 6px);
+  margin-left: calc(-5rem - 6px);
+}
+
+/* Long template hints stay on one line, as on the main app (the shell sizes the prompt to its placeholder) */
+body.AIPRM__variant-unauth-mweb
+  :is(
+    [AIPRM__composer-prompt],
+    form[data-mobile-composer] textarea[data-mobile-composer-prompt]
+  ):placeholder-shown {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Icon only in the collapsed desktop sidebar, like the native items (their labels are hidden) */
+body.AIPRM__variant-unauth-mweb
+  :is(
+    [AIPRM__sidebar-collapsed],
+    [data-desktop-sidebar-collapsed] aside[data-desktop-sidebar]
+  )
+  :is(
+    [AIPRM__sidebar-link],
+    [data-sidebar-scrollport] nav > a:not([data-octane-navigation-item])
+  ) {
+  justify-content: center;
+  gap: 0;
+  margin-inline: 4px;
+  padding-inline: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 0;
+}
+
+/* Same in the popover sidebar of small viewports */
+body.AIPRM__variant-unauth-mweb
+  :is(
+    [AIPRM__sidebar-popover-link],
+    aside:not([data-desktop-sidebar])
+      [data-sidebar-scrollport]
+      nav
+      > a:not([data-octane-navigation-item])
+  ) {
+  gap: 8px;
+  margin-inline: 0;
+  padding: 10px 0;
+  border-radius: 16px;
+  font-size: 16px;
+  letter-spacing: normal;
+}
+
+/* AIPRM links in the sidebar rail with the native item metrics, clipped to the content box: the collapsed rail shows the icon only, like the native items */
+body.AIPRM__variant-unauth-mweb [AIPRM__rail-link] {
+  gap: 6px;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.15px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: clip;
+  overflow-clip-margin: content-box;
+}
+
+/* Same in the sidebar drawer of small viewports, with its 24px icons */
+body.AIPRM__variant-unauth-mweb [AIPRM__drawer-link] {
+  gap: 12px;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 17px;
+  line-height: 24px;
+  letter-spacing: -0.15px;
+
+  & svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+}
+
+/* End the rail links above ChatGPT's login card, which overlays the rail bottom (240px as its own history list; the rail takes no clicks, so Log in stays clickable; the collapsed sidebar hides the card) */
+body.AIPRM__variant-unauth-mweb
+  [AIPRM__sidebar-rail]:not([data-desktop-sidebar-collapsed] *) {
+  padding-bottom: 240px;
+}
+
+/* AIPRM sidebar link icons at the native icon size */
+body.AIPRM__variant-unauth-mweb
+  :is(
+    [AIPRM__sidebar-link],
+    [data-sidebar-scrollport] nav > a:not([data-octane-navigation-item]),
+    [AIPRM__rail-link]
+  )
+  svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* "Save prompt as template" as an item of the user message menu on small viewports */
+body.AIPRM__variant-unauth-mweb
+  :is([AIPRM__message-menu], [data-user-message-actions]):popover-open
+  > .save-prompt-button {
+  order: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 8px 24px;
+  border-radius: 0;
+  color: inherit;
+  font-size: 17px;
+  line-height: 24px;
+  text-align: start;
+
+  & > span,
+  & svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  &::after {
+    content: attr(title);
+  }
+}
+
+/* The dashboard dock is a flex column - keep the privacy notice centered (its align-self targets the native grid) */
+body.AIPRM__variant-unauth-mweb
+  .AIPRM__anonymous-composer-dock
+  :is([AIPRM__privacy-notice], [data-privacy-positioner]) {
+  align-self: stretch;
+}
+
+/* The dashboard shares this native wrapper with the composer - only the composer keeps the 48rem limit */
+body.AIPRM__variant-unauth-mweb .AIPRM__anonymous-composer-positioner {
+  max-width: none;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+/* The landing heading may come before or after the composer - keep the dashboard first */
+body.AIPRM__variant-unauth-mweb
+  .AIPRM__anonymous-composer-positioner
+  #templates-wrapper {
+  order: -1;
+}
+
+/* Composer anchor: full width (the form's inline-size containment would collapse it) and sticky over the dashboard cards */
+body.AIPRM__variant-unauth-mweb
+  .AIPRM__anonymous-composer-positioner
+  > :is([AIPRM__scroll-anchor], [data-scroll-to-bottom-anchor]) {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  width: 100%;
+  max-width: 48rem;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+/* Home with the dashboard: the shell centers its composer layer - fill the page from the header down to the privacy notice (or the bottom without anchor positioning) and scroll */
+body.AIPRM__variant-unauth-mweb [AIPRM__dashboard-layer] {
+  display: block;
+  top: 4rem;
+  bottom: 0;
+  bottom: anchor(--AIPRM__privacy-notice top, 0px);
+  padding-bottom: 0;
+  transform: none;
+  overflow-y: auto;
+}
+
+body.AIPRM__variant-unauth-mweb [AIPRM__privacy-notice] {
+  anchor-name: --AIPRM__privacy-notice;
+}
+
+body.AIPRM__variant-unauth-mweb [AIPRM__dashboard-column] {
+  max-width: none;
+}
+
+/* Full layer height, so the composer stays at the bottom when few or no prompt templates are shown */
+body.AIPRM__variant-unauth-mweb
+  :is(
+    [AIPRM__dashboard-column],
+    [AIPRM__dashboard-column] > :has(> [AIPRM__composer-stack])
+  ) {
+  min-height: 100%;
+}
+
+/* Composer sticky over the dashboard cards, 48rem like the native column */
+body.AIPRM__variant-unauth-mweb [AIPRM__composer-stack] {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+/* The dashboard replaces the native prompt suggestions below the composer, like the examples on the main app */
+body.AIPRM__variant-unauth-mweb [AIPRM__composer-accessory] {
+  display: none;
+}
+
+/* Composer grid with AIPRM rows, keyed on attributes (the shell rewrites its class); toolbar row last for the Web search pill's grid-row -2 / -1 */
+body.AIPRM__variant-unauth-mweb
+  :is([AIPRM__composer], form[data-mobile-composer]) {
+  display: grid !important;
+  grid-template-areas:
+    'AIPRM__prompt AIPRM__prompt AIPRM__prompt'
+    'AIPRM__controls AIPRM__controls AIPRM__controls'
+    'AIPRM__variables AIPRM__variables AIPRM__variables'
+    'status status status'
+    'primary primary primary'
+    'leading footer trailing' !important;
+  grid-template-rows: auto auto auto auto auto auto !important;
+  overflow: visible !important;
+  z-index: 1;
+  /* Same as AIPRM__@container/thread, which would not survive the class rewrite */
+  container-type: inline-size;
+  container-name: thread;
+}
+
+body.AIPRM__variant-unauth-mweb
+  :is([AIPRM__composer], form[data-mobile-composer])
+  :is(
+    [AIPRM__composer-wrap],
+    [data-composer-wrap-outer],
+    [data-composer-wrap-inner]
+  ) {
+  display: contents !important;
+}
+
+body.AIPRM__variant-unauth-mweb
+  :is([AIPRM__composer], form[data-mobile-composer])
+  > #prompt-wrapper {
+  grid-area: AIPRM__prompt;
+}
+
+body.AIPRM__variant-unauth-mweb
+  :is([AIPRM__composer], form[data-mobile-composer])
+  > #language-select-wrapper {
+  grid-area: AIPRM__controls;
+  width: 100%;
+  margin-left: 0;
+  margin-bottom: 0;
+  padding-right: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+body.AIPRM__variant-unauth-mweb
+  :is([AIPRM__composer], form[data-mobile-composer])
+  > #AIPRM__variable-wrapper {
+  grid-area: AIPRM__variables;
+}
+
+body.AIPRM__variant-unauth-mweb
+  :is([AIPRM__composer], form[data-mobile-composer])
+  :is([AIPRM__composer-primary], [data-mobile-composer-primary]) {
+  grid-area: primary;
+  min-height: 48px;
+}
+
+body.AIPRM__variant-unauth-mweb
+  :is([AIPRM__composer], form[data-mobile-composer])
+  > #AIPRM__PromptPanel {
+  right: auto;
+  bottom: calc(100% + 0.5rem);
+  left: 0;
+  width: 100%;
+  margin-left: 0 !important;
+}

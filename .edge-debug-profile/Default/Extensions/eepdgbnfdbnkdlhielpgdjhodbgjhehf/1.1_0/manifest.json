@@ -1,0 +1,22 @@
+{
+   "action": {
+      "default_popup": "popup.html",
+      "default_title": "Meta Tune - The SEO Title & Meta Editor"
+   },
+   "content_scripts": [ {
+      "js": [ "content.js" ],
+      "matches": [ "\u003Call_urls>" ]
+   } ],
+   "description": "Extract and edit page titles and meta descriptions with character length validation",
+   "icons": {
+      "128": "icon128.png",
+      "16": "icon16.png",
+      "48": "icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvqICVNtRd6ZK4qLWuYFYePxf83Ng322o5kfv6PQDnes+1kFmvEZMJ/2nEC8uppb/DDumFHbSU8i6yvwjyGNBDuajUK17PwJUGzEuf9SwlYrmrWxtoQL0S0J5BtB1kVe+FzqvYK8oGDAey0kklkBCg1WseCnzu5j66unhE4BzCrARNBK48kCadYYc/Se0IxbW6V6uHCV4D4QhBYRnnvWv5sTaHpBxzJrR7z3sbq3JNPd+OZNmgy7p6XLBW1crBVWb/geboAujT7lIVRgBwrC/S/lBrZVPtQSWtCa+OEVhsRNeTq+LZsCiNEAJ+MpNKUEn8Lyj0wxsN2O/nbjn9cwTVQIDAQAB",
+   "manifest_version": 3,
+   "name": "Meta Tune - The SEO Title & Meta Editor",
+   "permissions": [ "activeTab" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.1"
+}

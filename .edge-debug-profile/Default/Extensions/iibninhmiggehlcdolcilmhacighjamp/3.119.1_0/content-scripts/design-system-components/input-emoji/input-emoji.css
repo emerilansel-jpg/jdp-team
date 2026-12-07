@@ -1,0 +1,34 @@
+.input-emoji-button {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border: 1px solid var(--magical-gray-20);
+  background: var(--magical-gray-00);
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: var(--magical-font-size-large);
+  height: 36px;
+  width: 60px;
+  justify-content: space-between;
+}
+
+.input-emoji-button:hover {
+  cursor: pointer;
+  border: 1px solid var(--magical-gray-30);
+  box-shadow: -1px 1px 4px rgba(0, 0, 0, 0.15), -2px 2px 0px rgba(0, 0, 0, 0.1);
+
+}
+
+.input-emoji-button:active {
+  background: var(--magical-gray-10);
+  border: 1px solid var(--magical-gray-30);
+
+}
+
+.input-emoji-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}

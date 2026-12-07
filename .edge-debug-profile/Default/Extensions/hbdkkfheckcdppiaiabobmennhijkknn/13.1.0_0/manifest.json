@@ -1,0 +1,31 @@
+{
+   "action": {
+      "default_icon": "image/logo-19.png",
+      "default_popup": "popup.html",
+      "default_title": "Open SEO Stats(Formerly: PageRank Status)"
+   },
+   "background": {
+      "service_worker": "jsr/background_workder.js"
+   },
+   "default_locale": "en",
+   "description": "__MSG_Description__",
+   "host_permissions": [ "*://*/*" ],
+   "icons": {
+      "128": "image/logo-128.png",
+      "32": "image/logo-32.png",
+      "48": "image/logo-48.png",
+      "64": "image/logo-64.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDZR2cXVshOp879X/MzlTrSSlfOjqJ+/Lew1M8gdk9VHPGaVdbRXMjKwsnlrVVYY+iXFTo8tJfYxkEoc2pFimIkI87Kq+zxx9C7xzW44l1ZJO//nvJ+P7PkoGVpD3ZClAW2LT0NYbKzgSuKzM48NenmfKjdHDBzhs8YE2yNFNL0swIDAQAB",
+   "manifest_version": 3,
+   "name": "Open SEO Stats(Formerly: PageRank Status)",
+   "options_page": "options.html",
+   "permissions": [ "tabs", "scripting" ],
+   "short_name": "Open SEO Stats",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "13.1.0",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "frame-seostats.html", "frame-siteinfo.html", "frame-pageinfo.html", "frame-pagespeed.html", "frame-webtools.html", "profile.html", "profile_active.html", "profile_email_success.html", "profile_order_success.html", "jsr/content.js", "jsr/frame-siteinfo.js", "image/ext-detect.png" ]
+   } ]
+}

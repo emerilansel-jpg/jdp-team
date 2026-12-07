@@ -1,0 +1,1 @@
+import{f as i}from"./chunk-mgcl-ZOUFQSC2.js";import{h as t}from"./chunk-mgcl-QYF7MKSN.js";function r(e){let o=new i().discoverWithLocalHeuristicLabels(e);return t(o)}async function*d(e){yield*new i().discoverWithAIScreenshotLabels(e)}export{r as a,d as b};

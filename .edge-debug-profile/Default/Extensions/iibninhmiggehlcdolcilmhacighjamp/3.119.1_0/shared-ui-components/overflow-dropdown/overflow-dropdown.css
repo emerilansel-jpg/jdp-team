@@ -1,0 +1,111 @@
+.dropdown-header {
+  height: 24px;
+  font-weight: bold;
+  padding: 2px 8px;
+  color: var(--magical-gray-80);
+  margin-bottom: 4px;
+}
+
+.dropdown-menu .dropdown-item {
+  display: flex;
+  padding: 0;
+}
+
+.dropdown-menu .dropdown-item,
+.dropdown-menu .dropdown-divider {
+  margin: 0 0 4px 0;
+}
+
+.dropdown-menu .dropdown-item:last-child {
+  margin: 0;
+}
+
+.right-icon {
+  margin-left: 8px;
+  fill: currentColor;
+  display: flex;
+  align-items: center;
+}
+
+.dropdown .dropdown-toggle {
+  border-radius: 24px;
+  height: 24px;
+  align-items: center;
+  padding: 3px;
+  margin: 0;
+}
+
+.dropdown .dropdown-toggle:not(:hover):not(:focus) {
+  color: var(--magical-gray-80);
+}
+
+.dropdown .dropdown-toggle > svg {
+  height: 16px;
+  width: 16px;
+}
+
+.dropdown-item > div {
+  display: flex;
+  width: 100%;
+  padding: 4px 4px;
+  clear: both;
+  font-weight: 400;
+  text-align: inherit;
+  white-space: nowrap;
+  background-color: transparent;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 4px;
+}
+
+.dropdown .custom-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 4px;
+}
+
+.dropdown-item span {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.has-hover-content > .hover-content,
+.has-hover-content:hover > :not(.hover-content) {
+  display: none;
+}
+
+.has-hover-content:hover > .hover-content {
+  display: flex;
+}
+
+.dropdown-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-unchecked {
+  color: var(--magical-gray-80);
+}
+
+.item-checked {
+  color: var(--magical-primary-60);
+}
+
+.dropdown-item--danger .dropdown-content {
+  color: var(--magical-red-60);
+  font-weight: bold;
+}
+
+.dropdown-item--danger svg {
+  fill: var(--magical-red-60);
+}
+
+.dropdown-item--danger:is(button, a):is(.tertiary, .tertiary-muted):is(:focus, :hover:not(:disabled)) {
+  background-color: var(--magical-red-10)
+}
+
+.dropdown-item--danger:is(button, a):is(.tertiary, .tertiary-muted):hover:active {
+  background-color: var(--magical-red-20);
+}

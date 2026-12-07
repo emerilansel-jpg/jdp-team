@@ -1,0 +1,1291 @@
+{
+   "about_changelog": {
+      "message": "Ver historial de cambios"
+   },
+   "about_donate": {
+      "message": "Invítame a un café"
+   },
+   "about_eyebrow": {
+      "message": "Una nota del desarrollador · desde 2011"
+   },
+   "about_featMarksDesc": {
+      "message": "Iniciales opcionales mostradas antes del nombre de cada motor."
+   },
+   "about_featMarksTitle": {
+      "message": "Chips de marca de 2 letras"
+   },
+   "about_featReplaceDesc": {
+      "message": "Buscar/reemplazar + transformaciones regex antes de buscar."
+   },
+   "about_featReplaceTitle": {
+      "message": "Reemplazo de texto"
+   },
+   "about_featSidePanelDesc": {
+      "message": "Panel acoplado siempre activo con buscar en todas partes."
+   },
+   "about_featSidePanelTitle": {
+      "message": "Panel lateral"
+   },
+   "about_featSyncDesc": {
+      "message": "Sincronización nativa del navegador; nunca pasa por nuestros servidores."
+   },
+   "about_featSyncTitle": {
+      "message": "Sincronización entre navegadores"
+   },
+   "about_footerTagline": {
+      "message": "hecho con paciencia sostenida"
+   },
+   "about_p1": {
+      "message": "¡Hola! Durante más de una década, he mantenido esta extensión gratuita y funcionando con puro amor por la programación. Un pequeño gesto de aprecio (¡como un café!) le daría un gran impulso a este desarrollador aficionado. 🥸☕️🙌💻"
+   },
+   "about_p2": {
+      "message": "Creé esta extensión en 2011 para ayudarme a buscar en la web de forma más eficiente usando solo el ratón. Era padre de un bebé y navegar por la web desde el sofá con una mano, mientras sostenía a mi bebé con el otro brazo, era muy lento y complicado. Busqué algo que me ayudara y no encontré nada. Así que creé esta extensión."
+   },
+   "about_p3": {
+      "message": "v3 es una reescritura completa, desde cero — me llevó mucho más tiempo del que me gustaría admitir. Elimina un montón de errores antiguos y por fin trae lo que llevas pidiendo: carpetas anidadas, varios conjuntos y las bases para la sincronización y un panel lateral."
+   },
+   "about_p5": {
+      "message": "Este es el único cambio de verdad en esta historia: a partir de v3.1 introduzco Pro. Es así como el proyecto por fin se paga su propio café — los servidores de los que dependen la sincronización y el panel lateral, más el mantenimiento constante que exige cada actualización del navegador. El plan gratuito conserva todo lo que hace hoy, y tus motores y tus datos siguen siendo tuyos — nunca se vende nada. Cuando los datos de uso están activados, la extensión informa a Google Analytics (Google): el dominio del motor de búsqueda que usaste — solo el host, como duckduckgo.com, nunca tu consulta, el texto seleccionado, la dirección completa ni el nombre del motor (y un host privado o de intranet puede por sí mismo revelar un servicio interno); un recuento de qué acciones ocurrieron — una búsqueda, abrir la página de configuración, el panel o la ventana emergente, o añadir un motor del catálogo (que también registra qué entrada de nuestro catálogo era); el idioma de tu navegador; en qué familia de navegadores se ejecuta (Chrome, Firefox o Edge), la versión de la extensión y tu plan (gratuito o Pro); y un identificador aleatorio persistente guardado en tu dispositivo, junto con un id de sesión, que enlazan esos eventos entre reinicios y sesiones. Nunca incluye qué buscas ni los sitios que visitas — pero como ese identificador es persistente, estos son datos seudónimos, no anónimos. Y si no quieres o no necesitas Pro, siempre puedes invitarme a un café — de verdad ayuda a mantener esto en marcha. ☕️"
+   },
+   "about_title": {
+      "message": "Acerca de esta extensión"
+   },
+   "about_v31Title": {
+      "message": "Lo que trae v3.1"
+   },
+   "advanced_eyebrow": {
+      "message": "Comportamiento global"
+   },
+   "advanced_groupNewTab": {
+      "message": "Comportamiento de nueva pestaña"
+   },
+   "advanced_groupReliability": {
+      "message": "Fiabilidad"
+   },
+   "advanced_groupRightClick": {
+      "message": "Menú del clic derecho"
+   },
+   "advanced_proPreviewNote": {
+      "message": "Gratis en v3.0 como vista previa — pasa a ser Pro en v3.1."
+   },
+   "advanced_sub": {
+      "message": "Valores predeterminados que se aplican a todos los motores de todos los conjuntos."
+   },
+   "background_openOnNewTab": {
+      "message": "Abrir resultados en nueva pestaña"
+   },
+   "background_options": {
+      "message": "Opciones"
+   },
+   "background_searchEverywhere": {
+      "message": "Buscar en Todas Partes"
+   },
+   "background_searchStringOn": {
+      "message": "Buscar '%s' con "
+   },
+   "background_selectActiveSet": {
+      "message": "Seleccionar conjunto activo"
+   },
+   "catalog_addSelected": {
+      "message": "Añadir seleccionados"
+   },
+   "catalog_addedMessageMany": {
+      "message": "%s motores añadidos al conjunto"
+   },
+   "catalog_addedMessageOne": {
+      "message": "1 motor añadido al conjunto"
+   },
+   "catalog_addedTitle": {
+      "message": "Motores añadidos"
+   },
+   "catalog_alreadyAdded": {
+      "message": "Ya añadido"
+   },
+   "catalog_browseButton": {
+      "message": "Explorar catálogo"
+   },
+   "catalog_colName": {
+      "message": "Nombre"
+   },
+   "catalog_featured": {
+      "message": "Destacado"
+   },
+   "catalog_filterLanguage": {
+      "message": "Idioma"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "Filtrar por nombre o URL"
+   },
+   "catalog_filterType": {
+      "message": "Tipo"
+   },
+   "catalog_loadError": {
+      "message": "Error al cargar el catálogo"
+   },
+   "catalog_loading": {
+      "message": "Cargando catálogo…"
+   },
+   "catalog_noResults": {
+      "message": "Ningún motor coincide con tus filtros."
+   },
+   "catalog_presetCount": {
+      "message": "%s motores"
+   },
+   "catalog_selectedCount": {
+      "message": "%s seleccionados"
+   },
+   "catalog_title": {
+      "message": "Explorar catálogo"
+   },
+   "common_active": {
+      "message": "Activo"
+   },
+   "common_cancel": {
+      "message": "Cancelar"
+   },
+   "common_confirm": {
+      "message": "Confirmar"
+   },
+   "common_delete": {
+      "message": "Eliminar"
+   },
+   "common_enterKey": {
+      "message": "Intro"
+   },
+   "common_name": {
+      "message": "Nombre"
+   },
+   "common_ok": {
+      "message": "Aceptar"
+   },
+   "common_preview": {
+      "message": "Vista previa"
+   },
+   "common_save": {
+      "message": "Guardar"
+   },
+   "common_searchEngines": {
+      "message": "Motores de búsqueda"
+   },
+   "common_setIsEmpty": {
+      "message": "El conjunto está vacío"
+   },
+   "common_unknownError": {
+      "message": "Error desconocido"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "Arrastre de %s cancelado."
+   },
+   "dnd_dropFailed": {
+      "message": "No se pudo mover %s."
+   },
+   "dnd_dropped": {
+      "message": "%s soltado."
+   },
+   "dnd_droppedInto": {
+      "message": "%s movido dentro de %s."
+   },
+   "dnd_instructions": {
+      "message": "Para tomar un motor o una carpeta, pulsa espacio o intro sobre su asa de arrastre. Usa las flechas arriba y abajo para elegir la posición, y las flechas izquierda y derecha para cambiar el nivel de anidación. Pulsa espacio o intro de nuevo para soltar, o escape para cancelar."
+   },
+   "dnd_overInto": {
+      "message": "Posición %s dentro de %s."
+   },
+   "dnd_overRoot": {
+      "message": "Posición %s en el nivel superior."
+   },
+   "dnd_pickedUp": {
+      "message": "Arrastrando %s."
+   },
+   "dnd_roleDescription": {
+      "message": "arrastrable"
+   },
+   "engineList_dropInside": {
+      "message": "Soltar dentro →"
+   },
+   "engineList_emptyFolder": {
+      "message": "Carpeta vacía. Usa el menú ⋯ para añadir un motor."
+   },
+   "engineList_emptyTopLevel": {
+      "message": "Aún no hay motores. Usa los botones de arriba o abajo para añadir uno."
+   },
+   "engineList_maxDepthReached": {
+      "message": "Profundidad máxima de carpetas alcanzada"
+   },
+   "error_boundaryBody": {
+      "message": "La página encontró un error inesperado. Recarga para continuar — tu configuración guardada está a salvo."
+   },
+   "error_boundaryReload": {
+      "message": "Recargar"
+   },
+   "error_boundaryTitle": {
+      "message": "Algo salió mal"
+   },
+   "error_genericTitle": {
+      "message": "Error"
+   },
+   "error_retry": {
+      "message": "Reintentar"
+   },
+   "error_validationTitle": {
+      "message": "Error de validación"
+   },
+   "extDescription": {
+      "message": "Selecciona texto, clic derecho, busca — en los motores que elijas. Agrúpalos, cambia de conjunto o lánzalos todos a la vez."
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "Arrastrar carpeta para reordenar"
+   },
+   "group_folderActions": {
+      "message": "Acciones de carpeta"
+   },
+   "help_createUrlIntro": {
+      "message": "Para crear una URL de búsqueda, sigue estos pasos:"
+   },
+   "help_createUrlOutro": {
+      "message": "Ahora, cuando uses esto en tus búsquedas, \"%s\" se reemplazará dinámicamente con el texto que hayas resaltado y elegido buscar."
+   },
+   "help_createUrlStep1": {
+      "message": "Visita tu motor de búsqueda o sitio web preferido donde deseas realizar búsquedas."
+   },
+   "help_createUrlStep2": {
+      "message": "En la barra de búsqueda, introduce el término \"TESTSEARCH\" e inicia la búsqueda."
+   },
+   "help_createUrlStep3": {
+      "message": "Cuando carguen los resultados, copia la URL de la barra de direcciones de tu navegador. Debe contener \"TESTSEARCH\" dentro de ella."
+   },
+   "help_createUrlStep4": {
+      "message": "Reemplaza \"TESTSEARCH\" en la URL por \"%s\". Este marcador se sustituirá con tus términos de búsqueda reales cuando uses el motor."
+   },
+   "help_createUrlStep5": {
+      "message": "Pega esta URL modificada en la configuración del motor de búsqueda donde dice \"URL de búsqueda\"."
+   },
+   "help_createUrlStep6": {
+      "message": "Asigna un nombre a este motor de búsqueda que te ayude a identificarlo en el menú."
+   },
+   "help_createUrlTitle": {
+      "message": "¿Cómo crear una URL de búsqueda?"
+   },
+   "help_exampleCopied": {
+      "message": "copiaste"
+   },
+   "help_exampleLabel": {
+      "message": "Ejemplo"
+   },
+   "help_exampleSaved": {
+      "message": "guardas"
+   },
+   "help_eyebrow": {
+      "message": "Hazlo bien"
+   },
+   "help_howToHeadline": {
+      "message": "Encuentra el marcador. Reemplázalo con"
+   },
+   "help_permAlarms": {
+      "message": "Alarmas"
+   },
+   "help_permClipboard": {
+      "message": "Portapapeles (solo Firefox)"
+   },
+   "help_permContextMenus": {
+      "message": "Menús contextuales"
+   },
+   "help_permHostPermissions": {
+      "message": "Permisos de host"
+   },
+   "help_permStorage": {
+      "message": "Almacenamiento"
+   },
+   "help_permissionsIntro": {
+      "message": "Esta extensión requiere los siguientes permisos para funcionar:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "Puedes leer más sobre los permisos siguiendo"
+   },
+   "help_permissionsThisLink": {
+      "message": "este enlace."
+   },
+   "help_permissionsTitle": {
+      "message": "Entender los permisos"
+   },
+   "help_sub": {
+      "message": "Toda la extensión gira en torno a un truco: una URL de búsqueda con un marcador. Una vez que creas una, todo lo demás encaja."
+   },
+   "help_title": {
+      "message": "Ayuda"
+   },
+   "importExport_backupDescription": {
+      "message": "Creamos una copia local antes de cada importación."
+   },
+   "importExport_backupSavedAt": {
+      "message": "Última copia"
+   },
+   "importExport_backupTitle": {
+      "message": "Copia de seguridad y restaurar"
+   },
+   "importExport_copied": {
+      "message": "JSON copiado al portapapeles"
+   },
+   "importExport_copyFailed": {
+      "message": "No se pudo copiar al portapapeles"
+   },
+   "importExport_copyJson": {
+      "message": "Copiar JSON"
+   },
+   "importExport_description": {
+      "message": "Descarga tu configuración o importa un archivo JSON. Detectamos automáticamente formato legado o nuevo."
+   },
+   "importExport_downloadBackup": {
+      "message": "Descargar copia"
+   },
+   "importExport_downloadJson": {
+      "message": "Descargar JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "Guarda una copia de tu configuración v3 actual."
+   },
+   "importExport_exportTitle": {
+      "message": "Exportar configuración"
+   },
+   "importExport_eyebrow": {
+      "message": "Mueve tus datos"
+   },
+   "importExport_fileReadFailed": {
+      "message": "No se pudo leer el archivo seleccionado."
+   },
+   "importExport_fileTooLarge": {
+      "message": "Ese archivo es demasiado grande para ser una exportación de configuración (máx. 5 MB)."
+   },
+   "importExport_fixErrors": {
+      "message": "Corrige los errores de validación e inténtalo de nuevo."
+   },
+   "importExport_fixInEditor": {
+      "message": "Corrige los problemas en tu archivo y vuelve a intentarlo."
+   },
+   "importExport_formatLegacy": {
+      "message": "Formato legado (v2.x)"
+   },
+   "importExport_formatNew": {
+      "message": "Nuevo formato v3"
+   },
+   "importExport_importButton": {
+      "message": "Validar e importar"
+   },
+   "importExport_importDescription": {
+      "message": "Pega o sube JSON. Las exportaciones v2 se convierten automáticamente."
+   },
+   "importExport_importFailed": {
+      "message": "La importación falló — tu configuración actual no se modificó."
+   },
+   "importExport_importSuccess": {
+      "message": "Importación completada. Se actualizó la configuración."
+   },
+   "importExport_importTitle": {
+      "message": "Importar configuración"
+   },
+   "importExport_invalidJson": {
+      "message": "No se pudo parsear el JSON. Revisa la sintaxis."
+   },
+   "importExport_noBackup": {
+      "message": "Aún no hay copia de seguridad"
+   },
+   "importExport_problemTitle": {
+      "message": "Acción requerida"
+   },
+   "importExport_restoreBackup": {
+      "message": "Restaurar copia"
+   },
+   "importExport_restoreFailed": {
+      "message": "No se pudo restaurar la copia. El archivo es inválido."
+   },
+   "importExport_restoreSuccess": {
+      "message": "Copia de seguridad restaurada."
+   },
+   "importExport_successTitle": {
+      "message": "Todo correcto"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "Pega aquí el JSON de configuración"
+   },
+   "importExport_title": {
+      "message": "Importar y exportar ajustes"
+   },
+   "importExport_unknownFormat": {
+      "message": "Formato desconocido. Se espera formato v3 con sets o formato legado con searchEngines."
+   },
+   "importExport_uploadJson": {
+      "message": "Subir archivo JSON"
+   },
+   "importExport_validationErrors": {
+      "message": "Errores de validación"
+   },
+   "migration_failedBody": {
+      "message": "Tu configuración anterior está a salvo. Abre la configuración de la extensión para restaurarla."
+   },
+   "migration_failedTitle": {
+      "message": "Migración fallida"
+   },
+   "migration_successBody": {
+      "message": "Tu configuración se actualizó al nuevo formato."
+   },
+   "migration_successTitle": {
+      "message": "Migración completada"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "Tu configuración se actualizó, pero algunas entradas no se pudieron trasladar. Abre la configuración de la extensión para revisar lo omitido."
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "Migración completada — se omitieron algunos elementos"
+   },
+   "nav_about": {
+      "message": "Acerca de"
+   },
+   "nav_advancedSettings": {
+      "message": "Configuración avanzada"
+   },
+   "nav_colorSchemeDark": {
+      "message": "Oscuro"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "Esquema de color"
+   },
+   "nav_colorSchemeLight": {
+      "message": "Claro"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "Cambiar esquema de color (actual: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "Sistema"
+   },
+   "nav_copyrightLabel": {
+      "message": "Copyright"
+   },
+   "nav_feedbackLabel": {
+      "message": "Comentarios"
+   },
+   "nav_help": {
+      "message": "Ayuda"
+   },
+   "nav_importExportSettings": {
+      "message": "Importar y exportar configuración"
+   },
+   "nav_loadingColorScheme": {
+      "message": "Cargando selector de esquema de color"
+   },
+   "nav_migrationRecovery": {
+      "message": "¿Problemas al migrar a v3.0?"
+   },
+   "nav_proCardBody": {
+      "message": "El plan gratuito conserva todos tus datos."
+   },
+   "nav_proCardTitle": {
+      "message": "Pro llega en v3.1."
+   },
+   "nav_searchEngines": {
+      "message": "Motores de búsqueda"
+   },
+   "nav_searchSettings": {
+      "message": "Configuración de búsqueda..."
+   },
+   "nav_sectionCore": {
+      "message": "Principal"
+   },
+   "nav_sectionData": {
+      "message": "Datos y ayuda"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "Panel lateral"
+   },
+   "nav_sync": {
+      "message": "Sincronización"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "Sitio web de la extensión"
+   },
+   "options_addFolder": {
+      "message": "Añadir carpeta"
+   },
+   "options_addSearchEngine": {
+      "message": "Añadir Motor de Búsqueda"
+   },
+   "options_advancedOptions": {
+      "message": "Opciones Avanzadas"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 Transformación avanzada de texto"
+   },
+   "options_captureGroups": {
+      "message": "Grupos de Captura"
+   },
+   "options_clearSeparator": {
+      "message": "Limpiar separador"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "¿Estás seguro que deseas eliminar el grupo \"%s\"?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "¿Estás seguro que deseas eliminar el grupo \"%s\"?\nEsto también eliminará todos los elementos secundarios en este grupo."
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "¿Estás seguro que deseas eliminar \"%s\"?"
+   },
+   "options_deleteGroup": {
+      "message": "Eliminar grupo"
+   },
+   "options_deleteGroupTitle": {
+      "message": "Eliminar Grupo"
+   },
+   "options_deleteSearchEngine": {
+      "message": "Eliminar motor de búsqueda"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "Eliminar Motor de Búsqueda"
+   },
+   "options_editSearchEngine": {
+      "message": "Editar Motor de Búsqueda"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "Habilitar 'Buscar en todas partes'"
+   },
+   "options_enterName": {
+      "message": "Introduce un nombre"
+   },
+   "options_enterRegexPattern": {
+      "message": "Introduce un patrón de expresión regular"
+   },
+   "options_enterTextToTest": {
+      "message": "Introduce texto para probar contra la expresión regular"
+   },
+   "options_example": {
+      "message": "Ejemplo"
+   },
+   "options_findAndReplaceText": {
+      "message": "Buscar y reemplazar texto"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "Por favor, corrige los errores de sintaxis en tu expresión regular."
+   },
+   "options_focusNewTab": {
+      "message": "Enfocar nueva pestaña al abrir"
+   },
+   "options_focusNewTabDesc": {
+      "message": "Cuando está desactivado, los resultados se abren silenciosamente en segundo plano."
+   },
+   "options_from": {
+      "message": "de"
+   },
+   "options_howItOpens": {
+      "message": "Cómo se abre"
+   },
+   "options_incognitoMode": {
+      "message": "Modo incógnito"
+   },
+   "options_invalidRegex": {
+      "message": "Expresión regular inválida"
+   },
+   "options_invalidRegularExpression": {
+      "message": "Expresión Regular Inválida"
+   },
+   "options_keepAlive": {
+      "message": "Mantener el service worker activo"
+   },
+   "options_keepAliveDesc": {
+      "message": "Activado por defecto. Mantiene despierto el proceso en segundo plano de la extensión para que la primera búsqueda, justo después de que el navegador haya estado inactivo, funcione al primer clic. Desactivarlo puede hacer que ese primer clic se pierda — tendrías que volver a hacer clic — a cambio de un pequeño ahorro de energía en segundo plano."
+   },
+   "options_matchText": {
+      "message": "Texto a buscar"
+   },
+   "options_matchTextDescription": {
+      "message": "El texto o patrón a buscar en tu texto seleccionado."
+   },
+   "options_matchTextExample": {
+      "message": "Ejemplo"
+   },
+   "options_matchTextExampleResult": {
+      "message": "elimina [DRAFT] y cualquier espacio siguiente."
+   },
+   "options_matchTextRegexOff": {
+      "message": "Si Usar regex está desactivado, esto es una cadena de texto normal."
+   },
+   "options_matchTextRegexOn": {
+      "message": "Si Usar regex está activado, esto es una expresión regular."
+   },
+   "options_nameRequired": {
+      "message": "El nombre es obligatorio"
+   },
+   "options_newTabPosition": {
+      "message": "Posición de la nueva pestaña:"
+   },
+   "options_openInIncognito": {
+      "message": "Abrir en incógnito"
+   },
+   "options_openIncognito": {
+      "message": "Incógnito"
+   },
+   "options_openIncognitoSub": {
+      "message": "Abre en una ventana privada. El navegador debe permitirlo."
+   },
+   "options_openNewWindow": {
+      "message": "Abrir resultados en una nueva ventana"
+   },
+   "options_openNewWindowDesc": {
+      "message": "Abre cada resultado en una ventana del navegador aparte en lugar de una pestaña. Tiene prioridad sobre las opciones de nueva pestaña anteriores."
+   },
+   "options_openNormal": {
+      "message": "Ventana normal"
+   },
+   "options_openNormalSub": {
+      "message": "Abre los resultados en tu ventana actual."
+   },
+   "options_openResultsInNewTab": {
+      "message": "Abrir resultados en nueva pestaña"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "Desactivado → los resultados reemplazan la pestaña actual."
+   },
+   "options_original": {
+      "message": "Original"
+   },
+   "options_pattern": {
+      "message": "Patrón"
+   },
+   "options_positionEnd": {
+      "message": "Final de la barra de pestañas"
+   },
+   "options_positionNext": {
+      "message": "Junto a la pestaña actual"
+   },
+   "options_positionStart": {
+      "message": "Inicio de la barra de pestañas"
+   },
+   "options_preview": {
+      "message": "Vista previa"
+   },
+   "options_regexNotSupported": {
+      "description": "Error bajo el campo Match text cuando una expresión no compila en el motor RE2",
+      "message": "Este patrón no es compatible con el motor de expresiones regulares de la extensión (RE2). Las retrorreferencias (\\1) y los lookarounds ((?=…), (?\u003C=…)) no están disponibles — con este patrón la búsqueda se ejecutaría sin el reemplazo."
+   },
+   "options_regularExpression": {
+      "message": "Expresión regular"
+   },
+   "options_renameGroup": {
+      "message": "Renombrar grupo"
+   },
+   "options_replaceWith": {
+      "message": "Reemplazar con"
+   },
+   "options_replaceWithDescription": {
+      "message": "Qué insertar en lugar de la coincidencia."
+   },
+   "options_replaceWithEmpty": {
+      "message": "Déjalo en blanco para eliminar completamente el texto coincidente."
+   },
+   "options_replaceWithGroups": {
+      "message": "Al usar regex, puedes usar $$1, $$2, etc. para referirte a grupos de captura."
+   },
+   "options_replacementText": {
+      "message": "Texto de reemplazo"
+   },
+   "options_result": {
+      "message": "Resultado"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "Te permite buscar con todos los motores del conjunto actual a la vez"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "Añade también una entrada 'Buscar en todas partes' dentro del submenú de cada carpeta."
+   },
+   "options_searchEverywhereItem": {
+      "message": "Mostrar el elemento 'Buscar en todas partes'"
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "Busca el texto seleccionado en todos los motores del conjunto activo a la vez. Activado por defecto en conjuntos con dos o más motores."
+   },
+   "options_searchEverywhereTitle": {
+      "message": "Buscar en Todas Partes"
+   },
+   "options_selectNewTab": {
+      "message": "Seleccionar nueva pestaña automáticamente"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "Mostrar 'Buscar en todas partes' para todos los grupos"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "Mostrar selector de conjuntos en el menú contextual"
+   },
+   "options_tabPositionEnd": {
+      "message": "Al final"
+   },
+   "options_tabPositionNext": {
+      "message": "Después de la pestaña actual"
+   },
+   "options_tabPositionPrevious": {
+      "message": "Antes de la pestaña actual"
+   },
+   "options_tabPositionStart": {
+      "message": "Al inicio"
+   },
+   "options_tabSettings": {
+      "message": "Configuración de Pestañas"
+   },
+   "options_tabSettingsDescription": {
+      "message": "Configura cómo se abren los resultados de búsqueda en las pestañas del navegador"
+   },
+   "options_tabSettingsTitle": {
+      "message": "Configuración de pestañas"
+   },
+   "options_testText": {
+      "message": "Texto de Prueba"
+   },
+   "options_textReplacement": {
+      "message": "Reemplazo de Texto"
+   },
+   "options_textToMatch": {
+      "message": "Texto a coincidir"
+   },
+   "options_transformationHelp": {
+      "message": "Ayuda de transformación"
+   },
+   "options_transformed": {
+      "message": "Transformado"
+   },
+   "options_updateRegex": {
+      "message": "Actualizar ExpReg"
+   },
+   "options_urlDescription": {
+      "message": "Usa %s como marcador para la consulta de búsqueda"
+   },
+   "options_urlPreviewLabel": {
+      "message": "Adónde va tu selección"
+   },
+   "options_urlRequired": {
+      "message": "La URL es obligatoria"
+   },
+   "options_urlValidOk": {
+      "message": "La URL se ve bien · contiene el marcador %s"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "Reemplazamos %s con un valor de muestra y el resultado no es una URL válida. Puedes guardarlo, pero la búsqueda podría fallar en tiempo de ejecución."
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "La URL no tiene el marcador %s, por lo que el término de búsqueda no tiene adónde ir. Puedes guardar este motor de todas formas, pero no buscará nada."
+   },
+   "options_urlWarningTitle": {
+      "message": "Esta URL podría no funcionar"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "Esta URL usa un esquema distinto de http o https. Por tu seguridad, se bloqueará al ejecutar la búsqueda."
+   },
+   "options_usePlusSign": {
+      "message": "Usar signo más para espacios"
+   },
+   "options_useRegex": {
+      "message": "Usar regex"
+   },
+   "options_useRegexDescription": {
+      "message": "Activa esto para permitir expresiones regulares en el Texto a buscar. Útil para coincidencias flexibles y extracción de partes de una cadena."
+   },
+   "options_useRegexForReplacement": {
+      "message": "Usar expresiones regulares para reemplazo"
+   },
+   "options_validateAndTestRegex": {
+      "message": "Validar y Probar ExpReg"
+   },
+   "options_validateRegex": {
+      "message": "Validar RegEx"
+   },
+   "options_wordSeparator": {
+      "message": "Separador de palabras"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "Carácter usado en lugar de espacios en la URL de búsqueda (p. ej. '+', '-', '_'). Déjalo en blanco para ninguno."
+   },
+   "options_wordSeparatorError": {
+      "message": "El separador de palabras debe ser un solo carácter"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "Error al añadir motor de búsqueda"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "Error al añadir carpeta"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "No se puede añadir carpeta"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "No se puede mover la carpeta"
+   },
+   "panel_discardChanges": {
+      "message": "Descartar cambios"
+   },
+   "panel_editing": {
+      "message": "Editando"
+   },
+   "panel_maxDepthReached": {
+      "message": "Profundidad máxima de anidamiento (%s) alcanzada"
+   },
+   "panel_newFolderName": {
+      "message": "Nueva carpeta"
+   },
+   "panel_parentNotFound": {
+      "message": "Carpeta padre no encontrada"
+   },
+   "panel_retrySave": {
+      "message": "Reintentar guardado"
+   },
+   "panel_saveErrorTitle": {
+      "message": "Error al guardar"
+   },
+   "panel_savedAt": {
+      "message": "guardado %s"
+   },
+   "panel_setNotFound": {
+      "message": "Conjunto no encontrado"
+   },
+   "popup_activeInMenu": {
+      "message": "Activo en el menú"
+   },
+   "popup_emptySetDisabled": {
+      "message": "Este conjunto está vacío — añade un motor para usarlo"
+   },
+   "popup_enginesSuffix": {
+      "message": "motores"
+   },
+   "popup_openSettings": {
+      "message": "Abrir configuración"
+   },
+   "popup_openSidepanel": {
+      "message": "Abrir panel lateral"
+   },
+   "popup_selectActiveSet": {
+      "message": "Seleccionar conjunto activo"
+   },
+   "popup_title": {
+      "message": "Búsqueda de Selección Simple"
+   },
+   "preview_appendedGlobal": {
+      "message": "Añadido · global"
+   },
+   "preview_eyebrow": {
+      "message": "Lo que mostrará el menú"
+   },
+   "preview_folders": {
+      "message": "carpetas"
+   },
+   "preview_inMenuNow": {
+      "message": "Ahora en el menú"
+   },
+   "preview_items": {
+      "message": "elementos"
+   },
+   "preview_notRealMenu": {
+      "message": "Vista previa · no es un menú real"
+   },
+   "preview_searchEverywhere": {
+      "message": "Buscar en todas partes"
+   },
+   "preview_switchSet": {
+      "message": "Cambiar conjunto activo"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · PREVIA"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · PRONTO"
+   },
+   "pro_learnMore": {
+      "message": "Descubre Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "Descartar"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "Tu configuración original está a salvo. Abre la recuperación para restaurarla."
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "La actualización a v3.0 no se completó"
+   },
+   "recovery_bannerOpen": {
+      "message": "Abrir recuperación"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "Tu configuración se actualizó, pero se omitieron algunos elementos. Abre la recuperación para revisarlos."
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "Se omitieron algunos elementos durante la actualización"
+   },
+   "recovery_contact": {
+      "message": "Contactar con soporte"
+   },
+   "recovery_description": {
+      "message": "Tu configuración original siempre se conserva a salvo. Si la actualización a v3.0 no trasladó todo, recupéralo aquí."
+   },
+   "recovery_downloadQuarantine": {
+      "message": "Descargar datos apartados"
+   },
+   "recovery_emptyBody": {
+      "message": "No hay nada que recuperar: o tu configuración ya se actualizó correctamente, o es una instalación nueva. Los datos originales nunca se eliminan."
+   },
+   "recovery_emptyTitle": {
+      "message": "No se encontraron datos anteriores"
+   },
+   "recovery_eyebrow": {
+      "message": "Recuperación"
+   },
+   "recovery_failedBody": {
+      "message": "No se pudo crear tu configuración de v3.0 a partir de tus datos anteriores, así que no se cambió nada. Tu configuración original se muestra abajo: sigue los pasos para recuperarla."
+   },
+   "recovery_failedReasonLabel": {
+      "message": "Detalles"
+   },
+   "recovery_failedTitle": {
+      "message": "La actualización a v3.0 no se completó"
+   },
+   "recovery_legacyBody": {
+      "message": "Esta es tu configuración original de v2, conservada tal cual. Cópiala o descárgala antes de recuperar, para tener siempre una copia de seguridad."
+   },
+   "recovery_legacyEmpty": {
+      "message": "Tu configuración original no tiene motores de búsqueda guardados."
+   },
+   "recovery_legacyTitle": {
+      "message": "Tu configuración original"
+   },
+   "recovery_openImport": {
+      "message": "Abrir Importar / Exportar"
+   },
+   "recovery_quarantineBody": {
+      "message": "Una configuración anterior de v3.0 parecía no válida y se apartó en lugar de eliminarla. Descárgala para revisarla o recuperarla."
+   },
+   "recovery_quarantineTitle": {
+      "message": "Se apartó una copia de tus datos de v3.0"
+   },
+   "recovery_quotaBody": {
+      "message": "Tu configuración original supera el espacio de almacenamiento que el navegador permite a esta extensión. No se pudo crear la v3.0 sin superar ese límite, así que no se cambió nada. Haz una copia de tus datos originales abajo y luego elimina algunos motores de búsqueda o grupos para quedar por debajo del límite antes de importar."
+   },
+   "recovery_quotaTitle": {
+      "message": "Tu configuración es demasiado grande para migrar"
+   },
+   "recovery_startFreshBody": {
+      "message": "Como último recurso, configura un par de motores desde cero, exporta el resultado y compáralo con tus datos originales de arriba para reconstruir el resto a mano."
+   },
+   "recovery_startFreshTitle": {
+      "message": "Empezar de cero y comparar"
+   },
+   "recovery_step1Body": {
+      "message": "Usa Copiar o Descargar arriba para guardar tus datos originales en un lugar seguro."
+   },
+   "recovery_step1Title": {
+      "message": "1 · Haz una copia de tu configuración original"
+   },
+   "recovery_step2Body": {
+      "message": "Abre Importar / Exportar y pega o sube tus datos originales para incorporarlos a v3.0."
+   },
+   "recovery_step2Title": {
+      "message": "2 · Prueba a importar"
+   },
+   "recovery_step3Body": {
+      "message": "Si la importación informa de problemas, el validador indica exactamente qué entradas hay que corregir antes de poder importarlas."
+   },
+   "recovery_step3Title": {
+      "message": "3 · Comprueba qué falló"
+   },
+   "recovery_step4Body": {
+      "message": "Envíanos tu configuración original a través del formulario de contacto y te ayudaremos a recuperarla."
+   },
+   "recovery_step4Title": {
+      "message": "4 · ¿Sigues atascado? Contáctanos"
+   },
+   "recovery_stepsTitle": {
+      "message": "Cómo recuperar"
+   },
+   "recovery_title": {
+      "message": "¿Problemas al migrar a v3.0?"
+   },
+   "recovery_warningsBody": {
+      "message": "Tu configuración se actualizó, pero estos elementos no se pudieron trasladar. Revísalos abajo: puedes volver a añadir lo que aún necesites."
+   },
+   "recovery_warningsTitle": {
+      "message": "Se omitieron algunos elementos durante la actualización"
+   },
+   "row_dragToReorder": {
+      "message": "Arrastrar para reordenar"
+   },
+   "row_engineActions": {
+      "message": "Acciones del motor"
+   },
+   "row_incognitoTitle": {
+      "message": "Se abre en incógnito"
+   },
+   "row_regexModeTitle": {
+      "message": "Modo regex activo"
+   },
+   "row_textReplacementTitle": {
+      "message": "Reemplazo de texto activo"
+   },
+   "save_error": {
+      "message": "Error al guardar"
+   },
+   "save_saved": {
+      "message": "Guardado"
+   },
+   "save_saving": {
+      "message": "Guardando…"
+   },
+   "save_unsaved": {
+      "message": "Sin guardar"
+   },
+   "searchEngines_eyebrow": {
+      "message": "Motores · tu lista"
+   },
+   "searchEngines_hidePreview": {
+      "message": "Ocultar vista previa"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "Este conjunto tiene %s motores. Considera dividirlos en conjuntos separados — tu menú del clic derecho se mantiene corto y cambias de conjunto desde la ventana emergente."
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "Son muchos motores"
+   },
+   "searchEngines_showPreview": {
+      "message": "Mostrar vista previa"
+   },
+   "searchEngines_sub": {
+      "message": "Crea la lista de destinos que aparece en el menú del clic derecho. Arrastra para reordenar y anida carpetas hasta 5 niveles de profundidad."
+   },
+   "searchEngines_togglePreview": {
+      "message": "Alternar vista previa"
+   },
+   "sets_activeSetTooltip": {
+      "message": "Este es el conjunto activo — es el que se carga en el menú contextual. Para cambiarlo, usa la ventana emergente o el selector de conjuntos del menú contextual."
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "No se puede eliminar el conjunto activo"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "No se puede eliminar el conjunto"
+   },
+   "sets_clearColor": {
+      "message": "Sin color"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "¿Estás seguro de que quieres eliminar el conjunto \"%s\"?"
+   },
+   "sets_createNewSet": {
+      "message": "Crear nuevo conjunto"
+   },
+   "sets_deleteSet": {
+      "message": "Eliminar conjunto"
+   },
+   "sets_deleteSetTitle": {
+      "message": "Eliminar conjunto"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "No puedes eliminar el conjunto activo. Por favor, cambia a otro conjunto primero."
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "No puedes eliminar el último conjunto restante."
+   },
+   "sets_eyebrow": {
+      "message": "Conjuntos"
+   },
+   "sets_inMenu": {
+      "message": "En el menú"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "Nombre del nuevo conjunto"
+   },
+   "sets_proLimitNote": {
+      "message": "Los planes gratuitos usan hasta 2 conjuntos a partir de v3.1 — tus conjuntos extra se conservan, en modo solo lectura."
+   },
+   "sets_renameSet": {
+      "message": "Renombrar conjunto"
+   },
+   "sets_seePro": {
+      "message": "Ver Pro"
+   },
+   "sets_setColor": {
+      "message": "Color del conjunto"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "Panel siempre activo"
+   },
+   "sidepanelPage_footnote": {
+      "message": "Los motores y conjuntos se gestionan en la página $ENGINES$ — el panel recoge los cambios según los haces.",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "Motores de búsqueda"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "Cómo funciona"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "El desplegable de arriba cambia entre los mismos conjuntos que usas en la ventana emergente."
+   },
+   "sidepanelPage_step1Title": {
+      "message": "Elige un conjunto"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "No hace falta seleccionar nada en la página — el panel busca lo que escribas."
+   },
+   "sidepanelPage_step2Title": {
+      "message": "Escribe tu búsqueda"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "Intro (o el botón de búsqueda) envía tu consulta a todos los motores del conjunto — cada uno se abre en su propia pestaña. Haz clic en un solo motor de la lista para buscar solo con ese."
+   },
+   "sidepanelPage_step3Title": {
+      "message": "Pulsa $KEY$ para buscar en todos",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Intro"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "Una superficie de búsqueda acoplada que vive junto a lo que estés leyendo."
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "Se abre en incógnito"
+   },
+   "sidepanel_previewBanner": {
+      "message": "Prueba gratuita hasta la v3.1"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "Modo regex activo"
+   },
+   "sidepanel_searchAll": {
+      "message": "Buscar en todo"
+   },
+   "sidepanel_searchHint": {
+      "message": "Pulsa Intro para buscar en todos los motores, o haz clic en uno abajo."
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "Buscar…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "Buscar con este motor"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "Reemplazo de texto activo"
+   },
+   "sync_bannerBody": {
+      "message": "La sincronización está disponible y actualmente desactivada para este dispositivo. Actívala para reflejar la configuración en otros dispositivos con sesión iniciada en tu navegador. Esta preferencia permanece local en este dispositivo."
+   },
+   "sync_bannerTitle": {
+      "message": "Sincronización del navegador disponible"
+   },
+   "sync_deviceCardBody": {
+      "message": "Cuando está activado, los guardados se envían a browser.storage.sync tras un breve retraso sin bloquear los guardados locales."
+   },
+   "sync_deviceCardTitle": {
+      "message": "Sincronizar este dispositivo"
+   },
+   "sync_howBody": {
+      "message": "La sincronización utiliza la sincronización de cuenta integrada de tu navegador. Los guardados locales ocurren primero (rebote de 500ms). Si la sincronización está activada, se ejecuta un envío separado ~5s después del último guardado y se vacía cuando esta pestaña queda oculta. La sincronización nunca bloquea los guardados locales y puede omitirse si la configuración supera el límite de almacenamiento del navegador."
+   },
+   "sync_howTitle": {
+      "message": "Cómo funciona"
+   },
+   "sync_intro": {
+      "message": "La sincronización almacena una copia comprimida de tu configuración en browser.storage.sync. El almacenamiento local sigue siendo la fuente de verdad; la sincronización es de mejor esfuerzo y opcional por dispositivo."
+   },
+   "sync_lastPush": {
+      "message": "Último envío $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "Último envío fallido: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "Tus motores, carpetas y conjuntos, reflejados en todos los navegadores donde inicies sesión — usando la sincronización de cuenta nativa de tu navegador. Sin servidores, sin sacrificar tu privacidad."
+   },
+   "sync_lockCta": {
+      "message": "Descubre Pro"
+   },
+   "sync_lockTitle": {
+      "message": "La sincronización llega con Pro en v3.1"
+   },
+   "sync_pushButton": {
+      "message": "Enviar a todos los dispositivos"
+   },
+   "sync_pushHint": {
+      "message": "Sobreescribe inmediatamente la copia sincronizada con la configuración de este dispositivo."
+   },
+   "sync_sizeLabel": {
+      "message": "Tamaño:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / límite $LIMIT$",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "Desactivada"
+   },
+   "sync_statusEnabled": {
+      "message": "Activada"
+   },
+   "sync_statusFailed": {
+      "message": "Último envío fallido"
+   },
+   "sync_statusLabel": {
+      "message": "Estado:"
+   },
+   "sync_statusPending": {
+      "message": "Pendiente"
+   },
+   "sync_statusTooLarge": {
+      "message": "Demasiado grande para sincronizar"
+   },
+   "sync_title": {
+      "message": "Sincronización"
+   },
+   "sync_toastSkippedBody": {
+      "message": "Configuración guardada. Sincronización omitida — la configuración es demasiado grande para la sincronización del navegador."
+   },
+   "sync_toastSkippedTitle": {
+      "message": "Sincronización omitida"
+   },
+   "sync_tooLargeHint": {
+      "message": "Tu configuración supera el límite de tamaño de sincronización. Elimina algunos motores o carpetas para reanudar la sincronización."
+   }
+}

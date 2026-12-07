@@ -1,0 +1,35 @@
+{
+   "action": {
+      "default_popup": "popup/popup.html",
+      "default_title": "Paced Email"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "js": [ "webcomponents-bundle.js", "content/index.js" ],
+      "matches": [ "\u003Call_urls>" ]
+   } ],
+   "content_security_policy": {
+      "extension_pages": "default-src 'self'; style-src 'self' 'unsafe-inline' https://www.paced.email/; connect-src 'self' https://www.paced.email/; img-src 'self' data: https://www.paced.email/ https://paced-email-production.s3.eu-west-1.amazonaws.com/ data:"
+   },
+   "description": "Temporary disposable emails by Paced Email. Temp mail with extra privacy and anonymous identity protection.",
+   "icons": {
+      "128": "icons/icon_128.png",
+      "16": "icons/icon_16.png",
+      "32": "icons/icon_32.png",
+      "48": "icons/icon_48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAn9tvRwEaW1//DYUzKieiPDLQbHrZKNui6HoGYSM6mRnGVPkUsIdtUSaru0gyPerRJkI6qCgvnQUTcdrDwaq4fsSmuRQaTZHnIIC1Plol5vE8sGWDI7EteweAyQ3c+gMSdVkZSO/2Xpq8X7i4sIe5dhV48dmIdcW2bteJsfIUjDZebPAfbrYqTdw8XLvun/HBXqvvEA54OsOikroyBGCuqBecMOgxWLAf/DjTMIA+tAk3FbwGV8XP1zcJvPBVV7NEbPBEGL4ZB39s83ScrDYZhZLS5U2NrBGN53qHpAzNa/ht95kh7WfcRtW6nas0mYmx9sUyxvB1MUVK58K02UfzhQIDAQAB",
+   "manifest_version": 3,
+   "name": "Paced Email",
+   "permissions": [ "contextMenus", "storage", "tabs" ],
+   "short_name": "Paced Email",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "3.0.2",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*/*" ],
+      "resources": [ "content/index.css", "fonts/*" ]
+   } ]
+}

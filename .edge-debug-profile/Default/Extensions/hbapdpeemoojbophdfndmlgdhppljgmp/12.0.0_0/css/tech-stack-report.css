@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #202124;
+}
+
+.xt-tech-stack-report-page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 40px 24px 64px;
+}
+
+.xt-tech-stack-report-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e0e4e9;
+}
+
+.xt-tech-stack-report-header img {
+  width: 42px;
+  height: 42px;
+}
+
+.xt-tech-stack-report-header h1 {
+  margin: 0 0 4px;
+  color: #202124;
+  font-size: 26px;
+}
+
+.xt-tech-stack-report-header p,
+.xt-tech-stack-report-summary {
+  margin: 0;
+  color: #5f6368;
+}
+
+.xt-tech-stack-report-summary {
+  margin: 20px 0;
+}
+
+.xt-tech-stack-report-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.xt-tech-stack-report-card {
+  padding: 18px;
+  border: 1px solid #e0e4e9;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(32, 33, 36, .05);
+}
+
+.xt-tech-stack-report-card h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 14px;
+  color: #202124;
+  font-size: 16px;
+}
+
+.xt-tech-stack-report-count,
+.xt-tech-stack-report-domain {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  background: #eef0f2;
+  color: #303134;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.xt-tech-stack-report-count {
+  min-width: 24px;
+  justify-content: center;
+  padding: 4px 7px;
+}
+
+.xt-tech-stack-report-domains {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.xt-tech-stack-report-domain {
+  padding: 5px 8px;
+}
+
+.xt-tech-stack-report-domains a {
+  text-decoration: none;
+}
+
+.xt-tech-stack-report-domains a:hover .xt-tech-stack-report-domain {
+  background: #dfe5ec;
+  text-decoration: underline;
+}
+
+html[dark="true"] body {
+  background: #202124;
+  color: #e8eaed;
+}
+
+html[dark="true"] .xt-tech-stack-report-header {
+  border-color: #5f6368;
+}
+
+html[dark="true"] .xt-tech-stack-report-header h1,
+html[dark="true"] .xt-tech-stack-report-card h2 {
+  color: #fff;
+}
+
+html[dark="true"] .xt-tech-stack-report-header p,
+html[dark="true"] .xt-tech-stack-report-summary {
+  color: #bdc1c6;
+}
+
+html[dark="true"] .xt-tech-stack-report-card {
+  border-color: #5f6368;
+  background: #292a2d;
+  box-shadow: none;
+}
+
+html[dark="true"] .xt-tech-stack-report-count,
+html[dark="true"] .xt-tech-stack-report-domain {
+  background: #3c4043;
+  color: #e8eaed;
+}
+
+html[dark="true"] .xt-tech-stack-report-domains a:hover .xt-tech-stack-report-domain {
+  background: #4b5055;
+}

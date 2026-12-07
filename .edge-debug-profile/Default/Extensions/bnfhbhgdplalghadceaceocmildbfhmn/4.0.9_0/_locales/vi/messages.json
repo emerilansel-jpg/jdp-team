@@ -1,0 +1,854 @@
+{
+   "accountMenuLabel": {
+      "description": "Nhãn hỗ trợ truy cập cho nút mở menu tài khoản",
+      "message": "Menu tài khoản"
+   },
+   "analyticsCopyProduct": {
+      "description": "Nút mở tab PDP với marker auto-save trong khối analytics card sản phẩm",
+      "message": "Copy sản phẩm"
+   },
+   "analyticsCreatedAt": {
+      "description": "Nhãn ngày tạo sản phẩm trong khối analytics card sản phẩm",
+      "message": "Ngày tạo"
+   },
+   "analyticsShop": {
+      "description": "Nhãn tên/mã shop trong khối analytics card sản phẩm",
+      "message": "Shop"
+   },
+   "analyticsSoldMonthly": {
+      "description": "Nhãn lượt bán trong tháng trong khối analytics card sản phẩm",
+      "message": "Bán/tháng"
+   },
+   "analyticsSoldTotal": {
+      "description": "Nhãn tổng lượt bán trong khối analytics card sản phẩm",
+      "message": "Tổng bán"
+   },
+   "analyticsVotes": {
+      "description": "Nhãn số lượt đánh giá trong khối analytics card sản phẩm",
+      "message": "Lượt đánh giá"
+   },
+   "authenticatedStatus": {
+      "description": "Trạng thái tài khoản đã đăng nhập",
+      "message": "Đã đăng nhập"
+   },
+   "brandName": {
+      "description": "Tên thương hiệu",
+      "message": "ShipXanh"
+   },
+   "closePopupLabel": {
+      "description": "Nhãn hỗ trợ truy cập cho nút đóng content-popup",
+      "message": "Đóng"
+   },
+   "copyProductOpenListingButton": {
+      "description": "Nút mở sản phẩm đã tồn tại trên trang danh sách chờ đăng",
+      "message": "Mở"
+   },
+   "copyProductOrManageAt": {
+      "description": "Text nối giữa 2 link ở bước đăng sản phẩm",
+      "message": "hoặc quản lý ở"
+   },
+   "copyProductOverwrite": {
+      "description": "Tuỳ chọn ghi đè sản phẩm đã có (configs.isOverwrite)",
+      "message": "Ghi đè nếu tồn tại"
+   },
+   "copyProductPendingListLink": {
+      "description": "Link mở trang danh sách chờ đăng trên web app",
+      "message": "Danh sách chờ đăng"
+   },
+   "copyProductPublishNowLink": {
+      "description": "Link mở trang đăng sản phẩm ngay trên web app",
+      "message": "Đăng ngay"
+   },
+   "copyProductSaveButton": {
+      "description": "Nhãn nút lưu sản phẩm (manual copy-import)",
+      "message": "Lưu về danh sách chờ đăng"
+   },
+   "copyProductSaveError": {
+      "description": "Toast khi lưu sản phẩm thất bại",
+      "message": "Lưu sản phẩm thất bại"
+   },
+   "copyProductSaveSuccess": {
+      "description": "Toast khi lưu sản phẩm thành công",
+      "message": "Đã lưu sản phẩm"
+   },
+   "copyProductSavedLabel": {
+      "description": "Nhãn trước các icon sàn đã có sản phẩm ở bước Tiếp theo",
+      "message": "Đã lưu"
+   },
+   "copyProductStepCustomize": {
+      "description": "Nhãn bước 2 — tuỳ chỉnh configs khi copy sản phẩm",
+      "message": "Tuỳ chỉnh"
+   },
+   "copyProductStepNext": {
+      "description": "Nhãn bước 3 — lưu sản phẩm",
+      "message": "Tiếp theo"
+   },
+   "copyProductStepPlatform": {
+      "description": "Nhãn bước 1 — chọn sàn đích để copy sản phẩm",
+      "message": "Bước 1: Chọn sàn"
+   },
+   "copyProductStepPublish": {
+      "description": "Nhãn bước 1 — chọn sàn đích để copy sản phẩm",
+      "message": "Đăng lên ?"
+   },
+   "copyProductStepPublishTo": {
+      "description": "Nhãn bước 4 — link đăng sản phẩm lên sàn đích",
+      "message": "Đăng lên sàn"
+   },
+   "copyProductStepSave": {
+      "description": "Nhãn bước 2 — lưu sản phẩm lên các sàn đã chọn",
+      "message": "Bước 2: Lưu sản phẩm"
+   },
+   "copyProductStepStart": {
+      "description": "Nhãn bước lưu — bắt đầu lưu các sản phẩm đã chọn",
+      "message": "Bắt đầu"
+   },
+   "copyProductUseSalePrice": {
+      "description": "Tuỳ chọn dùng giá sale (configs.useSalePrice)",
+      "message": "Lấy giá sau khuyến mãi"
+   },
+   "copyProductWaitingData": {
+      "description": "Hiển thị khi chưa capture được dữ liệu sản phẩm từ trang",
+      "message": "Đang tải dữ liệu sản phẩm…"
+   },
+   "extActionTitle": {
+      "description": "Tiêu đề sidebar/action của extension",
+      "message": "ShipXanh"
+   },
+   "extDescription": {
+      "description": "Mô tả extension hiển thị trong Chrome",
+      "message": "Sao chép sản phẩm Shopee Tiktok Lazada 1688 Taobao.. Xem % phí sàn, lượt bán tháng. Kiểm đơn hoàn, đồng bộ tồn kho, tạo Flash Sale"
+   },
+   "extName": {
+      "description": "Tên extension hiển thị trong Chrome",
+      "message": "Ship Xanh copy sản phẩm, nhân bản shop, hiển thị % phí sàn, lượt bán tháng"
+   },
+   "fallbackUserName": {
+      "description": "Tên mặc định khi tài khoản chưa có displayName",
+      "message": "Người dùng ShipXanh"
+   },
+   "languageGroupLabel": {
+      "description": "Nhãn hỗ trợ truy cập cho nhóm nút chọn ngôn ngữ",
+      "message": "Ngôn ngữ"
+   },
+   "loginStartButton": {
+      "description": "Nút bắt đầu đăng nhập",
+      "message": "Bấm để bắt đầu"
+   },
+   "loginTitle": {
+      "description": "Tiêu đề màn hình đăng nhập",
+      "message": "Tiện ích ShipXanh"
+   },
+   "logoutMenuItem": {
+      "description": "Nhãn item đăng xuất trong menu tài khoản",
+      "message": "Đăng xuất"
+   },
+   "logoutSuccess": {
+      "description": "Thông báo sau khi đăng xuất thành công",
+      "message": "Đã đăng xuất"
+   },
+   "mediaDownloadImagesButton": {
+      "description": "Nút tải toàn bộ ảnh sản phẩm (zip)",
+      "message": "Tải ảnh sản phẩm"
+   },
+   "mediaDownloadImagesError": {
+      "description": "Toast khi tải zip ảnh thất bại",
+      "message": "Tải ảnh thất bại"
+   },
+   "mediaDownloadImagesSuccess": {
+      "description": "Toast khi đóng gói + tải zip ảnh thành công",
+      "message": "Đã tải ảnh sản phẩm"
+   },
+   "mediaDownloadNoVideo": {
+      "description": "Toast khi sản phẩm không có video để tải",
+      "message": "Sản phẩm không có video"
+   },
+   "mediaDownloadVideoButton": {
+      "description": "Nút tải video sản phẩm",
+      "message": "Tải video sản phẩm"
+   },
+   "mediaDownloadVideoError": {
+      "description": "Toast khi tải video thất bại",
+      "message": "Tải video thất bại"
+   },
+   "mediaDownloadVideoSuccess": {
+      "description": "Toast khi tải video thành công",
+      "message": "Đã tải video sản phẩm"
+   },
+   "menuBot": {
+      "description": "Nhãn menu điều hướng web app — menuBot",
+      "message": "AI Tự Động"
+   },
+   "menuBotAutoDiscount": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoDiscount",
+      "message": "Chương trình giảm giá"
+   },
+   "menuBotAutoFlashsale": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoFlashsale",
+      "message": "Tạo Flashsale hàng loạt"
+   },
+   "menuBotAutoPrintOrders": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoPrintOrders",
+      "message": "In đơn tự động"
+   },
+   "menuBotAutoReply": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoReply",
+      "message": "Trả lời đánh giá"
+   },
+   "menuBotAutoRetryShip": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoRetryShip",
+      "message": "Tìm lại tài xế hoả tốc"
+   },
+   "menuBotAutoShip": {
+      "description": "Nhãn menu điều hướng web app — menuBotAutoShip",
+      "message": "Chuẩn bị hàng"
+   },
+   "menuBotBoostProductShopee": {
+      "description": "Nhãn menu điều hướng web app — menuBotBoostProductShopee",
+      "message": "Đẩy sản phẩm Shopee"
+   },
+   "menuCopyProduct": {
+      "description": "Nhãn menu điều hướng web app — menuCopyProduct",
+      "message": "Copy Sản Phẩm"
+   },
+   "menuCopyProductCompetitor": {
+      "description": "Nhãn menu điều hướng web app — menuCopyProductCompetitor",
+      "message": "Từ shop đối thủ"
+   },
+   "menuCopyProductFromShop": {
+      "description": "Nhãn menu điều hướng web app — menuCopyProductFromShop",
+      "message": "Từ shop của bạn"
+   },
+   "menuCopyProductWaiting": {
+      "description": "Nhãn menu điều hướng web app — menuCopyProductWaiting",
+      "message": "Danh sách chờ đăng"
+   },
+   "menuCustomers": {
+      "description": "Nhãn menu điều hướng web app — menuCustomers",
+      "message": "Khách hàng"
+   },
+   "menuDeliveryReturnBills": {
+      "description": "Nhãn menu điều hướng web app — menuDeliveryReturnBills",
+      "message": "Phiếu giao / nhận"
+   },
+   "menuImportOrder": {
+      "description": "Nhãn menu điều hướng web app — menuImportOrder",
+      "message": "Nhập hàng"
+   },
+   "menuMembers": {
+      "description": "Nhãn menu điều hướng web app — menuMembers",
+      "message": "Nhân Sự"
+   },
+   "menuOmnichannel": {
+      "description": "Nhãn menu điều hướng web app — menuOmnichannel",
+      "message": "Chat Đa Kênh"
+   },
+   "menuOrderPickList": {
+      "description": "Nhãn menu điều hướng web app — menuOrderPickList",
+      "message": "Nhặt hàng"
+   },
+   "menuOrderPosList": {
+      "description": "Nhãn menu điều hướng web app — menuOrderPosList",
+      "message": "Tất cả đơn hàng"
+   },
+   "menuOrderPrintTasks": {
+      "description": "Nhãn menu điều hướng web app — menuOrderPrintTasks",
+      "message": "Lịch sử in đơn"
+   },
+   "menuOrderReturnList": {
+      "description": "Nhãn menu điều hướng web app — menuOrderReturnList",
+      "message": "Quản lý trả hàng"
+   },
+   "menuOrderSellList": {
+      "description": "Nhãn menu điều hướng web app — menuOrderSellList",
+      "message": "Quản lý đơn bán"
+   },
+   "menuOrdersEcommerce": {
+      "description": "Nhãn menu điều hướng web app — menuOrdersEcommerce",
+      "message": "Đơn Hàng TMĐT"
+   },
+   "menuOrdersPos": {
+      "description": "Nhãn menu điều hướng web app — menuOrdersPos",
+      "message": "Đơn Hàng POS"
+   },
+   "menuPosCreate": {
+      "description": "Nhãn menu điều hướng web app — menuPosCreate",
+      "message": "Tạo đơn POS"
+   },
+   "menuPosCreateShip": {
+      "description": "Nhãn menu điều hướng web app — menuPosCreateShip",
+      "message": "Tạo đơn ship"
+   },
+   "menuPrintProductsLabel": {
+      "description": "Nhãn menu điều hướng web app — menuPrintProductsLabel",
+      "message": "In tem nhãn"
+   },
+   "menuProductBulkUpdate": {
+      "description": "Nhãn menu điều hướng web app — menuProductBulkUpdate",
+      "message": "Sửa hàng loạt"
+   },
+   "menuProductFolders": {
+      "description": "Nhãn menu điều hướng web app — menuProductFolders",
+      "message": "Vị trí sản phẩm"
+   },
+   "menuProductList": {
+      "description": "Nhãn menu điều hướng web app — menuProductList",
+      "message": "Tất cả sản phẩm"
+   },
+   "menuProducts": {
+      "description": "Nhãn menu điều hướng web app — menuProducts",
+      "message": "Sản Phẩm Kho"
+   },
+   "menuRecorder": {
+      "description": "Nhãn menu điều hướng web app — menuRecorder",
+      "message": "Quay Video"
+   },
+   "menuRecorderList": {
+      "description": "Nhãn menu điều hướng web app — menuRecorderList",
+      "message": "Danh sách video"
+   },
+   "menuRecorderRecord": {
+      "description": "Nhãn menu điều hướng web app — menuRecorderRecord",
+      "message": "Ghi hình"
+   },
+   "menuReport": {
+      "description": "Nhãn menu điều hướng web app — menuReport",
+      "message": "Báo Cáo"
+   },
+   "menuScan": {
+      "description": "Nhãn menu điều hướng web app — menuScan",
+      "message": "Quét Mã"
+   },
+   "menuScanCreateDeliveryBill": {
+      "description": "Nhãn menu điều hướng web app — menuScanCreateDeliveryBill",
+      "message": "Tạo phiếu giao"
+   },
+   "menuScanCreateReturnBill": {
+      "description": "Nhãn menu điều hướng web app — menuScanCreateReturnBill",
+      "message": "Tạo phiếu hoàn"
+   },
+   "menuScanPackage": {
+      "description": "Nhãn menu điều hướng web app — menuScanPackage",
+      "message": "Đóng gói"
+   },
+   "menuScanReturn": {
+      "description": "Nhãn menu điều hướng web app — menuScanReturn",
+      "message": "Hoàn hàng"
+   },
+   "menuShopEditProducts": {
+      "description": "Nhãn menu điều hướng web app — menuShopEditProducts",
+      "message": "Cập nhật sản phẩm"
+   },
+   "menuShopFrameCover": {
+      "description": "Nhãn menu điều hướng web app — menuShopFrameCover",
+      "message": "Khung ảnh tiếp thị"
+   },
+   "menuShopLinkSku": {
+      "description": "Nhãn menu điều hướng web app — menuShopLinkSku",
+      "message": "Liên kết SKU"
+   },
+   "menuShopList": {
+      "description": "Nhãn menu điều hướng web app — menuShopList",
+      "message": "Danh sách shop"
+   },
+   "menuShopSyncPrices": {
+      "description": "Nhãn menu điều hướng web app — menuShopSyncPrices",
+      "message": "Sửa giá hàng loạt"
+   },
+   "menuShops": {
+      "description": "Nhãn menu điều hướng web app — menuShops",
+      "message": "Quản Lý Shop"
+   },
+   "menuStockAdjustments": {
+      "description": "Nhãn menu điều hướng web app — menuStockAdjustments",
+      "message": "Lịch sử trừ tồn"
+   },
+   "menuStockWarning": {
+      "description": "Nhãn menu điều hướng web app — menuStockWarning",
+      "message": "Cảnh báo hết hàng"
+   },
+   "openPanelButton": {
+      "description": "Nút mở sidepanel trên trang sản phẩm",
+      "message": "Mở ShipXanh"
+   },
+   "openPopupLabel": {
+      "description": "Nhãn hỗ trợ truy cập cho nút logo mở content-popup",
+      "message": "Mở ShipXanh"
+   },
+   "orderDetailAutoPrepareConfig": {
+      "description": "Nút mở trang cấu hình AI auto ship order (đơn INSTANTS)",
+      "message": "Cấu hình AI tự động hoá"
+   },
+   "orderDetailNotFound": {
+      "description": "Empty state khi tra orderSn không có trên ShipXanh",
+      "message": "Không tìm thấy đơn hàng"
+   },
+   "orderDetailOpenOnApp": {
+      "description": "Tooltip nút mở đơn trên web app từ trang chi tiết đơn",
+      "message": "Mở trên ShipXanh"
+   },
+   "orderDetailPackageLabel": {
+      "description": "Label tab package khi không có packageNumber/trackingNumber",
+      "message": "Gói {n}"
+   },
+   "orderDetailRecordVideoButton": {
+      "description": "Nút mở trang recorder quay video đóng hàng",
+      "message": "Quay video đóng hàng mới"
+   },
+   "orderDetailTabAutoPrepare": {
+      "description": "Tab tự động chuẩn bị hàng (đơn INSTANTS)",
+      "message": "Tự động chuẩn bị hàng"
+   },
+   "orderDetailTabHistory": {
+      "description": "Tab lịch sử trạng thái đơn trên trang chi tiết đơn",
+      "message": "Lịch sử"
+   },
+   "orderDetailTabVideos": {
+      "description": "Tab video đóng hàng + nhãn nút mở trang recorder",
+      "message": "Video đóng hàng"
+   },
+   "orderStatusChangeBy": {
+      "description": "Nhãn người/hệ thống thực hiện thay đổi trạng thái",
+      "message": "Cập nhật bởi"
+   },
+   "orderStatusFeeLabel": {
+      "description": "Nhãn dòng phí sàn inject vào order card",
+      "message": "Phí:"
+   },
+   "orderStatus_ADVANCE_FULFILMENT": {
+      "description": "Trạng thái logistics/order 'ADVANCE_FULFILMENT' trên badge đơn Seller Center",
+      "message": "Gói sẵn giao nhanh"
+   },
+   "orderStatus_ADVANCE_FULFILMENT_SHIPPED": {
+      "description": "Trạng thái logistics/order 'ADVANCE_FULFILMENT_SHIPPED' trên badge đơn Seller Center",
+      "message": "Đơn gói sẵn giao nhanh"
+   },
+   "orderStatus_ALL": {
+      "description": "Trạng thái logistics/order 'ALL' trên badge đơn Seller Center",
+      "message": "Tất cả"
+   },
+   "orderStatus_ALL_CANCELED": {
+      "description": "Trạng thái logistics/order 'ALL_CANCELED' trên badge đơn Seller Center",
+      "message": "Tất cả đơn huỷ"
+   },
+   "orderStatus_ALL_CANCELLED": {
+      "description": "Trạng thái logistics/order 'ALL_CANCELLED' trên badge đơn Seller Center",
+      "message": "Tất cả đơn huỷ"
+   },
+   "orderStatus_CANCELLED": {
+      "description": "Trạng thái logistics/order 'CANCELLED' trên badge đơn Seller Center",
+      "message": "Đã huỷ"
+   },
+   "orderStatus_COMPLETED": {
+      "description": "Trạng thái logistics/order 'COMPLETED' trên badge đơn Seller Center",
+      "message": "Hoàn thành"
+   },
+   "orderStatus_DRAFT": {
+      "description": "Trạng thái logistics/order 'DRAFT' trên badge đơn Seller Center",
+      "message": "Đơn nháp"
+   },
+   "orderStatus_FAILED_DELIVERY": {
+      "description": "Trạng thái logistics/order 'FAILED_DELIVERY' trên badge đơn Seller Center",
+      "message": "Giao không thành công"
+   },
+   "orderStatus_FULFILED_BY_PLATFORM": {
+      "description": "Trạng thái logistics/order 'FULFILED_BY_PLATFORM' trên badge đơn Seller Center",
+      "message": "Xử lý bởi SÀN"
+   },
+   "orderStatus_IN_CANCEL": {
+      "description": "Trạng thái logistics/order 'IN_CANCEL' trên badge đơn Seller Center",
+      "message": "Yêu cầu huỷ"
+   },
+   "orderStatus_IN_EXCHANGE": {
+      "description": "Trạng thái logistics/order 'IN_EXCHANGE' trên badge đơn Seller Center",
+      "message": "Đổi / trả hàng"
+   },
+   "orderStatus_LOGISTICS_DELIVERY_DONE": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_DELIVERY_DONE' trên badge đơn Seller Center",
+      "message": "Đã giao"
+   },
+   "orderStatus_LOGISTICS_DELIVERY_FAILED": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_DELIVERY_FAILED' trên badge đơn Seller Center",
+      "message": "Đang hoàn"
+   },
+   "orderStatus_LOGISTICS_INVALID": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_INVALID' trên badge đơn Seller Center",
+      "message": "Đã huỷ"
+   },
+   "orderStatus_LOGISTICS_IN_RETURN": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_IN_RETURN' trên badge đơn Seller Center",
+      "message": "Khách trả, đang hoàn"
+   },
+   "orderStatus_LOGISTICS_LOST": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_LOST' trên badge đơn Seller Center",
+      "message": "Thất lạc"
+   },
+   "orderStatus_LOGISTICS_NOT_PACKAGED": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_NOT_PACKAGED' trên badge đơn Seller Center",
+      "message": "Chưa đóng gói"
+   },
+   "orderStatus_LOGISTICS_NOT_START": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_NOT_START' trên badge đơn Seller Center",
+      "message": "Chưa sẵn sàng"
+   },
+   "orderStatus_LOGISTICS_PACKAGED": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_PACKAGED' trên badge đơn Seller Center",
+      "message": "Đã đóng gói"
+   },
+   "orderStatus_LOGISTICS_PENDING_ARRANGE": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_PENDING_ARRANGE' trên badge đơn Seller Center",
+      "message": "Chưa xử lý"
+   },
+   "orderStatus_LOGISTICS_PICKUP_DONE": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_PICKUP_DONE' trên badge đơn Seller Center",
+      "message": "Đang giao"
+   },
+   "orderStatus_LOGISTICS_PICKUP_FAILED": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_PICKUP_FAILED' trên badge đơn Seller Center",
+      "message": "Lấy hàng thất bại"
+   },
+   "orderStatus_LOGISTICS_PICKUP_RETRY": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_PICKUP_RETRY' trên badge đơn Seller Center",
+      "message": "Lấy hàng không thành công"
+   },
+   "orderStatus_LOGISTICS_READY": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_READY' trên badge đơn Seller Center",
+      "message": "Chờ sàn xử lý"
+   },
+   "orderStatus_LOGISTICS_REQUEST_CANCELED": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_REQUEST_CANCELED' trên badge đơn Seller Center",
+      "message": "Khách huỷ ngang"
+   },
+   "orderStatus_LOGISTICS_REQUEST_CREATED": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_REQUEST_CREATED' trên badge đơn Seller Center",
+      "message": "Đã xử lý"
+   },
+   "orderStatus_LOGISTICS_RETURNED_BY_SHIPPER": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_RETURNED_BY_SHIPPER' trên badge đơn Seller Center",
+      "message": "Shipper đã trả"
+   },
+   "orderStatus_LOGISTICS_RETURN_PACKAGE_RECEIVED": {
+      "description": "Trạng thái logistics/order 'LOGISTICS_RETURN_PACKAGE_RECEIVED' trên badge đơn Seller Center",
+      "message": "Đã nhận hàng hoàn"
+   },
+   "orderStatus_MATCHED": {
+      "description": "Trạng thái logistics/order 'MATCHED' trên badge đơn Seller Center",
+      "message": "Đã GHÉP (gói sẵn giao nhanh)"
+   },
+   "orderStatus_MATCH_FAILED": {
+      "description": "Trạng thái logistics/order 'MATCH_FAILED' trên badge đơn Seller Center",
+      "message": "Ghép lỗi"
+   },
+   "orderStatus_MATCH_PENDING": {
+      "description": "Trạng thái logistics/order 'MATCH_PENDING' trên badge đơn Seller Center",
+      "message": "Chờ ghép"
+   },
+   "orderStatus_MATCH_SUCCESSFUL": {
+      "description": "Trạng thái logistics/order 'MATCH_SUCCESSFUL' trên badge đơn Seller Center",
+      "message": "Đã ghép"
+   },
+   "orderStatus_NORMAL_SHIPPED": {
+      "description": "Trạng thái logistics/order 'NORMAL_SHIPPED' trên badge đơn Seller Center",
+      "message": "Đơn thường"
+   },
+   "orderStatus_PROCESSED": {
+      "description": "Trạng thái logistics/order 'PROCESSED' trên badge đơn Seller Center",
+      "message": "Chờ lấy hàng"
+   },
+   "orderStatus_READY_TO_SHIP": {
+      "description": "Trạng thái logistics/order 'READY_TO_SHIP' trên badge đơn Seller Center",
+      "message": "Chờ lấy hàng"
+   },
+   "orderStatus_RETRY_SHIP": {
+      "description": "Trạng thái logistics/order 'RETRY_SHIP' trên badge đơn Seller Center",
+      "message": "Lấy hàng không thành công"
+   },
+   "orderStatus_SHIPPED": {
+      "description": "Trạng thái logistics/order 'SHIPPED' trên badge đơn Seller Center",
+      "message": "Đang giao"
+   },
+   "orderStatus_TO_CONFIRM_RECEIVE": {
+      "description": "Trạng thái logistics/order 'TO_CONFIRM_RECEIVE' trên badge đơn Seller Center",
+      "message": "Đã giao"
+   },
+   "orderStatus_TO_RETURN": {
+      "description": "Trạng thái logistics/order 'TO_RETURN' trên badge đơn Seller Center",
+      "message": "Trả hàng / hoàn tiền"
+   },
+   "orderStatus_TO_RETURN_PROCESSING": {
+      "description": "Trạng thái logistics/order 'TO_RETURN_PROCESSING' trên badge đơn Seller Center",
+      "message": "Khách trả, chờ gửi"
+   },
+   "orderStatus_TO_RETURN_REQUESTED": {
+      "description": "Trạng thái logistics/order 'TO_RETURN_REQUESTED' trên badge đơn Seller Center",
+      "message": "Yêu cầu trả hàng"
+   },
+   "orderStatus_UNPAID": {
+      "description": "Trạng thái logistics/order 'UNPAID' trên badge đơn Seller Center",
+      "message": "Chờ thanh toán"
+   },
+   "orderStatus_unknown": {
+      "description": "Trạng thái logistics/order 'unknown' trên badge đơn Seller Center",
+      "message": "Không xác định"
+   },
+   "overviewTitle": {
+      "description": "Tiêu đề trang tổng quan",
+      "message": "Tổng quan"
+   },
+   "pageShopeeProductTitle": {
+      "description": "Tiêu đề trang sản phẩm Shopee trong content-popup",
+      "message": "Sản phẩm Shopee"
+   },
+   "popupFooterVersion": {
+      "description": "Phiên bản extension ở footer popup",
+      "message": "Ver {version}"
+   },
+   "popupFooterWebsite": {
+      "description": "Link web app ở footer popup",
+      "message": "app.shipxanh.com"
+   },
+   "productDataNotFound": {
+      "description": "Hiển thị khi hết thời gian chờ mà vẫn chưa có dữ liệu sản phẩm",
+      "message": "Không tìm thấy dữ liệu sản phẩm. Hãy tải lại trang rồi thử lại."
+   },
+   "productSummaryColumnName": {
+      "description": "Tiêu đề cột tên phân loại sản phẩm",
+      "message": "Phân loại"
+   },
+   "productSummaryColumnOriginalPrice": {
+      "description": "Tiêu đề cột giá gốc (trước khuyến mãi)",
+      "message": "Giá gốc"
+   },
+   "productSummaryColumnPrice": {
+      "description": "Tiêu đề cột giá hiện tại",
+      "message": "Giá"
+   },
+   "productSummaryColumnSold": {
+      "description": "Tiêu đề cột số lượng đã bán",
+      "message": "Đã bán"
+   },
+   "productSummaryColumnStock": {
+      "description": "Tiêu đề cột tồn kho",
+      "message": "Tồn kho"
+   },
+   "productSummaryColumnTotalSold": {
+      "description": "Tiêu đề cột tổng giá trị đã bán",
+      "message": "Tổng bán"
+   },
+   "productSummaryCreatedAt": {
+      "description": "Nhãn ngày tạo sản phẩm trong bảng tổng quan PDP",
+      "message": "Ngày tạo"
+   },
+   "productTabCopy": {
+      "description": "Nhãn tab copy sản phẩm trong trang sản phẩm",
+      "message": "Copy sản phẩm"
+   },
+   "productTabMedia": {
+      "description": "Nhãn tab tải media sản phẩm",
+      "message": "Tải ảnh, video"
+   },
+   "rawTokenLabel": {
+      "description": "Nhãn trạng thái raw token",
+      "message": "Raw token"
+   },
+   "rawTokenMissing": {
+      "description": "Trạng thái chưa có raw token",
+      "message": "Chưa có"
+   },
+   "rawTokenReceived": {
+      "description": "Trạng thái đã nhận raw token",
+      "message": "Đã nhận"
+   },
+   "searchItemsDrawerTitle": {
+      "description": "Tiêu đề drawer lưu hàng loạt ở trang tìm kiếm",
+      "message": "Sản phẩm trên trang tìm kiếm"
+   },
+   "searchPageBulkButton": {
+      "description": "Nút mở drawer chọn + lưu hàng loạt trên trang tìm kiếm",
+      "message": "Lưu hàng loạt"
+   },
+   "searchPageIntro": {
+      "description": "Hướng dẫn khi trang tìm kiếm chưa có sản phẩm nào được capture",
+      "message": "Bấm Lưu hàng loạt để copy sản phẩm"
+   },
+   "searchPageItemCount": {
+      "description": "Số sản phẩm đang hiển thị trên trang tìm kiếm",
+      "message": "{count} sản phẩm trên trang"
+   },
+   "searchPageLoadingAll": {
+      "description": "Trạng thái nút khi đang tự cuộn trang tìm kiếm để tải hết sản phẩm",
+      "message": "Đang tải sản phẩm..."
+   },
+   "searchPageTitle": {
+      "description": "Tiêu đề khối popup trên trang tìm kiếm Shopee",
+      "message": "Sản phẩm tìm kiếm"
+   },
+   "shopItemsCheckingExisting": {
+      "description": "Text nhỏ khi đang gọi API check exist",
+      "message": "Đang kiểm tra sản phẩm đã lưu…"
+   },
+   "shopItemsDrawerTitle": {
+      "description": "Tiêu đề drawer danh sách sản phẩm",
+      "message": "Sản phẩm của shop"
+   },
+   "shopItemsEmpty": {
+      "description": "Trạng thái rỗng của table khi store chưa có dữ liệu",
+      "message": "Chưa có sản phẩm nào"
+   },
+   "shopItemsManageButton": {
+      "description": "Nút mở lại modal danh sách khi đã tải sản phẩm của shop",
+      "message": "Quản lý sản phẩm"
+   },
+   "shopItemsSaveButton": {
+      "description": "Nút lưu các sản phẩm đã chọn trong drawer",
+      "message": "Lưu {count} sản phẩm"
+   },
+   "shopItemsSelectAll": {
+      "description": "Item trong dropdown select-all của table",
+      "message": "Chọn tất cả"
+   },
+   "shopItemsSelectInStock": {
+      "description": "Item dropdown: chọn các sản phẩm chưa hết hàng",
+      "message": "Sản phẩm còn hàng"
+   },
+   "shopItemsSelectInvert": {
+      "description": "Item dropdown: đảo trạng thái chọn trên danh sách hiện tại",
+      "message": "Đảo chọn"
+   },
+   "shopItemsSelectNone": {
+      "description": "Item dropdown: huỷ chọn toàn bộ",
+      "message": "Bỏ chọn"
+   },
+   "shopItemsSelectSaved": {
+      "description": "Item dropdown: chọn các sản phẩm đã có trên sàn đích",
+      "message": "Sản phẩm đã lưu"
+   },
+   "shopItemsSelectSoldOut": {
+      "description": "Item dropdown: chọn các sản phẩm đã hết hàng",
+      "message": "Sản phẩm hết hàng"
+   },
+   "shopItemsSelectUnsaved": {
+      "description": "Item dropdown: chọn các sản phẩm chưa có trên sàn đích",
+      "message": "Sản phẩm chưa lưu"
+   },
+   "shopItemsTableColumnPrice": {
+      "description": "Cột giá trong table",
+      "message": "Giá"
+   },
+   "shopItemsTableColumnProduct": {
+      "description": "Cột thông tin sản phẩm trong table",
+      "message": "Sản phẩm"
+   },
+   "shopItemsTableColumnSaved": {
+      "description": "Cột hiển thị sàn đã có sản phẩm (kết quả check exist)",
+      "message": "Đã lưu"
+   },
+   "shopItemsTableColumnSold": {
+      "description": "Cột số lượng đã bán trong table",
+      "message": "Đã bán"
+   },
+   "shopItemsTableColumnState": {
+      "description": "Cột trạng thái job/hết hàng trong table",
+      "message": "Trạng thái"
+   },
+   "shopItemsVisibleCount": {
+      "description": "Số sản phẩm khớp bộ lọc trên tổng đã tải",
+      "message": "Hiển thị {visible}/{loaded} sản phẩm"
+   },
+   "shopPageCancelButton": {
+      "description": "Nút huỷ job lưu hàng loạt",
+      "message": "Huỷ lưu"
+   },
+   "shopPageHideSoldOut": {
+      "description": "Switch ẩn sản phẩm hết hàng",
+      "message": "Ẩn hết hàng"
+   },
+   "shopPageIntro": {
+      "description": "Mô tả trước khi user bấm tải danh sách",
+      "message": "Tải danh sách sản phẩm của shop để chọn và lưu hàng loạt về danh sách chờ đăng."
+   },
+   "shopPageJobAllFailed": {
+      "description": "Toast khi job hoàn tất nhưng mọi sản phẩm đều lỗi",
+      "message": "Tất cả sản phẩm lưu thất bại"
+   },
+   "shopPageJobCancelled": {
+      "description": "Toast khi user huỷ job",
+      "message": "Đã huỷ lưu"
+   },
+   "shopPageJobDone": {
+      "description": "Toast khi job lưu hàng loạt hoàn tất",
+      "message": "Đã lưu xong các sản phẩm đã chọn"
+   },
+   "shopPageJobHalted": {
+      "description": "Toast khi job dừng vì bị chặn liên tiếp",
+      "message": "Shopee đang chặn yêu cầu, đã tạm dừng. Thử lại sau ít phút."
+   },
+   "shopPageLoadButton": {
+      "description": "Nút tải danh sách sản phẩm trang shop",
+      "message": "Copy sản phẩm shop này"
+   },
+   "shopPageLoadError": {
+      "description": "Lỗi khi tải danh sách sản phẩm",
+      "message": "Tải danh sách sản phẩm thất bại"
+   },
+   "shopPageLoadedCount": {
+      "description": "Số sản phẩm đã tải trên tổng số của shop",
+      "message": "Đã tải {loaded}/{total} sản phẩm"
+   },
+   "shopPageNoRequest": {
+      "description": "Toast khi chưa có request rcmd_items để replay",
+      "message": "Chưa bắt được dữ liệu shop. Hãy tải lại trang rồi thử lại."
+   },
+   "shopPageProgress": {
+      "description": "Dòng tiến trình lưu hàng loạt",
+      "message": "{done}/{total} đã lưu · {error} lỗi"
+   },
+   "shopPageReloadButton": {
+      "description": "Nút tải lại danh sách sản phẩm trang shop",
+      "message": "Tải lại"
+   },
+   "shopPageRetryErrors": {
+      "description": "Nút thử lại các sản phẩm lỗi",
+      "message": "Thử lại {count} lỗi"
+   },
+   "shopPageSaveButton": {
+      "description": "Nút lưu hàng loạt",
+      "message": "Lưu {count} sản phẩm về danh sách chờ đăng"
+   },
+   "shopPageSearchPlaceholder": {
+      "description": "Placeholder ô lọc danh sách",
+      "message": "Tìm theo tên sản phẩm"
+   },
+   "shopPageSelectedCount": {
+      "description": "Số sản phẩm đang chọn",
+      "message": "Đã chọn {count}"
+   },
+   "shopPageSoldOutTag": {
+      "description": "Tag sản phẩm hết hàng",
+      "message": "Hết hàng"
+   },
+   "shopPageStartError": {
+      "description": "Toast khi job lưu hàng loạt không khởi động được",
+      "message": "Không bắt đầu được việc lưu. Thử lại sau giây lát."
+   },
+   "shopPageStopButton": {
+      "description": "Nút dừng tải danh sách",
+      "message": "Dừng"
+   },
+   "shopPageTitle": {
+      "description": "Tiêu đề trang shop khi chưa biết tên shop",
+      "message": "Sản phẩm của shop"
+   },
+   "shopPageVariations": {
+      "description": "Số phân loại của sản phẩm",
+      "message": "{count} phân loại"
+   },
+   "startLoginError": {
+      "description": "Thông báo lỗi khi không mở được trang đăng nhập",
+      "message": "Không thể mở trang đăng nhập ShipXanh"
+   },
+   "supportChatButton": {
+      "description": "Nút chat Facebook hỗ trợ",
+      "message": "Chat hỗ trợ"
+   }
+}

@@ -1,0 +1,88 @@
+/* the Rank Tracker page: additions to sm-ui.css (4.1.0, 2026-11-13; mockup /mockups/seominion-ui/rank-tracker.html) */
+.wrap { max-width: none; }   /* the page takes the window's whole width (owner 2026-11-15) */
+#main.wrap { padding-top: 20px; }
+.title .sub { max-width: none; }
+.btn:disabled { opacity: .45; cursor: default; }
+.band { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 14px 18px; font-size: 14px; margin-bottom: 14px; }
+.band .grow { flex: 1; min-width: 260px; }
+.band .dim, .rank .dim { color: var(--muted); }
+#setup { margin-bottom: 20px; padding: 18px 20px; }
+#setup .btns { margin-top: 14px; }
+#setup .btns .field { flex: 1 1 180px; width: auto; }
+#setup .btns > b { font-size: 14px; }
+#setup .btns .note { flex: 1 1 100%; }
+.caprow { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 10px; }
+.caprow .grow { flex: 1; }
+.pager { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.pager.hidden, #per-page.hidden { display: none; }
+.caprow #per-page { width: auto; }
+#main.wrap { padding-bottom: 40px; }
+.pager .tog, .rank .tog { width: 28px; height: 28px; padding: 0; border: 1px solid var(--line); border-radius: 7px; background: var(--card); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.pager .tog:hover:not(:disabled) { border-color: var(--ink); }
+.pager .tog:disabled { opacity: .4; cursor: default; }
+.pager .tog svg { width: 14px; height: 14px; display: block; }
+.pager .tog polyline { fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.rank .tbl th[data-sort] { cursor: pointer; user-select: none; white-space: nowrap; }
+.rank .tbl th[data-sort]:hover { color: var(--ink); }
+.rank .tbl th .sortmark { font-size: 9px; }
+.caprow .cap { margin: 0; }
+.caprow .field { width: 240px; }
+/* open / close a keyword: a chevron, the word in its tooltip */
+.rank .tog { width: 28px; height: 28px; padding: 0; border: 1px solid var(--line); border-radius: 7px; background: var(--card); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.rank .tog:hover { border-color: var(--ink); }
+.rank .tog svg { width: 14px; height: 14px; display: block; }
+.rank .tog polyline { fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#setup #kw-host { flex: 0 1 170px; }
+.doms { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; }
+.doms #domain-list { display: contents; }
+.doms .field { width: 220px; }
+.dom { display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 13.5px; color: var(--ink); background: var(--card); cursor: pointer; }
+.dom.on { border-color: var(--ink); font-weight: 600; }
+.dom button { border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: 15px; line-height: 1; padding: 0; }
+.dom button:hover { color: var(--ink); }
+.dom i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.note.warn { color: var(--red); margin-top: 10px; }
+.cap { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+.cap b { color: var(--ink); }
+.tblwrap.rank { overflow: visible; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); }
+.rank .tbl td, .rank .tbl th { font-size: 13.5px; vertical-align: middle; }
+/* owner 2026-11-13: headings in capitalised words, not upper case; every numerical column right-aligned */
+.rank .tbl th { text-transform: capitalize; letter-spacing: 0; }
+.rank .tbl td.kw { color: var(--ink); font-weight: 500; overflow-wrap: anywhere; }
+.rank .tbl td.big { font-size: 16px; font-weight: 700; color: var(--ink); }
+.rank .tbl td.big .dim { font-size: 13px; font-weight: 400; }
+.rank tr.open > td { background: var(--ground); }
+.rank tr.detail > td { padding: 16px 18px 20px; background: var(--ground); }
+.rank tr.detail:hover > td { background: var(--ground); }
+.rank .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; font-size: 13.5px; }
+.rank .bar .grow { flex: 1; }
+.rank .inner { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.rank .inner .tbl tbody tr:hover td { background: transparent; }
+.rank .up { color: var(--ok); font-weight: 600; white-space: nowrap; }
+.rank .down { color: var(--red); font-weight: 600; white-space: nowrap; }
+.rank a.lnk { text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.rank tr.mine td { font-weight: 600; color: var(--ink); }
+.rank .empty { padding: 26px 18px; color: var(--muted); font-size: 14px; }
+.spark { width: 80px; height: 22px; display: block; }
+.spark polyline { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+.chart { width: 100%; height: auto; display: block; }
+.chart .grid { stroke: var(--line-soft); stroke-width: 1; }
+.chart .ax { font-size: 11px; fill: var(--muted); font-family: var(--fb); }
+.chart circle.hit { fill: transparent; stroke: none; cursor: default; }
+.charttip { position: fixed; z-index: 20; pointer-events: none; background: var(--ink); color: var(--card); font-size: 12.5px; line-height: 1.3; padding: 6px 10px; border-radius: 7px; white-space: pre; }
+.charttip.hidden { display: none; }
+#setup .btns > b .dim { color: var(--muted); font-weight: 400; }
+.chart polyline.other { stroke-width: 1.6; }
+.chart polyline.gone { stroke-width: 1.2; }
+.rank .inner .tbl td.num { font-weight: 700; }
+.chart polyline { fill: none; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+.lg { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+.lg i { width: 18px; height: 0; border-top: 2.5px solid; display: inline-block; }
+/* tooltips: the Check all keywords button, the + and x signs of the comparison */
+.tipwrap { position: relative; display: inline-block; }
+.tipbox { position: absolute; left: 0; top: calc(100% + 8px); width: 260px; background: var(--ink); color: var(--card); font-size: 12.5px; line-height: 1.45; padding: 10px 12px; border-radius: 8px; z-index: 5; text-align: left; font-weight: 400; white-space: normal; display: none; }
+.tipbox.right { left: auto; right: 0; width: 330px; }
+.tipwrap:hover .tipbox, .tipwrap:focus-within .tipbox { display: block; }
+.tipwrap.sign { cursor: help; }
+.tipwrap.sign .up, .tipwrap.sign .down { font-size: 16px; padding: 0 6px; }
+.foot { padding-left: 0; text-align: center; }

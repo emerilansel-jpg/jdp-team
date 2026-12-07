@@ -1,0 +1,3 @@
+import{b as p}from"./chunk-mgcl-M5MQTDWA.js";import{A as l}from"./chunk-mgcl-E43ZRPED.js";import{c as a,d as r,e as n}from"./chunk-mgcl-ATAZZ7OK.js";import{M as o,O as i}from"./chunk-mgcl-52COTP23.js";var d="-trymagical";function L(){let e=o(),t=l(e,""),s=p({creationMethod:"magical-seeded",id:a,name:"First Name",locale:r});return{...n(),id:e,trigger:d,body:`Hi <span data-magical-is-placeholder="" ${i}="${t.id}" contenteditable="false">First Name</span>,<p>I hope this finds you well. Let\u2019s chat soon!</p>`,labeledPlaceholders:[{destination:t,label:s,labelId:null}],plainTextBody:`Hi First Name,
+
+I hope this finds you well. Let\u2019s chat soon!`,default:!0}}export{d as a,L as b};

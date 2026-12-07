@@ -1,0 +1,56 @@
+/* Analyze Structured Data: additions to sm-ui.css for the structure the script builds (4.0.0, 2026-11-02) */
+.wrap { max-width: none; }   /* the page takes the window's whole width (owner 2026-11-15) */
+#main { padding-top: 6px; padding-bottom: 20px; }
+.title .sub a { color: var(--muted); }
+#site-url { display: inline; overflow-wrap: anywhere; }
+
+/* the tabs are the section row */
+.subnav .tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+.tab-btn { font: inherit; font-size: 14.5px; font-weight: 500; color: var(--text); padding: 8px 12px; border-radius: 8px; border: 0; background: transparent; cursor: pointer; }
+.tab-btn:hover { background: var(--card); color: var(--ink); }
+.tab-btn.active { color: var(--ink); background: var(--card); box-shadow: var(--shadow); font-weight: 600; }
+.tab-content { margin-top: 8px; }
+.tab-item { display: none; }
+.tab-item.active { display: block; }
+.tab-item > strong { font-size: 14.5px; color: var(--muted); font-weight: 500; }
+.renderArea { font-size: 13px; }
+
+/* the fact tables (JSON-LD, RDFa, POSH) */
+.tableContainer .table .row { display: flex; }
+.tableContainer .table .col { width: 100%; }
+.tableContainer .table .col-25 { width: 25%; }
+.tableContainer .table .col-75 { width: 75%; }
+.table.tableData { border: 1px solid var(--line); border-radius: var(--r); background: var(--card); table-layout: fixed; font-size: 13px; overflow-wrap: anywhere; padding: 8px 0; margin: 0 0 14px; }
+.table.tableData .col { vertical-align: top; color: var(--text); padding: 4px 14px; min-width: 0; }
+.table.tableData > .row > .col:first-child { min-width: 200px; padding-left: 26px; color: var(--muted); }
+.table.tableData > .row.major > .col:first-child { font-weight: 600; color: var(--ink); padding-left: 14px; }
+.table.tableData > .row.major { border-bottom: 1px solid var(--line-soft); margin-bottom: 4px; padding-bottom: 4px; }
+.table.tableData > .row > .col.rdfType { font-weight: 600; color: var(--ink); background: var(--ground); }
+.table.tableData img { max-width: 100%; max-height: 100px; }
+.table.tableData a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* the error strip at the top of the JSON-LD tab */
+.sd-alert { margin: 8px 0 12px; padding: 10px 14px; border-radius: var(--r); background: var(--red-soft, var(--ground)); border: 1px solid var(--line); color: var(--red); font-weight: 600; font-size: 13.5px; }
+.sd-alert a { color: var(--red); text-decoration: underline; text-underline-offset: 3px; margin-left: 4px; }
+
+/* rich results */
+.rr-area { font-size: 13.5px; }
+.rr-intro, .rr-summary { margin: 8px 0; color: var(--muted); }
+.rr-summary { font-weight: 600; color: var(--ink); }
+.rr-item { border: 1px solid var(--line); border-radius: var(--r); background: var(--card); margin: 12px 0; padding: 12px 14px; }
+.rr-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.rr-type { font-family: var(--fh); font-weight: 700; color: var(--ink); font-size: 15px; letter-spacing: -0.01em; }
+.rr-rule { font-family: var(--fb); font-weight: 400; color: var(--muted); font-size: 13px; letter-spacing: 0; }
+.rr-badge { display: inline-flex; align-items: center; height: 24px; border-radius: 999px; padding: 0 10px; font-size: 12.5px; font-weight: 600; background: var(--ground); border: 1px solid var(--line); color: var(--ink); }
+.rr-status-eligible .rr-badge { color: var(--ok); }
+.rr-status-errors .rr-badge { color: var(--red); }
+.rr-section { margin-top: 10px; }
+.rr-section-title { font-size: 11.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.rr-checks { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 24px; }
+.rr-checks li { padding: 2px 0; break-inside: avoid; }
+.rr-prop { font-family: var(--fm); font-size: 12.5px; color: var(--ink); }
+.rr-state { color: var(--muted); }
+.rr-ok .rr-state { color: var(--ok); }
+.rr-missing .rr-state { color: var(--red); font-weight: 600; }
+.rr-warn .rr-state { color: var(--warn); }
+@media (max-width: 700px) { .rr-checks { columns: 1; } .tableContainer .table .col-25, .tableContainer .table .col-75 { width: 100%; } .tableContainer .table .row { flex-direction: column; } }

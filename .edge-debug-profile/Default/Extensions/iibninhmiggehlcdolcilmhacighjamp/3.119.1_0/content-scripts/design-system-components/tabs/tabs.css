@@ -1,0 +1,79 @@
+.mgds--tabs {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.mgds--tabs:after {
+  content: "";
+  background: var(--magical-gray-10);
+  width: 100%;
+  height: 2px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 0;
+}
+
+.mgds--tab {
+  padding: 8px 16px;
+  display: inline;
+  font-weight: 700;
+  font-size: var(--magical-font-size-small);
+  color: var(--magical-gray-60);
+  border: none;
+  background: transparent;
+  position: relative;
+  cursor: pointer;
+}
+
+.mgds--tab:focus {
+  outline: none;
+}
+
+/* 
+  The tab supports keyboard input, and thus will show the :focus-visible
+  property every time it is focused
+  
+  See: https://www.w3.org/TR/selectors-4/#the-focus-visible-pseudo
+*/
+.mgds--tab:focus-visible {
+  background-color: var(--magical-gray-00);
+}
+
+.mgds--tab:after {
+  content: "";
+  width: 100%;
+  left: 0;
+  height: 2px;
+  position: absolute;
+  bottom: 0;
+  z-index: 1;
+}
+
+
+.mgds--tab:not(.mgds--tab--selected):hover {
+  color: var(--magical-primary-60);
+}
+
+.mgds--tab:not(.mgds--tab--selected):hover::after {
+  background: var(--magical-primary-60);
+}
+
+.mgds--tab--full-width:after {
+  width: 100%;
+  left: 0;
+}
+
+.mgds--tab--selected::after {
+  background: var(--magical-new-green-80);
+}
+
+.mgds--tab--selected {
+  outline: none;
+  color: var(--magical-new-green-80);
+}
+
+.mgds--tabs--left-aligned {
+  justify-content: start;
+}

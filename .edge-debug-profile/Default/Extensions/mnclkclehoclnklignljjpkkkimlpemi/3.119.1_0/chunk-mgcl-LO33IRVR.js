@@ -1,0 +1,1 @@
+import{r as i}from"./chunk-mgcl-JPKLAYFI.js";function t({children:e}){return i("div",{css:{":not(:focus):not(:active)":{clip:"rect(0 0 0 0)",clipPath:"inset(50%)",height:"1px",overflow:"hidden",position:"absolute",whiteSpace:"nowrap",width:"1px"}},children:e})}export{t as a};

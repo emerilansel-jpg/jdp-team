@@ -1,0 +1,42 @@
+{
+   "action": {
+      "default_title": "__MSG_extActionTitle__"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "content-scripts/content.js" ],
+      "matches": [ "*://*.1688.com/*", "*://*.2ub2b.com/*", "*://*.aliexpress.com/*", "*://*.aliexpress.ru/*", "*://*.aliexpress.us/*", "*://*.jakartanotebook.com/*", "*://*.jd.co.th/*", "*://*.jd.id/*", "*://*.lazada.co.id/*", "*://*.lazada.co.th/*", "*://*.lazada.com.my/*", "*://*.lazada.com.ph/*", "*://*.lazada.sg/*", "*://*.lazada.vn/*", "*://*.ocistok.com/*", "*://*.pinduoduo.com/*", "*://*.sabomall.com/*", "*://*.taobao.com/*", "*://*.tmall.com/*", "*://*.tmall.hk/*", "*://*.yangkeduo.com/*", "*://banhang.shopee.vn/*", "*://detail.1688.com/offer/*", "*://evermos.com/*", "*://m.bukalapak.com/*", "*://order.1688.com/order/*", "*://seller-id.tiktok.com/*", "*://seller-my.tiktok.com/*", "*://seller-ph.tiktok.com/*", "*://seller-sg.tiktok.com/*", "*://seller-th.tiktok.com/*", "*://seller-vn.tiktok.com/*", "*://seller.id.shopee.cn/*", "*://seller.my.shopee.cn/*", "*://seller.ph.shopee.cn/*", "*://seller.sg.shopee.cn/*", "*://seller.shopee.cn/*", "*://seller.shopee.co.id/*", "*://seller.shopee.co.th/*", "*://seller.shopee.com.my/*", "*://seller.shopee.ph/*", "*://seller.shopee.sg/*", "*://seller.shopee.tw/*", "*://seller.th.shopee.cn/*", "*://seller.vn.shopee.cn/*", "*://seller.xiapi.shopee.cn/*", "*://shop-id.tokopedia.com/pdp/*", "*://shop-id.tokopedia.com/pdp/product/*", "*://shop-id.tokopedia.com/view/product/*", "*://shop-my.tiktok.com/pdp/*", "*://shop-my.tiktok.com/pdp/product/*", "*://shop-my.tiktok.com/view/product/*", "*://shop-ph.tiktok.com/pdp/*", "*://shop-ph.tiktok.com/pdp/product/*", "*://shop-ph.tiktok.com/view/product/*", "*://shop-sg.tiktok.com/pdp/*", "*://shop-sg.tiktok.com/pdp/product/*", "*://shop-sg.tiktok.com/view/product/*", "*://shop-th.tiktok.com/pdp/*", "*://shop-th.tiktok.com/pdp/product/*", "*://shop-th.tiktok.com/view/product/*", "*://shop-uk.tiktokw.eu/view/product/*", "*://shop-vn.tiktok.com/pdp/*", "*://shop-vn.tiktok.com/pdp/product/*", "*://shop-vn.tiktok.com/view/product/*", "*://shop.line.me/*", "*://shop.tiktok.com/*/pdp/*", "*://shop.tiktok.com/*/view/product/*", "*://shop.tiktok.com/pdp/*", "*://shop.tiktok.com/pdp/product/*", "*://shop.tiktok.com/view/product/*", "*://shopee.co.id/*", "*://shopee.co.th/*", "*://shopee.com.my/*", "*://shopee.com.ph/*", "*://shopee.com.sg/*", "*://shopee.com.tw/*", "*://shopee.com/*", "*://shopee.ph/*", "*://shopee.sg/*", "*://shopee.tw/*", "*://shopee.vn/*", "*://tiki.vn/*", "*://www.blibli.com/*", "*://www.bukalapak.com/*", "*://www.jakmall.com/*", "*://www.sendo.vn/*", "*://www.tiktok.com/pdp/*", "*://www.tiktok.com/pdp/product/*", "*://www.tiktok.com/shop/my/pdp/*", "*://www.tiktok.com/shop/pdp/*", "*://www.tiktok.com/shop/ph/pdp/*", "*://www.tiktok.com/shop/sg/pdp/*", "*://www.tiktok.com/shop/th/pdp/*", "*://www.tiktok.com/shop/vn/pdp/*", "*://www.tiktok.com/view/product/*", "*://www.tokopedia.com/*", "*://yangkeduo.com/*" ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "content-scripts/market-init-data.js" ],
+      "matches": [ "*://*.1688.com/*", "*://*.lazada.co.id/*", "*://*.lazada.co.th/*", "*://*.lazada.com.my/*", "*://*.lazada.com.ph/*", "*://*.lazada.sg/*", "*://*.lazada.vn/*", "*://*.pinduoduo.com/*", "*://*.yangkeduo.com/*" ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+   } ],
+   "default_locale": "vi",
+   "description": "__MSG_extDescription__",
+   "externally_connectable": {
+      "matches": [ "https://app.shipxanh.com/*" ]
+   },
+   "host_permissions": [ "*://shopee.vn/*", "*://shopee.com/*", "*://shopee.com.my/*", "*://shopee.co.id/*", "*://shopee.co.th/*", "*://shopee.ph/*", "*://shopee.com.ph/*", "*://shopee.sg/*", "*://shopee.com.sg/*", "*://shopee.tw/*", "*://shopee.com.tw/*", "https://copy.tuhoc247.com/*", "https://*.shipxanh.com/*", "*://*.aliexpress.com/*", "*://cf.shopee.*/*", "*://*.susercontent.com/*", "*://*.shopeemobile.com/*", "*://*.ibyteimg.com/*", "*://*.tiktokcdn.com/*", "*://*.tiktokcdn-us.com/*", "*://*.alicdn.com/*", "*://*.pddpic.com/*", "*://*.yangkeduo.com/*", "*://*.slatic.net/*", "*://*.lazcdn.com/*", "*://*.lazada.com.my/*", "*://*.lazada.sg/*", "*://*.lazada.vn/*", "*://*.lazada.co.id/*", "*://*.lazada.co.th/*", "*://*.lazada.com.ph/*" ],
+   "icons": {
+      "128": "icon/128.png",
+      "16": "icon/16.png",
+      "32": "icon/32.png",
+      "48": "icon/48.png",
+      "96": "icon/96.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjN+Wx4SqwI00LrYvEdkju6TZb09MqpiUqyCYGx6JmULu1RbPN0kxUvJawwq/mySIBDwjTgGprygd2COUADZ/pxzKTzMvq1dVibhtb3k7K7JL9127jz8kMfaC+ZTk8wZBT3NdfpzZItFtvKZCDk3up7mPO3Px0vRFpu2135/mpkmdhImMPp6jNK5OrRv4t833bY1M6M3lv6WVRmwGyZ0tMc5YKV2/LJM9EWzguDMddbJQY01OqYxWcKDcBEezXeQmwMjtjYGl66w/O/uMy7ygmqqhdoqHVs5MlLsLZQj+HPA5kR4/o83oYuk9G9lLbhGEYzWjNm00xTnIsKJDnCemFQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "permissions": [ "storage", "tabs", "webRequest", "downloads" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "4.0.9",
+   "web_accessible_resources": [ {
+      "matches": [ "*://www.tiktok.com/*", "*://shop.tiktok.com/*", "*://shop-id.tokopedia.com/*", "*://shop-th.tiktok.com/*", "*://shop-vn.tiktok.com/*", "*://shop-sg.tiktok.com/*", "*://shop-ph.tiktok.com/*", "*://shop-my.tiktok.com/*", "*://shop-uk.tiktokw.eu/*", "*://*.lazada.com.my/*", "*://*.lazada.sg/*", "*://*.lazada.vn/*", "*://*.lazada.co.id/*", "*://*.lazada.co.th/*", "*://*.lazada.com.ph/*", "*://*.taobao.com/*", "*://*.jd.co.th/*", "*://*.jd.id/*", "*://shop.line.me/*", "*://*.yangkeduo.com/*", "*://*.pinduoduo.com/*", "*://*.1688.com/*", "*://www.tokopedia.com/*", "*://*.ocistok.com/*", "*://*.sabomall.com/*", "*://www.bukalapak.com/*", "*://m.bukalapak.com/*", "*://www.jakmall.com/*", "*://www.sendo.vn/*", "*://tiki.vn/*", "*://www.blibli.com/*", "*://*.aliexpress.com/*", "*://*.aliexpress.ru/*", "*://*.aliexpress.us/*", "*://*.jakartanotebook.com/*", "*://*.tmall.com/*", "*://*.tmall.hk/*", "*://yangkeduo.com/*", "*://evermos.com/*", "*://*.2ub2b.com/*", "*://detail.1688.com/*", "*://order.1688.com/*", "*://shopee.vn/*", "*://shopee.com/*", "*://shopee.com.my/*", "*://shopee.co.id/*", "*://shopee.co.th/*", "*://shopee.ph/*", "*://shopee.com.ph/*", "*://shopee.sg/*", "*://shopee.com.sg/*", "*://shopee.tw/*", "*://shopee.com.tw/*", "*://seller.shopee.com.my/*", "*://seller.shopee.ph/*", "*://seller.shopee.sg/*", "*://banhang.shopee.vn/*", "*://seller.xiapi.shopee.cn/*", "*://seller.id.shopee.cn/*", "*://seller.th.shopee.cn/*", "*://seller.my.shopee.cn/*", "*://seller.ph.shopee.cn/*", "*://seller.sg.shopee.cn/*", "*://seller.vn.shopee.cn/*", "*://seller.shopee.cn/*", "*://seller.shopee.tw/*", "*://seller.shopee.co.id/*", "*://seller.shopee.co.th/*", "*://seller-vn.tiktok.com/*", "*://seller-th.tiktok.com/*", "*://seller-my.tiktok.com/*", "*://seller-ph.tiktok.com/*", "*://seller-sg.tiktok.com/*", "*://seller-id.tiktok.com/*" ],
+      "resources": [ "icon/*", "_locales/*/messages.json" ]
+   } ]
+}

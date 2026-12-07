@@ -1,0 +1,4445 @@
+{
+   "aamConfirmButton": {
+      "message": "确认"
+   },
+   "aamEditButton": {
+      "message": "编辑"
+   },
+   "aamFieldCityStatePostal": {
+      "message": "城市、州/省、邮编"
+   },
+   "aamFieldCountry": {
+      "message": "国家/地区"
+   },
+   "aamFieldDateOfBirth": {
+      "message": "出生日期"
+   },
+   "aamFieldEmail": {
+      "message": "邮箱"
+   },
+   "aamFieldExternalId": {
+      "message": "外部编号"
+   },
+   "aamFieldFirstLastName": {
+      "message": "姓名"
+   },
+   "aamFieldGender": {
+      "message": "性别"
+   },
+   "aamFieldPhoneNumber": {
+      "message": "电话号码"
+   },
+   "aamInfoDescription": {
+      "message": "自动高级匹配会利用你的企业获取的客户数据（如邮箱或电话号码），匹配使用 Meta 的访客。"
+   },
+   "aamNoEditPermissionTooltip": {
+      "message": "没有编辑权限，请联系你的管理员"
+   },
+   "aamStepConfirmFieldsDescription": {
+      "message": "确认你要发送的字段"
+   },
+   "aamStepUserActionRequired": {
+      "message": "需要用户采取操作"
+   },
+   "aboutAdvancedMatchingForWeb": {
+      "message": "关于网页版高级匹配"
+   },
+   "aboutEventSetupTool": {
+      "message": "关于事件设置工具"
+   },
+   "acceptedEventsEmpty": {
+      "message": "还没有已接收的事件。"
+   },
+   "acceptedEventsTab": {
+      "message": "已接受的事件"
+   },
+   "actionAddMissingEventsCtaLabel": {
+      "message": "为我设置"
+   },
+   "actionAddMissingEventsDescription": {
+      "message": "通过为设置添加缺失的事件，轻松提升广告表现和成效衡量的准确度。"
+   },
+   "actionAddMissingEventsHeader": {
+      "message": "添加缺失事件"
+   },
+   "actionAutomatableValueLabel": {
+      "message": "可自动化"
+   },
+   "actionBigCommerceSignalsSetupCtaLabel": {
+      "message": "开始"
+   },
+   "actionBigCommerceSignalsSetupDescription": {
+      "message": "将 BigCommerce 商店连接至 Meta 以发送 Pixel 像素代码事件。自动系统会登录你的商店，连接 Meta Pixel 像素代码，并验证事件是否触发。"
+   },
+   "actionBigCommerceSignalsSetupHeader": {
+      "message": "在 BigCommerce 上设置 Meta Pixel 像素代码"
+   },
+   "actionCAPIGTMAutomatedSetupHeader": {
+      "message": "自动将转化 API 与 Google 跟踪代码管理器连接可降低单次成效费用"
+   },
+   "actionCAPIGTMProductRecommendationHeader": {
+      "message": "通过 Google 跟踪代码管理器安全地分享数据"
+   },
+   "actionCAPIGTMSetupDescription": {
+      "message": "这可以简化标签部署和管理，实现高效的事件追踪，而无需更改代码，进而提升营销表现。"
+   },
+   "actionCAPIGTMSetupHeader": {
+      "message": "通过 Google 跟踪代码管理器设置转化 API"
+   },
+   "actionCAPIGeneralSetupDescription": {
+      "message": "最大限度衡量网站数据，帮助降低单次成效费用。"
+   },
+   "actionCAPIGeneralSetupHeader": {
+      "message": "设置转化 API"
+   },
+   "actionCAPISalesforceCRMSetupDescription": {
+      "message": "自动设置可以无缝实现准确、实时的服务器到服务器事件追踪，助力获得更优质的客户洞察与营销效果。"
+   },
+   "actionCAPISalesforceCRMSetupHeader": {
+      "message": "通过 Salesforce CRM 设置转化 API"
+   },
+   "actionCAPIShopifyAutomatedSetupHeader": {
+      "message": "自动将转化 API 与 Shopify 连接可降低单次成效费用"
+   },
+   "actionCardDatasetTooltip": {
+      "message": "前往事件管理工具查看这个数据集"
+   },
+   "actionCatalogUpsellCtaLabel": {
+      "message": "添加商品"
+   },
+   "actionCatalogUpsellDescription": {
+      "message": "吸引新受众并根据其行为和兴趣提供个性化购物体验。借助各类广告格式，在客户从心动到购买的全过程中与之互动。"
+   },
+   "actionCatalogUpsellHeader": {
+      "message": "把商品添加到 Meta 目录，最大限度提升广告表现"
+   },
+   "actionFixInvalidValueCurrencyDescription": {
+      "message": "修复网站购物事件的无效价值和货币参数能让报告更加准确，广告系列优化更高效。"
+   },
+   "actionFixInvalidValueCurrencyHeader": {
+      "message": "修复无效的价值和货币参数"
+   },
+   "actionFreeCAPIGOneClickDatasetDescription": {
+      "message": "把这个数据集连接到 Meta 的转化 API。此连接将与你的 Meta Pixel 像素代码协同工作，将网站事件发送到 Meta 服务器，从而获得更持久的表现。"
+   },
+   "actionFreeCAPIGOneClickDescription": {
+      "message": "把所有新建和现有数据集连接到 Meta 的转化 API。此连接将与你的 Meta Pixel 像素代码协同工作，将网站事件发送到 Meta 服务器，从而获得更持久的表现。"
+   },
+   "actionFreeCAPIGOneClickHeader": {
+      "message": "通过 Meta 设置转化 API"
+   },
+   "actionFreeCAPIGOneClickTooltip": {
+      "message": "点击即可为该业务启用 Meta 托管的服务器端事件传输。之后可在事件管理工具中更改此项设置。"
+   },
+   "actionFreeCAPIGOneClickTooltipAccountOwned": {
+      "message": "点击即可为该数据集启用 Meta 托管的服务器端事件传输。之后可在事件管理工具中更改此项设置。"
+   },
+   "actionFreeCAPIGOneClickValueLift": {
+      "message": "单次成效费用降低 17.8%"
+   },
+   "actionFreeCAPIGOneClickViewDetails": {
+      "message": "查看详情"
+   },
+   "actionFreeCAPIGScopedOptInTooltip": {
+      "message": "点击即可为适用数据集启用 Meta 托管的服务器端事件传输。之后可在商务管理平台更改此项设置。"
+   },
+   "actionInstallFacebookForWooCommerceCtaLabel": {
+      "message": "开始"
+   },
+   "actionInstallFacebookForWooCommercePluginDescription": {
+      "message": "Meta for WooCommerce 可将你的商店同步至 Facebook、Instagram 和 WhatsApp。减少你的管理工作，为你腾出更多时间经营业务。"
+   },
+   "actionInstallFacebookForWooCommercePluginHeader": {
+      "message": "安装 Meta for WooCommerce 插件"
+   },
+   "actionInstallFacebookForWooCommercePluginSubtitle": {
+      "message": "节省时间，将合适的商品展示给合适的用户。"
+   },
+   "actionSetupMamAamDescription": {
+      "message": "高级匹配可为你的广告带来更多转化量，助力再营销广告触达更多用户。"
+   },
+   "actionSetupMamAamHeader": {
+      "message": "设置高级匹配"
+   },
+   "actionShopifyProductSyncCtaLabel": {
+      "message": "开始"
+   },
+   "actionShopifyProductSyncDescription": {
+      "message": "此页面上的部分内容编号无法与你目录中的商品匹配。请使用 Shopify 商品同步功能添加缺失的商品。"
+   },
+   "actionShopifyProductSyncHeader": {
+      "message": "从 Shopify 同步缺失的商品"
+   },
+   "actionSignalsGatewayGTMSetupDescription": {
+      "message": "实现准确、实时的服务器到服务器事件追踪，助力获得更优质的客户洞察与营销效果。"
+   },
+   "actionSignalsGatewayGTMSetupHeader": {
+      "message": "通过 Google 跟踪代码管理器设置 Signals Gateway Pixel"
+   },
+   "actionSurfaceCanceling": {
+      "message": "Meta 广告数据顾问正在取消自动化设置"
+   },
+   "actionSurfaceChooseOption": {
+      "message": "在侧边面板中选择一个选项以继续。"
+   },
+   "actionSurfaceChooseSalesforcePreference": {
+      "message": "选择如何处理你的 Salesforce 机会。"
+   },
+   "actionSurfaceCompleteForm": {
+      "message": "在侧边面板中填写必填的详细信息以继续。"
+   },
+   "actionSurfaceEnterWordPressAdminUrl": {
+      "message": "输入你的 WordPress 管理员网址以继续。"
+   },
+   "actionSurfaceFailed": {
+      "message": "Meta 广告数据顾问自动化设置失败"
+   },
+   "actionSurfaceInputRequired": {
+      "message": "Meta 广告数据顾问已暂停，需要你输入信息。点击查看具体需要什么。"
+   },
+   "actionSurfaceInterrupted": {
+      "message": "Meta 广告数据顾问自动化设置已中断"
+   },
+   "actionSurfaceMapFields": {
+      "message": "在侧边面板中匹配必填字段以继续。"
+   },
+   "actionSurfacePaused": {
+      "message": "Meta 广告数据顾问自动化设置已暂停"
+   },
+   "actionSurfacePixelDetected": {
+      "message": "已检测到 Meta Pixel 像素代码"
+   },
+   "actionSurfacePixelEvents": {
+      "message": "检测到 Meta Pixel 像素代码事件：$1"
+   },
+   "actionSurfaceRetryRequired": {
+      "message": "Meta 广告数据顾问需要你重试或取消"
+   },
+   "actionSurfaceReviewOAuth": {
+      "message": "选择是重试还是取消连接。"
+   },
+   "actionSurfaceRunning": {
+      "message": "Meta 广告数据顾问自动化设置正在运行"
+   },
+   "actionUpdateFacebookForWooCommerceCtaLabel": {
+      "message": "更新插件"
+   },
+   "actionUpdateFacebookForWooCommercePluginDescription": {
+      "message": "立即更新以获得最新功能改进，同时保持你的实体店信息顺利同步到 Facebook、Instagram 和 WhatsApp。"
+   },
+   "actionUpdateFacebookForWooCommercePluginHeader": {
+      "message": "更新 Meta for WooCommerce 插件"
+   },
+   "actionUpdateFacebookForWooCommercePluginSubtitle": {
+      "message": "你的插件有新版本可用。"
+   },
+   "actionWixSignalsSetupCtaLabel": {
+      "message": "开始"
+   },
+   "actionWixSignalsSetupDescription": {
+      "message": "将 Wix 网站连接至 Meta 以发送 Pixel 像素代码事件。自动系统会登录 Wix，连接 Pixel 像素代码，并验证事件是否触发。"
+   },
+   "actionWixSignalsSetupHeader": {
+      "message": "在 Wix 上设置 Meta Pixel 像素代码"
+   },
+   "actionWooCommerceSetupDescription": {
+      "message": "安装或更新 Meta for WooCommerce 插件即可将你的 WooCommerce 商店连接到 Meta，并同步你的商品。"
+   },
+   "actionWooCommerceSetupHeader": {
+      "message": "设置 Meta for WooCommerce"
+   },
+   "addMissingEventsAddEventsButton": {
+      "message": "添加事件"
+   },
+   "addMissingEventsCancel": {
+      "message": "取消"
+   },
+   "addMissingEventsCardConsent": {
+      "message": "启用后，即表示你同意允许 Meta 在你的网站上自动添加和管理[标准事件]($1)。你随时可以在[此处]($2)查看事件并关闭此功能。"
+   },
+   "addMissingEventsCardConsentMiddle": {
+      "message": "到你的网站中。你随时可以查看事件并关闭此功能"
+   },
+   "addMissingEventsCardConsentPrefix": {
+      "message": "启用即表示你同意允许 AI 添加和管理"
+   },
+   "addMissingEventsCardDatasetLabel": {
+      "message": "数据集："
+   },
+   "addMissingEventsCardDetectionDescription": {
+      "message": "此功能会从你的网站检测标准事件，并将其安全发送到 Meta。"
+   },
+   "addMissingEventsCardEditButton": {
+      "message": "编辑"
+   },
+   "addMissingEventsCardEnableAllButton": {
+      "message": "开启"
+   },
+   "addMissingEventsCardEnableButton": {
+      "message": "启用"
+   },
+   "addMissingEventsCardEnabledSuccessTitle": {
+      "message": "自动事件已启用"
+   },
+   "addMissingEventsCardEnablingLoadingTitle": {
+      "message": "正在启用自动事件…"
+   },
+   "addMissingEventsCardHeader": {
+      "message": "启用自动事件以助力提升广告成效"
+   },
+   "addMissingEventsCardHereLink": {
+      "message": "这里"
+   },
+   "addMissingEventsCardRecommendedHeader": {
+      "message": "自动添加推荐事件"
+   },
+   "addMissingEventsCardReviewAllEventsLink": {
+      "message": "查看全部 $1 个事件"
+   },
+   "addMissingEventsCardReviewAllEventsSuffix": {
+      "message": "在事件管理工具中"
+   },
+   "addMissingEventsCardReviewButton": {
+      "message": "审核"
+   },
+   "addMissingEventsCardStandardEventsLink": {
+      "message": "标准事件"
+   },
+   "addMissingEventsCardSuggestedEventsMore": {
+      "message": "+ 其他 $1 个"
+   },
+   "addMissingEventsCardSuggestedEventsTooltipHeader": {
+      "message": "推荐事件"
+   },
+   "addMissingEventsDescription": {
+      "message": "自动事件功能会从你的网站检测标准事件，并将其安全发送到 Meta。"
+   },
+   "addMissingEventsHeader": {
+      "message": "添加缺失事件"
+   },
+   "addMissingEventsMoreDatasets": {
+      "message": "另$1个数据集"
+   },
+   "addMissingEventsNextSteps": {
+      "message": "后续步骤"
+   },
+   "addMissingEventsPotentialBadge": {
+      "message": "CPR 有望降低 1%"
+   },
+   "addMissingEventsReviewConfirmButton": {
+      "message": "确认并设置"
+   },
+   "addMissingEventsReviewConsent": {
+      "message": "启用自动事件后，即表示你同意允许 Meta 在你的网站上自动添加和管理[标准事件]($1)。你随时可以在[此处]($2)查看事件并关闭此功能。"
+   },
+   "addMissingEventsReviewDatasetsHeader": {
+      "message": "选择要应用的数据集"
+   },
+   "addMissingEventsReviewEnableError": {
+      "message": "无法为选择的数据集开启自动事件，请重试。"
+   },
+   "addMissingEventsReviewTitle": {
+      "message": "自动接受推荐事件"
+   },
+   "addMissingEventsSetUpForMe": {
+      "message": "为我设置"
+   },
+   "addMissingEventsSubtitle": {
+      "message": "添加缺失的 Pixel 像素代码事件以开始追踪和优化转化事件，从而帮助提升广告成效。"
+   },
+   "addMissingEventsTimeEstimate": {
+      "message": "用时 \u003C 1 分钟"
+   },
+   "add_more_label": {
+      "message": "添加更多"
+   },
+   "additionalRecommendation": {
+      "message": "其他建议"
+   },
+   "additionalRecommendations": {
+      "message": "其他建议"
+   },
+   "agenticActionAskUserSelect": {
+      "message": "让你选择"
+   },
+   "agenticActionBcVerifyPixelFire": {
+      "message": "验证 Pixel 像素代码是否触发"
+   },
+   "agenticActionBcVerifyPixelFireActive": {
+      "message": "正在验证 Pixel 像素代码是否触发"
+   },
+   "agenticActionBcVerifyPixelFirePast": {
+      "message": "已验证 Pixel 像素代码触发"
+   },
+   "agenticActionCaptureDropdown": {
+      "message": "从$1读取下拉选项"
+   },
+   "agenticActionCaptureDropdownActive": {
+      "message": "正在从$1读取下拉选项"
+   },
+   "agenticActionCaptureDropdownPast": {
+      "message": "已从$1读取下拉选项"
+   },
+   "agenticActionCaptureStoreAsDetail": {
+      "message": "存储为 $1"
+   },
+   "agenticActionClick": {
+      "message": "点击 $1"
+   },
+   "agenticActionClickActive": {
+      "message": "正在点击$1"
+   },
+   "agenticActionClickPast": {
+      "message": "已点击$1"
+   },
+   "agenticActionCloseTab": {
+      "message": "关闭选项卡 $1"
+   },
+   "agenticActionCloseTabActive": {
+      "message": "正在关闭$1"
+   },
+   "agenticActionCloseTabPast": {
+      "message": "已关闭$1"
+   },
+   "agenticActionCopyMatchDetail": {
+      "message": "匹配 $1"
+   },
+   "agenticActionCopyMatchingText": {
+      "message": "把匹配的文本复制到缓存 $1"
+   },
+   "agenticActionCopyMatchingTextActive": {
+      "message": "正在把匹配的文本复制到缓存 $1"
+   },
+   "agenticActionCopyMatchingTextPast": {
+      "message": "已把匹配的文本复制到缓存 $1"
+   },
+   "agenticActionCopyTextFromTarget": {
+      "message": "把文本从 $1 复制到缓存 $2"
+   },
+   "agenticActionCopyTextFromTargetActive": {
+      "message": "正在把文本从 $1 复制到缓存 $2"
+   },
+   "agenticActionCopyTextFromTargetPast": {
+      "message": "已把文本从 $1 复制到缓存 $2"
+   },
+   "agenticActionCopyVisibleText": {
+      "message": "把可见文本复制到缓存 $1"
+   },
+   "agenticActionCopyVisibleTextActive": {
+      "message": "正在把可见文本复制到缓存 $1"
+   },
+   "agenticActionCopyVisibleTextPast": {
+      "message": "已把可见文本复制到缓存 $1"
+   },
+   "agenticActionGetDropdownOptions": {
+      "message": "读取来自 $1 的选项"
+   },
+   "agenticActionGoToUrl": {
+      "message": "前往 $1"
+   },
+   "agenticActionHover": {
+      "message": "悬停 $1"
+   },
+   "agenticActionLcGenerateCapiAccessToken": {
+      "message": "生成访问口令"
+   },
+   "agenticActionLcGenerateCapiAccessTokenActive": {
+      "message": "正在生成访问口令"
+   },
+   "agenticActionLcGenerateCapiAccessTokenPast": {
+      "message": "已生成访问口令"
+   },
+   "agenticActionMultiClick": {
+      "message": "点击$1个元素"
+   },
+   "agenticActionMultiClickActive": {
+      "message": "正在点击$1个元素"
+   },
+   "agenticActionMultiClickPast": {
+      "message": "已点击$1个元素"
+   },
+   "agenticActionNeededTitle": {
+      "message": "需要执行操作"
+   },
+   "agenticActionOpenNewTab": {
+      "message": "打开新选项卡"
+   },
+   "agenticActionOpenPage": {
+      "message": "打开新页面"
+   },
+   "agenticActionOpenPageActive": {
+      "message": "正在打开新页面"
+   },
+   "agenticActionOpenPagePast": {
+      "message": "已打开新页面"
+   },
+   "agenticActionOpenRelativePath": {
+      "message": "打开相对路径"
+   },
+   "agenticActionOpenRelativePathActive": {
+      "message": "正在打开相对路径"
+   },
+   "agenticActionOpenRelativePathPast": {
+      "message": "已打开相对路径"
+   },
+   "agenticActionOpenTab": {
+      "message": "打开 $1 选项卡"
+   },
+   "agenticActionOpenTabActive": {
+      "message": "正在打开新选项卡"
+   },
+   "agenticActionOpenTabDestinationDetail": {
+      "message": "目标位置：$1"
+   },
+   "agenticActionOpenTabPast": {
+      "message": "已打开新选项卡"
+   },
+   "agenticActionPaste": {
+      "message": "粘贴到 $1"
+   },
+   "agenticActionPasteSourceDetail": {
+      "message": "源缓存：$1"
+   },
+   "agenticActionPasteText": {
+      "message": "将缓存文字粘贴到$1"
+   },
+   "agenticActionPasteTextActive": {
+      "message": "正在将缓存文字粘贴到$1"
+   },
+   "agenticActionPasteTextPast": {
+      "message": "已将缓存文字粘贴到$1"
+   },
+   "agenticActionReloadPage": {
+      "message": "重新加载页面"
+   },
+   "agenticActionReloadPageActive": {
+      "message": "正在重新加载页面"
+   },
+   "agenticActionReloadPagePast": {
+      "message": "已重新加载页面"
+   },
+   "agenticActionScrollBottom": {
+      "message": "滚动到底部"
+   },
+   "agenticActionScrollBottomActive": {
+      "message": "正在滚动到页面底部"
+   },
+   "agenticActionScrollBottomPast": {
+      "message": "已滚动到页面底部"
+   },
+   "agenticActionScrollElementPercent": {
+      "message": "滚动到 $1 的 $2%"
+   },
+   "agenticActionScrollIntoViewDetail": {
+      "message": "在与屏幕外的元素互动前滚动页面。"
+   },
+   "agenticActionScrollPercent": {
+      "message": "滚动到 $1%"
+   },
+   "agenticActionScrollPercentActive": {
+      "message": "正在滚动$1到$2"
+   },
+   "agenticActionScrollPercentPage": {
+      "message": "页面"
+   },
+   "agenticActionScrollPercentPast": {
+      "message": "已滚动$1到$2"
+   },
+   "agenticActionScrollTo": {
+      "message": "滚动到 $1"
+   },
+   "agenticActionScrollToActive": {
+      "message": "正在滚动到$1"
+   },
+   "agenticActionScrollToPast": {
+      "message": "已滚动到$1"
+   },
+   "agenticActionScrollTop": {
+      "message": "滚动至顶部"
+   },
+   "agenticActionScrollTopActive": {
+      "message": "正在滚动到页面顶部"
+   },
+   "agenticActionScrollTopPast": {
+      "message": "已滚动到页面顶部"
+   },
+   "agenticActionSelect": {
+      "message": "在 $2 中选择 $1"
+   },
+   "agenticActionSelectActive": {
+      "message": "正在$2中选择$1"
+   },
+   "agenticActionSelectPast": {
+      "message": "已在$2中选择$1"
+   },
+   "agenticActionSfAskOpportunityPreference": {
+      "message": "咨询机会追踪"
+   },
+   "agenticActionSfAskOpportunityPreferenceActive": {
+      "message": "正在咨询机会追踪"
+   },
+   "agenticActionSfAskOpportunityPreferencePast": {
+      "message": "已咨询机会追踪"
+   },
+   "agenticActionSfConfirmFieldMappings": {
+      "message": "确认字段映射"
+   },
+   "agenticActionSfConfirmFieldMappingsActive": {
+      "message": "正在确认字段映射"
+   },
+   "agenticActionSfConfirmFieldMappingsPast": {
+      "message": "已确认字段映射"
+   },
+   "agenticActionSfGetFieldMappings": {
+      "message": "获取推荐的字段映射"
+   },
+   "agenticActionSfGetFieldMappingsActive": {
+      "message": "正在获取推荐的字段映射"
+   },
+   "agenticActionSfGetFieldMappingsPast": {
+      "message": "已获取推荐的字段映射"
+   },
+   "agenticActionSfMutateWebhookIntegration": {
+      "message": "设置 Webhook 集成"
+   },
+   "agenticActionSfMutateWebhookIntegrationActive": {
+      "message": "正在设置 Webhook 集成"
+   },
+   "agenticActionSfMutateWebhookIntegrationPast": {
+      "message": "设置 Webhook 集成"
+   },
+   "agenticActionSwitchTab": {
+      "message": "切换到选项卡 $1"
+   },
+   "agenticActionSwitchTabActive": {
+      "message": "正在切换到$1"
+   },
+   "agenticActionSwitchTabPast": {
+      "message": "已切换到$1"
+   },
+   "agenticActionTypeInto": {
+      "message": "输入到 $1"
+   },
+   "agenticActionTypeIntoActive": {
+      "message": "正在输入到$1"
+   },
+   "agenticActionTypeIntoPast": {
+      "message": "已输入到$1"
+   },
+   "agenticActionWaitForPageUpdate": {
+      "message": "等待页面更新"
+   },
+   "agenticActionWcClickGetStarted": {
+      "message": "开始"
+   },
+   "agenticActionWcEnsureWordpressAdminUrl": {
+      "message": "确保 WordPress 管理员网址"
+   },
+   "agenticActionWcOAuthStatus": {
+      "message": "检查绑定状态"
+   },
+   "agenticActionWcOpenWordpressAdminTab": {
+      "message": "打开 WordPress 管理面板"
+   },
+   "agenticActionWcPluginStatus": {
+      "message": "查看插件状态"
+   },
+   "agenticActionWcStartFbeOauthAndWait": {
+      "message": "开始连接 Meta 资产"
+   },
+   "agenticActionWcWaitFbeOauthComplete": {
+      "message": "等待你完成连接"
+   },
+   "agenticActionWixVerifyPixelFire": {
+      "message": "验证 Pixel 像素代码是否触发"
+   },
+   "agenticActionWixVerifyPixelFireActive": {
+      "message": "正在验证 Pixel 像素代码是否触发"
+   },
+   "agenticActionWixVerifyPixelFirePast": {
+      "message": "已验证 Pixel 像素代码触发"
+   },
+   "agenticAskUserSelectDescriptionFallback": {
+      "message": "选择一项才能继续操作。"
+   },
+   "agenticAskUserSelectFieldLabel": {
+      "message": "选项"
+   },
+   "agenticAskUserSelectPlaceholder": {
+      "message": "选择一项"
+   },
+   "agenticConnectionFailed": {
+      "message": "无法重新连接，请刷新页面。"
+   },
+   "agenticConnectionReconnecting": {
+      "message": "连接中断，正在重新连接...($1/$2)"
+   },
+   "agenticDefaultWaitPrompt": {
+      "message": "请完成所需操作。"
+   },
+   "agenticElementNameOnly": {
+      "message": "“$1”"
+   },
+   "agenticElementNounAccordion": {
+      "message": "手风琴组件"
+   },
+   "agenticElementNounBanner": {
+      "message": "横幅"
+   },
+   "agenticElementNounButton": {
+      "message": "按钮"
+   },
+   "agenticElementNounCard": {
+      "message": "卡片"
+   },
+   "agenticElementNounCell": {
+      "message": "单元格"
+   },
+   "agenticElementNounCheckbox": {
+      "message": "复选框"
+   },
+   "agenticElementNounChip": {
+      "message": "标签"
+   },
+   "agenticElementNounDialog": {
+      "message": "对话框"
+   },
+   "agenticElementNounDropdown": {
+      "message": "下拉菜单"
+   },
+   "agenticElementNounElement": {
+      "message": "元素"
+   },
+   "agenticElementNounFileInput": {
+      "message": "文件输入"
+   },
+   "agenticElementNounImage": {
+      "message": "图片"
+   },
+   "agenticElementNounInputField": {
+      "message": "输入栏"
+   },
+   "agenticElementNounItem": {
+      "message": "项目"
+   },
+   "agenticElementNounLink": {
+      "message": "链接"
+   },
+   "agenticElementNounMenu": {
+      "message": "菜单"
+   },
+   "agenticElementNounOption": {
+      "message": "选项"
+   },
+   "agenticElementNounPanel": {
+      "message": "面板"
+   },
+   "agenticElementNounRadioButton": {
+      "message": "单选按钮"
+   },
+   "agenticElementNounRow": {
+      "message": "行"
+   },
+   "agenticElementNounStep": {
+      "message": "步"
+   },
+   "agenticElementNounSubmitButton": {
+      "message": "“提交”按钮"
+   },
+   "agenticElementNounTab": {
+      "message": "选项卡"
+   },
+   "agenticElementNounTextArea": {
+      "message": "文本区域"
+   },
+   "agenticElementNounTile": {
+      "message": "方块"
+   },
+   "agenticElementNounToggle": {
+      "message": "开关"
+   },
+   "agenticElementWithName": {
+      "message": "“$1”$2"
+   },
+   "agenticErrorApi": {
+      "message": "无法连接到 AI 服务，是否重试？"
+   },
+   "agenticErrorProhibitedSite": {
+      "message": "无法在此网站上继续执行此自动化设置。未发送任何页面内容。"
+   },
+   "agenticErrorRateLimit": {
+      "message": "AI 服务繁忙，请稍等或稍后重试。"
+   },
+   "agenticErrorTimeout": {
+      "message": "AI 用时超出预期，再试试？"
+   },
+   "agenticErrorTitle": {
+      "message": "错误"
+   },
+   "agenticErrorUnknown": {
+      "message": "出错了，再试试？"
+   },
+   "agenticErrorUrlCheckUnavailable": {
+      "message": "我们无法完成网站安全检查，请重试。"
+   },
+   "agenticNavigationPageLoadFailed": {
+      "message": "页面加载失败，重试中..."
+   },
+   "agenticNavigationReorienting": {
+      "message": "页面意外跳转，正在重新定向..."
+   },
+   "agenticPleaseCompleteAction": {
+      "message": "请完成操作以继续"
+   },
+   "agenticReconnectNow": {
+      "message": "立即重新连接"
+   },
+   "agenticResyncWithPage": {
+      "message": "重新同步页面"
+   },
+   "agenticScrollPercentFallback": {
+      "message": "请求的积分"
+   },
+   "agenticSessionCanceled": {
+      "message": "已取消"
+   },
+   "agenticTabFallbackById": {
+      "message": "标签页 $1"
+   },
+   "agenticTabFallbackSelected": {
+      "message": "所选标签页"
+   },
+   "agenticThinking": {
+      "message": "思考中..."
+   },
+   "agenticTryAgain": {
+      "message": "重试"
+   },
+   "agenticVerbClick": {
+      "message": "点击"
+   },
+   "agenticVerbCopyText": {
+      "message": "复制文字"
+   },
+   "agenticVerbEnterText": {
+      "message": "输入文字"
+   },
+   "agenticVerbPasteText": {
+      "message": "粘贴文字"
+   },
+   "agenticVerbReadDropdown": {
+      "message": "读取下拉选项"
+   },
+   "agenticVerbScrollToElement": {
+      "message": "滚动到元素"
+   },
+   "agenticVerbSelectOption": {
+      "message": "选择选项"
+   },
+   "agenticWaitingForAction": {
+      "message": "正在等待你操作…"
+   },
+   "allRecommendationsHeader": {
+      "message": "所有建议"
+   },
+   "attentionCardBody": {
+      "message": "你的自动化设置已暂停，直到你回复。"
+   },
+   "attentionCardTitle": {
+      "message": "Meta 广告数据顾问需要你输入信息"
+   },
+   "automatableBadge": {
+      "message": "自动"
+   },
+   "automationDismiss": {
+      "message": "忽略"
+   },
+   "automationFlowCompleteTitle": {
+      "message": "设置 Google 跟踪代码管理器"
+   },
+   "automationHydrationCanceled": {
+      "message": "这项自动化设置在完成前被取消。"
+   },
+   "automationHydrationChecking": {
+      "message": "正在检查自动化设置状态…"
+   },
+   "automationHydrationComplete": {
+      "message": "此自动化已完成。其保存的报告仍可通过 Meta 广告数据顾问查看。"
+   },
+   "automationHydrationFailed": {
+      "message": "这项自动化设置在完成前停止了。"
+   },
+   "automationHydrationInterrupted": {
+      "message": "此自动化设置已中断。请查看其最新进度，然后重试。"
+   },
+   "automationHydrationNeedsConfirmation": {
+      "message": "自动化设置在某一步骤中被打断，可能导致外部服务发生更改。请先检查该服务再重新开始。"
+   },
+   "automationHydrationRestoring": {
+      "message": "正在恢复最新自动化进度…"
+   },
+   "automationHydrationRetryable": {
+      "message": "这项自动化设置在更改任何内容前被中断。你可以重新启动。"
+   },
+   "automationHydrationSucceeded": {
+      "message": "这项自动化设置已成功完成。"
+   },
+   "automationReportUnavailable": {
+      "message": "这项自动化设置的报告已不可获取。"
+   },
+   "automationReviewDetails": {
+      "message": "查看详情"
+   },
+   "automationRunningElsewhereDescription": {
+      "message": "在该窗口中打开 Meta 广告数据顾问，以查看进度或回复。"
+   },
+   "automationRunningElsewhereTitle": {
+      "message": "自动化设置已在另一窗口运行"
+   },
+   "automationSuccessFeedbackCommentPlaceholder": {
+      "message": "选填：添加评论"
+   },
+   "automationSuccessFeedbackFallbackName": {
+      "message": "自动化"
+   },
+   "automationSuccessFeedbackPromptTitle": {
+      "message": "这个结果怎么样？"
+   },
+   "automationSuccessFeedbackStarLabel": {
+      "message": "星评"
+   },
+   "automationSuccessFeedbackSubmitError": {
+      "message": "反馈提交失败"
+   },
+   "automationSuccessNegativeFeedbackTitle": {
+      "message": "请说明情况"
+   },
+   "automationSuccessPositiveFeedbackTitle": {
+      "message": "写点评"
+   },
+   "automationSuccessReviewOnChromeWebStoreLink": {
+      "message": "在 Chrome 应用商店中点评"
+   },
+   "automationSuccessReviewOnEdgeAddOnsLink": {
+      "message": "在 Microsoft Edge 附加组件中点评"
+   },
+   "automationSuccessSentimentNegativeLabel": {
+      "message": "不好"
+   },
+   "automationSuccessSentimentPositiveLabel": {
+      "message": "很好"
+   },
+   "automationSuccessSentimentQuestion": {
+      "message": "我们做得怎么样？"
+   },
+   "automationSuccessWriteFeedbackLink": {
+      "message": "向我们发送反馈"
+   },
+   "automationTabGroupClosed": {
+      "message": "自动化选项卡组已关闭，因此自动化功能已停止。"
+   },
+   "backgroundPopupActionFailed": {
+      "message": "无法完成此操作，请重试。"
+   },
+   "backgroundPopupGoToAutomation": {
+      "message": "打开侧边面板"
+   },
+   "backgroundPopupInputBody": {
+      "message": "你的自动化设置已暂停，直到你在侧边面板中回复。"
+   },
+   "backgroundPopupNeedsInput": {
+      "message": "已暂停 – 正在等你"
+   },
+   "backgroundPopupNotNow": {
+      "message": "暂不"
+   },
+   "bigCommerceIntroStep1SubA": {
+      "message": "打开 BigCommerce 登录页面：**login.bigcommerce.com**"
+   },
+   "bigCommerceIntroStep1SubB": {
+      "message": "登录你商店的 BigCommerce 管理面板"
+   },
+   "bigCommerceIntroStep1Title": {
+      "message": "登录 BigCommerce"
+   },
+   "bigCommerceIntroStep2SubA": {
+      "message": "前往**设置**，然后找到**数据解决方案**"
+   },
+   "bigCommerceIntroStep2SubB": {
+      "message": "在 **Meta Pixel 像素代码** 旁边，点击**关联**"
+   },
+   "bigCommerceIntroStep2SubC": {
+      "message": "选择你的业务、广告账户和 Pixel 像素代码，然后点击**完成**"
+   },
+   "bigCommerceIntroStep2Title": {
+      "message": "连接 Meta Pixel 像素代码"
+   },
+   "bigCommercePreflightAdAccountLabel": {
+      "message": "广告账户"
+   },
+   "bigCommercePreflightAlreadyRunning": {
+      "message": "设置已在另一窗口中运行。请先完成或取消该设置，然后再开启新的设置。"
+   },
+   "bigCommercePreflightBusinessLabel": {
+      "message": "商家"
+   },
+   "bigCommercePreflightConfirmHeading": {
+      "message": "确认你的设置"
+   },
+   "bigCommercePreflightContinueNoLaunch": {
+      "message": "此设置已失效，请重新开始。"
+   },
+   "bigCommercePreflightDatasetLabel": {
+      "message": "数据集"
+   },
+   "bigCommercePreflightPartialChoices": {
+      "message": "我们无法加载你的所有 Meta 资产，因此部分选项未显示。你可以继续操作，我们会稍后设置剩余选项。"
+   },
+   "bigCommercePreflightStartCta": {
+      "message": "开始 BigCommerce 设置"
+   },
+   "bigCommercePreflightUnavailable": {
+      "message": "无法加载设置选项。请取消此设置并重试。"
+   },
+   "business_scope_selector_ad_account_id": {
+      "message": "广告账户编号：$1"
+   },
+   "business_scope_selector_business_assets": {
+      "message": "业务资产"
+   },
+   "business_scope_selector_business_id": {
+      "message": "业务编号：$1"
+   },
+   "business_scope_selector_child_error": {
+      "message": "我们无法加载此业务资产组合的广告账户。"
+   },
+   "business_scope_selector_empty_assets": {
+      "message": "此业务资产组合没有可用的广告账户。"
+   },
+   "business_scope_selector_empty_root": {
+      "message": "没有可用的商家或广告账户。"
+   },
+   "business_scope_selector_empty_search": {
+      "message": "没有符合条件的商企或广告账户"
+   },
+   "business_scope_selector_label": {
+      "message": "业务或广告账户"
+   },
+   "business_scope_selector_placeholder": {
+      "message": "选择业务账户或广告账户"
+   },
+   "business_scope_selector_retry": {
+      "message": "重试"
+   },
+   "business_scope_selector_root_error": {
+      "message": "我们无法加载你的商家和广告账户。"
+   },
+   "business_scope_selector_search_placeholder": {
+      "message": "搜索业务账户和广告账户"
+   },
+   "buttonLoading": {
+      "message": "正在加载"
+   },
+   "buttonStartEventSetupTool": {
+      "message": "设置事件"
+   },
+   "buttonTroubleshootPixel": {
+      "message": "修复 Pixel 像素代码"
+   },
+   "cancelAutomationCancelButton": {
+      "message": "取消自动化设置"
+   },
+   "cancelAutomationCancellingButton": {
+      "message": "正在取消..."
+   },
+   "cancelAutomationFeedbackOtherPlaceholder": {
+      "message": "请详细说明"
+   },
+   "cancelAutomationFeedbackQuestion": {
+      "message": "你为何要停下？"
+   },
+   "cancelAutomationFeedbackReasonChangesOrDataAccess": {
+      "message": "担心更改或数据访问"
+   },
+   "cancelAutomationFeedbackReasonContinueLater": {
+      "message": "稍后继续"
+   },
+   "cancelAutomationFeedbackReasonNeedsAccessOrApproval": {
+      "message": "需要权限或批准"
+   },
+   "cancelAutomationFeedbackReasonNoLongerNeedsSetup": {
+      "message": "不再需要此设置"
+   },
+   "cancelAutomationFeedbackReasonOther": {
+      "message": "其他"
+   },
+   "cancelAutomationFeedbackReasonPreferManualControl": {
+      "message": "更想手动完成设置"
+   },
+   "cancelAutomationFeedbackReasonSomethingNotWorking": {
+      "message": "出错了"
+   },
+   "cancelAutomationFeedbackReasonTakingTooLong": {
+      "message": "耗时太久"
+   },
+   "cancelAutomationFeedbackSkipButton": {
+      "message": "跳过"
+   },
+   "cancelAutomationFromVerificationCancelButton": {
+      "message": "取消自动化设置"
+   },
+   "cancelAutomationFromVerificationMessage": {
+      "message": "我们仍无法验证此操作的状态。请取消自动化，改为手动设置。"
+   },
+   "cancelAutomationFromVerificationTitle": {
+      "message": "取消自动化设置"
+   },
+   "cancelAutomationFromVerificationTryAgainButton": {
+      "message": "重试"
+   },
+   "cancelAutomationResumeButton": {
+      "message": "恢复自动化设置"
+   },
+   "cancelAutomationTitle": {
+      "message": "确定要关闭并取消自动化设置？"
+   },
+   "cancelSetupCancelButton": {
+      "message": "取消设置"
+   },
+   "cancelSetupResumeButton": {
+      "message": "继续设置"
+   },
+   "cancelSetupTitle": {
+      "message": "确定要关闭并取消设置？"
+   },
+   "capiFieldCity": {
+      "message": "城市"
+   },
+   "capiFieldClickId": {
+      "message": "点击编号"
+   },
+   "capiFieldCountry": {
+      "message": "国家/地区"
+   },
+   "capiFieldDateOfBirth": {
+      "message": "出生日期"
+   },
+   "capiFieldEmail": {
+      "message": "邮箱"
+   },
+   "capiFieldEventName": {
+      "message": "事件名称"
+   },
+   "capiFieldEventTime": {
+      "message": "事件时间"
+   },
+   "capiFieldExternalId": {
+      "message": "外部编号"
+   },
+   "capiFieldFirstName": {
+      "message": "名"
+   },
+   "capiFieldGender": {
+      "message": "性别"
+   },
+   "capiFieldLastName": {
+      "message": "姓"
+   },
+   "capiFieldLeadId": {
+      "message": "Meta 潜在客户编号"
+   },
+   "capiFieldPhone": {
+      "message": "电话号码"
+   },
+   "capiFieldState": {
+      "message": "州/省"
+   },
+   "capiFieldZipCode": {
+      "message": "邮编"
+   },
+   "catalogConnectedTo": {
+      "message": "已关联至 $1"
+   },
+   "catalogConnections": {
+      "message": "关联"
+   },
+   "catalogCsvHeaderHowToFix": {
+      "message": "如何修复"
+   },
+   "catalogCsvHeaderIssueType": {
+      "message": "问题类型"
+   },
+   "catalogCsvHeaderMoreInfo": {
+      "message": "更多信息"
+   },
+   "catalogCsvHeaderSampleType": {
+      "message": "示例类型"
+   },
+   "catalogCsvHeaderSampleValue": {
+      "message": "示例值"
+   },
+   "catalogCsvHeaderTotalReceived": {
+      "message": "收到的总数"
+   },
+   "catalogCsvHowToFixText": {
+      "message": "了解如何把商品添加到目录：https://www.facebook.com/business/help/384041892421495?id=725943027795860"
+   },
+   "catalogCsvMoreInfoText": {
+      "message": "在目录中为这些内容编号添加商品，或确保你在事件中发送的内容编号正确无误"
+   },
+   "catalogCsvUnmatchedEvents": {
+      "message": "事件不匹配"
+   },
+   "catalogEventNameAddToCart": {
+      "message": "加入购物车"
+   },
+   "catalogEventNameAddToWishlist": {
+      "message": "加入心愿单"
+   },
+   "catalogEventNameInitiateCheckout": {
+      "message": "发起结账"
+   },
+   "catalogEventNameLead": {
+      "message": "留下潜在客户信息"
+   },
+   "catalogEventNamePurchase": {
+      "message": "购物"
+   },
+   "catalogEventNameSearch": {
+      "message": "搜索"
+   },
+   "catalogEventNameSubscribe": {
+      "message": "订阅"
+   },
+   "catalogEventNameViewContent": {
+      "message": "页面浏览"
+   },
+   "catalogFooterManageConnection": {
+      "message": "管理关联"
+   },
+   "catalogFooterViewInCommerceManager": {
+      "message": "在电商管理工具中查看"
+   },
+   "catalogLiveMatchCount": {
+      "message": "$1/$2 件商品已匹配"
+   },
+   "catalogLoadError": {
+      "message": "目录数据加载失败"
+   },
+   "catalogManageCatalogConnections": {
+      "message": "管理目录绑定关系"
+   },
+   "catalogMatchRate": {
+      "message": "$1% 目录匹配率"
+   },
+   "catalogMatchRateAdsImpactedBody": {
+      "message": "匹配率为 $1% 时，你能用于广告定位的商品有限。这可能导致受众规模更小、费用更高，以及销量更低。"
+   },
+   "catalogMatchRateAdsImpactedFollowup": {
+      "message": "查看下方内容，了解如何提高匹配率。"
+   },
+   "catalogMatchRateAdsImpactedTitle": {
+      "message": "你的广告可能会受到影响"
+   },
+   "catalogMatchRateByEventHeader": {
+      "message": "商品匹配率（按事件）"
+   },
+   "catalogMatchRateDescription": {
+      "message": "的商品互动与这个目录中的商品匹配"
+   },
+   "catalogMatchRateHeader": {
+      "message": "目录匹配率"
+   },
+   "catalogMatchRateImproveStep1Body": {
+      "message": "确保你的所有商品都已添加到目录中。"
+   },
+   "catalogMatchRateImproveStep1Title": {
+      "message": "检查已同步商品"
+   },
+   "catalogMatchRateImproveStep2Body": {
+      "message": "商品编号应与你的目录完全匹配。"
+   },
+   "catalogMatchRateImproveStep2Title": {
+      "message": "验证商品编号"
+   },
+   "catalogMatchRateImproveStep3Body": {
+      "message": "确保你的 Pixel 像素代码和转化事件正常运行。"
+   },
+   "catalogMatchRateImproveStep3Title": {
+      "message": "验证事件设置"
+   },
+   "catalogMatchRateImproveTitle": {
+      "message": "提高商品匹配率"
+   },
+   "catalogMatchRateLearnMore": {
+      "message": "详细了解"
+   },
+   "catalogMatchRateMissing": {
+      "message": "缺失"
+   },
+   "catalogMatchRateTimeframe": {
+      "message": "过去 28 天内，所有关联的网站"
+   },
+   "catalogMatchRateWarning": {
+      "message": "我们建议你将目录匹配率保持在 90% 以上。"
+   },
+   "catalogMenuCopyCatalogId": {
+      "message": "复制目录编号"
+   },
+   "catalogMenuGiveFeedback": {
+      "message": "提供反馈"
+   },
+   "catalogMenuGoToCatalog": {
+      "message": "前往目录"
+   },
+   "catalogMenuMoreOptions": {
+      "message": "更多选项"
+   },
+   "catalogMoreCatalogs": {
+      "message": "$1+ 个其他目录"
+   },
+   "catalogOnboardingBannerLearnMore": {
+      "message": "去看看"
+   },
+   "catalogOnboardingBannerText": {
+      "message": "你现在可以在 Pixel 像素代码旁边看到目录，并获得相同的运行状况检查和警告。"
+   },
+   "catalogPixelAssociatedWebsites": {
+      "message": "关联网站"
+   },
+   "catalogPixelConnectionDetailsHeader": {
+      "message": "Pixel 像素代码关联详情"
+   },
+   "catalogPixelProducts": {
+      "message": "商品"
+   },
+   "catalogProductImageAlt": {
+      "message": "商品图片"
+   },
+   "catalogProductMatchedBadge": {
+      "message": "已匹配"
+   },
+   "catalogProductNotMatchedBadge": {
+      "message": "未匹配"
+   },
+   "catalogProductsSectionTitle": {
+      "message": "此页面上的商品"
+   },
+   "catalogUnmatchedAddProductsDescription": {
+      "message": "用户在与你网站上的商品互动，但对应商品与你的 Pixel 像素代码关联的任何目录都不匹配。请确保你网站上的所有商品都已添加到目录"
+   },
+   "catalogUnmatchedAddProductsLink": {
+      "message": "了解如何添加商品"
+   },
+   "catalogUnmatchedAddProductsTitle": {
+      "message": "将有互动的商品添加到目录"
+   },
+   "catalogUnmatchedContentIdColumnHeader": {
+      "message": "内容编号"
+   },
+   "catalogUnmatchedDescription": {
+      "message": "在目录中为这些内容编号添加商品，或确保你在事件中发送的内容编号正确无误。"
+   },
+   "catalogUnmatchedDownloadList": {
+      "message": "下载列表"
+   },
+   "catalogUnmatchedOtherWaysHeader": {
+      "message": "解决这个问题的其他方式"
+   },
+   "catalogUnmatchedRecommendationsHeader": {
+      "message": "推荐"
+   },
+   "catalogUnmatchedSendContentIdDescription": {
+      "message": "检查你发送的内容编号是否正确，并确保此编号在这个目录或 Pixel 像素代码关联的任何目录中有对应商品。"
+   },
+   "catalogUnmatchedSendContentIdTitle": {
+      "message": "发送对应的内容编号"
+   },
+   "catalogUnmatchedTitle": {
+      "message": "部分内容编号与任何目录都不匹配"
+   },
+   "catalogUnmatchedTopInteractionsHeader": {
+      "message": "存在问题的主要互动"
+   },
+   "catalogUnmatchedTotalReceivedColumnHeader": {
+      "message": "收到的总数"
+   },
+   "catalogWarningsFromPixel": {
+      "message": "来自 $1"
+   },
+   "catalogWarningsHeader": {
+      "message": "警告"
+   },
+   "catalogWarningsUnmatchedProductsDescription": {
+      "message": "内容编号与任何目录都不匹配"
+   },
+   "catalogWarningsUnmatchedProductsHeader": {
+      "message": "商品不匹配"
+   },
+   "confirmEventsToSetUpHeader": {
+      "message": "确认你要设置的事件"
+   },
+   "continueButton": {
+      "message": "继续"
+   },
+   "continueToNextDatasetButton": {
+      "message": "继续前往下一个数据集"
+   },
+   "copyToClipboardCopied": {
+      "message": "已复制！"
+   },
+   "copyToClipboardTitle": {
+      "message": "复制到剪贴板"
+   },
+   "copyWebhookUrlTitle": {
+      "message": "这是一个仅支持 POST 请求的 Webhook 端点。点击此处即可将其复制到 Salesforce 配置中，切勿在浏览器中打开。"
+   },
+   "create_new_asset_already_added": {
+      "message": "已添加"
+   },
+   "create_new_asset_button": {
+      "message": "新建"
+   },
+   "customConversionActionSourceLabel": {
+      "message": "操作来源"
+   },
+   "customConversionEventLabel": {
+      "message": "事件"
+   },
+   "customConversionNameLabel": {
+      "message": "名称"
+   },
+   "customConversionRulesLabel": {
+      "message": "规则"
+   },
+   "customConversionValueFormat": {
+      "message": "$$1"
+   },
+   "customConversionValueLabel": {
+      "message": "默认值"
+   },
+   "datasetIdPrefix": {
+      "message": "编号：$1"
+   },
+   "datasetsAffected": {
+      "message": "$1 个数据集受影响"
+   },
+   "debug_gtm_pixel_verification_button": {
+      "message": "预览 GTM Pixel 像素代码验证"
+   },
+   "debug_gtm_pixel_verification_label": {
+      "message": "GTM Pixel 像素代码验证：数据集编号"
+   },
+   "debug_gtm_pixel_verification_placeholder": {
+      "message": "数据集编号…"
+   },
+   "disconnectEventAction": {
+      "message": "解除关联"
+   },
+   "disconnectedEventsEmpty": {
+      "message": "没有已解除关联的事件。"
+   },
+   "disconnectedEventsTab": {
+      "message": "已解除关联的事件"
+   },
+   "dismissEventAction": {
+      "message": "忽略"
+   },
+   "dismissedEventsEmpty": {
+      "message": "没有已忽略的事件。"
+   },
+   "dismissedEventsTab": {
+      "message": "已忽略的事件"
+   },
+   "dropdownSearchPlaceholder": {
+      "message": "搜索"
+   },
+   "dropdownTagIdentifier": {
+      "message": "身份识别信息"
+   },
+   "dropdownTagRecommended": {
+      "message": "推荐"
+   },
+   "duplicateEventMessage": {
+      "message": "事件“$1”触发 $2 次且数据相同，可能导致追踪错误"
+   },
+   "duplicateEventRecommendation": {
+      "message": "检查 Pixel 像素代码的实施情况，确保事件不会被无意中多次触发。当同一事件代码多次运行，或 Pixel 像素代码被多次初始化时，常会出现此类情况。"
+   },
+   "emptyActionsStateDescriptionPart1": {
+      "message": "访问"
+   },
+   "emptyActionsStateDescriptionPart2": {
+      "message": "以寻找表现提升机会"
+   },
+   "emptyActionsStateEventsManagerLink": {
+      "message": "事件管理工具"
+   },
+   "emptyActionsStateTitle": {
+      "message": "没有可执行的操作"
+   },
+   "enableFreeCAPIGButton": {
+      "message": "立即设置"
+   },
+   "error_generic": {
+      "message": "出现错误"
+   },
+   "estLaunchFailedError": {
+      "message": "事件设置无法开始，请重试。"
+   },
+   "estLaunchMountTimeoutError": {
+      "message": "无法在此页面打开事件设置。"
+   },
+   "estLaunchPixelNotFoundError": {
+      "message": "我们在当前页面找不到这个数据集的 Pixel 像素代码。请重新加载页面，然后重试。"
+   },
+   "estOpenInEventsManagerButton": {
+      "message": "打开事件管理工具"
+   },
+   "estPixelInIframeNotice": {
+      "message": "这个 Meta Pixel 像素代码在此页面的嵌入帧中运行，因此事件设置可能不会在这里打开。如果未打开，请从事件管理工具设置事件。"
+   },
+   "estPixelNotFiredNotice": {
+      "message": "这个 Meta Pixel 像素代码还未在当前页面触发。如果页面要求获得 Cookie 同意，请同意并重新加载，然后再设置事件。"
+   },
+   "estRetryInNewTabButton": {
+      "message": "在新标签页中试试"
+   },
+   "estSuccessCardLabel": {
+      "message": "已启用自动事件"
+   },
+   "eventDeduplicated": {
+      "message": "已去重"
+   },
+   "eventDetailsAdvancedMatchingHeader": {
+      "message": "高级匹配参数已发送"
+   },
+   "eventDetailsBrowserOnlyAriaLabel": {
+      "message": "参数仅存在于浏览器数据中"
+   },
+   "eventDetailsBrowserOnlyBadge": {
+      "message": "仅限浏览器"
+   },
+   "eventDetailsCustomParamsHeader": {
+      "message": "自定义参数"
+   },
+   "eventDetailsDpoHeader": {
+      "message": "数据处理参数已发送"
+   },
+   "eventDetailsDpoWarning": {
+      "message": "由于已发送数据处理选项，自定义转化事件或目录反馈可能无法正常工作。"
+   },
+   "eventDetailsEventIdLabel": {
+      "message": "事件编号"
+   },
+   "eventDetailsEventInfoHeader": {
+      "message": "事件信息"
+   },
+   "eventDetailsFrameIFrame": {
+      "message": "IFrame"
+   },
+   "eventDetailsFrameLabel": {
+      "message": "框架"
+   },
+   "eventDetailsFrameWindow": {
+      "message": "窗口"
+   },
+   "eventDetailsLoadTimeLabel": {
+      "message": "加载时间"
+   },
+   "eventDetailsPixelCodeLabel": {
+      "message": "Pixel 像素代码"
+   },
+   "eventDetailsPixelLocationLabel": {
+      "message": "Pixel 像素代码位置"
+   },
+   "eventDetailsServerOnlyAriaLabel": {
+      "message": "参数仅存在于服务器数据中"
+   },
+   "eventDetailsServerOnlyBadge": {
+      "message": "仅限服务器"
+   },
+   "eventDetailsSetupMethodAutomatic": {
+      "message": "自动"
+   },
+   "eventDetailsSetupMethodLabel": {
+      "message": "设置方法"
+   },
+   "eventDetailsSetupMethodManual": {
+      "message": "手动"
+   },
+   "eventDetailsUrlCalledLabel": {
+      "message": "调用网址"
+   },
+   "eventsHeader": {
+      "message": "事件"
+   },
+   "eventsOnThisPageHeader": {
+      "message": "这个页面的事件"
+   },
+   "extensionDescription": {
+      "message": "Meta 广告数据顾问会自动将你的网站和营销数据关联至 Meta，以提升广告表现。无需开发者介入。"
+   },
+   "extensionName": {
+      "message": "Meta 广告数据顾问"
+   },
+   "feedbackAddButton": {
+      "message": "添加"
+   },
+   "feedbackAttachScreenshots": {
+      "message": "附加截图"
+   },
+   "feedbackAutomaticScreenshot": {
+      "message": "自动截图"
+   },
+   "feedbackDeleteAttachment": {
+      "message": "删除附件"
+   },
+   "feedbackDescriptionPlaceholder": {
+      "message": "请详细描述反馈"
+   },
+   "feedbackDropdownLabel": {
+      "message": "提供反馈"
+   },
+   "feedbackErrorScreenshotLabel": {
+      "message": "错误截图"
+   },
+   "feedbackPageDescription": {
+      "message": "请报告问题或分享反馈，帮助我们不断改进。"
+   },
+   "feedbackPagePrivacyLink": {
+      "message": "了解我们如何使用这些数据。"
+   },
+   "feedbackPageTitle": {
+      "message": "发送反馈"
+   },
+   "feedbackReceivedSubTitle": {
+      "message": "感谢你帮助改进这项体验。"
+   },
+   "feedbackReceivedTitle": {
+      "message": "反馈已收到"
+   },
+   "feedbackReturnToPreviousPage": {
+      "message": "返回上一页"
+   },
+   "feedbackSelectorTypeBug": {
+      "message": "漏洞"
+   },
+   "feedbackSelectorTypeFeatureRequest": {
+      "message": "功能请求"
+   },
+   "feedbackSelectorTypeGeneralFeedback": {
+      "message": "一般反馈"
+   },
+   "feedbackSelectorTypeQuestion": {
+      "message": "哪种类型的反馈？"
+   },
+   "feedbackStoredLocally": {
+      "message": "已存储在本地"
+   },
+   "feedbackSubmitButton": {
+      "message": "提交"
+   },
+   "feedbackSubmitDisabledTooltip": {
+      "message": "请填写所有必填栏以提交反馈"
+   },
+   "feedbackSubmittingButton": {
+      "message": "正在提交..."
+   },
+   "feedbackTitleLabel": {
+      "message": "反馈标题"
+   },
+   "feedbackUploadButton": {
+      "message": "上传"
+   },
+   "fieldItemCopyTooltip": {
+      "message": "复制 $1"
+   },
+   "fieldItemHide": {
+      "message": "隐藏"
+   },
+   "fieldItemShow": {
+      "message": "显示"
+   },
+   "freeCapigCardPillFree": {
+      "message": "免费"
+   },
+   "freeCapigCardPillOneClickSetup": {
+      "message": "一键设置"
+   },
+   "freeCapigCardPillSupportedByMeta": {
+      "message": "由 Meta 提供支持"
+   },
+   "freeCapigL2AppliesToPrefix": {
+      "message": "适用于"
+   },
+   "freeCapigL2BusinessDescription": {
+      "message": "这会把你业务资产组合下的所有新建和现有数据集连接到 Meta 的转化 API。"
+   },
+   "freeCapigL2ConnectsBusinessNote": {
+      "message": "这会把商务管理平台编号下的所有现有和后续数据集连接到针对网站的转化 API。"
+   },
+   "freeCapigL2DisableNote": {
+      "message": "你随时可以通过事件管理工具禁用这项设置。"
+   },
+   "freeCapigL2MoreDatasets": {
+      "message": "+ 其他 $1 个"
+   },
+   "freeCapigL2OverlayHeader": {
+      "message": "连接到 Meta 转化 API"
+   },
+   "freeCapigL2ReturnHome": {
+      "message": "返回首页"
+   },
+   "freeCapigL2SeeTermsLabel": {
+      "message": "查看条款"
+   },
+   "freeCapigL2SetupDetailsHeader": {
+      "message": "我们将为你执行的操作"
+   },
+   "freeCapigL2SetupStep1": {
+      "message": "Meta 在后台设置服务器端连接。"
+   },
+   "freeCapigL2SetupStep2": {
+      "message": "你的 Pixel 像素代码事件将自动镜像到转化 API"
+   },
+   "freeCapigL2SetupStep3": {
+      "message": "尽享服务器端追踪带来的更高可靠性！"
+   },
+   "freeCapigL2SuccessExplainerEMLink": {
+      "message": "事件管理工具"
+   },
+   "freeCapigL2SuccessExplainerPrefix": {
+      "message": "更改预计将在未来 7 天内生效。如需探索和编辑更改，可随时前往"
+   },
+   "freeCapigL2SuccessExplainerSuffix": {
+      "message": "。"
+   },
+   "freeCapigL2SuccessOverlayExplainerPrefix": {
+      "message": "$1 的更改将在未来 7 天内开始生效。如需探索和编辑更改，可随时前往"
+   },
+   "freeCapigL2SuccessOverlayScopeAfterLabel": {
+      "message": "将在未来 7 天内开始生效。如需探索和编辑更改，可随时前往"
+   },
+   "freeCapigL2SuccessOverlayScopePrefix": {
+      "message": "更改对象"
+   },
+   "freeCapigL2SuccessTitle": {
+      "message": "已启用转化 API"
+   },
+   "freeCapigL2TermsBusinessToolsTermsLink": {
+      "message": "业务工具条款"
+   },
+   "freeCapigL2TermsDisclosureMiddle": {
+      "message": "和"
+   },
+   "freeCapigL2TermsDisclosurePrefix": {
+      "message": "继续操作即表示你特此授权并指示 Meta 代表你设置由 Meta 实现的转化 API 集成，且你同意该集成的使用将受 Meta 以下条款的约束："
+   },
+   "freeCapigL2TermsPlatformTermsLink": {
+      "message": "开放平台条款"
+   },
+   "freeCapigManagementAccountPrefix": {
+      "message": "你随时可以在以下位置解绑这个数据集："
+   },
+   "freeCapigManagementBusinessManagerLink": {
+      "message": "商务管理平台"
+   },
+   "freeCapigManagementDatasetSettingsLink": {
+      "message": "数据集设置"
+   },
+   "freeCapigManagementLearnHowItWorksLink": {
+      "message": "了解运作方式"
+   },
+   "freeCapigManagementOr": {
+      "message": "或"
+   },
+   "freeCapigManagementPrefix": {
+      "message": "你随时可以在以下位置断开单个数据集的连接，或关闭整个资产组合的连接："
+   },
+   "freeCapigOptInErrorMessage": {
+      "message": "无法启用转化 API，请重试或通过事件管理工具设置。"
+   },
+   "freeCapigOptInLoadingLabel": {
+      "message": "正在启用…"
+   },
+   "freeCapigOptInSuccessTitle": {
+      "message": "已启用转化 API！"
+   },
+   "freeCapigSetupCompleteTitle": {
+      "message": "已设置使用 Meta 的转化 API"
+   },
+   "ga_account_creation_title": {
+      "message": "Google Analytics 账户"
+   },
+   "ga_account_display_name_label": {
+      "message": "账户名称"
+   },
+   "ga_property_creation_title": {
+      "message": "Google Analytics 媒体资源"
+   },
+   "ga_property_display_name_label": {
+      "message": "媒体资源名称"
+   },
+   "ga_property_time_zone_label": {
+      "message": "时区"
+   },
+   "ga_stream_creation_title": {
+      "message": "Google Analytics 网站数据流"
+   },
+   "ga_stream_display_name_label": {
+      "message": "数据流名称"
+   },
+   "ga_stream_url_label": {
+      "message": "网址"
+   },
+   "go_back": {
+      "message": "返回"
+   },
+   "gtmAccountSelectorLabel": {
+      "message": "Google 跟踪代码管理器账户"
+   },
+   "gtmAccountSelectorPlaceholder": {
+      "message": "选择账户"
+   },
+   "gtmChooseHostingProvider": {
+      "message": "选择托管服务提供商："
+   },
+   "gtmCreateNewServerContainer": {
+      "message": "新建服务器容器"
+   },
+   "gtmHostingGoogleBullet1": {
+      "message": "不需要开发者"
+   },
+   "gtmHostingGoogleBullet2": {
+      "message": "~30 分钟"
+   },
+   "gtmHostingGoogleBullet3": {
+      "message": "为云资源付费"
+   },
+   "gtmHostingGoogleBullet4": {
+      "message": "完全可定制"
+   },
+   "gtmHostingGoogleDescription": {
+      "message": "直接集成 Google 跟踪代码管理器，简化并管理标签。适用于想通过 Google 原生工具管理标签的用户。"
+   },
+   "gtmHostingGoogleLabel": {
+      "message": "Google"
+   },
+   "gtmHostingStapeBullet1": {
+      "message": "不需要开发者"
+   },
+   "gtmHostingStapeBullet2": {
+      "message": "~15 分钟"
+   },
+   "gtmHostingStapeBullet3": {
+      "message": "提供免费增值方案"
+   },
+   "gtmHostingStapeBullet4": {
+      "message": "基于订阅定价"
+   },
+   "gtmHostingStapeDescription": {
+      "message": "Stape 能简化服务器容器设置，并为你处理托管，还提供免费方案。"
+   },
+   "gtmHostingStapeLabel": {
+      "message": "Stape"
+   },
+   "gtmInvalidUrlError": {
+      "message": "请输入有效网址。"
+   },
+   "gtmServerConnectionOptionGoogleTagManager": {
+      "message": "Google 跟踪代码管理器"
+   },
+   "gtmServerConnectionOptionMetaEnabledCapig": {
+      "message": "Meta 托管转化 API（推荐）"
+   },
+   "gtmServerConnectionOptionNone": {
+      "message": "无"
+   },
+   "gtmServerConnectionSelectorLabel": {
+      "message": "服务器连接"
+   },
+   "gtmServerContainerLabel": {
+      "message": "服务器容器"
+   },
+   "gtmServerContainerNotProvisionedWarning": {
+      "message": "这个服务器未配置"
+   },
+   "gtmServerContainerPlaceholder": {
+      "message": "选择服务器容器"
+   },
+   "gtmStepAnalyticsStream": {
+      "message": "Analytics 数据流"
+   },
+   "gtmStepGtmAccount": {
+      "message": "GTM 账户"
+   },
+   "gtmStepPreExistingTooltip": {
+      "message": "此资产已存在，或通过 API 自动创建。"
+   },
+   "gtmStepProvisionedServerContainer": {
+      "message": "预配服务器容器"
+   },
+   "gtmStepPublished": {
+      "message": "已发布"
+   },
+   "gtmStepServerContainer": {
+      "message": "服务器容器"
+   },
+   "gtmStepWebContainer": {
+      "message": "网站容器"
+   },
+   "gtmTaggingServerUrlLabel": {
+      "message": "标签服务器网址"
+   },
+   "gtmTaggingServerUrlPlaceholder": {
+      "message": "https://your-tagging-server.example.com"
+   },
+   "gtm_account_creation_title": {
+      "message": "Google 跟踪代码管理器账户"
+   },
+   "gtm_account_name_label": {
+      "message": "账户名称"
+   },
+   "gtm_action_needed": {
+      "message": "需要执行操作"
+   },
+   "gtm_ai_setup_loading": {
+      "message": "正在完成设置…"
+   },
+   "gtm_api_fetch_accounts_error": {
+      "message": "账户调取失败。请重试或检查你的 Google 跟踪代码管理器访问权限。"
+   },
+   "gtm_api_fetch_containers_error": {
+      "message": "无法为账户$1获取容器。请重试或检查你的 Google 跟踪代码管理器权限。"
+   },
+   "gtm_api_fetch_data_streams_error": {
+      "message": "无法获取资源组 $1 的数据流"
+   },
+   "gtm_api_fetch_ga_accounts_error": {
+      "message": "Google Analytics 账户调取失败"
+   },
+   "gtm_api_fetch_ga_properties_error": {
+      "message": "无法获取 Google Analytics 媒体资源。请重试或检查你的 Google Analytics 访问权限。"
+   },
+   "gtm_api_get_token_error": {
+      "message": "无法获取口令"
+   },
+   "gtm_api_invalid_token_response": {
+      "message": "口令响应无效"
+   },
+   "gtm_automatic_advanced_matching_label": {
+      "message": "自动匹配来自你网站的关键客户信息（例如邮箱和电话号码），以改善广告投放。"
+   },
+   "gtm_availability_load_error": {
+      "message": "Google 跟踪代码管理器资产加载失败"
+   },
+   "gtm_availability_no_account_error": {
+      "message": "找不到 Google 跟踪代码管理器账户。"
+   },
+   "gtm_availability_no_web_container_error": {
+      "message": "在 Google 跟踪代码管理器中未找到网站容器。"
+   },
+   "gtm_capi_token_error": {
+      "message": "无法生成转化 API 访问口令。请确保你是此 Pixel 像素代码的业务管理员。"
+   },
+   "gtm_dataset_label": {
+      "message": "数据集"
+   },
+   "gtm_fetch_accounts_fallback_error": {
+      "message": "无法调取账户"
+   },
+   "gtm_fetch_containers_fallback_error": {
+      "message": "无法调取容器"
+   },
+   "gtm_fetch_google_analytics_accounts_fallback_error": {
+      "message": "Google Analytics 账户调取失败"
+   },
+   "gtm_fetch_google_analytics_properties_fallback_error": {
+      "message": "Google Analytics 媒体资源调取失败"
+   },
+   "gtm_fetch_google_analytics_web_streams_fallback_error": {
+      "message": "Google Analytics 网站数据流调取失败"
+   },
+   "gtm_fetch_server_containers_fallback_error": {
+      "message": "Google 跟踪代码管理器服务器容器调取失败"
+   },
+   "gtm_ga4_data_stream_label": {
+      "message": "Google Analytics 数据流"
+   },
+   "gtm_ga4_web_stream_toggle_label": {
+      "message": "转发 Google Analytics 事件"
+   },
+   "gtm_ga_account_label": {
+      "message": "Google Analytics 账户"
+   },
+   "gtm_ga_account_placeholder": {
+      "message": "选择 Google Analytics 账户"
+   },
+   "gtm_ga_data_stream_placeholder": {
+      "message": "选择数据流"
+   },
+   "gtm_google_auth_warning_body": {
+      "message": "你的 Google 会话在设置期间似乎已进入空闲模式。请重新登录，以便从上次中断的位置继续。"
+   },
+   "gtm_google_auth_warning_primary_cta": {
+      "message": "登录"
+   },
+   "gtm_google_auth_warning_title": {
+      "message": "请重新登录 Google 以继续"
+   },
+   "gtm_next_step_back_aria_label": {
+      "message": "返回"
+   },
+   "gtm_next_step_confirm_button": {
+      "message": "确认"
+   },
+   "gtm_next_step_event_setup_description": {
+      "message": "借助事件设置工具，你可以直接从自己的网站页面选择转化事件（例如购物或加入购物车），并将这些事件安全地发送给 Meta。"
+   },
+   "gtm_next_step_event_setup_error": {
+      "message": "事件设置无法开始。请重试或选择手动设置。"
+   },
+   "gtm_next_step_event_setup_title": {
+      "message": "将关键转化事件发送到 Meta"
+   },
+   "gtm_next_step_eyebrow": {
+      "message": "需要执行操作"
+   },
+   "gtm_next_step_manual_setup_title": {
+      "message": "手动设置"
+   },
+   "gtm_next_step_missing_pixel_error": {
+      "message": "选择数据集编号以继续"
+   },
+   "gtm_next_step_missing_url_error": {
+      "message": "输入网址来继续"
+   },
+   "gtm_next_step_mount_timeout_error": {
+      "message": "无法在此页面打开事件设置。请重试或选择手动设置。"
+   },
+   "gtm_next_step_nav_title": {
+      "message": "安全连接你的数据"
+   },
+   "gtm_next_step_pixel_not_found_error": {
+      "message": "我们在此页面找不到所选数据集编号。请检查网址或选择手动设置。"
+   },
+   "gtm_next_step_title": {
+      "message": "安全连接你的数据"
+   },
+   "gtm_next_step_website_url_label": {
+      "message": "网址"
+   },
+   "gtm_next_step_website_url_placeholder": {
+      "message": "输入网址"
+   },
+   "gtm_pixel_business_fetch_error": {
+      "message": "无法为 Pixel 像素代码 $1 获取 Pixel 像素代码信息。你可能没有访问此 Pixel 像素代码的权限。详情：$2"
+   },
+   "gtm_pixel_business_load_error": {
+      "message": "无法加载数据集 $1。请检查数据集编号是否正确，以及你是否有权限查看。"
+   },
+   "gtm_pixel_business_no_business_error": {
+      "message": "Pixel 像素代码 $1没有所属的业务账户。Pixel 像素代码必须被业务账户认领才能生成转化 API 访问口令。"
+   },
+   "gtm_pixel_creation_accepting_terms_status": {
+      "message": "正在接受必要条款..."
+   },
+   "gtm_pixel_creation_ad_account_limit_error": {
+      "message": "这个广告账户已有 Pixel 像素代码。"
+   },
+   "gtm_pixel_creation_adding_to_picker_status": {
+      "message": "正在将 Pixel 像素代码添加到选择工具..."
+   },
+   "gtm_pixel_creation_back": {
+      "message": "返回"
+   },
+   "gtm_pixel_creation_business_limit_error": {
+      "message": "此业务的 Pixel 像素代码数量已达上限。"
+   },
+   "gtm_pixel_creation_cancel": {
+      "message": "取消"
+   },
+   "gtm_pixel_creation_check_failed_error": {
+      "message": "无法检查你能否创建这个 Pixel 像素代码，请重试。"
+   },
+   "gtm_pixel_creation_checking_eligibility_status": {
+      "message": "正在检查此所有者能否创建 Pixel 像素代码..."
+   },
+   "gtm_pixel_creation_checking_name_status": {
+      "message": "正在检查此 Pixel 像素代码名称是否可用..."
+   },
+   "gtm_pixel_creation_create": {
+      "message": "创建"
+   },
+   "gtm_pixel_creation_create_new": {
+      "message": "新建"
+   },
+   "gtm_pixel_creation_creating_status": {
+      "message": "正在创建 Pixel 像素代码..."
+   },
+   "gtm_pixel_creation_failed_error": {
+      "message": "无法创建 Pixel 像素代码，请重试。"
+   },
+   "gtm_pixel_creation_help_center_link": {
+      "message": "帮助中心"
+   },
+   "gtm_pixel_creation_logged_out_error": {
+      "message": "登录 Facebook 以创建 Pixel 像素代码。"
+   },
+   "gtm_pixel_creation_name_label": {
+      "message": "Pixel 像素代码名称"
+   },
+   "gtm_pixel_creation_name_placeholder": {
+      "message": "输入 Pixel 像素代码名称"
+   },
+   "gtm_pixel_creation_name_required_error": {
+      "message": "输入 Pixel 像素代码名称。"
+   },
+   "gtm_pixel_creation_name_too_long_error": {
+      "message": "Pixel 像素代码名称过长。"
+   },
+   "gtm_pixel_creation_name_unavailable_error": {
+      "message": "已有 Pixel 像素代码使用这个名称，请输入其他名称。"
+   },
+   "gtm_pixel_creation_permission_error": {
+      "message": "你无权为当前所选对象创建 Pixel 像素代码。"
+   },
+   "gtm_pixel_creation_privacy_disclosure": {
+      "message": "为遵守我们的政策并保护用户隐私，集成 Meta 业务工具时，请勿共享直接或间接包含或基于健康信息、财务信息、消费者报告信息或其他类别敏感信息的数据。请访问 $1 详细了解违禁信息。"
+   },
+   "gtm_pixel_creation_registration_failed_error": {
+      "message": "Pixel 像素代码已创建，但我们无法将其添加到选择工具，请尝试重新添加。"
+   },
+   "gtm_pixel_creation_returning_status": {
+      "message": "正在返回 Google 跟踪代码管理器设置..."
+   },
+   "gtm_pixel_creation_terms_disclosure": {
+      "message": "继续即表示你同意 $1"
+   },
+   "gtm_pixel_creation_terms_failed_error": {
+      "message": "未能接受必要条款，请重试。"
+   },
+   "gtm_pixel_creation_terms_link": {
+      "message": "Meta 业务工具条款。"
+   },
+   "gtm_pixel_creation_title": {
+      "message": "创建 Pixel 像素代码"
+   },
+   "gtm_pixel_creation_try_add_again": {
+      "message": "尝试重新添加"
+   },
+   "gtm_pixel_creation_try_again": {
+      "message": "重试"
+   },
+   "gtm_pixel_creation_unknown_outcome_error": {
+      "message": "我们无法确认 Pixel 像素代码是否已创建。请返回 Pixel 像素代码选择工具并刷新工具，然后在事件管理工具中查看，确认后再创建新的 Pixel 像素代码。"
+   },
+   "gtm_pixel_dataset_id_label": {
+      "message": "数据集编号"
+   },
+   "gtm_pixel_detected_on_page": {
+      "message": "在页面上检测到"
+   },
+   "gtm_pixel_load_more": {
+      "message": "加载更多 Pixel 像素代码..."
+   },
+   "gtm_pixel_no_pixels_detected": {
+      "message": "未检测到此页面上的 Pixel 像素代码，请手动输入数据集编号。"
+   },
+   "gtm_pixel_no_pixels_found": {
+      "message": "找不到 Pixel 像素代码"
+   },
+   "gtm_pixel_picker_dataset_id_numeric_error": {
+      "message": "数据集编号应为数字"
+   },
+   "gtm_pixel_picker_dataset_id_placeholder": {
+      "message": "输入数据集编号"
+   },
+   "gtm_pixel_picker_enter_manually": {
+      "message": "手动输入"
+   },
+   "gtm_pixel_search_placeholder": {
+      "message": "搜索 Pixel 像素代码"
+   },
+   "gtm_pixel_select_placeholder": {
+      "message": "选择 Pixel 像素代码"
+   },
+   "gtm_pixel_your_pixels": {
+      "message": "你的 Pixel 像素代码"
+   },
+   "gtm_publish_asset_preparation_failed": {
+      "message": "素材准备失败"
+   },
+   "gtm_publish_asset_preparation_missing_ids": {
+      "message": "已完成素材准备，但未提供可发布的编号"
+   },
+   "gtm_publish_automatic_advanced_matching_progress": {
+      "message": "启用自动高级匹配..."
+   },
+   "gtm_publish_automatic_advanced_matching_warning": {
+      "message": "自动高级匹配无法启用，但 Google 跟踪代码管理器标签已发布。"
+   },
+   "gtm_publish_completed_with_warnings_title": {
+      "message": "已发布（含警告）"
+   },
+   "gtm_publish_confirm_button": {
+      "message": "确认"
+   },
+   "gtm_publish_create_ga_account_and_property_progress": {
+      "message": "正在创建 Google Analytics 账户和媒体资源..."
+   },
+   "gtm_publish_create_ga_property_progress": {
+      "message": "正在创建 Google Analytics 媒体资源..."
+   },
+   "gtm_publish_create_ga_stream_progress": {
+      "message": "正在创建 Google Analytics 网站数据流…"
+   },
+   "gtm_publish_create_gtm_account_and_web_container_progress": {
+      "message": "正在创建 Google 跟踪代码管理器账户和网站容器..."
+   },
+   "gtm_publish_create_server_container_progress": {
+      "message": "正在创建服务器容器..."
+   },
+   "gtm_publish_create_version_error": {
+      "message": "无法创建 $1 容器版本"
+   },
+   "gtm_publish_create_web_container_progress": {
+      "message": "正在创建网站容器..."
+   },
+   "gtm_publish_failed_title": {
+      "message": "发布失败"
+   },
+   "gtm_publish_fetch_pixel_business_progress": {
+      "message": "正在获取 Pixel 像素代码业务信息..."
+   },
+   "gtm_publish_free_capig_opt_in_progress": {
+      "message": "正在设置 Meta 启用的转化 API..."
+   },
+   "gtm_publish_free_capig_opt_in_warning": {
+      "message": "Meta 启用的转化 API 无法设置，但 Google 跟踪代码管理器标签已发布。"
+   },
+   "gtm_publish_ga_account_recipe_flow_error": {
+      "message": "创建 Google Analytics 账户需要使用模板驱动的流程"
+   },
+   "gtm_publish_generate_capi_token_progress": {
+      "message": "正在生成转化 API 访问口令..."
+   },
+   "gtm_publish_google_tag_manager_missing_ga_measurement_id": {
+      "message": "Google Analytics 衡量 ID"
+   },
+   "gtm_publish_google_tag_manager_missing_requirements": {
+      "message": "Google 跟踪代码管理器服务器连接缺失：$1"
+   },
+   "gtm_publish_google_tag_manager_missing_server_container": {
+      "message": "Google 跟踪代码管理器服务器容器"
+   },
+   "gtm_publish_google_tag_manager_missing_tagging_server_url": {
+      "message": "跟踪代码服务器网址"
+   },
+   "gtm_publish_gtm_account_recipe_flow_error": {
+      "message": "创建 Google 跟踪代码管理器账户需要使用模板驱动的流程"
+   },
+   "gtm_publish_missing_ga_account_draft": {
+      "message": "没有 Google Analytics 账户草稿"
+   },
+   "gtm_publish_missing_ga_account_for_property": {
+      "message": "未选择 Google Analytics 账户来创建媒体资源"
+   },
+   "gtm_publish_missing_ga_property_draft": {
+      "message": "没有 Google Analytics 媒体资源草稿"
+   },
+   "gtm_publish_missing_ga_property_for_stream": {
+      "message": "未选择 Google Analytics 媒体资源来创建数据流"
+   },
+   "gtm_publish_missing_ga_stream_draft": {
+      "message": "没有 Google Analytics 草稿数据流"
+   },
+   "gtm_publish_missing_google_auth": {
+      "message": "未通过 Google 身份验证"
+   },
+   "gtm_publish_missing_gtm_account_draft": {
+      "message": "没有 Google 跟踪代码管理器账户草稿"
+   },
+   "gtm_publish_missing_gtm_account_for_server_container": {
+      "message": "未选择 Google 跟踪代码管理器账户来创建服务器容器"
+   },
+   "gtm_publish_missing_gtm_account_for_web_container": {
+      "message": "未选择 Google 跟踪代码管理器账户来创建网站容器"
+   },
+   "gtm_publish_missing_pixel_id": {
+      "message": "未选择数据集编号"
+   },
+   "gtm_publish_missing_required_asset": {
+      "message": "缺少 $1。请通过“新建”添加或选择现有项。"
+   },
+   "gtm_publish_missing_required_assets_error": {
+      "message": "缺少必要素材：$1"
+   },
+   "gtm_publish_missing_requirements_title": {
+      "message": "缺少条件："
+   },
+   "gtm_publish_missing_server_container_draft": {
+      "message": "没有服务器容器草稿"
+   },
+   "gtm_publish_missing_web_container_draft": {
+      "message": "没有网站容器草稿"
+   },
+   "gtm_publish_no_workspaces_error": {
+      "message": "在$2找不到$1容器的工作区。请先在 Google 跟踪代码管理器中创建工作区，然后重试。"
+   },
+   "gtm_publish_pixel_label": {
+      "message": "数据集编号：$1"
+   },
+   "gtm_publish_prepare_assets_progress": {
+      "message": "正在准备素材..."
+   },
+   "gtm_publish_progress_complete": {
+      "message": "发布已完成。"
+   },
+   "gtm_publish_progress_creating_datalayer_variables": {
+      "message": "正在创建数据层变量..."
+   },
+   "gtm_publish_progress_creating_pixel_template_tag": {
+      "message": "正在创建 Pixel 像素代码模板标签..."
+   },
+   "gtm_publish_progress_creating_server_action_source": {
+      "message": "正在创建服务器端操作来源变量..."
+   },
+   "gtm_publish_progress_creating_server_tag": {
+      "message": "正在创建服务器端标签..."
+   },
+   "gtm_publish_progress_creating_server_trigger": {
+      "message": "正在创建服务器端触发条件..."
+   },
+   "gtm_publish_progress_creating_web_tags": {
+      "message": "正在创建网站标签..."
+   },
+   "gtm_publish_progress_creating_web_tags_web_only": {
+      "message": "正在创建网站标签..."
+   },
+   "gtm_publish_progress_creating_web_triggers": {
+      "message": "正在创建网站触发模块..."
+   },
+   "gtm_publish_progress_enabling_builtin_variables": {
+      "message": "正在启用内置变量..."
+   },
+   "gtm_publish_progress_getting_web_workspace": {
+      "message": "正在获取网页版工作区..."
+   },
+   "gtm_publish_progress_getting_workspaces": {
+      "message": "正在获取工作区..."
+   },
+   "gtm_publish_progress_importing_web_pixel_template": {
+      "message": "正在导入网站 Pixel 像素代码模板..."
+   },
+   "gtm_publish_progress_pixel_template_complete": {
+      "message": "Pixel 像素代码模板已完成发布。"
+   },
+   "gtm_publish_progress_publishing_server_container": {
+      "message": "正在发布服务器容器..."
+   },
+   "gtm_publish_progress_publishing_web_container": {
+      "message": "正在发布网站容器..."
+   },
+   "gtm_publish_progress_setting_up_server_template": {
+      "message": "正在设置服务器端模板..."
+   },
+   "gtm_publish_progress_web_only_complete": {
+      "message": "已完成仅网站发布。"
+   },
+   "gtm_publish_published_button": {
+      "message": "已发布"
+   },
+   "gtm_publish_publishing_button": {
+      "message": "正在发布..."
+   },
+   "gtm_publish_server_container_no_url_notice": {
+      "message": "服务器容器将创建，但在跟踪代码服务器网址可用前，服务器端跟踪代码不会发布。"
+   },
+   "gtm_publish_success_message": {
+      "message": "跟踪代码发布成功！"
+   },
+   "gtm_publish_unsupported_draft_asset": {
+      "message": "暂不支持在发布期间创建$1草稿"
+   },
+   "gtm_publish_web_only_notice": {
+      "message": "未选择服务器容器。正在发布纯网页设置。你可以稍后添加并发布服务器容器。"
+   },
+   "gtm_reauthenticate": {
+      "message": "重新验证"
+   },
+   "gtm_review_setup_and_publish": {
+      "message": "检查你的设置并发布"
+   },
+   "gtm_setup_authenticate_button": {
+      "message": "验证并调取账户"
+   },
+   "gtm_setup_button": {
+      "message": "设置"
+   },
+   "gtm_setup_complete_finish_button": {
+      "message": "完成"
+   },
+   "gtm_setup_complete_manual_setup_link": {
+      "message": "手动设置事件"
+   },
+   "gtm_setup_header_title": {
+      "message": "安全连接你的数据"
+   },
+   "gtm_setup_prototype_entrypoint": {
+      "message": "GTM 设置（原型）"
+   },
+   "gtm_setup_required_message": {
+      "message": "你必须在 Google 跟踪代码管理器中设置网站容器才能继续"
+   },
+   "gtm_setup_required_primary_cta": {
+      "message": "前往 Google 跟踪代码管理器"
+   },
+   "gtm_setup_required_secondary_cta": {
+      "message": "重试"
+   },
+   "gtm_setup_settings": {
+      "message": "设置"
+   },
+   "gtm_setup_summary_description": {
+      "message": "实现无缝部署和管理标签，并高效追踪事件，无需任何代码，进而提升广告成效。"
+   },
+   "gtm_setup_warning_loading_label": {
+      "message": "正在加载..."
+   },
+   "gtm_web_container_label": {
+      "message": "网站容器"
+   },
+   "gtm_web_container_placeholder": {
+      "message": "选择网站容器"
+   },
+   "guidanceEventsAffectedBadge": {
+      "message": "$1% 的事件受影响"
+   },
+   "guidanceMoreIssuesPlural": {
+      "message": "另外 $1 个问题"
+   },
+   "guidanceMoreIssuesSingular": {
+      "message": "另外 $1 个问题"
+   },
+   "guidanceViewAllButton": {
+      "message": "查看全部"
+   },
+   "guidanceViewButton": {
+      "message": "查看"
+   },
+   "highlightTooltipChooseAccount": {
+      "message": "选择账户并登录"
+   },
+   "highlightTooltipClickToContinue": {
+      "message": "点击此处继续"
+   },
+   "highlightTooltipSelectAll": {
+      "message": "全选"
+   },
+   "idLabel": {
+      "message": "编号：$1"
+   },
+   "islandActionFailedMessage": {
+      "message": "请手动完成操作以继续"
+   },
+   "islandActionRequiredMessage": {
+      "message": "请完成操作以继续"
+   },
+   "islandContinueFailed": {
+      "message": "无法继续。请打开侧边面板并重试。"
+   },
+   "islandCurrentMilestoneLabel": {
+      "message": "当前步骤"
+   },
+   "islandExpandAction": {
+      "message": "展开自动化设置状态"
+   },
+   "islandFBEConfirmBusinessAssetsMessage": {
+      "message": "如需完成安装，请确认你的业务编号、目录、Pixel 像素代码，并接受弹出窗口中的权限请求。"
+   },
+   "islandMinimizeAction": {
+      "message": "最小化"
+   },
+   "islandPauseFailed": {
+      "message": "无法暂停。请打开侧边面板并重试。"
+   },
+   "learnAboutManualAdvancedMatching": {
+      "message": "了解手动高级匹配"
+   },
+   "learnAboutValueAndCurrencyParameters": {
+      "message": "在 Meta Pixel 像素代码中设置价值和货币"
+   },
+   "learnHowToSetupAdvancedMatchingManually": {
+      "message": "了解如何手动设置高级匹配"
+   },
+   "learnMoreLink": {
+      "message": "详细了解"
+   },
+   "loadingText": {
+      "message": "正在加载..."
+   },
+   "madaConnectorUnavailableError": {
+      "message": "所选 CRM 在$1中不可用。请返回 CRM 设置并重试。"
+   },
+   "madaImportDisclosureBody": {
+      "message": "这张表格将包含客户信息，例如邮箱和电话号码。邮箱和电话号码等个人信息在被纳入 Meta 系统并用于匹配你的潜在客户时，将经过散列处理。"
+   },
+   "madaInstallProviderTitle": {
+      "message": "正在安装 $1 插件"
+   },
+   "madaRecipeTitle": {
+      "message": "把 CRM 潜在客户状态更新关联到 Meta"
+   },
+   "madaReturnError": {
+      "message": "无法返回 CRM 设置。请重试。"
+   },
+   "madaReturnToCRMSetup": {
+      "message": "返回 CRM 设置"
+   },
+   "madaReturnToEventsManager": {
+      "message": "返回事件管理工具"
+   },
+   "madaReturnToEventsManagerError": {
+      "message": "无法返回事件管理工具，请重试。"
+   },
+   "madaSetUpProviderTitle": {
+      "message": "正在设置 $1 插件"
+   },
+   "madaSetupCompleteBody": {
+      "message": "接下来，返回事件管理工具，将此表格连接到 Meta。"
+   },
+   "madaSetupCompleteTitle": {
+      "message": "CRM 数据已导入 $1"
+   },
+   "madaStartingSetup": {
+      "message": "即将开始设置…"
+   },
+   "madaSyncLeadsTitle": {
+      "message": "同步 CRM 潜在客户"
+   },
+   "mamStepExampleLabel": {
+      "message": "例如：$1"
+   },
+   "missingEventsActiveSessionTooltip": {
+      "message": "事件设置已在进行中"
+   },
+   "missingEventsTab": {
+      "message": "缺失事件"
+   },
+   "missingEventsTabSwitchTooltip": {
+      "message": "请切换回你开始设置事件时所在的选项卡"
+   },
+   "moreInformationHeader": {
+      "message": "更多信息"
+   },
+   "moreLabel": {
+      "message": "+ 另外 $1 个"
+   },
+   "nextStepsHeader": {
+      "message": "后续步骤"
+   },
+   "noEventsOnThisPageMessage": {
+      "message": "此页面没有事件。点击“显示所有事件”即可查看其他页面的事件。"
+   },
+   "noPixelEventsDisclaimer": {
+      "message": "未追踪到任何 Pixel 像素代码事件，且未向 Meta 发送任何 Pixel 像素代码事件。"
+   },
+   "noPixelEventsInfoButtonLabel": {
+      "message": "为什么未追踪到 Pixel 像素代码事件"
+   },
+   "noPixelEventsTooltipDescription": {
+      "message": "此会话中没有向 Meta 发送任何事件数据，即使你的网站上有动态。"
+   },
+   "noPixelEventsTooltipEventsManagerLink": {
+      "message": "事件管理工具"
+   },
+   "noPixelEventsTooltipFooter": {
+      "message": "若要查看事件和数据集的当前状态，你可以前往"
+   },
+   "noPixelEventsTooltipReasonCookies": {
+      "message": "此网页的 Cookie 被拒"
+   },
+   "noPixelEventsTooltipReasonJavaScript": {
+      "message": "你的浏览器关闭了 JavaScript"
+   },
+   "noPixelEventsTooltipReasonPermissions": {
+      "message": "未授予权限"
+   },
+   "noPixelEventsTooltipReasonsHeader": {
+      "message": "常见原因包括："
+   },
+   "noPixelsFoundAdBlockerTooltip": {
+      "message": "Pixel 像素代码请求可能被拦截。请尝试禁用所有广告拦截工具，然后刷新页面。"
+   },
+   "noPixelsFoundCSPTooltip": {
+      "message": "你网站的 CSP 设置可能正在拦截 Meta Pixel 像素代码请求。请确保允许 connect.facebook.net 加载脚本，并允许 www.facebook.com 接收 Pixel 像素代码请求。"
+   },
+   "noPixelsFoundCardHeader": {
+      "message": "未在此页面发现任何 Pixel 像素代码"
+   },
+   "noPixelsFoundCookiesTooltip": {
+      "message": "若 Pixel 像素代码是根据用户同意情况有条件加载的（通常通过页面加载时的横幅），请确保已获得同意。"
+   },
+   "noPixelsFoundNotInstalledTooltip": {
+      "message": "此页面可能缺少 Pixel 像素基代码或 fbq('track', 'PageView') 调用。请确保正确设置这两项。"
+   },
+   "noPixelsFoundReasonAdBlocker": {
+      "message": "广告拦截工具可能正在干扰"
+   },
+   "noPixelsFoundReasonCSP": {
+      "message": "内容安全策略 (CSP) 可能正在拦截 Pixel 像素代码请求"
+   },
+   "noPixelsFoundReasonCookies": {
+      "message": "你可能尚未接受此网站的 Cookie"
+   },
+   "noPixelsFoundReasonNotInstalled": {
+      "message": "此网站可能未安装 Pixel 像素代码"
+   },
+   "noPixelsOrCatalogsDetected": {
+      "message": "未检测到 Pixel 像素代码或目录"
+   },
+   "onThisPageHeader": {
+      "message": "本页内容"
+   },
+   "optionalLabel": {
+      "message": "· 非必填"
+   },
+   "overlayActionCompletedTitle": {
+      "message": "操作已完成"
+   },
+   "overlayCloseButton": {
+      "message": "关闭"
+   },
+   "overlayDatasetCountPlural": {
+      "message": "多个数据集"
+   },
+   "overlayDatasetCountSingular": {
+      "message": "1 个数据集"
+   },
+   "overlayDescriptionBusiness": {
+      "message": "我们为你业务账户中的现有和今后的数据集找到了一项优化措施："
+   },
+   "overlayDescriptionPluralActions": {
+      "message": "你可以采取的 $1 项操作"
+   },
+   "overlayDescriptionPluralPixelsPluralActions": {
+      "message": "此页面包含 $1 个 Pixel 像素代码，可执行 $2 项操作。"
+   },
+   "overlayDescriptionPluralPixelsSingularAction": {
+      "message": "此页面包含 $1 个 Pixel 像素代码，可执行 1 项操作。"
+   },
+   "overlayDescriptionSingularAction": {
+      "message": "我们为你找到了一项优化措施："
+   },
+   "overlayDescriptionSingularPixelPluralActions": {
+      "message": "此页面包含 1 个 Pixel 像素代码，可执行 $1 项操作。"
+   },
+   "overlayDescriptionSingularPixelSingularAction": {
+      "message": "此页面包含 1 个 Pixel 像素代码，可执行 1 项操作。"
+   },
+   "overlayFreeCapigEnabledLabel": {
+      "message": "已启用"
+   },
+   "overlayGoBackButton": {
+      "message": "返回"
+   },
+   "overlayGreetingAfternoon": {
+      "message": "下午好，$1"
+   },
+   "overlayGreetingEvening": {
+      "message": "晚上好，$1"
+   },
+   "overlayGreetingMorning": {
+      "message": "早上好，$1"
+   },
+   "overlayGtmSetupForMeCta": {
+      "message": "为我设置"
+   },
+   "overlayNotificationSettingsButton": {
+      "message": "通知设置"
+   },
+   "overlayNotificationSettingsDescription": {
+      "message": "选择如何接收设置相关通知。你可以随时在侧边面板中点击铃铛图标来管理此项。"
+   },
+   "overlayNotificationSettingsTitle": {
+      "message": "通知设置"
+   },
+   "overlayNotificationsToggleDescription": {
+      "message": "在 Pixel 像素代码所在页面上显示通知"
+   },
+   "overlayNotificationsToggleLabel": {
+      "message": "通知"
+   },
+   "overlayTitle": {
+      "message": "Meta 广告数据顾问"
+   },
+   "overlayTitleRenameString": {
+      "message": "Meta 广告数据顾问"
+   },
+   "overlayToggleDescription": {
+      "message": "在你浏览时，根据你所处的情境和 Pixel 像素代码状态显示相关操作。"
+   },
+   "overlayToggleOff": {
+      "message": "情境通知已关闭"
+   },
+   "overlayToggleOn": {
+      "message": "情境通知已开启"
+   },
+   "overlayViewAllButton": {
+      "message": "查看全部"
+   },
+   "overlayViewDatasetButton": {
+      "message": "查看数据集"
+   },
+   "overlayViewDatasetsButton": {
+      "message": "查看数据集"
+   },
+   "pageIssueHeaderPlural": {
+      "message": "在此页面发现 $1 条警告"
+   },
+   "pageIssueHeaderSingular": {
+      "message": "在此页面发现一条警告"
+   },
+   "pinExtensionBannerDescription": {
+      "message": "固定 Meta 广告数据顾问，以便快速访问。"
+   },
+   "pixelBackButton": {
+      "message": "返回"
+   },
+   "pixelCopyIdTitle": {
+      "message": "复制数据集编号"
+   },
+   "pixelCopyIdTooltip": {
+      "message": "复制数据集编号"
+   },
+   "pixelCustomConversionBadge": {
+      "message": "自定义转化事件"
+   },
+   "pixelErrorCommonStep1": {
+      "message": "打开网站代码。"
+   },
+   "pixelErrorConflictingVersionsCardTitle": {
+      "message": "移除旧版或冲突的 Pixel 像素代码"
+   },
+   "pixelErrorConflictingVersionsExample": {
+      "message": "示例：n.version='2.0'"
+   },
+   "pixelErrorConflictingVersionsMessage": {
+      "message": "移除旧版或冲突的 Pixel 像素代码"
+   },
+   "pixelErrorConflictingVersionsRecommendation": {
+      "message": "在这个页面上检测到多个版本冲突的 Pixel 像素代码。请只使用一个版本的 Meta Pixel 像素代码。"
+   },
+   "pixelErrorConflictingVersionsStep2": {
+      "message": "在 Pixel 像素代码的安装基代码中搜索 **n.version='**"
+   },
+   "pixelErrorConflictingVersionsStep3": {
+      "message": "确保所有 Pixel 像素代码的版本一致"
+   },
+   "pixelErrorDuplicatePixelIdCardTitle": {
+      "message": "移除重复的数据集编号"
+   },
+   "pixelErrorDuplicatePixelIdMessage": {
+      "message": "移除重复的数据集编号"
+   },
+   "pixelErrorDuplicatePixelIdRecommendation": {
+      "message": "存在重复的数据集编号：$1。每个 Pixel 像素代码在每个页面上应只初始化一次，以免数据重复。"
+   },
+   "pixelErrorDuplicatePixelIdStep2": {
+      "message": "在 Pixel 像素代码安装基代码中搜索 **fbq('init', $1)**"
+   },
+   "pixelErrorDuplicatePixelIdStep3": {
+      "message": "移除重复的 **fbq('init', $1)**"
+   },
+   "pixelErrorFbqNoMethodNameCardTitle": {
+      "message": "fbq() 调用缺少方法名称"
+   },
+   "pixelErrorFbqNoMethodNameExample": {
+      "message": "示例：fbq('track', 'PageView')"
+   },
+   "pixelErrorFbqNoMethodNameMessage": {
+      "message": "为以下函数提供参数：fbq{}"
+   },
+   "pixelErrorFbqNoMethodNameRecommendation": {
+      "message": "调用 fbq() 时，请提供方法名称。例如：fbq('track', 'AddToCart')。"
+   },
+   "pixelErrorFbqNoMethodNameStep2": {
+      "message": "找到缺少方法名称的 fbq() 调用。"
+   },
+   "pixelErrorFbqNoMethodNameStep3": {
+      "message": "请添加有效的方法名称（如“track”或“init”）作为第一个参数。"
+   },
+   "pixelErrorInvalidConsentActionCardTitle": {
+      "message": "发送有效的同意操作"
+   },
+   "pixelErrorInvalidConsentActionMessage": {
+      "message": "发送有效的同意操作"
+   },
+   "pixelErrorInvalidConsentActionRecommendation": {
+      "message": "“fbq('$1', ...)；”不是有效的 fbq('consent',...) 操作。有效的同意操作是“grant”和“revoke”。请检查你的同意管理实施情况。"
+   },
+   "pixelErrorInvalidConsentActionStep2": {
+      "message": "搜索 **fbq('$1', ...)**"
+   },
+   "pixelErrorInvalidConsentActionStep3": {
+      "message": "将方法名称更新为 **revoke** 或 **grant**"
+   },
+   "pixelErrorInvalidEventIdFormatCardTitle": {
+      "message": "为 eventID 添加字符串值"
+   },
+   "pixelErrorInvalidEventIdFormatMessage": {
+      "message": "为 eventID 添加字符串值"
+   },
+   "pixelErrorInvalidEventIdFormatRecommendation": {
+      "message": "Dataset 像素代码编号 $1 的事件“$2”的 eventID 类型不正确。eventID 参数必须是字符串。例如：fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'}）。"
+   },
+   "pixelErrorInvalidEventIdFormatRecommendationGeneric": {
+      "message": "数据集编号 $1 的 eventID 类型有误。eventID 参数必须是字符串。例如：fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'}）。"
+   },
+   "pixelErrorInvalidEventIdFormatStep2": {
+      "message": "搜索 **fbq('track', '$1', ..., {eventID: ...})** 并检查 eventID 是否为字符串"
+   },
+   "pixelErrorInvalidEventIdFormatStep2Generic": {
+      "message": "搜索 **fbq('track', ..., {eventID: ...})**，并检查 eventID 是否为字符串"
+   },
+   "pixelErrorInvalidEventIdFormatStep3": {
+      "message": "把 eventID 值转换为字符串类型"
+   },
+   "pixelErrorInvalidFbqMethodCardTitle": {
+      "message": "fbq() 调用中的方法无效"
+   },
+   "pixelErrorInvalidFbqMethodExample": {
+      "message": "有效方法：“init”、“track”、“trackCustom”、“trackSingle”、“trackSingleCustom”"
+   },
+   "pixelErrorInvalidFbqMethodMessage": {
+      "message": "使用有效的 fbq 命令"
+   },
+   "pixelErrorInvalidFbqMethodParameterCardTitle": {
+      "message": "更新参数格式"
+   },
+   "pixelErrorInvalidFbqMethodParameterExample": {
+      "message": "示例：fbq('init', '123456789', {em: 'user@example.com', ph: '1234567890'})； // user_data 必须是对象"
+   },
+   "pixelErrorInvalidFbqMethodParameterMessage": {
+      "message": "将参数匹配为预期格式"
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendation": {
+      "message": "调用“fbq('$1', $2)；”时，参数“$3”的值“$4”无效。"
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendationSimple": {
+      "message": "无效的 fbq() 方法参数。"
+   },
+   "pixelErrorInvalidFbqMethodParameterStep2": {
+      "message": "搜索 **fbq('$1', $2)；**"
+   },
+   "pixelErrorInvalidFbqMethodParameterStep3": {
+      "message": "将 **$1** 更新为有效的参数名称"
+   },
+   "pixelErrorInvalidFbqMethodRecommendation": {
+      "message": "“fbq('$1', ...)；”不是有效的 fbq 命令。请使用有效的 fbq 方法，例如“init”、“track”、“trackCustom”。"
+   },
+   "pixelErrorInvalidFbqMethodStep2": {
+      "message": "找到包含无效方法“$1”的 fbq() 调用。"
+   },
+   "pixelErrorInvalidFbqMethodStep3": {
+      "message": "请将其替换为有效的方法名称，例如“track”、“init”或“trackCustom”。"
+   },
+   "pixelErrorInvalidJsonLdCardTitle": {
+      "message": "更新 JSON-LD 格式"
+   },
+   "pixelErrorInvalidJsonLdMessage": {
+      "message": "确保 JSON-LD 格式正确且有效"
+   },
+   "pixelErrorInvalidJsonLdRecommendation": {
+      "message": "无法解析 JSON-LD 标签。发现格式错误的 JSON：“$1”。在发送给 Pixel 像素代码之前，请确保 JSON-LD 标记格式正确且有效。"
+   },
+   "pixelErrorInvalidJsonLdStep2": {
+      "message": "搜索 **$1**"
+   },
+   "pixelErrorInvalidJsonLdStep3": {
+      "message": "更正格式并确保其是有效的 JSON"
+   },
+   "pixelErrorInvalidParamCardTitle": {
+      "message": "更新事件的无效参数"
+   },
+   "pixelErrorInvalidParamExample": {
+      "message": "示例：fbq('track', 'Purchase', {currency: 'USD', value: 30.00})"
+   },
+   "pixelErrorInvalidParamFormatCardTitle": {
+      "message": "更新参数格式"
+   },
+   "pixelErrorInvalidParamFormatExample": {
+      "message": "常见参数：value、currency、content_ids、content_type 等。有关完整列表，请参见维基百科：https://developers.facebook.com/docs/meta-pixel/reference/"
+   },
+   "pixelErrorInvalidParamFormatMessage": {
+      "message": "更新参数格式"
+   },
+   "pixelErrorInvalidParamFormatRecommendation": {
+      "message": "$1 的参数格式无效。"
+   },
+   "pixelErrorInvalidParamFormatStep2": {
+      "message": "搜索 **$1**"
+   },
+   "pixelErrorInvalidParamMessage": {
+      "message": "移除或更新事件的无效参数"
+   },
+   "pixelErrorInvalidParamRecommendation": {
+      "message": "$2”事件的参数“$1”无效。"
+   },
+   "pixelErrorInvalidParamStep2": {
+      "message": "搜索 **fbq('track', $1, ...)**"
+   },
+   "pixelErrorInvalidParamStep3": {
+      "message": "移除或更新 $1"
+   },
+   "pixelErrorInvalidPixelIdCardTitle": {
+      "message": "添加有效的数据集编号"
+   },
+   "pixelErrorInvalidPixelIdMessage": {
+      "message": "添加有效的数据集编号"
+   },
+   "pixelErrorInvalidPixelIdRecommendation": {
+      "message": "你的数据集编号 $1 无效。请在 Meta 事件管理工具中验证该编号是否正确，然后更新 Pixel 像素代码。"
+   },
+   "pixelErrorInvalidPixelIdStep2": {
+      "message": "在 Pixel 像素代码安装基代码中搜索 **fbq('init', $1)**"
+   },
+   "pixelErrorInvalidPixelIdStep3": {
+      "message": "将“$1”替换为 Meta 事件管理工具中存在的有效编号"
+   },
+   "pixelErrorMultiplePixelsCardTitle": {
+      "message": "合并为一个 Meta Pixel 像素代码"
+   },
+   "pixelErrorMultiplePixelsMessage": {
+      "message": "合并为一个 Meta Pixel 像素代码"
+   },
+   "pixelErrorMultiplePixelsRecommendation": {
+      "message": "在这个页面检测到多个 Pixel 像素代码。多个 Pixel 像素代码可能表示设置存在问题，并会影响事件的无缝追踪。"
+   },
+   "pixelErrorMultiplePixelsStep2": {
+      "message": "在 Pixel 像素代码安装基代码中搜索 **fbq('init', ...)**"
+   },
+   "pixelErrorMultiplePixelsStep3": {
+      "message": "移除多余的 Pixel 像素代码，仅保留一个；若正在使用重复的 Pixel 像素代码，请务必更新广告系列"
+   },
+   "pixelErrorNegativeEventParamCardTitle": {
+      "message": "为 $1 添加正值"
+   },
+   "pixelErrorNegativeEventParamMessage": {
+      "message": "检查你的 $1 事件数据"
+   },
+   "pixelErrorNegativeEventParamRecommendation": {
+      "message": "事件“$2”的参数“$1”为负值。价值、数量等事件参数不应为负值。"
+   },
+   "pixelErrorNegativeEventParamStep2": {
+      "message": "搜索 **fbq('track', $1)**"
+   },
+   "pixelErrorNegativeEventParamStep3": {
+      "message": "将值更新为正数"
+   },
+   "pixelErrorNoEventIdCardTitle": {
+      "message": "添加事件编号"
+   },
+   "pixelErrorNoEventIdMessage": {
+      "message": "提供事件编号以用于追踪和去重"
+   },
+   "pixelErrorNoEventIdRecommendation": {
+      "message": "我们从数据集编号 $1 的第 4 个参数中检测到空或空白的 eventID。请提供事件编号。例如：fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})。"
+   },
+   "pixelErrorNoEventIdStep2": {
+      "message": "搜索 **fbq('track', ..., ..., ..., {})**，查找第 4 个参数为空或 eventID 为空的位置"
+   },
+   "pixelErrorNoEventIdStep3": {
+      "message": "指定 eventID 或移除第 4 个参数"
+   },
+   "pixelErrorNoEventNameCardTitle": {
+      "message": "添加事件名称"
+   },
+   "pixelErrorNoEventNameExample": {
+      "message": "示例：fbq('track', 'AddToCart')"
+   },
+   "pixelErrorNoEventNameMessage": {
+      "message": "添加事件名称以追踪事件"
+   },
+   "pixelErrorNoEventNameRecommendation": {
+      "message": "缺少事件名称。追踪事件必须通过 fbq(\"track\", eventName) 记录事件名称。例如：fbq('track', 'AddToCart')。"
+   },
+   "pixelErrorNoEventNameStep2": {
+      "message": "搜索 **fbq('track', '', ...)** 或 **fbq('track', ' ', ...)**"
+   },
+   "pixelErrorNoEventNameStep3": {
+      "message": "添加事件名称"
+   },
+   "pixelErrorNonstandardEventCardTitle": {
+      "message": "更新非标准事件"
+   },
+   "pixelErrorNonstandardEventMessage": {
+      "message": "使用 trackCustom 发送非标准事件"
+   },
+   "pixelErrorNonstandardEventRecommendation": {
+      "message": "你正在发送非标准事件“$1”。请使用 trackCustom 发送这些事件。请改为调用 fbq('trackCustom', ...)。"
+   },
+   "pixelErrorNonstandardEventStep2": {
+      "message": "搜索 **fbq('track', $1)**"
+   },
+   "pixelErrorNonstandardEventStep3": {
+      "message": "替换为 **fbq('trackCustom', $1)**"
+   },
+   "pixelErrorPiiInvalidTypeCardTitle": {
+      "message": "移除无效的客户信息"
+   },
+   "pixelErrorPiiInvalidTypeExample": {
+      "message": "示例：**em**、**ph**、**fn**、**ln**、**db**、**ge**、**ct**、**zp**、**external_id** 等等"
+   },
+   "pixelErrorPiiInvalidTypeMessage": {
+      "message": "移除无效的客户信息"
+   },
+   "pixelErrorPiiInvalidTypeRecommendation": {
+      "message": "为“$2”指定的 $1 无效。该数据不会随此 Pixel 像素代码的任何事件一起发送。"
+   },
+   "pixelErrorPiiInvalidTypeStep2": {
+      "message": "搜索 **fbq('init', $1, {$2:...})**"
+   },
+   "pixelErrorPiiInvalidTypeStep3": {
+      "message": "更新 **$1** 或替换为有效信息"
+   },
+   "pixelErrorPiiUnhashedPiiCardTitle": {
+      "message": "发送包含正确密钥字段的邮件"
+   },
+   "pixelErrorPiiUnhashedPiiMessage": {
+      "message": "发送包含正确密钥字段的邮件"
+   },
+   "pixelErrorPiiUnhashedPiiRecommendation": {
+      "message": "“$1”键的值似乎是个人身份识别信息 (PII)。该数据不会随此 Pixel 像素代码的任何事件一起发送。建议调用 fbq('init', 'PIXEL_ID', {em: 'email@email.com', ...}})。"
+   },
+   "pixelErrorPiiUnhashedPiiStep2": {
+      "message": "搜索 **$1**，并检查是否有任何值设置为邮箱"
+   },
+   "pixelErrorPiiUnhashedPiiStep3": {
+      "message": "将 **$1** 更新为 **em**"
+   },
+   "pixelErrorRequiredParamMissingCardTitle": {
+      "message": "添加缺失参数"
+   },
+   "pixelErrorRequiredParamMissingMessage": {
+      "message": "为事件添加缺少的必要参数"
+   },
+   "pixelErrorRequiredParamMissingRecommendation": {
+      "message": "“$2”事件缺少必要参数“$1”。"
+   },
+   "pixelErrorRequiredParamMissingStep2": {
+      "message": "搜索 **fbq('track', $1, ...)**"
+   },
+   "pixelErrorRequiredParamMissingStep3": {
+      "message": "添加缺失参数"
+   },
+   "pixelErrorRestrictedEventCardTitle": {
+      "message": "查看被屏蔽的事件"
+   },
+   "pixelErrorRestrictedEventMessage": {
+      "message": "访问事件管理工具查看已屏蔽事件"
+   },
+   "pixelErrorRestrictedEventRecommendation": {
+      "message": "你正在尝试发送受限事件。该事件已被阻止。"
+   },
+   "pixelErrorRestrictedEventStep1": {
+      "message": "前往事件管理工具数据集的“设置”选项卡"
+   },
+   "pixelErrorRestrictedEventStep2": {
+      "message": "前往“流量权限”>“网站”版块"
+   },
+   "pixelErrorRestrictedEventStep3": {
+      "message": "检查并更新已屏蔽事件，或停止从你的网站发送已屏蔽事件"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelCardTitle": {
+      "message": "初始化 Pixel 像素代码"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelMessage": {
+      "message": "先初始化 Pixel 像素代码再设置元数据"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendation": {
+      "message": "尝试为未初始化的数据集编号 $2 设置参数 $1。请先初始化该 Pixel 像素代码，然后再设置元数据。请先调用 fbq('init', '$3')。"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendationSimple": {
+      "message": "尝试在未初始化的 Pixel 像素代码上设置元数据。"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep2": {
+      "message": "搜索 **fbq()**"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep3": {
+      "message": "请先调用 **fbq('init', 'PIXEL_ID')**"
+   },
+   "pixelErrorSiteCodelessOptOutCardTitle": {
+      "message": "启用免代码事件设置"
+   },
+   "pixelErrorSiteCodelessOptOutMessage": {
+      "message": "启用免代码事件设置或使用手动 Pixel 像素代码集成"
+   },
+   "pixelErrorSiteCodelessOptOutRecommendation": {
+      "message": "无法打开 Pixel 像素代码的免代码事件界面，因为网站已禁用该功能。数据集编号：$1。"
+   },
+   "pixelErrorSiteCodelessOptOutStep2": {
+      "message": "搜索 **fbq('set', 'codeless', 'false', $1)**"
+   },
+   "pixelErrorSiteCodelessOptOutStep3": {
+      "message": "移除此行以重新启用该功能，或通过 **fbq('set', 'codeless', 'true', $1)； 显式启用"
+   },
+   "pixelErrorUnableLoadFbqCardTitle": {
+      "message": "移除广告拦截工具"
+   },
+   "pixelErrorUnableLoadFbqMessage": {
+      "message": "检查网络连接和浏览器控制台"
+   },
+   "pixelErrorUnableLoadFbqRecommendation": {
+      "message": "无法加载 fbq。广告拦截工具可能也会阻止 Pixel 像素代码加载。"
+   },
+   "pixelErrorUnableLoadFbqStep1": {
+      "message": "请检查网络连接"
+   },
+   "pixelErrorUnableLoadFbqStep2": {
+      "message": "确保关闭广告拦截工具"
+   },
+   "pixelErrorUninitializedPixelCardTitle": {
+      "message": "初始化 Pixel 像素代码"
+   },
+   "pixelErrorUninitializedPixelMessage": {
+      "message": "初始化 Pixel 像素代码"
+   },
+   "pixelErrorUninitializedPixelRecommendation": {
+      "message": "未找到 Pixel 像素代码 $1。请先使用 fbq('init', 'PIXEL_ID') 初始化该 Pixel 像素代码，然后再调用其他 fbq 方法。"
+   },
+   "pixelErrorUninitializedPixelStep1": {
+      "message": "前往事件管理工具的“概览”选项卡，复制 Meta Pixel 像素代码的基代码"
+   },
+   "pixelErrorUninitializedPixelStep2": {
+      "message": "将 Meta Pixel 像素代码粘贴到网页的\u003Chead>和\u003C/head>标签之间"
+   },
+   "pixelErrorUnknownErrorMessage": {
+      "message": "发生未知的 Pixel 像素代码错误"
+   },
+   "pixelErrorUnknownErrorRecommendation": {
+      "message": "查看浏览器控制台，了解有关此错误的更多详情。"
+   },
+   "pixelErrorUnsupportedMetadataCardTitle": {
+      "message": "移除或更新不受支持的元数据字段"
+   },
+   "pixelErrorUnsupportedMetadataMessage": {
+      "message": "移除或更新不受支持的元数据字段"
+   },
+   "pixelErrorUnsupportedMetadataRecommendation": {
+      "message": "不支持的元数据参数：$1。有效的元数据参数为“agent”、“automaticMatchingConfig”、“codeless”、“trackSingleOnly”、“cbData.oneTrustId”。"
+   },
+   "pixelErrorUnsupportedMetadataStep2": {
+      "message": "搜索 **fbq('set', $1)**"
+   },
+   "pixelErrorUnsupportedMetadataStep3": {
+      "message": "替换为有效参数"
+   },
+   "pixelErrorUnverifiedEventCardTitle": {
+      "message": "验证事件"
+   },
+   "pixelErrorUnverifiedEventMessage": {
+      "message": "在事件管理工具中验证事件"
+   },
+   "pixelErrorUnverifiedEventRecommendation": {
+      "message": "你正在尝试发送未验证的事件。该事件已被阻止，请访问事件管理工具了解详情。"
+   },
+   "pixelErrorUnverifiedEventStep1": {
+      "message": "前往事件管理工具数据集的“诊断”选项卡"
+   },
+   "pixelErrorUnverifiedEventStep2": {
+      "message": "验证事件"
+   },
+   "pixelErrorUnwantedCustomDataCardTitle": {
+      "message": "移除可能违规的内容"
+   },
+   "pixelErrorUnwantedCustomDataExample": {
+      "message": "示例：fbq('track', 'Purchase', {...}) - 移除 ssn、credit_card、password 字段"
+   },
+   "pixelErrorUnwantedCustomDataMessage": {
+      "message": "移除可能违规的自定义数据字段"
+   },
+   "pixelErrorUnwantedCustomDataRecommendation": {
+      "message": "因可能违规，自定义数据中的参数已被移除。请前往事件管理工具查看。"
+   },
+   "pixelErrorUnwantedCustomDataStep2": {
+      "message": "移除密码或任何财务信息，前往维基查看更多违规类型"
+   },
+   "pixelErrorUnwantedEventNameCardTitle": {
+      "message": "检查事件名称"
+   },
+   "pixelErrorUnwantedEventNameExample": {
+      "message": "示例：错误的事件名称，例如“CreditCardSubmit”、“PasswordEntered”、“SSNCollected”"
+   },
+   "pixelErrorUnwantedEventNameMessage": {
+      "message": "确保事件名称不包含违禁信息"
+   },
+   "pixelErrorUnwantedEventNameRecommendation": {
+      "message": "你的事件因可能违规而被屏蔽。"
+   },
+   "pixelErrorUnwantedEventNameStep2": {
+      "message": "搜索 **fbq('track', ...)**"
+   },
+   "pixelErrorUnwantedEventNameStep3": {
+      "message": "检查事件名称，确保不含违禁信息（如密码、社会安全号码、信用卡等）"
+   },
+   "pixelErrorUnwantedUrlDataCardTitle": {
+      "message": "检查可能违规的内容"
+   },
+   "pixelErrorUnwantedUrlDataExample": {
+      "message": "示例：\n❌ 错误网址：\nhttps://example.com/checkout?email=user@test.com&ssn=123-45-6789\nhttps://example.com/login?password=secret123&credit_card=4111...\n\n✅ 正确网址：\nhttps://example.com/checkout?order_id=12345\nhttps://example.com/login（无敏感查询参数）"
+   },
+   "pixelErrorUnwantedUrlDataMessage": {
+      "message": "检查网址数据，确保其中不含任何违禁信息"
+   },
+   "pixelErrorUnwantedUrlDataRecommendation": {
+      "message": "因可能违规，网址查询参数已被移除。"
+   },
+   "pixelErrorUnwantedUrlDataStep2": {
+      "message": "审核你的网址 - 检查当前页面 (dl) 和来源页面 (rl)，确保不含敏感信息"
+   },
+   "pixelEventCountPlural": {
+      "message": "$1 个事件"
+   },
+   "pixelEventCountSingular": {
+      "message": "$1 个事件"
+   },
+   "pixelEventUnnamed": {
+      "message": "事件（未命名）"
+   },
+   "pixelHeaderPlural": {
+      "message": "在此页面发现 $1 个 Pixel 像素代码"
+   },
+   "pixelHeaderSingular": {
+      "message": "在此页面发现 1 个 Pixel 像素代码"
+   },
+   "pixelIdLabel": {
+      "message": "编号：$1"
+   },
+   "pixelLoadTime": {
+      "message": "$1 毫秒"
+   },
+   "pixelMetaPixelTitle": {
+      "message": "Meta Pixel 像素代码"
+   },
+   "pixelMissingFiresMessage": {
+      "message": "当前页面未触发 Pixel 像素代码，但此网站的其他页面触发过 Pixel 像素代码"
+   },
+   "pixelMissingFiresRecommendation": {
+      "message": "考虑为此页面添加 Pixel 像素代码追踪事件，或检查现有 Pixel 像素代码是否正常运行"
+   },
+   "pixelNoEventsRecorded": {
+      "message": "尚未记录事件"
+   },
+   "pixelNotFiringMessage": {
+      "message": "Pixel 像素代码 $1 已安装，但近期未触发"
+   },
+   "pixelStatusActive": {
+      "message": "使用中"
+   },
+   "pixelStatusAutomaticallyDetected": {
+      "message": "自动检测"
+   },
+   "pixelStatusError": {
+      "message": "错误"
+   },
+   "pixelStatusEventNotProcessed": {
+      "message": "事件未处理"
+   },
+   "pixelStatusEventReceived": {
+      "message": "已收到事件"
+   },
+   "pixelStatusInactive": {
+      "message": "已暂停"
+   },
+   "pixelStatusReceived": {
+      "message": "已收到"
+   },
+   "pixelStatusSent": {
+      "message": "事件已发送"
+   },
+   "pixelStatusWarning": {
+      "message": "警告"
+   },
+   "pixel_verification_action_needed": {
+      "message": "需要执行操作"
+   },
+   "pixel_verification_browser_check_action_needed": {
+      "message": "在**你的网站**上接受 Cookie"
+   },
+   "pixel_verification_browser_check_checking": {
+      "message": "正在检查**你的浏览器**中是否有请求"
+   },
+   "pixel_verification_browser_check_not_started": {
+      "message": "检查**你的浏览器**中是否有请求"
+   },
+   "pixel_verification_browser_check_passed": {
+      "message": "已在**你的浏览器**中看到请求"
+   },
+   "pixel_verification_browser_check_unlock_store": {
+      "message": "解锁**你的商店**"
+   },
+   "pixel_verification_card_title": {
+      "message": "正在验证你的设置"
+   },
+   "pixel_verification_checking_description": {
+      "message": "这通常只需不到一分钟，且会验证你的网站是否准确发送事件。"
+   },
+   "pixel_verification_checking_status": {
+      "message": "正在检查事件"
+   },
+   "pixel_verification_complete_status": {
+      "message": "已完成"
+   },
+   "pixel_verification_done_button": {
+      "message": "完成"
+   },
+   "pixel_verification_eyebrow_last_step": {
+      "message": "最后一步"
+   },
+   "pixel_verification_invalid_url_error": {
+      "message": "请输入以 http:// 或 https:// 开头的有效网址。"
+   },
+   "pixel_verification_meta_check_action_needed": {
+      "message": "刷新**你的网站**"
+   },
+   "pixel_verification_meta_check_checking": {
+      "message": "正在检查 **Meta** 是否收到你的事件"
+   },
+   "pixel_verification_meta_check_not_started": {
+      "message": "检查 **Meta** 是否收到你的事件"
+   },
+   "pixel_verification_meta_check_passed": {
+      "message": "**Meta** 已收到你的事件"
+   },
+   "pixel_verification_meta_not_received_fix": {
+      "message": "Meta 尚未收到你的事件。请保持网站开启，刷新页面，然后重试。"
+   },
+   "pixel_verification_missing_url_error": {
+      "message": "输入你的网址。"
+   },
+   "pixel_verification_nav_title": {
+      "message": "验证事件"
+   },
+   "pixel_verification_no_events_sent_fix": {
+      "message": "你的 Pixel 像素代码已添加到页面，但尚未发送任何事件。请接受你网站上的 Cookie 横幅，然后重试。"
+   },
+   "pixel_verification_open_description": {
+      "message": "打开你的网站，以便 Pixel 像素代码可以触发。我们会检查 Meta 是否收到事件。"
+   },
+   "pixel_verification_open_error": {
+      "message": "我们无法打开你的网站。请检查网址并重试。"
+   },
+   "pixel_verification_open_title": {
+      "message": "检查是否有事件传入"
+   },
+   "pixel_verification_open_website_button": {
+      "message": "打开网站"
+   },
+   "pixel_verification_site_blocked_shopify_password": {
+      "message": "你的商店受密码保护。请在商店页面输入密码，或在 Shopify 中关闭密码保护，以便 Pixel 像素代码能够加载。"
+   },
+   "pixel_verification_site_suffix": {
+      "message": "网站"
+   },
+   "pixel_verification_skip_button": {
+      "message": "暂时跳过"
+   },
+   "pixel_verification_try_again_button": {
+      "message": "重试"
+   },
+   "pixel_verification_website_helper_shopify": {
+      "message": "来自你的 Shopify 商店。你可以更改。"
+   },
+   "pixel_verification_website_label": {
+      "message": "网站"
+   },
+   "preflightCancel": {
+      "message": "取消"
+   },
+   "preflightStepReview": {
+      "message": "开始之前，请先检查"
+   },
+   "recipeAddMoreFields": {
+      "message": "继续添加"
+   },
+   "recipeCancelAutomation": {
+      "message": "取消自动化设置"
+   },
+   "recipeCompleteActionToContinue": {
+      "message": "完成操作才能继续"
+   },
+   "recipeErrorBackButton": {
+      "message": "前往首页"
+   },
+   "recipeErrorMessage": {
+      "message": "由于意外问题，我们无法启动自动化设置。请检查你的网络连接并稍后重试。"
+   },
+   "recipeErrorTitle": {
+      "message": "请稍后重试。"
+   },
+   "recipeFailedStateDescription": {
+      "message": "完成这项操作时出错。你需要手动完成这项操作才能继续设置。"
+   },
+   "recipeFbeOAuthPopupBlockedBody": {
+      "message": "你的浏览器阻止了 Meta 连接窗口。请选择地址栏中的弹窗图标，并为此站点启用弹窗功能，然后选择“重试”。"
+   },
+   "recipeFbeOAuthPopupBlockedRetryButton": {
+      "message": "重试"
+   },
+   "recipeFbeOAuthPopupBlockedTitle": {
+      "message": "弹窗已被阻止"
+   },
+   "recipeFieldIdentifierLabel": {
+      "message": "身份识别信息"
+   },
+   "recipeFieldMappingInfoBoxTextLead": {
+      "message": "如需继续，请确认事件名称、事件时间，并选择至少 1 个身份识别信息栏（建议使用潜在客户编号）。"
+   },
+   "recipeFieldMappingInfoBoxTextOpportunity": {
+      "message": "如需继续，请确认事件名称和事件时间。"
+   },
+   "recipeFieldOptionalLabel": {
+      "message": "选填"
+   },
+   "recipeFieldsDropdownNoResultsFound": {
+      "message": "未找到结果"
+   },
+   "recipeFieldsEventNameTooltipContent": {
+      "message": "此名称与 CRM 漏斗中的潜在客户信息匹配。阶段更新时请发送全部阶段信息。"
+   },
+   "recipeFieldsEventNameTooltipExample": {
+      "message": "即"
+   },
+   "recipeFieldsEventNameTooltipExample1": {
+      "message": "来自 Meta 的原始潜在客户"
+   },
+   "recipeFieldsEventNameTooltipExample2": {
+      "message": "营销合格潜在客户"
+   },
+   "recipeFieldsEventNameTooltipExample3": {
+      "message": "销售机会"
+   },
+   "recipeFieldsEventNameTooltipExample4": {
+      "message": "客户"
+   },
+   "recipeFieldsEventNameTooltipLearnMore": {
+      "message": "详细了解"
+   },
+   "recipeFieldsEventNameTooltipLearnMoreContinued": {
+      "message": "如何集成高潜客户。"
+   },
+   "recipeFileABug": {
+      "message": "报告漏洞"
+   },
+   "recipeFileAnotherBug": {
+      "message": "报告其他漏洞"
+   },
+   "recipeIntroStartAutomationButton": {
+      "message": "启用自动化"
+   },
+   "recipeMaibaCallerIndicator": {
+      "message": "返回 MAIBA"
+   },
+   "recipeMarkAsComplete": {
+      "message": "标记为已完成"
+   },
+   "recipeMilestoneActionNeededStatus": {
+      "message": "待处理"
+   },
+   "recipeMilestoneCompleteStatus": {
+      "message": "完成"
+   },
+   "recipeMilestoneFailedStatus": {
+      "message": "失败"
+   },
+   "recipeMilestoneInProgressStatus": {
+      "message": "进行中"
+   },
+   "recipeMilestonePausedStatus": {
+      "message": "已暂停"
+   },
+   "recipeMilestoneStepFailedSuffix": {
+      "message": "· 步骤失败"
+   },
+   "recipeOpportunityChoiceNo": {
+      "message": "否"
+   },
+   "recipeOpportunityChoiceYes": {
+      "message": "是"
+   },
+   "recipeOpportunityQuestionDropdownLabel": {
+      "message": "你是否使用机会？"
+   },
+   "recipeOpportunityQuestionInfoText": {
+      "message": "“机会”会将 Salesforce 的交易状态同步到 Meta，以便广告不仅针对潜在客户信息，更能针对真实的收入成果进行优化。"
+   },
+   "recipeOpportunityQuestionLearnMore": {
+      "message": "详细了解"
+   },
+   "recipeOpportunityQuestionNo": {
+      "message": "否"
+   },
+   "recipeOpportunityQuestionYes": {
+      "message": "是"
+   },
+   "recipePanelCloseWarningBody": {
+      "message": "关闭此面板将停止设置。"
+   },
+   "recipePanelCloseWarningTitle": {
+      "message": "设置完成前，请保持此面板打开"
+   },
+   "recipePanelCloseWarningWithGrace": {
+      "message": "关闭此面板将停止设置，除非你很快重新打开。"
+   },
+   "recipePause": {
+      "message": "暂停"
+   },
+   "recipeResume": {
+      "message": "恢复"
+   },
+   "recipeRetry": {
+      "message": "重试"
+   },
+   "recipeReturnToEventsManager": {
+      "message": "返回事件管理工具"
+   },
+   "recipeReturnToMaiba": {
+      "message": "返回 MAIBA"
+   },
+   "recipeReturnToTab": {
+      "message": "返回选项卡"
+   },
+   "recipeReturnToTabPrompt": {
+      "message": "请返回运行此自动化设置的选项卡，然后点击“继续”。"
+   },
+   "recipeStepFailed": {
+      "message": "失败"
+   },
+   "recipeStepNumber": {
+      "message": "第 $1 步"
+   },
+   "recipeStepSkipped": {
+      "message": "已跳过"
+   },
+   "recipeStepSkippedTooltip": {
+      "message": "此步骤已跳过，因为判定已不再需要。"
+   },
+   "recipeStepUserActionRequired": {
+      "message": "需要执行操作"
+   },
+   "recipeSummaryHeaderTitle": {
+      "message": "摘要"
+   },
+   "recipeSwitchToActiveTabHint": {
+      "message": "点击切换到活动选项卡以加快自动化处理。"
+   },
+   "recipeSwitchToTab": {
+      "message": "切换到选项卡"
+   },
+   "recipeThanksForFeedback": {
+      "message": "感谢提交反馈"
+   },
+   "recipeVerifying": {
+      "message": "正在验证..."
+   },
+   "recipeViewInEventsManager": {
+      "message": "在事件管理工具中查看"
+   },
+   "recipeViewReport": {
+      "message": "查看自动化摘要"
+   },
+   "recipeWpAdminUrlInfoText": {
+      "message": "请输入你的店面或 WordPress 管理员网址。我们会自动找到管理员面板。"
+   },
+   "recipeWpAdminUrlInputLabel": {
+      "message": "输入你的 WooCommerce 商店网址"
+   },
+   "recipeWpAdminUrlInvalidError": {
+      "message": "输入有效网址并重试。"
+   },
+   "recipeWpAdminUrlNotWordPressError": {
+      "message": "我们无法验证此网址中的 WordPress 网站。请检查网址并重试。"
+   },
+   "recipeWpAdminUrlPlaceholder": {
+      "message": "https://yoursite.com"
+   },
+   "recipeYourActionIsRequired": {
+      "message": "需要你采取操作"
+   },
+   "remove": {
+      "message": "移除"
+   },
+   "remove_asset_button_label": {
+      "message": "移除这项素材"
+   },
+   "remove_asset_button_required_label": {
+      "message": "此为必要素材，不能移除"
+   },
+   "reportAiGenerated": {
+      "message": "由 AI 生成"
+   },
+   "reportAutomationCountPlural": {
+      "message": "$1 项自动化"
+   },
+   "reportAutomationCountSingular": {
+      "message": "$1 项自动化"
+   },
+   "reportAutomationPanelDescription": {
+      "message": "查看本次自动化期间的状态、时间线和采取的操作。"
+   },
+   "reportAutomationSummaryDescription": {
+      "message": "自动化体验的详细细分数据。为保护你的隐私，这些数据不会存储在我们的平台上。"
+   },
+   "reportAutomationSummaryTitle": {
+      "message": "自动化摘要"
+   },
+   "reportCapturedDuringEmSelection": {
+      "message": "事件管理工具选择"
+   },
+   "reportCapturedDuringGaSetup": {
+      "message": "Google Analytics 设置"
+   },
+   "reportCapturedDuringGtmSetup": {
+      "message": "GTM 设置"
+   },
+   "reportCapturedDuringSfWebhook": {
+      "message": "Salesforce Webhook 集成"
+   },
+   "reportCapturedIdsCreatedDuringSession": {
+      "message": "会话期间创建"
+   },
+   "reportCapturedIdsDescription": {
+      "message": "自动化期间访问了以下编号。"
+   },
+   "reportCapturedIdsEmpty": {
+      "message": "本次自动化期间未访问任何编号。"
+   },
+   "reportCapturedIdsExisting": {
+      "message": "已有"
+   },
+   "reportCapturedIdsHeading": {
+      "message": "访问的编号"
+   },
+   "reportClickToCopy": {
+      "message": "点击即可复制"
+   },
+   "reportCopied": {
+      "message": "已复制"
+   },
+   "reportCopyAll": {
+      "message": "全部复制"
+   },
+   "reportDiagnosticImagesOmitted": {
+      "message": "一些诊断图片和报告详情已被省略，以便让这份保存的报告不超出存储空间上限。"
+   },
+   "reportDomainEventsManager": {
+      "message": "事件管理工具"
+   },
+   "reportDomainGoogleAnalytics": {
+      "message": "Google Analytics"
+   },
+   "reportDomainGoogleTagManager": {
+      "message": "Google 跟踪代码管理器"
+   },
+   "reportDomainSalesforce": {
+      "message": "Salesforce"
+   },
+   "reportDomainStape": {
+      "message": "Stape"
+   },
+   "reportExportPdf": {
+      "message": "以 PDF 格式导出摘要"
+   },
+   "reportExportPdfNote": {
+      "message": "导出最多需要 45 秒。"
+   },
+   "reportFlowAutomationName": {
+      "message": "自动化流程"
+   },
+   "reportFlowIncompletePlural": {
+      "message": "此流程报告不完整，因为无法包含 $1 份自动化报告。"
+   },
+   "reportFlowIncompleteSingular": {
+      "message": "此流程报告不完整，因为无法包含 1 份自动化报告。"
+   },
+   "reportFlowSummaryDescription": {
+      "message": "查看这个流程中所有自动化的状态、时间线和已执行操作。"
+   },
+   "reportFlowSummaryHeading": {
+      "message": "流程摘要"
+   },
+   "reportIdCountPlural": {
+      "message": "$1 个编号"
+   },
+   "reportIdCountSingular": {
+      "message": "$1 个编号"
+   },
+   "reportIdLabelAdAccountId": {
+      "message": "广告账户编号"
+   },
+   "reportIdLabelBusinessId": {
+      "message": "业务编号"
+   },
+   "reportIdLabelCustom": {
+      "message": "自定义编号"
+   },
+   "reportIdLabelDatasetId": {
+      "message": "数据集编号"
+   },
+   "reportIdLabelGaMeasurementId": {
+      "message": "Google Analytics 衡量 ID"
+   },
+   "reportIdLabelGtmAccountId": {
+      "message": "Google 跟踪代码管理器账户名称"
+   },
+   "reportIdLabelGtmContainerId": {
+      "message": "Google 跟踪代码管理器容器编号"
+   },
+   "reportIdLabelGtmServerContainerName": {
+      "message": "Google 跟踪代码管理器服务器容器"
+   },
+   "reportIdLabelGtmWebContainerName": {
+      "message": "Google 跟踪代码管理器网站容器"
+   },
+   "reportIdLabelSgwDataPlaneUrl": {
+      "message": "Signal Gateway 数据平面网址"
+   },
+   "reportIdLabelSgwPixelId": {
+      "message": "Signal Gateway 数据集编号"
+   },
+   "reportIdLabelWebhookIntegrationId": {
+      "message": "Webhook 集成编号"
+   },
+   "reportIdLabelWebhookUrl": {
+      "message": "Webhook 网址"
+   },
+   "reportInProgress": {
+      "message": "进行中"
+   },
+   "reportKeyScreenshotEndOfAutomation": {
+      "message": "自动化结束"
+   },
+   "reportKeyScreenshotFinalState": {
+      "message": "自动化最终状态"
+   },
+   "reportLabelActionsTaken": {
+      "message": "采取的操作"
+   },
+   "reportLabelAutomations": {
+      "message": "自动化"
+   },
+   "reportLabelDuration": {
+      "message": "时长"
+   },
+   "reportLabelStatus": {
+      "message": "状态"
+   },
+   "reportLabelTimeline": {
+      "message": "时间线"
+   },
+   "reportMilestoneComplete": {
+      "message": "已完成"
+   },
+   "reportNavHowWeUseData": {
+      "message": "我们如何使用你的数据"
+   },
+   "reportNavIdsAccessed": {
+      "message": "访问的编号"
+   },
+   "reportNavPagesVisited": {
+      "message": "访问过的页面和域名"
+   },
+   "reportNavPrivacySecurity": {
+      "message": "隐私与安全"
+   },
+   "reportNavSummary": {
+      "message": "摘要"
+   },
+   "reportOverviewCapiGatewayDescription": {
+      "message": "这项自动化配置了转化 API 网关，用于追踪服务器端事件。该网关会将事件数据直接从你的服务器发送到 Meta，从而提高数据可靠性和匹配质量。"
+   },
+   "reportOverviewCapiGatewayTitle": {
+      "message": "转化 API 网关设置"
+   },
+   "reportOverviewDefaultDescription": {
+      "message": "此报告总结了自动化流程中执行的操作。"
+   },
+   "reportOverviewDefaultTitle": {
+      "message": "自动化已完成"
+   },
+   "reportOverviewGtmServerDescription": {
+      "message": "这项自动化通过 Google 跟踪代码管理器配置了服务器端跟踪代码。服务器端跟踪代码通过在服务器而非浏览器中处理跟踪代码，帮助改善数据质量、网站性能和用户隐私。"
+   },
+   "reportOverviewGtmServerTitle": {
+      "message": "Google 跟踪代码管理器服务器端设置"
+   },
+   "reportOverviewGtmWebDescription": {
+      "message": "这项自动化为你的网站设置并配置了 Google 跟踪代码管理器网站容器。通过这个容器，你可以管理营销跟踪代码、分析和追踪 Pixel 像素代码，而无需修改网站代码。"
+   },
+   "reportOverviewGtmWebTitle": {
+      "message": "Google 跟踪代码管理器网站容器设置"
+   },
+   "reportOverviewMetaPixelDescription": {
+      "message": "这项自动化在你的网站上安装并验证了 Meta Pixel 像素代码。Pixel 像素代码会追踪访客动态，从而帮助衡量广告成效、构建受众以及优化广告投放。"
+   },
+   "reportOverviewMetaPixelTitle": {
+      "message": "Meta Pixel 像素代码安装"
+   },
+   "reportOverviewSalesforceDescription": {
+      "message": "这项自动化在你的 Salesforce 实例中配置了 Meta CRM-CAPI Webhook。该 Webhook 集成会将来自 Salesforce 的 CRM 事件直接发送至 Meta，从而通过服务器端的事件分享机制优化广告定位与成效衡量。"
+   },
+   "reportOverviewSalesforceTitle": {
+      "message": "Salesforce CRM-CAPI Webhook 设置"
+   },
+   "reportPagesDescription": {
+      "message": "自动化体验期间访问了以下页面。"
+   },
+   "reportPagesDescriptionShort": {
+      "message": "自动化期间访问了以下页面。"
+   },
+   "reportPagesEmpty": {
+      "message": "本次自动化期间未访问任何页面。"
+   },
+   "reportPagesHeading": {
+      "message": "访问过的页面和域名"
+   },
+   "reportRecipeNameGaCreateAccount": {
+      "message": "创建 Google Analytics 账户"
+   },
+   "reportRecipeNameGtmCreateAccount": {
+      "message": "创建 GTM 账户"
+   },
+   "reportRecipeNameGtmProvisionServer": {
+      "message": "预配 GTM 服务器容器"
+   },
+   "reportRecipeNameInstallFacebookForWoocommerce": {
+      "message": "安装 Facebook for WooCommerce"
+   },
+   "reportRecipeNameSalesforceWebhook": {
+      "message": "设置 Salesforce CRM Webhook"
+   },
+   "reportRecipeNameSgwGtmSetup": {
+      "message": "使用 GTM 设置 Signals Gateway"
+   },
+   "reportRecipeNameShopifyProductSync": {
+      "message": "Shopify 商品同步"
+   },
+   "reportRecipeNameUpdateFacebookForWoocommerce": {
+      "message": "更新 Facebook for WooCommerce"
+   },
+   "reportStatusFailed": {
+      "message": "失败"
+   },
+   "reportStatusSetupIncomplete": {
+      "message": "设置未完成"
+   },
+   "reportStatusSuccess": {
+      "message": "成功"
+   },
+   "reportSummaryDescription": {
+      "message": "查看自动化体验期间的状态、时间线和采取的操作。"
+   },
+   "reportSummaryFailureDescription": {
+      "message": "本次自动化未成功完成，请查看时间线及失败前创建的任何资源。"
+   },
+   "reportSummaryHeading": {
+      "message": "摘要"
+   },
+   "reportTimelineStarted": {
+      "message": "开始于 $1"
+   },
+   "reportTitleFailure": {
+      "message": "自动化失败：$1"
+   },
+   "reportTitleFlow": {
+      "message": "自动化流程摘要"
+   },
+   "reportTitleSuccess": {
+      "message": "自动化摘要：$1"
+   },
+   "required": {
+      "message": "必要"
+   },
+   "requiredLabel": {
+      "message": "· 必填"
+   },
+   "resolutionStepAddingMissingEventsTitle": {
+      "message": "添加缺失事件"
+   },
+   "resolutionStepClickToCopy": {
+      "message": "点击即可复制"
+   },
+   "resolutionStepConfirmNewEvents": {
+      "message": "确认新事件"
+   },
+   "resolutionStepEnableAAMEventsTitle": {
+      "message": "启用自动高级匹配"
+   },
+   "resolutionStepEnableMAMEventsTitle": {
+      "message": "设置手动高级匹配"
+   },
+   "resolutionStepInvalidValueCurrencyTitle": {
+      "message": "更新价值和货币"
+   },
+   "resolutionStepLeaveTabOpen": {
+      "message": "请勿关闭此标签页"
+   },
+   "resolutionStepOpenEventSetupTool": {
+      "message": "打开网站的事件设置工具"
+   },
+   "resolutionStepOpenWebsiteCode": {
+      "message": "打开网站代码。"
+   },
+   "resolutionStepSearchFbqInit": {
+      "message": "搜索 **fbq('init'...)** 以查找使用 Meta Pixel 像素代码的位置。"
+   },
+   "resolutionStepSearchFbqTrackPurchase": {
+      "message": "搜索 Pixel 像素代码追踪的购物事件。"
+   },
+   "resolutionStepUpdateCodeBlock": {
+      "message": "更新代码块，将下方的高级匹配数据作为第三个参数填入。"
+   },
+   "resolutionStepUpdateCurrencyField": {
+      "message": "更新 currency 字段。"
+   },
+   "resolutionStepUpdateValueField": {
+      "message": "更新 value 字段。"
+   },
+   "resolutionStepUserActionRequired": {
+      "message": "需要用户采取操作"
+   },
+   "resolutionStepValueFieldInformation": {
+      "message": "value 字段信息："
+   },
+   "resolutionStepValueFieldRequirement1": {
+      "message": "必须是大于 0 的数值"
+   },
+   "resolutionStepValueFieldRequirement2": {
+      "message": "可以包含小数点，例如 9.99 或 9。"
+   },
+   "resolutionStepValueFieldRequirement3": {
+      "message": "请勿在 currency 参数中包含任何额外的数字、特殊字符或符号。"
+   },
+   "resolutionStepsDefault": {
+      "message": "解决步骤"
+   },
+   "restoreEventAction": {
+      "message": "还原"
+   },
+   "reviewSuggestionsEmpty": {
+      "message": "目前没有推荐事件。"
+   },
+   "reviewSuggestionsIneligible": {
+      "message": "此 Pixel 像素代码尚无推荐事件。"
+   },
+   "reviewSuggestionsLoading": {
+      "message": "正在加载推荐事件…"
+   },
+   "ruleOperator_eq": {
+      "message": "等于"
+   },
+   "ruleOperator_gt": {
+      "message": "大于"
+   },
+   "ruleOperator_gte": {
+      "message": "大于或等于"
+   },
+   "ruleOperator_i_contains": {
+      "message": "包含"
+   },
+   "ruleOperator_i_greater_than_or_equal": {
+      "message": "大于或等于"
+   },
+   "ruleOperator_i_is_any": {
+      "message": "是以下任意一项"
+   },
+   "ruleOperator_i_less_than_or_equal": {
+      "message": "小于或等于"
+   },
+   "ruleOperator_i_not_contains": {
+      "message": "不包含"
+   },
+   "ruleOperator_lt": {
+      "message": "小于"
+   },
+   "ruleOperator_lte": {
+      "message": "小于或等于"
+   },
+   "ruleOperator_neq": {
+      "message": "不等于"
+   },
+   "ruleOperator_or": {
+      "message": "或"
+   },
+   "ruleOperator_regex_match": {
+      "message": "匹配"
+   },
+   "screenshotGalleryDisclaimer": {
+      "message": "截图只会保存在你的设备上，并会在会话结束时清除。"
+   },
+   "screenshotGalleryTimeDaysAgo": {
+      "message": "$1 天前"
+   },
+   "screenshotGalleryTimeHoursAgo": {
+      "message": "$1 小时前"
+   },
+   "screenshotGalleryTimeJustNow": {
+      "message": "刚刚"
+   },
+   "screenshotGalleryTimeMinutesAgo": {
+      "message": "$1 分钟前"
+   },
+   "selector_load_more": {
+      "message": "加载更多..."
+   },
+   "selector_no_options_available": {
+      "message": "没有可用选项"
+   },
+   "selector_no_results_found": {
+      "message": "找不到结果"
+   },
+   "selector_select_placeholder": {
+      "message": "-- 选择 --"
+   },
+   "server_container_creation_title": {
+      "message": "服务器容器"
+   },
+   "server_container_name_label": {
+      "message": "容器名称"
+   },
+   "server_container_tagging_url_label": {
+      "message": "跟踪代码服务器网址"
+   },
+   "settingsDescription": {
+      "message": "轻松管理你的 Meta Pixel 像素代码配置，并优化它为你工作的方式。"
+   },
+   "settingsErrorOccurred": {
+      "message": "发生错误"
+   },
+   "settingsGeneralDescription": {
+      "message": "自定义 Meta 广告数据顾问的工作方式。"
+   },
+   "settingsGeneralDescriptionRenameString": {
+      "message": "自定义 Meta 广告数据顾问的工作方式。"
+   },
+   "settingsOverlayNotificationsDescription": {
+      "message": "在安装了 Pixel 像素代码的页面上显示情境叠加通知"
+   },
+   "settingsOverlayNotificationsTitle": {
+      "message": "叠加通知"
+   },
+   "settingsTitle": {
+      "message": "设置"
+   },
+   "settingsWaitSpeedFast": {
+      "message": "快速"
+   },
+   "settingsWaitSpeedFastDescription": {
+      "message": "小于 1 秒"
+   },
+   "settingsWaitSpeedMedium": {
+      "message": "中"
+   },
+   "settingsWaitSpeedMediumDescription": {
+      "message": "2-3 秒"
+   },
+   "settingsWaitSpeedSlow": {
+      "message": "慢速"
+   },
+   "settingsWaitSpeedSlowDescription": {
+      "message": "5+ 秒"
+   },
+   "settingsWaitTimeBetweenActionsTitle": {
+      "message": "操作之间的等待时间"
+   },
+   "setupAddingAllEventsLabel": {
+      "message": "正在添加所有事件"
+   },
+   "setupAddingPixelEventsCardTitle": {
+      "message": "添加 Pixel 像素代码事件"
+   },
+   "setupComplete": {
+      "message": "设置完成"
+   },
+   "setupDetailsHeader": {
+      "message": "设置详情"
+   },
+   "setupDetailsInfoTooltip": {
+      "message": "自动化设置开始后，系统将为你完成以下步骤。"
+   },
+   "setupHowItWorksDescription": {
+      "message": "Meta AI 会扫描你的网站，识别购物、加入购物车或留下潜在客户信息等关键转化事件，并将其自动添加为 Pixel 像素代码事件，无需编写代码。"
+   },
+   "setupHowItWorksLabel": {
+      "message": "如何运作"
+   },
+   "setupPixelEventsAddedHeader": {
+      "message": "已添加 Pixel 像素代码事件"
+   },
+   "setupPixelEventsAddedSubtitle": {
+      "message": "现在可以坐等广告系列表现提升了。"
+   },
+   "setupPixelEventsHeader": {
+      "message": "设置 Pixel 像素代码事件"
+   },
+   "setupReturnToPreviousPage": {
+      "message": "返回上一页"
+   },
+   "setup_failed": {
+      "message": "设置失败"
+   },
+   "setup_requirements": {
+      "message": "设置要求"
+   },
+   "shopifyCrossingHeading": {
+      "message": "选择你的 Shopify 商店以继续"
+   },
+   "shopifyLoginManualContinuePrompt": {
+      "message": "请登录 Shopify。我无法代你输入 Shopify 登录信息。完成登录后，请点击此处的“继续”。"
+   },
+   "shopifyPreflightAdAccountLabel": {
+      "message": "广告账户"
+   },
+   "shopifyPreflightAlreadyRunning": {
+      "message": "Shopify 设置已在另一窗口中运行。请先完成或取消该设置，然后再开启新的设置。"
+   },
+   "shopifyPreflightBusinessLabel": {
+      "message": "商家"
+   },
+   "shopifyPreflightCatalogLabel": {
+      "message": "目录"
+   },
+   "shopifyPreflightConfirmHeading": {
+      "message": "确认你的设置"
+   },
+   "shopifyPreflightConfirmSubheading": {
+      "message": "检查此设置的资产和 Shopify 商店。"
+   },
+   "shopifyPreflightContinueNoLaunch": {
+      "message": "我们无法恢复你的 Shopify 设置。请关闭此面板，并从事件管理工具重新开始。"
+   },
+   "shopifyPreflightDatasetLabel": {
+      "message": "数据集"
+   },
+   "shopifyPreflightDatasetUnknown": {
+      "message": "我们会在设置期间帮助你选择此项。"
+   },
+   "shopifyPreflightDeeplinkUnavailable": {
+      "message": "我们无法打开 Shopify 来继续设置，请重试。"
+   },
+   "shopifyPreflightPartialChoices": {
+      "message": "我们无法加载你的所有 Meta 资产，因此部分选项未显示。你可以继续操作，我们会在设置期间设置剩余选项。"
+   },
+   "shopifyPreflightReopen": {
+      "message": "重新打开 Shopify"
+   },
+   "shopifyPreflightSelectStoreRequired": {
+      "message": "请选择 Shopify 商店以继续。"
+   },
+   "shopifyPreflightStatusConnected": {
+      "message": "已连接"
+   },
+   "shopifyPreflightStatusCurrent": {
+      "message": "当前"
+   },
+   "shopifyPreflightStatusInstalled": {
+      "message": "已安装"
+   },
+   "shopifyPreflightStoreLabel": {
+      "message": "Shopify 商店"
+   },
+   "shopifyPreflightTabClosed": {
+      "message": "Shopify 选项卡已关闭。请重新打开以继续操作，你的选择将保留。"
+   },
+   "shopifyPreflightTermsBusinessToolsLinkLabel": {
+      "message": "业务工具条款"
+   },
+   "shopifyPreflightTermsConsentLabel": {
+      "message": "我同意 Meta 的商品目录条款和业务工具条款"
+   },
+   "shopifyPreflightTermsProductCatalogLinkLabel": {
+      "message": "商品目录条款"
+   },
+   "shopifyPreflightUnavailable": {
+      "message": "无法加载设置选项。请取消此设置并重试。"
+   },
+   "shopifyProductSyncIntroStep1SubA": {
+      "message": "打开 Shopify 后台登录页面"
+   },
+   "shopifyProductSyncIntroStep1SubB": {
+      "message": "登录商店的 Shopify 后台"
+   },
+   "shopifyProductSyncIntroStep1Title": {
+      "message": "登录 Shopify 后台"
+   },
+   "shopifyProductSyncIntroStep2SubA": {
+      "message": "点击**商品**"
+   },
+   "shopifyProductSyncIntroStep2SubB": {
+      "message": "点击**全部**选项卡"
+   },
+   "shopifyProductSyncIntroStep2SubC": {
+      "message": "选择所有商品"
+   },
+   "shopifyProductSyncIntroStep2Title": {
+      "message": "识别商品"
+   },
+   "shopifyProductSyncIntroStep3SubA": {
+      "message": "点击**更多选项**"
+   },
+   "shopifyProductSyncIntroStep3SubB": {
+      "message": "点击**添加到销售渠道**"
+   },
+   "shopifyProductSyncIntroStep3SubC": {
+      "message": "选择 **Facebook 和 Instagram**"
+   },
+   "shopifyProductSyncIntroStep3SubD": {
+      "message": "点击**添加商品**"
+   },
+   "shopifyProductSyncIntroStep3Title": {
+      "message": "添加商品"
+   },
+   "showAllEvents": {
+      "message": "显示所有事件"
+   },
+   "showAllPixels": {
+      "message": "显示所有 Pixel 像素代码"
+   },
+   "showAllWarnings": {
+      "message": "显示所有警告"
+   },
+   "showLess": {
+      "message": "收起"
+   },
+   "showLessEvents": {
+      "message": "显示较少事件"
+   },
+   "showMore": {
+      "message": "展开"
+   },
+   "stepResumeTooltip": {
+      "message": "继续操作前，请确保你已手动完成上述操作。"
+   },
+   "storeReviewPromptDismiss": {
+      "message": "忽略查看请求"
+   },
+   "storeReviewPromptLink": {
+      "message": "写点评"
+   },
+   "storeReviewPromptText": {
+      "message": "觉得 Meta 广告数据顾问有用吗？"
+   },
+   "suggestionButtonTextLabel": {
+      "message": "按钮文本为“$1”"
+   },
+   "suggestionExampleUrlsLabel": {
+      "message": "示例网址：$1"
+   },
+   "switcherCatalogSingular": {
+      "message": "$1 个目录"
+   },
+   "switcherCatalogsPlural": {
+      "message": "$1 个目录"
+   },
+   "switcherPixelsPlural": {
+      "message": "$1 个 Pixel 像素代码"
+   },
+   "switcherPixelsSingular": {
+      "message": "$1 个 Pixel 像素代码"
+   },
+   "testEventsHeader": {
+      "message": "测试事件"
+   },
+   "topActionsSectionHeader": {
+      "message": "你的首要操作"
+   },
+   "topActionsSectionSubHeader": {
+      "message": "根据你的设置"
+   },
+   "topActionsSectionSubHeaderForBusinessPrefix": {
+      "message": "根据你对 X 的设置"
+   },
+   "triggerEventDetection": {
+      "message": "检测建议事件"
+   },
+   "useMetaEventSetupToolForWeb": {
+      "message": "使用网页版 Meta 事件设置工具"
+   },
+   "verificationFailedCancelButton": {
+      "message": "取消自动化设置"
+   },
+   "verificationFailedMessage": {
+      "message": "我们无法检测到这项操作的状态。如果这个错误持续出现，你可以取消自动化设置，并继续手动设置。"
+   },
+   "verificationFailedTitle": {
+      "message": "请重试"
+   },
+   "verificationFailedTryAgainButton": {
+      "message": "重试"
+   },
+   "verificationInProgressMessage": {
+      "message": "检查操作是否已完成"
+   },
+   "warningsHeader": {
+      "message": "警告"
+   },
+   "webEventsProcessedBody": {
+      "message": "已找到 $1 个活动。请在设置页面确认。"
+   },
+   "webEventsProcessedHeader": {
+      "message": "已处理网站事件"
+   },
+   "webEventsReviewCta": {
+      "message": "查看事件"
+   },
+   "web_container_creation_title": {
+      "message": "网站容器"
+   },
+   "web_container_name_label": {
+      "message": "容器名称"
+   },
+   "what_we_will_create_title": {
+      "message": "我们将为你创建的内容"
+   },
+   "wixIntroStep1SubA": {
+      "message": "打开 Wix 登录页面：**users.wix.com**"
+   },
+   "wixIntroStep1SubB": {
+      "message": "登录你网站的 Wix 账户"
+   },
+   "wixIntroStep1Title": {
+      "message": "登录 Wix"
+   },
+   "wixIntroStep2SubA": {
+      "message": "前往**设置**，然后找到**营销集成**"
+   },
+   "wixIntroStep2SubB": {
+      "message": "在 **Meta Pixel 像素代码和 CAPI** 旁边，点击**关联**"
+   },
+   "wixIntroStep2SubC": {
+      "message": "选择你的业务资产组合、Facebook 公共主页和数据集，然后点击**完成**"
+   },
+   "wixIntroStep2Title": {
+      "message": "连接 Meta Pixel 像素代码"
+   },
+   "wixPreflightAlreadyRunning": {
+      "message": "设置已在另一窗口中运行。请先完成或取消该设置，然后再开启新的设置。"
+   },
+   "wixPreflightBusinessLabel": {
+      "message": "商家"
+   },
+   "wixPreflightConfirmHeading": {
+      "message": "确认你的设置"
+   },
+   "wixPreflightContinueNoLaunch": {
+      "message": "此设置已失效，请重新开始。"
+   },
+   "wixPreflightDatasetLabel": {
+      "message": "数据集"
+   },
+   "wixPreflightPartialChoices": {
+      "message": "我们无法加载你的所有 Meta 资产，因此部分选项未显示。你可以继续操作，我们会稍后设置剩余选项。"
+   },
+   "wixPreflightStartCta": {
+      "message": "开始设置 Wix"
+   },
+   "wixPreflightUnavailable": {
+      "message": "无法加载设置选项。请取消此设置并重试。"
+   },
+   "wooCommerceIntroSetUpForMeButton": {
+      "message": "为我设置"
+   },
+   "wooCommerceIntroStep1SubA": {
+      "message": "打开你的 WordPress 管理面板"
+   },
+   "wooCommerceIntroStep1SubB": {
+      "message": "登录你的 WordPress 账户"
+   },
+   "wooCommerceIntroStep1Title": {
+      "message": "登录 WordPress"
+   },
+   "wooCommerceIntroStep2SubA": {
+      "message": "前往左侧面板，选择**插件**，然后选择**添加插件**"
+   },
+   "wooCommerceIntroStep2SubB": {
+      "message": "点击**添加插件**"
+   },
+   "wooCommerceIntroStep2SubC": {
+      "message": "前往页面顶部的搜索栏"
+   },
+   "wooCommerceIntroStep2SubD": {
+      "message": "搜索 Meta for WooCommerce 插件"
+   },
+   "wooCommerceIntroStep2SubE": {
+      "message": "滚动至 Meta for WooCommerce 插件，然后点击**立即安装**"
+   },
+   "wooCommerceIntroStep2Title": {
+      "message": "安装插件"
+   },
+   "wooCommerceIntroStep3SubA": {
+      "message": "安装 Meta for WooCommerce 后，点击**启用**"
+   },
+   "wooCommerceIntroStep3SubB": {
+      "message": "前往左侧面板的**插件**页面"
+   },
+   "wooCommerceIntroStep3SubC": {
+      "message": "滚动至 Meta for WooCommerce 插件，然后点击**配置**"
+   },
+   "wooCommerceIntroStep3SubD": {
+      "message": "在配置页面，点击**开始**"
+   },
+   "wooCommerceIntroStep3Title": {
+      "message": "启用插件"
+   },
+   "wooCommercePreflightAdAccountLabel": {
+      "message": "广告账户"
+   },
+   "wooCommercePreflightAdminUnreachable": {
+      "message": "我们已找到你的 WordPress 网站，但无法打开其管理页面。如果你的商店使用自定义登录页面，请输入该页面的网址，例如：yourstore.com/my-login。"
+   },
+   "wooCommercePreflightAlreadyRunning": {
+      "message": "设置已在另一窗口中运行。请先完成或取消该设置，然后再开启新的设置。"
+   },
+   "wooCommercePreflightBusinessLabel": {
+      "message": "商家"
+   },
+   "wooCommercePreflightCatalogLabel": {
+      "message": "目录"
+   },
+   "wooCommercePreflightConfirmHeading": {
+      "message": "确认你的设置"
+   },
+   "wooCommercePreflightContinueNoLaunch": {
+      "message": "此设置已失效，请重新开始。"
+   },
+   "wooCommercePreflightDatasetLabel": {
+      "message": "数据集"
+   },
+   "wooCommercePreflightInvalidStoreUrl": {
+      "message": "我们无法通过该网址找到 WordPress 网站。请检查你的商店网址并重试。"
+   },
+   "wooCommercePreflightPartialChoices": {
+      "message": "我们无法加载你的所有 Meta 资产，因此部分选项未显示。你可以继续操作，我们会稍后设置剩余选项。"
+   },
+   "wooCommercePreflightStartCta": {
+      "message": "开始 WooCommerce 设置"
+   },
+   "wooCommercePreflightUnavailable": {
+      "message": "我们无法加载设置选项，请取消此设置并重试。"
+   },
+   "wooCommerceUpdateIntroStep2SubA": {
+      "message": "打开“添加插件”页面"
+   },
+   "wooCommerceUpdateIntroStep2SubB": {
+      "message": "滚动到 Meta for WooCommerce 插件"
+   },
+   "wooCommerceUpdateIntroStep2SubC": {
+      "message": "点击**立即更新**"
+   },
+   "wooCommerceUpdateIntroStep2Title": {
+      "message": "更新插件"
+   }
+}

@@ -1,0 +1,67 @@
+/* For span[data-magical-placeholder-destination-id] styling */
+@import url(variable-highlight.css);
+
+body {
+  color: var(--magical-gray-80);
+  font-family: 'Magical DM Sans', sans-serif;
+  font-size: var(--magical-font-size-small);
+  line-height: var(--magical-line-height-large);
+  /* When the frame reaches max-height we want scrollbars to appear. */
+  overflow-y: auto !important;
+  background: white;
+}
+
+.preview-body {
+  margin: 0;
+}
+
+.preview-body p {
+  margin: 0;
+}
+
+.mce-content-body {
+  margin: 8px 12px;
+}
+
+/* Override competing tinymce styling */
+.mce-content-body [contentEditable=false][data-mce-selected][data-magical-placeholder-destination-id] {
+  outline: 1px dashed var(--magical-secondary-60);
+}
+
+body:not([contenteditable="true"]) span[data-magical-placeholder-destination-id],
+body:not([contenteditable="true"]) .ha-selection {
+  background: var(--magical-gray-10);
+  outline-color: var(--magical-gray-40);
+  border-image: initial;
+  box-shadow: 0 0 black;
+  color: var(--magical-gray-70);
+}
+
+/* Base Placeholder Styles */
+span[data-magical-placeholder-destination-id] {
+  border-radius: 8px;
+  max-width: 150px;
+  overflow: hidden;
+  padding: 2px 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background-color: var(--magical-gray-10);
+  outline: none;
+  color: var(--magical-gray-80);
+}
+
+/* Magical Variable Placeholders */
+span[data-magical-label-id]::before {
+  content: url(../assets/placeholder-icons/variable.svg);
+  position: relative;
+  top: 3px;
+  margin-right: 4px;
+}
+
+/* Magical AI Placeholders */
+span[data-magical-ai-prompt-id]::before {
+  content: url(../assets/placeholder-icons/sparkles.svg);
+  position: relative;
+  top: 3px;
+  margin-right: 4px;
+}

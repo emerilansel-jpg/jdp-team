@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>vidIQ Vision - Options</title>
+    <link rel="stylesheet" type="text/css" href="options.css" />
+    <script src="options.bundle.js"></script>
+  </head>
+
+  <body>
+    <div class="vidiq-options">
+      <div class="vidiq-header">
+        <h1>
+          <img src="images/vidiq_dark.svg" />&nbsp;
+          <span data-i18n="extensionSettingsTitle">Extension Settings</span>
+        </h1>
+        <a href="https://youtube.com">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 11 12"
+            width="11"
+            height="12"
+            {...props}
+          >
+            <path
+              fill="currentColor"
+              d="M.257 10.453a.613.613 0 000 .862c.24.232.636.232.868 0L5.5 6.939l4.375 4.376c.232.232.636.239.868 0a.62.62 0 000-.862L6.368 6.071l4.375-4.375a.613.613 0 000-.861.615.615 0 00-.868 0L5.5 5.21 1.125.835a.609.609 0 00-.868 0 .62.62 0 000 .861l4.375 4.375-4.375 4.382z"
+            ></path>
+          </svg>
+        </a>
+      </div>
+
+      <div class="settings">
+        <div class="setting">
+          <input type="checkbox" id="toolbar" />
+          <label for="toolbar" data-i18n="toolbar"> Toolbar </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="toolbar-stats" />
+            <label for="toolbar-stats" data-i18n="toolbarStatsDropdownTitle">
+              Toolbar Stats Dropdown
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="filter" />
+            <label for="filter" data-i18n="filtersButton">
+              Filters Button
+            </label>
+          </div>
+        </div>
+
+        <div class="setting" id="inline-filters-settings-section">
+          <div class="settings-section-title" data-i18n="inlineFiltersSettings">
+            Inline Filters
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-feed-inline-filters-home" />
+            <label
+              for="video-feed-inline-filters-home"
+              data-i18n="videoFeedInlineFiltersHomeSetting"
+            >
+              Inline filters — Home
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-feed-inline-filters-search" />
+            <label
+              for="video-feed-inline-filters-search"
+              data-i18n="videoFeedInlineFiltersSearchSetting"
+            >
+              Inline filters — Search
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input
+              type="checkbox"
+              id="video-feed-inline-filters-subscriptions"
+            />
+            <label
+              for="video-feed-inline-filters-subscriptions"
+              data-i18n="videoFeedInlineFiltersSubscriptionsSetting"
+            >
+              Inline filters — Subscriptions
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-feed-inline-filters-history" />
+            <label
+              for="video-feed-inline-filters-history"
+              data-i18n="videoFeedInlineFiltersHistorySetting"
+            >
+              Inline filters — Watch history
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-feed-inline-filters-trending" />
+            <label
+              for="video-feed-inline-filters-trending"
+              data-i18n="videoFeedInlineFiltersTrendingSetting"
+            >
+              Inline filters — Trending
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-feed-inline-filters-explore" />
+            <label
+              for="video-feed-inline-filters-explore"
+              data-i18n="videoFeedInlineFiltersExploreSetting"
+            >
+              Inline filters — Explore
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-feed-inline-filters-you" />
+            <label
+              for="video-feed-inline-filters-you"
+              data-i18n="videoFeedInlineFiltersYouSetting"
+            >
+              Inline filters — You
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-feed-inline-filters-playlist" />
+            <label
+              for="video-feed-inline-filters-playlist"
+              data-i18n="videoFeedInlineFiltersPlaylistSetting"
+            >
+              Inline filters — Playlists
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-feed-inline-filters-watch" />
+            <label
+              for="video-feed-inline-filters-watch"
+              data-i18n="videoFeedInlineFiltersWatchSetting"
+            >
+              Inline filters — Watch page
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="channel-inline-filters" />
+            <label
+              for="channel-inline-filters"
+              data-i18n="channelInlineFiltersSetting"
+            >
+              Channel Inline Filters
+            </label>
+          </div>
+        </div>
+
+        <div class="setting">
+          <input type="checkbox" id="video-settings" />
+          <label for="video-settings" data-i18n="videoSettings">
+            Video Settings
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="thumbnail-collections" />
+            <label for="thumbnail-collections" data-i18n="thumbnailCollections">
+              Thumbnail Download & Collections
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="show-subscriber-count" />
+            <label for="show-subscriber-count" data-i18n="showSubscriberCount">
+              Show Subscriber Count
+            </label>
+          </div>
+
+          <div class="sub-setting hidden" id="channel-hover-card-setting">
+            <input type="checkbox" id="channel-hover-card" />
+            <label for="channel-hover-card" data-i18n="channelHoverCardSetting">
+              Channel Info on Hover
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="rating-bar" />
+            <label for="rating-bar" data-i18n="researchVph">
+              Views Per Hour (VPH)
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="outlier-score" />
+            <label for="outlier-score" data-i18n="outlierScore">
+              Outlier score
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="remix-button" />
+            <label for="remix-button" data-i18n="remixButton">
+              Remix Button
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="shorts-date-chip" />
+            <label for="shorts-date-chip" data-i18n="shortsCreationDate">
+              Shorts Creation Date
+            </label>
+          </div>
+        </div>
+
+        <div class="setting">
+          <input type="checkbox" id="watch-page" />
+          <label for="watch-page" data-i18n="watchPageSettings">
+            Watch Page
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="watch-page-remix" />
+            <label for="watch-page-remix" data-i18n="remixButton">
+              Remix Button
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="watch-page-video-actions" />
+            <label for="watch-page-video-actions" data-i18n="videoActions">
+              Video Actions
+            </label>
+          </div>
+        </div>
+
+        <div class="setting">
+          <input type="checkbox" id="channel-page-settings" />
+          <label for="channel-page-settings" data-i18n="channelPageSettings">
+            Channel Page Settings
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="quick-channel-stats" />
+            <label for="quick-channel-stats" data-i18n="quickChannelStats">
+              Quick Channel Stats
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="channel-header-buttons" />
+            <label
+              for="channel-header-buttons"
+              data-i18n="channelHeaderButtonsSetting"
+            >
+              Header Buttons
+            </label>
+          </div>
+
+          <div class="sub-setting hidden" id="channel-analyze-button-setting">
+            <input type="checkbox" id="channel-analyze-button" />
+            <label
+              for="channel-analyze-button"
+              data-i18n="channelAnalyzeButtonSetting"
+            >
+              Analyze Button
+            </label>
+          </div>
+        </div>
+
+        <div class="setting">
+          <input type="checkbox" id="youtube-studio-settings" />
+          <label for="youtube-studio-settings" data-i18n="youtubeStudio">
+            YouTube Studio
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="description-affiliate-link-section" />
+            <label
+              for="description-affiliate-link-section"
+              data-i18n="descriptionAffiliateLinkSection"
+            >
+              Description Affiliate Link Section
+            </label>
+          </div>
+
+          <div class="sub-setting hidden" id="studio-title-health-setting">
+            <input type="checkbox" id="studio-title-health" />
+            <label for="studio-title-health" data-i18n="studioTitleHealth">Title health</label>
+          </div>
+
+          <div class="sub-setting hidden" id="studio-thumbnail-health-setting">
+            <input type="checkbox" id="studio-thumbnail-health" />
+            <label for="studio-thumbnail-health" data-i18n="studioThumbnailHealth">Thumbnail health</label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="shorts-readiness" />
+            <label
+              for="shorts-readiness"
+              data-i18n="shortsReadinessSettingLabel"
+            >
+              Shorts Pre-Publish Check
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="longs-readiness" />
+            <label for="longs-readiness" data-i18n="longsReadinessSettingLabel">
+              Video Pre-Publish Forecast
+            </label>
+          </div>
+
+          <div
+            class="sub-setting prompt-toolkit-snooze-setting hidden"
+            id="studio-ai-button-hidden-setting"
+          >
+            <div>
+              <div
+                class="prompt-toolkit-snooze-title"
+                data-i18n="studioAiButtonHiddenTitle"
+              >
+                vidIQ button hidden
+              </div>
+              <div class="note" data-i18n="studioAiButtonHiddenHelp">
+                Bring back the ChatGPT and Claude button in the YouTube Studio
+                header.
+              </div>
+            </div>
+            <button
+              class="secondary-button"
+              type="button"
+              id="studio-ai-button-show-again"
+              data-i18n="studioAiButtonShowAgain"
+            >
+              Show again
+            </button>
+          </div>
+        </div>
+
+        <div class="setting hidden" id="engaged-views-settings-section">
+          <input type="checkbox" id="engaged-views" />
+          <label for="engaged-views" data-i18n="engagedViewsSettingLabel">
+            Engaged Views
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="engaged-views-channel" />
+            <label
+              for="engaged-views-channel"
+              data-i18n="engagedViewsChannelSetting"
+            >
+              Your Channel Page
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="engaged-views-shorts-scorecard" />
+            <label
+              for="engaged-views-shorts-scorecard"
+              data-i18n="engagedViewsShortsScorecardSetting"
+            >
+              Shorts Scorecard
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="engaged-views-studio" />
+            <label
+              for="engaged-views-studio"
+              data-i18n="engagedViewsStudioSetting"
+            >
+              YouTube Studio
+            </label>
+          </div>
+        </div>
+
+        <div class="setting">
+          <input type="checkbox" id="comment-tools" />
+          <label for="comment-tools" data-i18n="commentToolsSettingLabel">
+            Comment Tools
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="comment-tools-comment-actions" />
+            <label
+              for="comment-tools-comment-actions"
+              data-i18n="commentToolsCommentActionsSettingLabel"
+            >
+              Comment Actions
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="comment-tools-reply-actions" />
+            <label
+              for="comment-tools-reply-actions"
+              data-i18n="commentToolsReplyActionsSettingLabel"
+            >
+              Reply Actions
+            </label>
+          </div>
+        </div>
+
+        <div class="setting">
+          <input type="checkbox" id="comment-insights" />
+          <label for="comment-insights" data-i18n="commentInsightsSettingLabel">
+            Comment Insights
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="comment-insights-video" />
+            <label
+              for="comment-insights-video"
+              data-i18n="commentInsightsVideoSettingLabel"
+            >
+              Video Comments Page
+            </label>
+            <div class="sub-setting">
+              <input type="checkbox" id="comment-insights-video-sentiment" />
+              <label
+                for="comment-insights-video-sentiment"
+                data-i18n="commentInsightsSentimentSettingLabel"
+              >
+                Sentiment Chart
+              </label>
+            </div>
+            <div class="sub-setting">
+              <input type="checkbox" id="comment-insights-video-topics" />
+              <label
+                for="comment-insights-video-topics"
+                data-i18n="commentInsightsTopicsSettingLabel"
+              >
+                Topics Chart
+              </label>
+            </div>
+            <div class="sub-setting">
+              <input type="checkbox" id="comment-insights-video-notable" />
+              <label
+                for="comment-insights-video-notable"
+                data-i18n="commentInsightsNotableSettingLabel"
+              >
+                Notable Commenters
+              </label>
+            </div>
+            <div class="sub-setting">
+              <input type="checkbox" id="comment-insights-video-comments" />
+              <label
+                for="comment-insights-video-comments"
+                data-i18n="commentInsightsCommentsSettingLabel"
+              >
+                Comment List
+              </label>
+            </div>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="comment-insights-community" />
+            <label
+              for="comment-insights-community"
+              data-i18n="commentInsightsCommunitySettingLabel"
+            >
+              Community Page
+            </label>
+            <div class="sub-setting">
+              <input
+                type="checkbox"
+                id="comment-insights-community-sentiment"
+              />
+              <label
+                for="comment-insights-community-sentiment"
+                data-i18n="commentInsightsSentimentSettingLabel"
+              >
+                Sentiment Chart
+              </label>
+            </div>
+            <div class="sub-setting">
+              <input type="checkbox" id="comment-insights-community-topics" />
+              <label
+                for="comment-insights-community-topics"
+                data-i18n="commentInsightsTopicsSettingLabel"
+              >
+                Topics Chart
+              </label>
+            </div>
+            <div class="sub-setting">
+              <input type="checkbox" id="comment-insights-community-notable" />
+              <label
+                for="comment-insights-community-notable"
+                data-i18n="commentInsightsNotableSettingLabel"
+              >
+                Notable Commenters
+              </label>
+            </div>
+            <div class="sub-setting">
+              <input type="checkbox" id="comment-insights-community-comments" />
+              <label
+                for="comment-insights-community-comments"
+                data-i18n="commentInsightsCommentsSettingLabel"
+              >
+                Comment List
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="setting">
+          <input type="checkbox" id="home-page-shortcuts" />
+          <label for="home-page-shortcuts" data-i18n="shortcutsOnHomePage">
+            Shortcuts on Home Page
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="home-page-shortcuts-videoideas" />
+            <label
+              for="home-page-shortcuts-videoideas"
+              data-i18n="dailyIdeasTitle"
+            >
+              Daily Ideas
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="home-page-shortcuts-keywordinspector" />
+            <label
+              for="home-page-shortcuts-keywordinspector"
+              data-i18n="keywordInspectorTitle"
+            >
+              Keyword Inspector
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="home-page-shortcuts-competitors" />
+            <label
+              for="home-page-shortcuts-competitors"
+              data-i18n="competitors"
+            >
+              Competitors
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="home-page-shortcuts-mostviewed" />
+            <label
+              for="home-page-shortcuts-mostviewed"
+              data-i18n="researchMostViewed"
+            >
+              Most Viewed
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="home-page-shortcuts-channelaudit" />
+            <label
+              for="home-page-shortcuts-channelaudit"
+              data-i18n="channelAudit"
+            >
+              Channel Audit
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="home-page-shortcuts-achievements" />
+            <label
+              for="home-page-shortcuts-achievements"
+              data-i18n="achievementsTitle"
+            >
+              Achievements
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="home-page-shortcuts-thumbnailpreview" />
+            <label
+              for="home-page-shortcuts-thumbnailpreview"
+              data-i18n="thumbnailPreview"
+            >
+              Thumbnail Preview
+            </label>
+          </div>
+        </div>
+
+        <div class="setting">
+          <input type="checkbox" id="video-manager-shortcuts" />
+          <label
+            for="video-manager-shortcuts"
+            data-i18n="shortcutsOnVideoManager"
+          >
+            Shortcuts on Video Manager
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-manager-shortcuts-videoideas" />
+            <label
+              for="video-manager-shortcuts-videoideas"
+              data-i18n="dailyIdeasTitle"
+            >
+              Daily Ideas
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input
+              type="checkbox"
+              id="video-manager-shortcuts-keywordinspector"
+            />
+            <label
+              for="video-manager-shortcuts-keywordinspector"
+              data-i18n="keywordInspectorTitle"
+            >
+              Keyword Inspector
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-manager-shortcuts-competitors" />
+            <label
+              for="video-manager-shortcuts-competitors"
+              data-i18n="competitors"
+            >
+              Competitors
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-manager-shortcuts-mostviewed" />
+            <label
+              for="video-manager-shortcuts-mostviewed"
+              data-i18n="researchMostViewed"
+            >
+              Most Viewed
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-manager-shortcuts-channelaudit" />
+            <label
+              for="video-manager-shortcuts-channelaudit"
+              data-i18n="channelAudit"
+            >
+              Channel Audit
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="video-manager-shortcuts-achievements" />
+            <label
+              for="video-manager-shortcuts-achievements"
+              data-i18n="achievementsTitle"
+            >
+              Achievements
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input
+              type="checkbox"
+              id="video-manager-shortcuts-thumbnailpreview"
+            />
+            <label
+              for="video-manager-shortcuts-thumbnailpreview"
+              data-i18n="thumbnailPreview"
+            >
+              Thumbnail Preview
+            </label>
+          </div>
+        </div>
+
+        <div class="setting" id="instagram-settings-section">
+          <input type="checkbox" id="instagram-settings" />
+          <label for="instagram-settings" data-i18n="instagramSettings">
+            Instagram
+          </label>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="instagram-speed-button" />
+            <label
+              for="instagram-speed-button"
+              data-i18n="instagramSpeedButton"
+            >
+              Speed Button
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="instagram-outlier-vph-badges" />
+            <label
+              for="instagram-outlier-vph-badges"
+              data-i18n="instagramOutlierVphBadges"
+            >
+              Outlier and VPH Badges
+            </label>
+          </div>
+
+          <div class="sub-setting">
+            <input type="checkbox" id="instagram-download-button" />
+            <label
+              for="instagram-download-button"
+              data-i18n="instagramDownloadButton"
+            >
+              Download Button
+            </label>
+          </div>
+        </div>
+
+        <div class="setting" id="mcp-settings-section">
+          <div class="settings-section-title" data-i18n="mcpSettings">MCP</div>
+
+          <div class="sub-setting mcp-toolkit-setting">
+            <input type="checkbox" id="claude-prompt-toolkit" />
+            <label for="claude-prompt-toolkit" data-i18n="claudePromptToolkit">
+              Claude toolkit
+            </label>
+          </div>
+          <div
+            class="sub-setting prompt-toolkit-snooze-setting hidden"
+            id="claude-prompt-toolkit-snooze-setting"
+          >
+            <div>
+              <div
+                class="prompt-toolkit-snooze-title"
+                data-i18n="claudePromptToolkitSnoozeTitle"
+              >
+                Hidden for one week?
+              </div>
+              <div class="note" data-i18n="claudePromptToolkitResetSnoozeHelp">
+                Bring back the vidIQ button in Claude immediately.
+              </div>
+            </div>
+            <button
+              class="secondary-button"
+              type="button"
+              id="claude-prompt-toolkit-reset-snooze"
+              data-i18n="claudePromptToolkitResetSnooze"
+            >
+              Show again
+            </button>
+          </div>
+
+          <div class="sub-setting mcp-toolkit-setting">
+            <input type="checkbox" id="chatgpt-prompt-toolkit" />
+            <label
+              for="chatgpt-prompt-toolkit"
+              data-i18n="chatGptPromptToolkit"
+            >
+              ChatGPT toolkit
+            </label>
+          </div>
+          <div
+            class="sub-setting prompt-toolkit-snooze-setting hidden"
+            id="chatgpt-prompt-toolkit-snooze-setting"
+          >
+            <div>
+              <div
+                class="prompt-toolkit-snooze-title"
+                data-i18n="chatGptPromptToolkitSnoozeTitle"
+              >
+                Hidden for one week?
+              </div>
+              <div class="note" data-i18n="chatGptPromptToolkitResetSnoozeHelp">
+                Bring back the vidIQ button in ChatGPT immediately.
+              </div>
+            </div>
+            <button
+              class="secondary-button"
+              type="button"
+              id="chatgpt-prompt-toolkit-reset-snooze"
+              data-i18n="chatGptPromptToolkitResetSnooze"
+            >
+              Show again
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

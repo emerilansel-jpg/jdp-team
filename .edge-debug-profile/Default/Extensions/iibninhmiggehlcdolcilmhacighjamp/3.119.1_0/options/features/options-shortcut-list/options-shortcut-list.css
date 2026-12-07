@@ -1,0 +1,323 @@
+/** Snippets/shortcuts list */
+
+#snippets {
+  margin-top: 0;
+  /* Don't let the footer links move too far up the page */
+  min-height: 40vh;
+}
+
+header[role="row"] {
+  margin: 8px 8px 4px 8px;
+}
+
+div[role="columnheader"] {
+  display: inline-block;
+  font-weight: bold;
+  font-size: var(--magical-font-size-xsmall);
+  color: var(--magical-gray-60);
+  line-height: 16px;
+}
+
+form[role="row"] {
+  margin: 0 0 8px 0;
+  padding: 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  background: var(--magical-gray-10)
+}
+
+.trigger-input-container {
+  display: flex;
+  align-items: center;
+}
+
+input.trigger-field {
+  width: 100%;
+  max-width: 240px;
+}
+
+.trigger-input-container-teams {
+  border-radius: 8px;
+  border: 1px solid var(--magical-gray-20);
+  background-color: -internal-light-dark(rgba(239, 239, 239, 0.3), rgba(59, 59, 59, 0.3));
+}
+
+.trigger-input-container-teams input {
+  border: none;
+  background-color: transparent;
+}
+
+.trigger-input-container-teams:hover .trigger-visible-container {
+  visibility: visible;
+}
+
+.trigger-visible-container {
+  visibility: hidden;
+}
+
+.trigger-visible-container svg {
+  fill: var(--magical-gray-60);
+}
+
+.trigger-visible-container:not(.enabled) .trigger-visible-disable {
+  display: none;
+}
+
+.trigger-visible-container.enabled .trigger-visible-enable {
+  display: none;
+}
+
+.trigger-visible-container > div {
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trigger-visible-container > div:hover {
+  background: var(--magical-primary-10);
+  cursor: pointer;
+}
+
+.trigger-cell {
+  display: flex;
+  justify-content: space-between;
+}
+
+.trigger-field {
+  font-weight: bold;
+}
+
+.trigger-field-disabled {
+  color: var(--magical-gray-40);
+}
+
+form[role="row"][data-mode="edit"] .body-field,
+form[role="row"][data-mode="edit"] input {
+  background: white;
+}
+
+form[role="row"]:hover {
+  background: var(--magical-gray-20);
+}
+
+form[role="row"][data-mode="edit"] {
+  background: var(--magical-primary-10);
+}
+
+form[role="row"][data-mode="edit"] .edit-controls button {
+  width: auto;
+  margin: 0;
+  margin-inline-start: 8px;
+}
+
+form[role="row"][data-mode="edit"] .edit-controls {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+form[role="row"][data-mode="edit"] .grow-wrap + .rich-text-unsupported {
+  display: flex;
+}
+
+form[role="row"][data-mode="edit"] .editor-wrapper .tox-editor-header {
+  visibility: visible;
+  position: sticky;
+}
+
+.options-shortcut-row-actions {
+  opacity: 0;
+}
+
+.options-shortcut-row-actions {
+  opacity: 0;
+}
+
+.close-dialog-button,
+.shortcut-button {
+  appearance: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  height: 24px;
+  width: 24px;
+}
+
+form[role="row"][data-is-in-conflict="true"] {
+  background: var(--magical-red-10);
+}
+
+form[role="row"][data-is-unsaved][data-mode="edit"] .shortcut-button {
+  /** Deleting unsaved doesn't work yet so require users to cancel instead */
+  visibility: hidden;
+}
+
+.body-field,
+input {
+  border: 1px solid var(--magical-gray-20);
+  border-radius: 12px;
+}
+
+.body-field {
+  background: white;
+}
+
+@keyframes highlight-checkbox {
+  0% {
+    box-shadow: 0 0 10px -4px var(--magical-primary-40);
+  }
+
+  100% {
+    box-shadow: 0 0 10px 3px var(--magical-primary-40);
+  }
+}
+
+input[type="checkbox"] {
+  cursor: pointer;
+}
+
+div[dir="ltr"].centered {
+  flex-direction: column;
+}
+
+/* Begin bulk actions */
+.bulk-actions {
+  gap: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: var(--magical-background-color);
+  margin-block: 0;
+  position: sticky;
+  top: 0;
+  /** Greater than `.tox .tox-editor-header` from TinyMCE. */
+  z-index: 3;
+}
+
+.bulk-actions > .search-container {
+  flex-grow: 1;
+}
+
+button.search-button {
+  display: inline-flex;
+  height: 28px;
+  border-radius: 24px;
+  border: none;
+}
+
+.shortcut-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.loading__lottie {
+  width: 100%;
+  max-width: 100px;
+  margin: auto;
+}
+
+.loading__text {
+  font-size: 1em;
+  font-weight: bold;
+  color: var(--magical-green-80);
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.options-shortcut-row__actions {
+  display: flex;
+  align-items: center;
+  appearance: none;
+  opacity: 0;
+}
+
+.trigger-visible-container {
+  opacity: 1;
+}
+
+form[role="row"]:hover .options-shortcut-row__actions,
+form[role="row"]:hover .trigger-visible-container,
+form[role="row"][data-mode="edit"] .options-shortcut-row__actions {
+  opacity: 1;
+}
+
+.workspaces-help-card-wrapper {
+  position: absolute;
+  z-index: 2;
+  margin-left: 200px;
+}
+
+.more-actions {
+  position: relative;
+}
+
+.more-actions__items {
+  position: absolute;
+  z-index: 1000;
+  padding: 0 0.5rem;
+  margin: 0.125rem 0 0;
+  text-align: left;
+  list-style: none;
+  background-color: #fff;
+  border: 1px solid var(--magical-gray-10);
+  box-shadow: -1px 1px 4px rgb(0 0 0 / 15%), -2px 2px 0px rgb(0 0 0 / 10%);
+  border-radius: 8px;
+  right: 0px;
+  overflow: hidden;
+  min-width: 150px;
+}
+
+.more-actions__dropdown-item {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  gap: 8px;
+  padding: 4px 0.75rem;
+  margin: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.more-actions__dropdown-item:first-child {
+  margin-top: 8px;
+}
+
+.more-actions__dropdown-item + .more-actions__dropdown-item {
+  margin-top: 4px;
+}
+
+.more-actions__dropdown-item:last-child {
+  margin-bottom: 8px;
+}
+
+.more-actions__dropdown-item--active {
+  background: var(--magical-primary-10);
+}
+
+.more-actions__dropdown-item--destructive {
+  color: var(--magical-red-70);
+}
+
+.more-actions__dropdown-item--active.more-actions__dropdown-item--destructive {
+  background: var(--magical-red-00);
+}
+
+.more-actions__item-icon {
+  margin-top: 4px;
+}
+
+.none-shared-share-container {
+  text-align: center;
+  margin-top: 16px;
+}

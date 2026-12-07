@@ -1,0 +1,4400 @@
+{
+   "aamConfirmButton": {
+      "message": "Bestätigen"
+   },
+   "aamEditButton": {
+      "message": "Bearbeiten"
+   },
+   "aamFieldCityStatePostal": {
+      "message": "Stadt, Bundesstaat/-land, Postleitzahl"
+   },
+   "aamFieldCountry": {
+      "message": "Land"
+   },
+   "aamFieldDateOfBirth": {
+      "message": "Geburtsdatum"
+   },
+   "aamFieldEmail": {
+      "message": "E-Mail-Adresse"
+   },
+   "aamFieldExternalId": {
+      "message": "Externe ID"
+   },
+   "aamFieldFirstLastName": {
+      "message": "Vor- und Nachname"
+   },
+   "aamFieldGender": {
+      "message": "Geschlecht"
+   },
+   "aamFieldPhoneNumber": {
+      "message": "Handynummer"
+   },
+   "aamInfoDescription": {
+      "message": "Beim automatischen erweiterten Abgleich werden Besucher mit Meta-Nutzern abgeglichen. Dazu werden Kundendaten verwendet, die deinem Unternehmen zur Verfügung gestellt wurden (z. B. E-Mail-Adressen oder Telefonnummern)."
+   },
+   "aamNoEditPermissionTooltip": {
+      "message": "Keine Berechtigung zum Bearbeiten, wende dich an deinen Admin"
+   },
+   "aamStepConfirmFieldsDescription": {
+      "message": "Bestätige die Felder, die du senden möchtest"
+   },
+   "aamStepUserActionRequired": {
+      "message": "Nutzerhandlung erforderlich"
+   },
+   "aboutAdvancedMatchingForWeb": {
+      "message": "Infos zum erweiterten Abgleich für Web"
+   },
+   "aboutEventSetupTool": {
+      "message": "Infos zum Event-Setup-Tool"
+   },
+   "acceptedEventsEmpty": {
+      "message": "Noch keine Events angenommen."
+   },
+   "acceptedEventsTab": {
+      "message": "Angenommene Events"
+   },
+   "actionAddMissingEventsCtaLabel": {
+      "message": "Für mich einrichten"
+   },
+   "actionAddMissingEventsDescription": {
+      "message": "Steigere ganz einfach die Performance deiner Anzeigen und die Genauigkeit der Messung, indem du deiner Konfiguration fehlende Events hinzufügst."
+   },
+   "actionAddMissingEventsHeader": {
+      "message": "Fehlende Events hinzufügen"
+   },
+   "actionAutomatableValueLabel": {
+      "message": "Automatisierbar"
+   },
+   "actionBigCommerceSignalsSetupCtaLabel": {
+      "message": "Los geht’s"
+   },
+   "actionBigCommerceSignalsSetupDescription": {
+      "message": "Verbinde deinen BigCommerce-Store mit Meta, um Pixel-Events zu senden. Die Automatisierung meldet sich bei deinem Store an, verbindet das Meta-Pixel und überprüft, ob Events ausgelöst werden."
+   },
+   "actionBigCommerceSignalsSetupHeader": {
+      "message": "Meta-Pixel auf BigCommerce einrichten"
+   },
+   "actionCAPIGTMProductRecommendationHeader": {
+      "message": "Teile deine Daten sicher über den Google Tag Manager"
+   },
+   "actionCAPIGTMSetupDescription": {
+      "message": "Das vereinfacht die Bereitstellung und Verwaltung von Tags und ermöglicht effizientes Event-Tracking ohne Code-Änderungen für eine bessere Marketing-Performance."
+   },
+   "actionCAPIGTMSetupHeader": {
+      "message": "Conversions API mit Google Tag Manager einrichten"
+   },
+   "actionCAPIGeneralSetupDescription": {
+      "message": "Maximiere die auf deiner Website gemessenen Daten und senke deine Kosten pro Ergebnis."
+   },
+   "actionCAPIGeneralSetupHeader": {
+      "message": "Conversions API einrichten"
+   },
+   "actionCAPISalesforceCRMSetupDescription": {
+      "message": "Die automatische Einrichtung ermöglicht nahtlos eine genaue Server-zu-Server-Erfassung von Events in Echtzeit für bessere Kunden-Insights und Marketing."
+   },
+   "actionCAPISalesforceCRMSetupHeader": {
+      "message": "Conversions API mit Salesforce CRM einrichten"
+   },
+   "actionCardDatasetTooltip": {
+      "message": "Rufe den Events Manager auf, um dir diesen Datensatz anzusehen"
+   },
+   "actionCatalogUpsellCtaLabel": {
+      "message": "Produkte hinzufügen"
+   },
+   "actionCatalogUpsellDescription": {
+      "message": "Mach neue Zielgruppen auf dich aufmerksam und biete ihnen basierend auf ihren Verhaltensweisen und Interessen ein personalisiertes Einkaufserlebnis. Mit einem großen Angebot an Anzeigenformaten kannst du Kunden gezielt zur Kaufentscheidung führen."
+   },
+   "actionCatalogUpsellHeader": {
+      "message": "Füge einem Meta-Katalog Produkte hinzu und maximiere die Performance deiner Anzeigen"
+   },
+   "actionFixInvalidValueCurrencyDescription": {
+      "message": "Wenn du ungültige Wert- und Währungsparameter für Website-Kauf-Events korrigierst, kannst du genauere Berichte erhalten und deine Kampagnen besser optimieren."
+   },
+   "actionFixInvalidValueCurrencyHeader": {
+      "message": "Ungültige Wert- und Währungsparameter korrigieren"
+   },
+   "actionFreeCAPIGOneClickDatasetDescription": {
+      "message": "Verknüpfe diesen Datensatz mit der Conversions API mit Meta. Dies funktioniert parallel zu deinem Meta-Pixel, um Web-Events für eine dauerhaftere Performance serverseitig an Meta zu senden."
+   },
+   "actionFreeCAPIGOneClickDescription": {
+      "message": "Verknüpfe alle neuen und vorhandenen Datensätze mit der Conversions API mit Meta. Dies funktioniert parallel zu deinem Meta-Pixel, um Web-Events für eine dauerhaftere Performance serverseitig an Meta zu senden."
+   },
+   "actionFreeCAPIGOneClickHeader": {
+      "message": "Conversions API mit Meta einrichten"
+   },
+   "actionFreeCAPIGOneClickTooltip": {
+      "message": "Durch Klicken wird die serverseitige Event-Auslieferung durch Meta für dieses Unternehmen aktiviert. Du kannst das später im Events Manager ändern."
+   },
+   "actionFreeCAPIGOneClickTooltipAccountOwned": {
+      "message": "Durch Klicken wird die serverseitige Event-Auslieferung durch Meta für diesen Datensatz aktiviert. Du kannst das später im Events Manager ändern."
+   },
+   "actionFreeCAPIGOneClickValueLift": {
+      "message": "17,8 % geringere Kosten pro Ergebnis"
+   },
+   "actionFreeCAPIGOneClickViewDetails": {
+      "message": "Details ansehen"
+   },
+   "actionFreeCAPIGScopedOptInTooltip": {
+      "message": "Durch Klicken wird die serverseitige Event-Auslieferung durch Meta für die entsprechenden Datensätze aktiviert. Du kannst das später im Business Manager ändern."
+   },
+   "actionInstallFacebookForWooCommerceCtaLabel": {
+      "message": "Los geht’s"
+   },
+   "actionInstallFacebookForWooCommercePluginDescription": {
+      "message": "Meta for WooCommerce synchronisiert deinen Store kontinuierlich mit Facebook, Instagram und WhatsApp. So hast du weniger Verwaltungsaufwand und mehr Zeit für dein Unternehmen."
+   },
+   "actionInstallFacebookForWooCommercePluginHeader": {
+      "message": "Meta for WooCommerce-Plugin installieren"
+   },
+   "actionInstallFacebookForWooCommercePluginSubtitle": {
+      "message": "Spare Zeit und präsentiere den richtigen Personen die richtigen Produkte."
+   },
+   "actionSetupMamAamDescription": {
+      "message": "Der erweiterte Abgleich liefert mehr Conversions für deine Werbeanzeigen, sodass du mit Remarketing-Kampagnen mehr Personen erreichen kannst."
+   },
+   "actionSetupMamAamHeader": {
+      "message": "Erweiterten Abgleich einrichten"
+   },
+   "actionShopifyProductSyncCtaLabel": {
+      "message": "Los geht’s"
+   },
+   "actionShopifyProductSyncDescription": {
+      "message": "Einige Content-IDs auf dieser Seite können keinen Produkten in deinem Katalog zugeordnet werden. Verwende die Shopify-Produktsynchronisierung, um fehlende Produkte hinzuzufügen."
+   },
+   "actionShopifyProductSyncHeader": {
+      "message": "Fehlende Produkte von Shopify synchronisieren"
+   },
+   "actionSignalsGatewayGTMSetupDescription": {
+      "message": "Dies ermöglicht ein genaues Server-zu-Server-Event-Tracking in Echtzeit für bessere Kunden-Insights und Marketing."
+   },
+   "actionSignalsGatewayGTMSetupHeader": {
+      "message": "Signals Gateway Pixel mit Google Tag Manager einrichten"
+   },
+   "actionSurfaceCanceling": {
+      "message": "Der Meta Anzeigedaten-Ratgeber bricht die Automatisierung ab"
+   },
+   "actionSurfaceChooseOption": {
+      "message": "Wähle eine Option in der Seitenleiste aus, um fortzufahren."
+   },
+   "actionSurfaceChooseSalesforcePreference": {
+      "message": "Wähle aus, wie deine Salesforce-Opportunities gehandhabt werden sollen."
+   },
+   "actionSurfaceCompleteForm": {
+      "message": "Gib die angeforderten Details in der Seitenleiste ein, um fortzufahren."
+   },
+   "actionSurfaceEnterWordPressAdminUrl": {
+      "message": "Gib deine WordPress-Admin-URL ein, um fortzufahren."
+   },
+   "actionSurfaceFailed": {
+      "message": "Automatisierung des Meta Anzeigedaten-Ratgebers fehlgeschlagen"
+   },
+   "actionSurfaceInputRequired": {
+      "message": "Der Meta Anzeigedaten-Ratgeber wurde angehalten und braucht deine Eingabe. Klicke, um zu sehen, was erforderlich ist."
+   },
+   "actionSurfaceInterrupted": {
+      "message": "Automatisierung des Meta Anzeigedaten-Ratgebers wurde unterbrochen"
+   },
+   "actionSurfaceMapFields": {
+      "message": "Ordne die erforderlichen Felder in der Seitenleiste zu, um fortzufahren."
+   },
+   "actionSurfacePaused": {
+      "message": "Automatisierung des Meta Anzeigedaten-Ratgebers angehalten"
+   },
+   "actionSurfacePixelDetected": {
+      "message": "Meta-Pixel erkannt"
+   },
+   "actionSurfacePixelEvents": {
+      "message": "Erkannte Meta-Pixel-Events: $1"
+   },
+   "actionSurfaceRetryRequired": {
+      "message": "Der Meta Anzeigedaten-Ratgeber wartet darauf, dass du es erneut versuchst oder den Vorgang abbrichst"
+   },
+   "actionSurfaceReviewOAuth": {
+      "message": "Wähle aus, ob du es noch einmal versuchen oder die Verbindung abbrechen möchtest."
+   },
+   "actionSurfaceRunning": {
+      "message": "Automatisierung des Meta Anzeigedaten-Ratgebers ist aktiv"
+   },
+   "actionUpdateFacebookForWooCommerceCtaLabel": {
+      "message": "Plugin aktualisieren"
+   },
+   "actionUpdateFacebookForWooCommercePluginDescription": {
+      "message": "Aktualisiere das Plugin jetzt, um die neuesten Verbesserungen zu nutzen und deinen Store weiterhin reibungslos mit Facebook, Instagram und WhatsApp zu synchronisieren."
+   },
+   "actionUpdateFacebookForWooCommercePluginHeader": {
+      "message": "Meta for WooCommerce-Plugin aktualisieren"
+   },
+   "actionUpdateFacebookForWooCommercePluginSubtitle": {
+      "message": "Eine neue Version deines Plugins ist verfügbar."
+   },
+   "actionWixSignalsSetupCtaLabel": {
+      "message": "Los geht’s"
+   },
+   "actionWixSignalsSetupDescription": {
+      "message": "Verbinde deine Wix-Website mit Meta, um Pixel-Events zu senden. Die Automatisierung meldet sich bei Wix an, verbindet das Pixel und überprüft, ob Events ausgelöst werden."
+   },
+   "actionWixSignalsSetupHeader": {
+      "message": "Meta-Pixel auf Wix einrichten"
+   },
+   "actionWooCommerceSetupDescription": {
+      "message": "Installiere oder aktualisiere das Meta for WooCommerce-Plugin, um deinen WooCommerce-Store mit Meta zu verbinden und deine Produkte zu synchronisieren."
+   },
+   "actionWooCommerceSetupHeader": {
+      "message": "Meta für WooCommerce einrichten"
+   },
+   "addMissingEventsAddEventsButton": {
+      "message": "Events hinzufügen"
+   },
+   "addMissingEventsCancel": {
+      "message": "Abbrechen"
+   },
+   "addMissingEventsCardConsent": {
+      "message": "Wenn du diese Option aktivierst, erlaubst du Meta, deiner Website automatisch [standard events]($1) hinzuzufügen und diese zu verwalten. Du kannst Events überprüfen und dieses Feature jederzeit [hier]($2) deaktivieren."
+   },
+   "addMissingEventsCardConsentMiddle": {
+      "message": "deiner Website Events hinzuzufügen und diese zu verwalten. Du kannst Events jederzeit überprüfen und dieses Feature"
+   },
+   "addMissingEventsCardConsentPrefix": {
+      "message": "Wenn du diese Option aktivierst, erlaubst du der KI,"
+   },
+   "addMissingEventsCardDatasetLabel": {
+      "message": "Datensatz:"
+   },
+   "addMissingEventsCardDetectionDescription": {
+      "message": "Diese Funktion erkennt Standard-Events von deiner Website und sendet sie sicher an Meta."
+   },
+   "addMissingEventsCardEditButton": {
+      "message": "Bearbeiten"
+   },
+   "addMissingEventsCardEnableAllButton": {
+      "message": "Aktivieren"
+   },
+   "addMissingEventsCardEnableButton": {
+      "message": "Aktivieren"
+   },
+   "addMissingEventsCardEnabledSuccessTitle": {
+      "message": "Automatische Events aktiviert"
+   },
+   "addMissingEventsCardEnablingLoadingTitle": {
+      "message": "Automatische Events werden aktiviert …"
+   },
+   "addMissingEventsCardHeader": {
+      "message": "Aktiviere automatische Events, um die Ergebnisse deiner Anzeigen zu verbessern"
+   },
+   "addMissingEventsCardHereLink": {
+      "message": "hier deaktivieren"
+   },
+   "addMissingEventsCardRecommendedHeader": {
+      "message": "Empfohlene Events automatisch hinzufügen"
+   },
+   "addMissingEventsCardReviewAllEventsLink": {
+      "message": "Alle $1 Events überprüfen"
+   },
+   "addMissingEventsCardReviewAllEventsSuffix": {
+      "message": "im Events Manager"
+   },
+   "addMissingEventsCardReviewButton": {
+      "message": "Überprüfen"
+   },
+   "addMissingEventsCardStandardEventsLink": {
+      "message": "Standard-Events"
+   },
+   "addMissingEventsCardSuggestedEventsMore": {
+      "message": "+$1 weiteres"
+   },
+   "addMissingEventsCardSuggestedEventsTooltipHeader": {
+      "message": "Empfohlene Events"
+   },
+   "addMissingEventsDescription": {
+      "message": "Automatische Events erkennt Standard-Events von deiner Website und sendet sie auf sichere Weise an Meta."
+   },
+   "addMissingEventsHeader": {
+      "message": "Fehlende Events hinzufügen"
+   },
+   "addMissingEventsMoreDatasets": {
+      "message": "$1 weitere Datensätze"
+   },
+   "addMissingEventsNextSteps": {
+      "message": "Nächste Schritte"
+   },
+   "addMissingEventsPotentialBadge": {
+      "message": "Potenziell $1 % geringere CPR"
+   },
+   "addMissingEventsReviewConfirmButton": {
+      "message": "Bestätigen und einrichten"
+   },
+   "addMissingEventsReviewConsent": {
+      "message": "Wenn du diese Option aktivierst, erlaubst du Meta, deiner Website automatisch [standard events]($1) hinzuzufügen und diese zu verwalten. Du kannst Events überprüfen und dieses Feature jederzeit [hier]($2) deaktivieren."
+   },
+   "addMissingEventsReviewDatasetsHeader": {
+      "message": "Wähle aus, welche Datensätze du übernehmen möchtest"
+   },
+   "addMissingEventsReviewEnableError": {
+      "message": "Automatische Events konnten für die ausgewählten Datensätze nicht aktiviert werden. Versuch es noch einmal."
+   },
+   "addMissingEventsReviewTitle": {
+      "message": "Empfohlene Events automatisch annehmen"
+   },
+   "addMissingEventsSetUpForMe": {
+      "message": "Für mich einrichten"
+   },
+   "addMissingEventsSubtitle": {
+      "message": "Füge fehlende Pixel-Events hinzu, um mit dem Tracking und der Optimierung von Conversion-Events zu beginnen und deine Werbeergebnisse zu verbessern."
+   },
+   "addMissingEventsTimeEstimate": {
+      "message": "Weniger als \u003C 1 Minute"
+   },
+   "add_more_label": {
+      "message": "Mehr hinzufügen"
+   },
+   "additionalRecommendation": {
+      "message": "zusätzliche Empfehlung"
+   },
+   "additionalRecommendations": {
+      "message": "zusätzliche Empfehlungen"
+   },
+   "agenticActionAskUserSelect": {
+      "message": "Dich auffordern, eine Auswahl zu treffen"
+   },
+   "agenticActionBcVerifyPixelFire": {
+      "message": "Überprüfen, ob das Pixel ausgelöst wird"
+   },
+   "agenticActionBcVerifyPixelFireActive": {
+      "message": "Es wird überprüft, ob das Pixel ausgelöst wird"
+   },
+   "agenticActionBcVerifyPixelFirePast": {
+      "message": "Überprüft, ob das Pixel ausgelöst wird"
+   },
+   "agenticActionCaptureDropdown": {
+      "message": "Dropdown-Optionen von $1 erfassen"
+   },
+   "agenticActionCaptureDropdownActive": {
+      "message": "Dropdown-Optionen aus $1 werden erfasst"
+   },
+   "agenticActionCaptureDropdownPast": {
+      "message": "Dropdown-Optionen aus $1 erfasst"
+   },
+   "agenticActionCaptureStoreAsDetail": {
+      "message": "Als $1 speichern"
+   },
+   "agenticActionClick": {
+      "message": "$1 anklicken"
+   },
+   "agenticActionClickActive": {
+      "message": "$1 wird angeklickt"
+   },
+   "agenticActionClickPast": {
+      "message": "$1 angeklickt"
+   },
+   "agenticActionCloseTab": {
+      "message": "Tab $1 schließen"
+   },
+   "agenticActionCloseTabActive": {
+      "message": "$1 wird geschlossen"
+   },
+   "agenticActionCloseTabPast": {
+      "message": "$1 geschlossen"
+   },
+   "agenticActionCopyMatchDetail": {
+      "message": "Übereinstimmung mit $1"
+   },
+   "agenticActionCopyMatchingText": {
+      "message": "Übereinstimmenden Text in Cache $1 kopieren"
+   },
+   "agenticActionCopyMatchingTextActive": {
+      "message": "Übereinstimmender Text wird in Cache $1 kopiert"
+   },
+   "agenticActionCopyMatchingTextPast": {
+      "message": "Hat übereinstimmenden Text in Cache $1 kopiert"
+   },
+   "agenticActionCopyTextFromTarget": {
+      "message": "Text von $1 in Cache $2 kopieren"
+   },
+   "agenticActionCopyTextFromTargetActive": {
+      "message": "Text wird von $1 in Cache $2 kopiert"
+   },
+   "agenticActionCopyTextFromTargetPast": {
+      "message": "Hat Text von $1 in Cache $2 kopiert"
+   },
+   "agenticActionCopyVisibleText": {
+      "message": "Sichtbaren Text in Cache $1 kopieren"
+   },
+   "agenticActionCopyVisibleTextActive": {
+      "message": "Sichtbarer Text wird in Cache $1 kopiert"
+   },
+   "agenticActionCopyVisibleTextPast": {
+      "message": "Hat sichtbaren Text in Cache $1 kopiert"
+   },
+   "agenticActionGetDropdownOptions": {
+      "message": "Optionen aus $1 auslesen"
+   },
+   "agenticActionGoToUrl": {
+      "message": "Zu $1"
+   },
+   "agenticActionHover": {
+      "message": "Hover $1"
+   },
+   "agenticActionLcGenerateCapiAccessToken": {
+      "message": "Zugriffstoken generieren"
+   },
+   "agenticActionLcGenerateCapiAccessTokenActive": {
+      "message": "Zugriffstoken wird generiert"
+   },
+   "agenticActionLcGenerateCapiAccessTokenPast": {
+      "message": "Zugriffstoken wurde generiert"
+   },
+   "agenticActionMultiClick": {
+      "message": "$1 Elemente anklicken"
+   },
+   "agenticActionMultiClickActive": {
+      "message": "$1 Elemente werden angeklickt"
+   },
+   "agenticActionMultiClickPast": {
+      "message": "$1 Elemente angeklickt"
+   },
+   "agenticActionNeededTitle": {
+      "message": "Handlung erforderlich"
+   },
+   "agenticActionOpenNewTab": {
+      "message": "Neuen Tab öffnen"
+   },
+   "agenticActionOpenPage": {
+      "message": "Neue Seite öffnen"
+   },
+   "agenticActionOpenPageActive": {
+      "message": "Neue Seite wird geöffnet"
+   },
+   "agenticActionOpenPagePast": {
+      "message": "Neue Seite geöffnet"
+   },
+   "agenticActionOpenRelativePath": {
+      "message": "Relativen Pfad öffnen"
+   },
+   "agenticActionOpenRelativePathActive": {
+      "message": "Relativer Pfad wird geöffnet"
+   },
+   "agenticActionOpenRelativePathPast": {
+      "message": "Relativen Pfad geöffnet"
+   },
+   "agenticActionOpenTab": {
+      "message": "Tab mit $1 öffnen"
+   },
+   "agenticActionOpenTabActive": {
+      "message": "Neuer Tab wird geöffnet"
+   },
+   "agenticActionOpenTabDestinationDetail": {
+      "message": "Ziel: $1"
+   },
+   "agenticActionOpenTabPast": {
+      "message": "Neuen Tab geöffnet"
+   },
+   "agenticActionPaste": {
+      "message": "In 1 $ einfügen"
+   },
+   "agenticActionPasteSourceDetail": {
+      "message": "Quell-Cache: $1"
+   },
+   "agenticActionPasteText": {
+      "message": "Gespeicherten Text in $1 einfügen"
+   },
+   "agenticActionPasteTextActive": {
+      "message": "Gespeicherter Text wird in $1 eingefügt"
+   },
+   "agenticActionPasteTextPast": {
+      "message": "Gespeicherten Text in $1 eingefügt"
+   },
+   "agenticActionReloadPage": {
+      "message": "Seite neu laden"
+   },
+   "agenticActionReloadPageActive": {
+      "message": "Seite wird neu geladen"
+   },
+   "agenticActionReloadPagePast": {
+      "message": "Seite wurde neu geladen"
+   },
+   "agenticActionScrollBottom": {
+      "message": "Scrolle zum Ende"
+   },
+   "agenticActionScrollBottomActive": {
+      "message": "Scrolle zum Ende der Seite"
+   },
+   "agenticActionScrollBottomPast": {
+      "message": "Bis zum Ende der Seite gescrollt"
+   },
+   "agenticActionScrollElementPercent": {
+      "message": "$1 auf $2 % scrollen"
+   },
+   "agenticActionScrollIntoViewDetail": {
+      "message": "Scrolle, bevor du mit einem Element außerhalb des Bildschirms interagierst."
+   },
+   "agenticActionScrollPercent": {
+      "message": "Zu 1 $ % scrollen"
+   },
+   "agenticActionScrollPercentActive": {
+      "message": "$1 wird zu $2 gescrollt"
+   },
+   "agenticActionScrollPercentPage": {
+      "message": "die Seite"
+   },
+   "agenticActionScrollPercentPast": {
+      "message": "$1 zu $2 gescrollt"
+   },
+   "agenticActionScrollTo": {
+      "message": "Zu $1 scrollen"
+   },
+   "agenticActionScrollToActive": {
+      "message": "Scrolle zu $1"
+   },
+   "agenticActionScrollToPast": {
+      "message": "Zu $1 gescrollt"
+   },
+   "agenticActionScrollTop": {
+      "message": "Zum Anfang scrollen"
+   },
+   "agenticActionScrollTopActive": {
+      "message": "Scrolle zum Anfang der Seite"
+   },
+   "agenticActionScrollTopPast": {
+      "message": "Zum Anfang der Seite gescrollt"
+   },
+   "agenticActionSelect": {
+      "message": "$1 in $2 auswählen"
+   },
+   "agenticActionSelectActive": {
+      "message": "$1 wird in $2 ausgewählt"
+   },
+   "agenticActionSelectPast": {
+      "message": "$1 in $2 ausgewählt"
+   },
+   "agenticActionSfAskOpportunityPreference": {
+      "message": "Stelle eine Frage zum Tracking von Potenzial"
+   },
+   "agenticActionSfAskOpportunityPreferenceActive": {
+      "message": "Es wird eine Frage zum Tracking von Potenzial gestellt"
+   },
+   "agenticActionSfAskOpportunityPreferencePast": {
+      "message": "Es wurde eine Frage zum Tracking von Potenzial gestellt"
+   },
+   "agenticActionSfConfirmFieldMappings": {
+      "message": "Feldzuordnungen bestätigen"
+   },
+   "agenticActionSfConfirmFieldMappingsActive": {
+      "message": "Feldzuordnungen werden bestätigt"
+   },
+   "agenticActionSfConfirmFieldMappingsPast": {
+      "message": "Feldzuordnungen bestätigt"
+   },
+   "agenticActionSfGetFieldMappings": {
+      "message": "Empfohlene Feldzuordnungen erhalten"
+   },
+   "agenticActionSfGetFieldMappingsActive": {
+      "message": "Empfohlene Feldzuordnungen werden abgerufen"
+   },
+   "agenticActionSfGetFieldMappingsPast": {
+      "message": "Empfohlene Feldzuordnungen abgerufen"
+   },
+   "agenticActionSfMutateWebhookIntegration": {
+      "message": "Webhook-Integration einrichten"
+   },
+   "agenticActionSfMutateWebhookIntegrationActive": {
+      "message": "Webhook-Integration wird eingerichtet"
+   },
+   "agenticActionSfMutateWebhookIntegrationPast": {
+      "message": "Webhook-Integration eingerichtet"
+   },
+   "agenticActionSwitchTab": {
+      "message": "Zum Tab $1 wechseln"
+   },
+   "agenticActionSwitchTabActive": {
+      "message": "Wechsle zu $1"
+   },
+   "agenticActionSwitchTabPast": {
+      "message": "Zu $1 gewechselt"
+   },
+   "agenticActionTypeInto": {
+      "message": "In 1 $ eingeben"
+   },
+   "agenticActionTypeIntoActive": {
+      "message": "In $1 wird eingegeben"
+   },
+   "agenticActionTypeIntoPast": {
+      "message": "In $1 eingegeben"
+   },
+   "agenticActionWaitForPageUpdate": {
+      "message": "Warten, bis die Seite aktualisiert wird"
+   },
+   "agenticActionWcClickGetStarted": {
+      "message": "Los geht’s"
+   },
+   "agenticActionWcEnsureWordpressAdminUrl": {
+      "message": "WordPress-Admin-URL sicherstellen"
+   },
+   "agenticActionWcOAuthStatus": {
+      "message": "Verknüpfungsstatus überprüfen"
+   },
+   "agenticActionWcOpenWordpressAdminTab": {
+      "message": "WordPress-Admin öffnen"
+   },
+   "agenticActionWcPluginStatus": {
+      "message": "Plugin-Status überprüfen"
+   },
+   "agenticActionWcStartFbeOauthAndWait": {
+      "message": "Verknüpfung mit Meta-Assets beginnen"
+   },
+   "agenticActionWcWaitFbeOauthComplete": {
+      "message": "Warten, bis du die Verknüpfung herstellst"
+   },
+   "agenticActionWixVerifyPixelFire": {
+      "message": "Überprüfen, ob das Pixel ausgelöst wird"
+   },
+   "agenticActionWixVerifyPixelFireActive": {
+      "message": "Es wird überprüft, ob das Pixel ausgelöst wird"
+   },
+   "agenticActionWixVerifyPixelFirePast": {
+      "message": "Überprüft, ob das Pixel ausgelöst wird"
+   },
+   "agenticAskUserSelectDescriptionFallback": {
+      "message": "Wähle eine Option aus, um fortzufahren."
+   },
+   "agenticAskUserSelectFieldLabel": {
+      "message": "Option"
+   },
+   "agenticAskUserSelectPlaceholder": {
+      "message": "Option auswählen"
+   },
+   "agenticConnectionFailed": {
+      "message": "Erneute Verbindung nicht möglich. Bitte aktualisiere die Seite."
+   },
+   "agenticConnectionReconnecting": {
+      "message": "Verbindung unterbrochen. Wird wiederhergestellt … ($1/$2)"
+   },
+   "agenticDefaultWaitPrompt": {
+      "message": "Bitte führe die gewünschte Handlung durch."
+   },
+   "agenticElementNameOnly": {
+      "message": "„$1“"
+   },
+   "agenticElementNounAccordion": {
+      "message": "Akkordeon"
+   },
+   "agenticElementNounBanner": {
+      "message": "Banner"
+   },
+   "agenticElementNounButton": {
+      "message": "Button"
+   },
+   "agenticElementNounCard": {
+      "message": "Karte"
+   },
+   "agenticElementNounCell": {
+      "message": "Zelle"
+   },
+   "agenticElementNounCheckbox": {
+      "message": "Auswahlfeld"
+   },
+   "agenticElementNounChip": {
+      "message": "Chip"
+   },
+   "agenticElementNounDialog": {
+      "message": "Dialog"
+   },
+   "agenticElementNounDropdown": {
+      "message": "Dropdown"
+   },
+   "agenticElementNounElement": {
+      "message": "Element"
+   },
+   "agenticElementNounFileInput": {
+      "message": "Dateieingabe"
+   },
+   "agenticElementNounImage": {
+      "message": "Bild"
+   },
+   "agenticElementNounInputField": {
+      "message": "Eingabefeld"
+   },
+   "agenticElementNounItem": {
+      "message": "Element"
+   },
+   "agenticElementNounLink": {
+      "message": "Link"
+   },
+   "agenticElementNounMenu": {
+      "message": "Menü"
+   },
+   "agenticElementNounOption": {
+      "message": "Option"
+   },
+   "agenticElementNounPanel": {
+      "message": "Panel"
+   },
+   "agenticElementNounRadioButton": {
+      "message": "Optionsfeld"
+   },
+   "agenticElementNounRow": {
+      "message": "Zeile"
+   },
+   "agenticElementNounStep": {
+      "message": "Schritt"
+   },
+   "agenticElementNounSubmitButton": {
+      "message": "„Senden“-Button"
+   },
+   "agenticElementNounTab": {
+      "message": "Tab"
+   },
+   "agenticElementNounTextArea": {
+      "message": "Textfeld"
+   },
+   "agenticElementNounTile": {
+      "message": "Kachel"
+   },
+   "agenticElementNounToggle": {
+      "message": "Umschalter"
+   },
+   "agenticElementWithName": {
+      "message": "$2 „$1“"
+   },
+   "agenticErrorApi": {
+      "message": "Verbindung mit KI-Dienst nicht möglich. Erneut versuchen?"
+   },
+   "agenticErrorProhibitedSite": {
+      "message": "Diese Automatisierung kann auf dieser Website nicht fortgesetzt werden. Es wurden keine Seiteninhalte gesendet."
+   },
+   "agenticErrorRateLimit": {
+      "message": "Der KI-Dienst ist beschäftigt. Bitte warte einen Moment und versuche es dann noch einmal."
+   },
+   "agenticErrorTimeout": {
+      "message": "Die KI braucht länger als erwartet. Noch einmal versuchen?"
+   },
+   "agenticErrorTitle": {
+      "message": "Fehler"
+   },
+   "agenticErrorUnknown": {
+      "message": "Etwas ist schiefgelaufen. Noch einmal versuchen?"
+   },
+   "agenticErrorUrlCheckUnavailable": {
+      "message": "Wir konnten die Sicherheitsprüfung der Website nicht abschließen. Bitte versuche es noch einmal."
+   },
+   "agenticNavigationPageLoadFailed": {
+      "message": "Seite konnte nicht geladen werden. Wird erneut versucht …"
+   },
+   "agenticNavigationReorienting": {
+      "message": "Unerwartete Seitennavigation. Neuausrichten …"
+   },
+   "agenticPleaseCompleteAction": {
+      "message": "Bitte schließe die Handlung ab, um fortzufahren"
+   },
+   "agenticReconnectNow": {
+      "message": "Jetzt neu verbinden"
+   },
+   "agenticResyncWithPage": {
+      "message": "Neu mit Seite synchronisieren"
+   },
+   "agenticScrollPercentFallback": {
+      "message": "der angeforderte Punkt"
+   },
+   "agenticSessionCanceled": {
+      "message": "Abgebrochen"
+   },
+   "agenticTabFallbackById": {
+      "message": "Tab $1"
+   },
+   "agenticTabFallbackSelected": {
+      "message": "der ausgewählte Tab"
+   },
+   "agenticThinking": {
+      "message": "Denkprozess …"
+   },
+   "agenticTryAgain": {
+      "message": "Erneut versuchen"
+   },
+   "agenticVerbClick": {
+      "message": "Klicken"
+   },
+   "agenticVerbCopyText": {
+      "message": "Text kopieren"
+   },
+   "agenticVerbEnterText": {
+      "message": "Text eingeben"
+   },
+   "agenticVerbPasteText": {
+      "message": "Text einfügen"
+   },
+   "agenticVerbReadDropdown": {
+      "message": "Dropdown-Optionen lesen"
+   },
+   "agenticVerbScrollToElement": {
+      "message": "Zum Element scrollen"
+   },
+   "agenticVerbSelectOption": {
+      "message": "Option auswählen"
+   },
+   "agenticWaitingForAction": {
+      "message": "Es wird auf deine Handlung gewartet …"
+   },
+   "allRecommendationsHeader": {
+      "message": "Alle Empfehlungen"
+   },
+   "attentionCardBody": {
+      "message": "Deine Automatisierung wird angehalten, bis du antwortest."
+   },
+   "attentionCardTitle": {
+      "message": "Der Meta Anzeigedaten-Ratgeber benötigt deine Eingabe"
+   },
+   "automatableBadge": {
+      "message": "Automatisieren"
+   },
+   "automationDismiss": {
+      "message": "Verwerfen"
+   },
+   "automationFlowCompleteTitle": {
+      "message": "Google Tag Manager einrichten"
+   },
+   "automationHydrationCanceled": {
+      "message": "Diese Automatisierung wurde abgebrochen, bevor sie abgeschlossen werden konnte."
+   },
+   "automationHydrationChecking": {
+      "message": "Automatisierungsstatus wird überprüft …"
+   },
+   "automationHydrationComplete": {
+      "message": "Die Automatisierung ist abgeschlossen. Der gespeicherte Bericht bleibt im Meta Anzeigedaten-Ratgeber verfügbar."
+   },
+   "automationHydrationFailed": {
+      "message": "Diese Automatisierung wurde angehalten, bevor sie abgeschlossen werden konnte."
+   },
+   "automationHydrationInterrupted": {
+      "message": "Diese Automatisierung wurde unterbrochen. Überprüfe ihren letzten Fortschritt, bevor du es erneut versuchst."
+   },
+   "automationHydrationNeedsConfirmation": {
+      "message": "Diese Automatisierung wurde während eines Schritts unterbrochen, bei dem möglicherweise ein externer Dienst geändert wurde. Überprüfe diesen Dienst, bevor du die Automatisierung fortsetzt."
+   },
+   "automationHydrationRestoring": {
+      "message": "Der letzte Automatisierungsfortschritt wird wiederhergestellt …"
+   },
+   "automationHydrationRetryable": {
+      "message": "Diese Automatisierung wurde unterbrochen, bevor etwas geändert wurde. Du kannst sie erneut starten."
+   },
+   "automationHydrationSucceeded": {
+      "message": "Diese Automatisierung wurde erfolgreich abgeschlossen."
+   },
+   "automationReportUnavailable": {
+      "message": "Der Bericht für diese Automatisierung ist nicht mehr verfügbar."
+   },
+   "automationReviewDetails": {
+      "message": "Details ansehen"
+   },
+   "automationRunningElsewhereDescription": {
+      "message": "Öffne den Meta Anzeigedaten-Ratgeber in diesem Fenster, um den Fortschritt zu sehen oder zu antworten."
+   },
+   "automationRunningElsewhereTitle": {
+      "message": "Automatisierung wird in einem anderen Fenster ausgeführt"
+   },
+   "automationSuccessFeedbackCommentPlaceholder": {
+      "message": "Optional: Kommentar hinzufügen"
+   },
+   "automationSuccessFeedbackFallbackName": {
+      "message": "Automatisierung"
+   },
+   "automationSuccessFeedbackPromptTitle": {
+      "message": "Wie war dieses Ergebnis?"
+   },
+   "automationSuccessFeedbackStarLabel": {
+      "message": "Sternebewertung"
+   },
+   "automationSuccessFeedbackSubmitError": {
+      "message": "Feedback konnte nicht gesendet werden"
+   },
+   "automationSuccessNegativeFeedbackTitle": {
+      "message": "Was ist passiert?"
+   },
+   "automationSuccessPositiveFeedbackTitle": {
+      "message": "Bewertung schreiben"
+   },
+   "automationSuccessReviewOnChromeWebStoreLink": {
+      "message": "Im Chrome Web Store bewerten"
+   },
+   "automationSuccessReviewOnEdgeAddOnsLink": {
+      "message": "Auf Microsoft Edge-Add-Ons bewerten"
+   },
+   "automationSuccessSentimentNegativeLabel": {
+      "message": "Es ist nicht gut gelaufen"
+   },
+   "automationSuccessSentimentPositiveLabel": {
+      "message": "Es ist gut gelaufen"
+   },
+   "automationSuccessSentimentQuestion": {
+      "message": "Wie zufrieden bist du mit uns?"
+   },
+   "automationSuccessWriteFeedbackLink": {
+      "message": "Feedback senden"
+   },
+   "automationTabGroupClosed": {
+      "message": "Die Tab-Gruppe „Automatisierung“ wurde geschlossen. Daher wurde die Automatisierung gestoppt."
+   },
+   "backgroundPopupActionFailed": {
+      "message": "Diese Handlung konnte nicht durchgeführt werden. Bitte versuche es noch einmal."
+   },
+   "backgroundPopupGoToAutomation": {
+      "message": "Seitenleiste öffnen"
+   },
+   "backgroundPopupInputBody": {
+      "message": "Deine Automatisierung wird angehalten, bis du in der Seitenleiste antwortest."
+   },
+   "backgroundPopupNeedsInput": {
+      "message": "Angehalten – wartet auf dich"
+   },
+   "backgroundPopupNotNow": {
+      "message": "Jetzt nicht"
+   },
+   "bigCommerceIntroStep1SubA": {
+      "message": "Öffne die BigCommerce-Anmeldeseite unter **login.bigcommerce.com**"
+   },
+   "bigCommerceIntroStep1SubB": {
+      "message": "Melde dich beim BigCommerce-Adminbereich deines Stores an"
+   },
+   "bigCommerceIntroStep1Title": {
+      "message": "Bei BigCommerce anmelden"
+   },
+   "bigCommerceIntroStep2SubA": {
+      "message": "Öffne die **Einstellungen** und dann **Datenlösungen**"
+   },
+   "bigCommerceIntroStep2SubB": {
+      "message": "Klicke neben **Meta-Pixel** auf **Verknüpfen**"
+   },
+   "bigCommerceIntroStep2SubC": {
+      "message": "Wähle dein Unternehmen, dein Werbekonto und dein Pixel aus und klicke dann auf **Fertig**"
+   },
+   "bigCommerceIntroStep2Title": {
+      "message": "Meta-Pixel verknüpfen"
+   },
+   "bigCommercePreflightAdAccountLabel": {
+      "message": "Werbekonto"
+   },
+   "bigCommercePreflightAlreadyRunning": {
+      "message": "In einem anderen Fenster wird bereits eine Konfiguration ausgeführt. Beende sie oder brich sie ab, bevor du eine weitere startest."
+   },
+   "bigCommercePreflightBusinessLabel": {
+      "message": "Unternehmen"
+   },
+   "bigCommercePreflightConfirmHeading": {
+      "message": "Bestätige deine Konfiguration"
+   },
+   "bigCommercePreflightContinueNoLaunch": {
+      "message": "Diese Konfiguration ist nicht mehr aktiv. Bitte starte sie noch einmal."
+   },
+   "bigCommercePreflightDatasetLabel": {
+      "message": "Datensatz"
+   },
+   "bigCommercePreflightPartialChoices": {
+      "message": "Wir konnten nicht alle deine Meta-Assets laden. Daher werden einige Optionen nicht angezeigt. Du kannst fortfahren, wir richten den Rest dann später ein."
+   },
+   "bigCommercePreflightStartCta": {
+      "message": "BigCommerce-Einrichtung starten"
+   },
+   "bigCommercePreflightUnavailable": {
+      "message": "Wir konnten die Konfigurationseinstellungen nicht laden. Brich diese Konfiguration ab und versuche es noch einmal."
+   },
+   "business_scope_selector_ad_account_id": {
+      "message": "Werbekonto-ID: $1"
+   },
+   "business_scope_selector_business_assets": {
+      "message": "Business-Assets"
+   },
+   "business_scope_selector_business_id": {
+      "message": "Unternehmens-ID: $1"
+   },
+   "business_scope_selector_child_error": {
+      "message": "Wir konnten die Werbekonten für dieses Unternehmen nicht laden."
+   },
+   "business_scope_selector_empty_assets": {
+      "message": "Dieses Unternehmen hat keine verfügbaren Werbekonten."
+   },
+   "business_scope_selector_empty_root": {
+      "message": "Es sind keine Unternehmen oder Werbekonten verfügbar."
+   },
+   "business_scope_selector_empty_search": {
+      "message": "Keine passenden Unternehmen oder Werbekonten"
+   },
+   "business_scope_selector_label": {
+      "message": "Unternehmen oder Werbekonto"
+   },
+   "business_scope_selector_placeholder": {
+      "message": "Bitte wähle ein Unternehmen oder ein Werbekonto aus"
+   },
+   "business_scope_selector_retry": {
+      "message": "Erneut versuchen"
+   },
+   "business_scope_selector_root_error": {
+      "message": "Wir konnten deine Unternehmen und Werbekonten nicht laden."
+   },
+   "business_scope_selector_search_placeholder": {
+      "message": "Nach Unternehmen und Werbekonten suchen"
+   },
+   "buttonLoading": {
+      "message": "Wird geladen"
+   },
+   "buttonStartEventSetupTool": {
+      "message": "Events einrichten"
+   },
+   "buttonTroubleshootPixel": {
+      "message": "Pixel-Problem beheben"
+   },
+   "cancelAutomationCancelButton": {
+      "message": "Automatisierung abbrechen"
+   },
+   "cancelAutomationCancellingButton": {
+      "message": "Wird abgebrochen …"
+   },
+   "cancelAutomationFeedbackOtherPlaceholder": {
+      "message": "Erzähl uns mehr"
+   },
+   "cancelAutomationFeedbackQuestion": {
+      "message": "Warum hast du die Automatisierung beendet?"
+   },
+   "cancelAutomationFeedbackReasonChangesOrDataAccess": {
+      "message": "Ich habe Bedenken wegen Änderungen oder Datenzugriff"
+   },
+   "cancelAutomationFeedbackReasonContinueLater": {
+      "message": "Später fortfahren"
+   },
+   "cancelAutomationFeedbackReasonNeedsAccessOrApproval": {
+      "message": "Ich benötige Zugriff oder eine Genehmigung"
+   },
+   "cancelAutomationFeedbackReasonNoLongerNeedsSetup": {
+      "message": "Ich brauche diese Konfiguration nicht mehr"
+   },
+   "cancelAutomationFeedbackReasonOther": {
+      "message": "Sonstiges"
+   },
+   "cancelAutomationFeedbackReasonPreferManualControl": {
+      "message": "Ich möchte das lieber manuell tun"
+   },
+   "cancelAutomationFeedbackReasonSomethingNotWorking": {
+      "message": "Etwas funktioniert nicht"
+   },
+   "cancelAutomationFeedbackReasonTakingTooLong": {
+      "message": "Dauert zu lange"
+   },
+   "cancelAutomationFeedbackSkipButton": {
+      "message": "Überspringen"
+   },
+   "cancelAutomationFromVerificationCancelButton": {
+      "message": "Automatisierung abbrechen"
+   },
+   "cancelAutomationFromVerificationMessage": {
+      "message": "Wir konnten den Status dieser Aktion immer noch nicht verifizieren. Brich die Automatisierung ab, um die Einrichtung manuell vorzunehmen."
+   },
+   "cancelAutomationFromVerificationTitle": {
+      "message": "Automatisierung abbrechen"
+   },
+   "cancelAutomationFromVerificationTryAgainButton": {
+      "message": "Erneut versuchen"
+   },
+   "cancelAutomationResumeButton": {
+      "message": "Automatisierung fortsetzen"
+   },
+   "cancelAutomationTitle": {
+      "message": "Möchtest du die Automatisierung wirklich schließen und abbrechen?"
+   },
+   "cancelSetupCancelButton": {
+      "message": "Einrichtung abbrechen"
+   },
+   "cancelSetupResumeButton": {
+      "message": "Einrichtung fortsetzen"
+   },
+   "cancelSetupTitle": {
+      "message": "Möchtest du die Einrichtung wirklich schließen und abbrechen?"
+   },
+   "capiFieldCity": {
+      "message": "Stadt"
+   },
+   "capiFieldClickId": {
+      "message": "Klick-ID"
+   },
+   "capiFieldCountry": {
+      "message": "Land"
+   },
+   "capiFieldDateOfBirth": {
+      "message": "Geburtsdatum"
+   },
+   "capiFieldEmail": {
+      "message": "E-Mail-Adresse"
+   },
+   "capiFieldEventName": {
+      "message": "Name des Events"
+   },
+   "capiFieldEventTime": {
+      "message": "Zeit des Events"
+   },
+   "capiFieldExternalId": {
+      "message": "Externe ID"
+   },
+   "capiFieldFirstName": {
+      "message": "Vorname"
+   },
+   "capiFieldGender": {
+      "message": "Geschlecht"
+   },
+   "capiFieldLastName": {
+      "message": "Nachname"
+   },
+   "capiFieldLeadId": {
+      "message": "Meta Lead-ID"
+   },
+   "capiFieldPhone": {
+      "message": "Telefonnummer"
+   },
+   "capiFieldState": {
+      "message": "Bundesland/-staat"
+   },
+   "capiFieldZipCode": {
+      "message": "Postleitzahl"
+   },
+   "catalogConnectedTo": {
+      "message": "Mit $1 verbunden"
+   },
+   "catalogConnections": {
+      "message": "Verbindungen"
+   },
+   "catalogCsvHeaderHowToFix": {
+      "message": "Fehlerbehebung"
+   },
+   "catalogCsvHeaderIssueType": {
+      "message": "Art des Problems"
+   },
+   "catalogCsvHeaderMoreInfo": {
+      "message": "Mehr Infos"
+   },
+   "catalogCsvHeaderSampleType": {
+      "message": "Beispieltyp"
+   },
+   "catalogCsvHeaderSampleValue": {
+      "message": "Beispielwert"
+   },
+   "catalogCsvHeaderTotalReceived": {
+      "message": "Insgesamt empfangen"
+   },
+   "catalogCsvHowToFixText": {
+      "message": "So fügst du deinem Katalog Produkte hinzu: https://www.facebook.com/business/help/384041892421495?id=725943027795860"
+   },
+   "catalogCsvMoreInfoText": {
+      "message": "Füge die Produkte für diese Content-IDs in deinem Katalog hinzu oder stelle sicher, dass du die richtigen Content-IDs in deinen Events sendest."
+   },
+   "catalogCsvUnmatchedEvents": {
+      "message": "Nicht übereinstimmende Events"
+   },
+   "catalogEventNameAddToCart": {
+      "message": "„In den Einkaufswagen“-Events"
+   },
+   "catalogEventNameAddToWishlist": {
+      "message": "„Auf die Wunschliste“-Events"
+   },
+   "catalogEventNameInitiateCheckout": {
+      "message": "Gestartete Kaufvorgänge"
+   },
+   "catalogEventNameLead": {
+      "message": "Leads"
+   },
+   "catalogEventNamePurchase": {
+      "message": "Käufe"
+   },
+   "catalogEventNameSearch": {
+      "message": "Suchanfragen"
+   },
+   "catalogEventNameSubscribe": {
+      "message": "Abonnements"
+   },
+   "catalogEventNameViewContent": {
+      "message": "Seitenaufrufe"
+   },
+   "catalogFooterManageConnection": {
+      "message": "Verknüpfung verwalten"
+   },
+   "catalogFooterViewInCommerceManager": {
+      "message": "Im Commerce Manager ansehen"
+   },
+   "catalogLiveMatchCount": {
+      "message": "$1 / $2 Produkten stimmen überein"
+   },
+   "catalogLoadError": {
+      "message": "Laden der Katalogdaten fehlgeschlagen"
+   },
+   "catalogManageCatalogConnections": {
+      "message": "Katalogverknüpfungen verwalten"
+   },
+   "catalogMatchRate": {
+      "message": "$1 % Katalog-Übereinstimmungsrate"
+   },
+   "catalogMatchRateAdsImpactedBody": {
+      "message": "Bei $1 % stehen dir nur begrenzt Produkte für das Anzeigen-Targeting zur Verfügung. Das könnte zu kleineren Zielgruppen, höheren Kosten und geringeren Umsätzen führen."
+   },
+   "catalogMatchRateAdsImpactedFollowup": {
+      "message": "Unten siehst du, wie du deine Übereinstimmungsrate verbessern kannst."
+   },
+   "catalogMatchRateAdsImpactedTitle": {
+      "message": "Deine Anzeigen könnten betroffen sein"
+   },
+   "catalogMatchRateByEventHeader": {
+      "message": "Produktübereinstimmungen nach Event"
+   },
+   "catalogMatchRateDescription": {
+      "message": "der Produktinteraktionen stimmen mit Produkten in diesem Katalog überein"
+   },
+   "catalogMatchRateHeader": {
+      "message": "Katalog-Übereinstimmungsrate"
+   },
+   "catalogMatchRateImproveStep1Body": {
+      "message": "Stelle sicher, dass sich alle deine Produkte in deinem Katalog befinden."
+   },
+   "catalogMatchRateImproveStep1Title": {
+      "message": "Synchronisierte Produkte überprüfen"
+   },
+   "catalogMatchRateImproveStep2Body": {
+      "message": "Produkt-IDs sollten genau mit deinem Katalog übereinstimmen."
+   },
+   "catalogMatchRateImproveStep2Title": {
+      "message": "Produkt-IDs verifizieren"
+   },
+   "catalogMatchRateImproveStep3Body": {
+      "message": "Stelle sicher, dass dein Pixel und deine Conversion-Events korrekt funktionieren."
+   },
+   "catalogMatchRateImproveStep3Title": {
+      "message": "Event-Setup verifizieren"
+   },
+   "catalogMatchRateImproveTitle": {
+      "message": "Übereinstimmungsrate deiner Produkte verbessern"
+   },
+   "catalogMatchRateLearnMore": {
+      "message": "Mehr dazu"
+   },
+   "catalogMatchRateMissing": {
+      "message": "Nicht verfügbar"
+   },
+   "catalogMatchRateTimeframe": {
+      "message": "Auf allen verknüpften Websites in den letzten 28 Tagen"
+   },
+   "catalogMatchRateWarning": {
+      "message": "Wir empfehlen, deine Katalog-Übereinstimmungsrate bei über 90 % zu halten."
+   },
+   "catalogMenuCopyCatalogId": {
+      "message": "Katalog-ID kopieren"
+   },
+   "catalogMenuGiveFeedback": {
+      "message": "Feedback geben"
+   },
+   "catalogMenuGoToCatalog": {
+      "message": "Zum Katalog"
+   },
+   "catalogMenuMoreOptions": {
+      "message": "Weitere Optionen"
+   },
+   "catalogMoreCatalogs": {
+      "message": "$1+ weitere Kataloge"
+   },
+   "catalogOnboardingBannerLearnMore": {
+      "message": "Anzeigen"
+   },
+   "catalogOnboardingBannerText": {
+      "message": "Du kannst jetzt deine Kataloge neben deinen Pixeln sehen, mit denselben Systemdiagnosen und Warnungen."
+   },
+   "catalogPixelAssociatedWebsites": {
+      "message": "Zugehörige Websites"
+   },
+   "catalogPixelConnectionDetailsHeader": {
+      "message": "Details zur Pixel-Verknüpfung"
+   },
+   "catalogPixelProducts": {
+      "message": "Produkte"
+   },
+   "catalogProductImageAlt": {
+      "message": "Produktbild"
+   },
+   "catalogProductMatchedBadge": {
+      "message": "Stimmt überein"
+   },
+   "catalogProductNotMatchedBadge": {
+      "message": "Stimmt nicht überein"
+   },
+   "catalogProductsSectionTitle": {
+      "message": "Produkte auf dieser Seite"
+   },
+   "catalogUnmatchedAddProductsDescription": {
+      "message": "Auf deiner Website interessieren sich Personen für Produkte, die mit keinem Katalog übereinstimmen, der mit deinem Pixel verknüpft ist. Vergewissere dich, dass alle Produkte auf deiner Website zu deinem Katalog hinzugefügt worden sind."
+   },
+   "catalogUnmatchedAddProductsLink": {
+      "message": "So fügst du Produkte hinzu"
+   },
+   "catalogUnmatchedAddProductsTitle": {
+      "message": "Füge Produkte, mit denen Personen interagiert haben, zu deinem Katalog hinzu"
+   },
+   "catalogUnmatchedContentIdColumnHeader": {
+      "message": "Content-ID"
+   },
+   "catalogUnmatchedDescription": {
+      "message": "Füge die Produkte für diese Content-IDs in deinem Katalog hinzu oder stelle sicher, dass du die richtigen Content-IDs in deinen Events sendest."
+   },
+   "catalogUnmatchedDownloadList": {
+      "message": "Liste herunterladen"
+   },
+   "catalogUnmatchedOtherWaysHeader": {
+      "message": "Andere Möglichkeiten, dieses Problem zu beheben"
+   },
+   "catalogUnmatchedRecommendationsHeader": {
+      "message": "Empfehlungen"
+   },
+   "catalogUnmatchedSendContentIdDescription": {
+      "message": "Überprüfe, ob du die richtige Content-ID sendest, die einem Produkt in diesem Katalog oder einem mit deinem Pixel verknüpften Katalog entspricht."
+   },
+   "catalogUnmatchedSendContentIdTitle": {
+      "message": "Übereinstimmende Content-IDs senden"
+   },
+   "catalogUnmatchedTitle": {
+      "message": "Einige Content-IDs sind keinen Katalogen zugeordnet"
+   },
+   "catalogUnmatchedTopInteractionsHeader": {
+      "message": "Top-Interaktionen mit Fehlern"
+   },
+   "catalogUnmatchedTotalReceivedColumnHeader": {
+      "message": "Insgesamt erhalten"
+   },
+   "catalogWarningsFromPixel": {
+      "message": "Von $1"
+   },
+   "catalogWarningsHeader": {
+      "message": "Warnungen"
+   },
+   "catalogWarningsUnmatchedProductsDescription": {
+      "message": "Content-IDs stimmen mit keinem Katalog überein"
+   },
+   "catalogWarningsUnmatchedProductsHeader": {
+      "message": "Nicht übereinstimmende Produkte"
+   },
+   "confirmEventsToSetUpHeader": {
+      "message": "Bestätige die Events, die du einrichten möchtest"
+   },
+   "continueButton": {
+      "message": "Weiter"
+   },
+   "continueToNextDatasetButton": {
+      "message": "Weiter zum nächsten Datensatz"
+   },
+   "copyToClipboardCopied": {
+      "message": "Kopiert!"
+   },
+   "copyToClipboardTitle": {
+      "message": "In Zwischenablage kopieren"
+   },
+   "copyWebhookUrlTitle": {
+      "message": "Dies ist ein Webhook-Endpunkt für POST-Anfragen. Klicke hier, um ihn in deine Salesforce-Konfiguration zu kopieren – öffne ihn nicht in einem Browser."
+   },
+   "create_new_asset_already_added": {
+      "message": "Bereits hinzugefügt"
+   },
+   "create_new_asset_button": {
+      "message": "Neu erstellen"
+   },
+   "customConversionActionSourceLabel": {
+      "message": "Handlungs-Quelle"
+   },
+   "customConversionEventLabel": {
+      "message": "Event"
+   },
+   "customConversionNameLabel": {
+      "message": "Name"
+   },
+   "customConversionRulesLabel": {
+      "message": "Regeln"
+   },
+   "customConversionValueFormat": {
+      "message": "$$1"
+   },
+   "customConversionValueLabel": {
+      "message": "Standardwert"
+   },
+   "datasetIdPrefix": {
+      "message": "ID: $1"
+   },
+   "datasetsAffected": {
+      "message": "$1 Datensätze betroffen"
+   },
+   "debug_gtm_pixel_verification_button": {
+      "message": "Vorschau der GTM-Pixel-Verifizierung"
+   },
+   "debug_gtm_pixel_verification_label": {
+      "message": "GTM-Pixel-Verifizierung: Datensatz-ID"
+   },
+   "debug_gtm_pixel_verification_placeholder": {
+      "message": "Datensatz-ID …"
+   },
+   "disconnectEventAction": {
+      "message": "Deaktivieren"
+   },
+   "disconnectedEventsEmpty": {
+      "message": "Keine deaktivierten Events."
+   },
+   "disconnectedEventsTab": {
+      "message": "Deaktivierte Events"
+   },
+   "dismissEventAction": {
+      "message": "Ablehnen"
+   },
+   "dismissedEventsEmpty": {
+      "message": "Keine abgelehnten Events."
+   },
+   "dismissedEventsTab": {
+      "message": "Abgelehnte Events"
+   },
+   "dropdownSearchPlaceholder": {
+      "message": "Suchen"
+   },
+   "dropdownTagIdentifier": {
+      "message": "ID"
+   },
+   "dropdownTagRecommended": {
+      "message": "Empfohlen"
+   },
+   "duplicateEventMessage": {
+      "message": "Das Event „$1“ wurde $2-mal mit identischen Daten ausgelöst. Dies kann zu Tracking-Fehlern führen"
+   },
+   "duplicateEventRecommendation": {
+      "message": "Überprüfe deine Pixel-Implementierung, um sicherzustellen, dass Events nicht versehentlich mehrmals ausgelöst werden. Dies kann passieren, wenn derselbe Event-Code mehrmals ausgeführt wird oder das Pixel mehr als einmal initialisiert wird."
+   },
+   "emptyActionsStateDescriptionPart1": {
+      "message": "Besuche"
+   },
+   "emptyActionsStateDescriptionPart2": {
+      "message": "zur Anzeige von Chancen zur Verbesserung der Performance"
+   },
+   "emptyActionsStateEventsManagerLink": {
+      "message": "Events Manager"
+   },
+   "emptyActionsStateTitle": {
+      "message": "Keine verfügbaren Handlungen"
+   },
+   "enableFreeCAPIGButton": {
+      "message": "Jetzt einrichten"
+   },
+   "error_generic": {
+      "message": "Ein Fehler ist aufgetreten"
+   },
+   "estLaunchFailedError": {
+      "message": "Die Event-Konfiguration konnte nicht gestartet werden. Bitte versuche es noch einmal."
+   },
+   "estLaunchMountTimeoutError": {
+      "message": "Die Event-Einrichtung konnte auf dieser Seite nicht geöffnet werden."
+   },
+   "estLaunchPixelNotFoundError": {
+      "message": "Wir konnten das Pixel dieses Datensatzes auf dieser Seite nicht finden. Lade die Seite neu und versuche es dann noch einmal."
+   },
+   "estOpenInEventsManagerButton": {
+      "message": "Events Manager öffnen"
+   },
+   "estPixelInIframeNotice": {
+      "message": "Dieses Meta-Pixel wird in einem eingebetteten Frame auf dieser Seite ausgeführt, d. h. die Event-Einrichtung öffnet sich möglicherweise nicht hier. Ist dies der Fall, richte Events im Events Manager ein."
+   },
+   "estPixelNotFiredNotice": {
+      "message": "Dieses Meta-Pixel hat auf dieser Seite noch nicht ausgelöst. Wenn die Seite nach einer Cookie-Einwilligung fragt, stimme dieser zu und lade die Seite neu, bevor du Events einrichtest."
+   },
+   "estRetryInNewTabButton": {
+      "message": "In neuem Tab öffnen"
+   },
+   "estSuccessCardLabel": {
+      "message": "Automatische Events aktiviert"
+   },
+   "eventDeduplicated": {
+      "message": "Dedupliziert"
+   },
+   "eventDetailsAdvancedMatchingHeader": {
+      "message": "Parameter für erweiterten Abgleich gesendet"
+   },
+   "eventDetailsBrowserOnlyAriaLabel": {
+      "message": "Parameter nur in Browserdaten"
+   },
+   "eventDetailsBrowserOnlyBadge": {
+      "message": "Nur Browser"
+   },
+   "eventDetailsCustomParamsHeader": {
+      "message": "Eigene Parameter"
+   },
+   "eventDetailsDpoHeader": {
+      "message": "Parameter zur Datenverarbeitung gesendet"
+   },
+   "eventDetailsDpoWarning": {
+      "message": "Da Datenverarbeitungsoptionen gesendet werden, funktionieren selbstdefinierte Conversions oder Katalog-Feedback möglicherweise nicht."
+   },
+   "eventDetailsEventIdLabel": {
+      "message": "Event-ID"
+   },
+   "eventDetailsEventInfoHeader": {
+      "message": "Event-Infos"
+   },
+   "eventDetailsFrameIFrame": {
+      "message": "IFrame"
+   },
+   "eventDetailsFrameLabel": {
+      "message": "Rahmen"
+   },
+   "eventDetailsFrameWindow": {
+      "message": "Fenster"
+   },
+   "eventDetailsLoadTimeLabel": {
+      "message": "Ladezeit"
+   },
+   "eventDetailsPixelCodeLabel": {
+      "message": "Pixel-Code"
+   },
+   "eventDetailsPixelLocationLabel": {
+      "message": "Pixel-Ort"
+   },
+   "eventDetailsServerOnlyAriaLabel": {
+      "message": "Parameter nur in Serverdaten"
+   },
+   "eventDetailsServerOnlyBadge": {
+      "message": "Nur Server"
+   },
+   "eventDetailsSetupMethodAutomatic": {
+      "message": "Automatisch"
+   },
+   "eventDetailsSetupMethodLabel": {
+      "message": "Einrichtungsmethode"
+   },
+   "eventDetailsSetupMethodManual": {
+      "message": "Manuell"
+   },
+   "eventDetailsUrlCalledLabel": {
+      "message": "URL aufgerufen"
+   },
+   "eventsHeader": {
+      "message": "Events"
+   },
+   "eventsOnThisPageHeader": {
+      "message": "Events auf dieser Seite"
+   },
+   "extensionDescription": {
+      "message": "Der Meta Anzeigedaten-Ratgeber automatisiert die Verknüpfung deiner Website- und Marketingdaten mit Meta, um die Anzeigenperformance zu verbessern. Ganz ohne Entwickler."
+   },
+   "extensionName": {
+      "message": "Meta Anzeigedaten-Ratgeber"
+   },
+   "feedbackAddButton": {
+      "message": "Hinzufügen"
+   },
+   "feedbackAttachScreenshots": {
+      "message": "Screenshots anhängen"
+   },
+   "feedbackAutomaticScreenshot": {
+      "message": "Automatischer Screenshot"
+   },
+   "feedbackDeleteAttachment": {
+      "message": "Anhang löschen"
+   },
+   "feedbackDescriptionPlaceholder": {
+      "message": "Bitte gib detailliertes Feedback an"
+   },
+   "feedbackDropdownLabel": {
+      "message": "Feedback geben"
+   },
+   "feedbackErrorScreenshotLabel": {
+      "message": "Screenshot des Fehlers"
+   },
+   "feedbackPageDescription": {
+      "message": "Hilf uns bei weiteren Verbesserungen, indem du Probleme meldest und uns Feedback gibst."
+   },
+   "feedbackPagePrivacyLink": {
+      "message": "Sieh dir an, wie wir diese Daten verwenden."
+   },
+   "feedbackPageTitle": {
+      "message": "Feedback senden"
+   },
+   "feedbackReceivedSubTitle": {
+      "message": "Danke, dass du uns hilfst, dieses Erlebnis noch besser zu machen."
+   },
+   "feedbackReceivedTitle": {
+      "message": "Feedback erhalten"
+   },
+   "feedbackReturnToPreviousPage": {
+      "message": "Zurück zur vorherigen Seite"
+   },
+   "feedbackSelectorTypeBug": {
+      "message": "Fehler"
+   },
+   "feedbackSelectorTypeFeatureRequest": {
+      "message": "Funktionsanfrage"
+   },
+   "feedbackSelectorTypeGeneralFeedback": {
+      "message": "Allgemeines Feedback"
+   },
+   "feedbackSelectorTypeQuestion": {
+      "message": "Welche Art von Feedback?"
+   },
+   "feedbackStoredLocally": {
+      "message": "Lokal gespeichert"
+   },
+   "feedbackSubmitButton": {
+      "message": "Senden"
+   },
+   "feedbackSubmitDisabledTooltip": {
+      "message": "Bitte fülle alle erforderlichen Felder aus, um Feedback zu senden"
+   },
+   "feedbackSubmittingButton": {
+      "message": "Wird gesendet …"
+   },
+   "feedbackTitleLabel": {
+      "message": "Feedback-Titel"
+   },
+   "feedbackUploadButton": {
+      "message": "Hochladen"
+   },
+   "fieldItemCopyTooltip": {
+      "message": "$1 kopieren"
+   },
+   "fieldItemHide": {
+      "message": "Verbergen"
+   },
+   "fieldItemShow": {
+      "message": "Anzeigen"
+   },
+   "freeCapigCardPillFree": {
+      "message": "Kostenlos"
+   },
+   "freeCapigCardPillOneClickSetup": {
+      "message": "1-Klick-Einrichtung"
+   },
+   "freeCapigCardPillSupportedByMeta": {
+      "message": "Von Meta unterstützt"
+   },
+   "freeCapigL2AppliesToPrefix": {
+      "message": "Gilt für"
+   },
+   "freeCapigL2BusinessDescription": {
+      "message": "Dadurch werden alle neuen und vorhandenen Datensätze in deinem Business-Portfolio mit der Conversions API mit Meta verknüpft."
+   },
+   "freeCapigL2ConnectsBusinessNote": {
+      "message": "Dadurch werden alle vorhandenen und zukünftigen Datensätze unter deiner Business Manager-ID mit der Conversions API für das Web verknüpft."
+   },
+   "freeCapigL2DisableNote": {
+      "message": "Du kannst dies jederzeit im Events Manager deaktivieren."
+   },
+   "freeCapigL2MoreDatasets": {
+      "message": "+$1 weitere"
+   },
+   "freeCapigL2OverlayHeader": {
+      "message": "Conversions API mit Meta verknüpfen"
+   },
+   "freeCapigL2ReturnHome": {
+      "message": "Zurück zur Startseite"
+   },
+   "freeCapigL2SeeTermsLabel": {
+      "message": "Nutzungsbedingungen ansehen"
+   },
+   "freeCapigL2SetupDetailsHeader": {
+      "message": "Was wir für dich tun"
+   },
+   "freeCapigL2SetupStep1": {
+      "message": "Meta richtet die serverseitige Verbindung im Hintergrund ein."
+   },
+   "freeCapigL2SetupStep2": {
+      "message": "Deine Pixel-Events werden automatisch an die Conversions API übertragen"
+   },
+   "freeCapigL2SetupStep3": {
+      "message": "Profitiere von der höheren Zuverlässigkeit des serverseitigen Trackings!"
+   },
+   "freeCapigL2SuccessExplainerEMLink": {
+      "message": "Events Manager"
+   },
+   "freeCapigL2SuccessExplainerPrefix": {
+      "message": "Die Änderungen sollten innerhalb der nächsten 7 Tage wirksam werden. Du kannst die Änderungen jederzeit im"
+   },
+   "freeCapigL2SuccessExplainerSuffix": {
+      "message": "ansehen und bearbeiten."
+   },
+   "freeCapigL2SuccessOverlayExplainerPrefix": {
+      "message": "Die Änderungen für $1 werden innerhalb der nächsten 7 Tage wirksam. Du kannst die Änderungen jederzeit erkunden und bearbeiten im"
+   },
+   "freeCapigL2SuccessOverlayScopeAfterLabel": {
+      "message": "werden innerhalb der nächsten 7 Tage wirksam. Du kannst die Änderungen jederzeit ansehen und bearbeiten im"
+   },
+   "freeCapigL2SuccessOverlayScopePrefix": {
+      "message": "Änderungen für"
+   },
+   "freeCapigL2SuccessTitle": {
+      "message": "Conversions API aktiviert"
+   },
+   "freeCapigL2TermsBusinessToolsTermsLink": {
+      "message": "Nutzungsbedingungen für Business-Tools"
+   },
+   "freeCapigL2TermsDisclosureMiddle": {
+      "message": "und"
+   },
+   "freeCapigL2TermsDisclosurePrefix": {
+      "message": "Indem du fortfährst, autorisierst und beauftragst du Meta, eine von Meta unterstützte Conversions API-Integration für dich einzurichten. Außerdem stimmst du zu, dass deine Nutzung der Integration den"
+   },
+   "freeCapigL2TermsPlatformTermsLink": {
+      "message": "Nutzungsbedingungen der Plattform"
+   },
+   "freeCapigManagementAccountPrefix": {
+      "message": "Bearbeite diesen Datensatz jederzeit in den"
+   },
+   "freeCapigManagementBusinessManagerLink": {
+      "message": "Business Manager"
+   },
+   "freeCapigManagementDatasetSettingsLink": {
+      "message": "Datensatz-Einstellungen"
+   },
+   "freeCapigManagementLearnHowItWorksLink": {
+      "message": "erfahren, wie es funktioniert"
+   },
+   "freeCapigManagementOr": {
+      "message": "oder"
+   },
+   "freeCapigManagementPrefix": {
+      "message": "Du kannst jederzeit einzelne Datensätze trennen oder die Verknüpfung für dein gesamtes Portfolio deaktivieren. Das geht im"
+   },
+   "freeCapigOptInErrorMessage": {
+      "message": "Conversions API konnte nicht aktiviert werden. Bitte versuche es noch einmal oder richte sie im Events Manager ein."
+   },
+   "freeCapigOptInLoadingLabel": {
+      "message": "Wird aktiviert …"
+   },
+   "freeCapigOptInSuccessTitle": {
+      "message": "Conversions API aktiviert!"
+   },
+   "freeCapigSetupCompleteTitle": {
+      "message": "Conversions API mit Meta eingerichtet"
+   },
+   "ga_account_creation_title": {
+      "message": "Google Analytics-Konto"
+   },
+   "ga_account_display_name_label": {
+      "message": "Kontoname"
+   },
+   "ga_property_creation_title": {
+      "message": "Google Analytics-Property"
+   },
+   "ga_property_display_name_label": {
+      "message": "Property-Name"
+   },
+   "ga_property_time_zone_label": {
+      "message": "Zeitzone"
+   },
+   "ga_stream_creation_title": {
+      "message": "Google Analytics-Web-Stream"
+   },
+   "ga_stream_display_name_label": {
+      "message": "Name des Streams"
+   },
+   "ga_stream_url_label": {
+      "message": "Website-URL"
+   },
+   "go_back": {
+      "message": "Zurück"
+   },
+   "gtmAccountSelectorLabel": {
+      "message": "Google Tag Manager-Konto"
+   },
+   "gtmAccountSelectorPlaceholder": {
+      "message": "Konto auswählen"
+   },
+   "gtmChooseHostingProvider": {
+      "message": "Wähle einen Hosting-Anbieter aus:"
+   },
+   "gtmCreateNewServerContainer": {
+      "message": "Neuen Server-Container erstellen"
+   },
+   "gtmHostingGoogleBullet1": {
+      "message": "Kein Entwickler erforderlich"
+   },
+   "gtmHostingGoogleBullet2": {
+      "message": "~30 Minuten"
+   },
+   "gtmHostingGoogleBullet3": {
+      "message": "Für Cloud-Ressourcen bezahlen"
+   },
+   "gtmHostingGoogleBullet4": {
+      "message": "Vollständig anpassbar"
+   },
+   "gtmHostingGoogleDescription": {
+      "message": "Google Tag Manager direkt integrieren, um deine Tags effizient zu verwalten. Geeignet für alle, die das Tagging mithilfe nativer Tools von Google verwalten möchten."
+   },
+   "gtmHostingGoogleLabel": {
+      "message": "Google"
+   },
+   "gtmHostingStapeBullet1": {
+      "message": "Kein Entwickler erforderlich"
+   },
+   "gtmHostingStapeBullet2": {
+      "message": "~15 Minuten"
+   },
+   "gtmHostingStapeBullet3": {
+      "message": "Kostenloses Premium-Abo verfügbar"
+   },
+   "gtmHostingStapeBullet4": {
+      "message": "Abo-basierte Preisgestaltung"
+   },
+   "gtmHostingStapeDescription": {
+      "message": "Stape vereinfacht die Einrichtung von Server-Containern und kümmert sich für dich um das Hosting. Es gibt eine kostenlose Version."
+   },
+   "gtmHostingStapeLabel": {
+      "message": "Stape"
+   },
+   "gtmInvalidUrlError": {
+      "message": "Bitte gib eine gültige URL ein."
+   },
+   "gtmServerConnectionOptionGoogleTagManager": {
+      "message": "Google Tag Manager"
+   },
+   "gtmServerConnectionOptionMetaEnabledCapig": {
+      "message": "Von Meta aktivierte Conversions API (empfohlen)"
+   },
+   "gtmServerConnectionOptionNone": {
+      "message": "Keine"
+   },
+   "gtmServerConnectionSelectorLabel": {
+      "message": "Serververbindung"
+   },
+   "gtmServerContainerLabel": {
+      "message": "Server-Container"
+   },
+   "gtmServerContainerNotProvisionedWarning": {
+      "message": "Dieser Server ist nicht bereitgestellt"
+   },
+   "gtmServerContainerPlaceholder": {
+      "message": "Server-Container auswählen"
+   },
+   "gtmStepAnalyticsStream": {
+      "message": "Analytics-Stream"
+   },
+   "gtmStepGtmAccount": {
+      "message": "GTM-Konto"
+   },
+   "gtmStepPreExistingTooltip": {
+      "message": "Dieses Asset war bereits vorhanden oder wurde über die API automatisiert."
+   },
+   "gtmStepProvisionedServerContainer": {
+      "message": "Bereitgestellter Server-Container"
+   },
+   "gtmStepPublished": {
+      "message": "Veröffentlicht"
+   },
+   "gtmStepServerContainer": {
+      "message": "Server-Container"
+   },
+   "gtmStepWebContainer": {
+      "message": "Web-Container"
+   },
+   "gtmTaggingServerUrlLabel": {
+      "message": "Tagging-Server-URL"
+   },
+   "gtmTaggingServerUrlPlaceholder": {
+      "message": "https://dein-tagging-server.beispiel.com"
+   },
+   "gtm_account_creation_title": {
+      "message": "Google Tag Manager-Konto"
+   },
+   "gtm_account_name_label": {
+      "message": "Kontoname"
+   },
+   "gtm_action_needed": {
+      "message": "Handlung erforderlich"
+   },
+   "gtm_ai_setup_loading": {
+      "message": "Einrichtung wird fertiggestellt …"
+   },
+   "gtm_api_fetch_accounts_error": {
+      "message": "Konten konnten nicht abgerufen werden. Versuche es noch einmal oder überprüfe deinen Google Tag Manager-Zugriff."
+   },
+   "gtm_api_fetch_containers_error": {
+      "message": "Fehler beim Abrufen der Container für Konto „$1“. Versuche es noch einmal oder überprüfe deine Google Tag Manager-Berechtigungen."
+   },
+   "gtm_api_fetch_data_streams_error": {
+      "message": "Datenstreams für Asset „$1“ konnten nicht abgerufen werden"
+   },
+   "gtm_api_fetch_ga_accounts_error": {
+      "message": "Abrufen der Google Analytics-Konten fehlgeschlagen"
+   },
+   "gtm_api_fetch_ga_properties_error": {
+      "message": "Google Analytics-Properties konnten nicht abgerufen werden. Versuche es noch einmal oder überprüfe deinen Google Analytics-Zugriff."
+   },
+   "gtm_api_get_token_error": {
+      "message": "Abrufen des Tokens fehlgeschlagen"
+   },
+   "gtm_api_invalid_token_response": {
+      "message": "Ungültige Token-Antwort"
+   },
+   "gtm_automatic_advanced_matching_label": {
+      "message": "Wichtige Kundendetails wie E-Mail-Adresse und Telefonnummer automatisch von deiner Website übernehmen, um die Anzeigenauslieferung zu verbessern."
+   },
+   "gtm_availability_load_error": {
+      "message": "Google Tag Manager-Assets konnten nicht geladen werden"
+   },
+   "gtm_availability_no_account_error": {
+      "message": "Es wurde kein Google Tag Manager-Konto gefunden."
+   },
+   "gtm_availability_no_web_container_error": {
+      "message": "Im Google Tag Manager wurde kein Web-Container gefunden."
+   },
+   "gtm_capi_token_error": {
+      "message": "Generieren des Conversions API-Zugriffstokens ist fehlgeschlagen. Stelle sicher, dass du Business-Admin für dieses Pixel bist."
+   },
+   "gtm_dataset_label": {
+      "message": "Datensatz"
+   },
+   "gtm_fetch_accounts_fallback_error": {
+      "message": "Konten konnten nicht abgerufen werden"
+   },
+   "gtm_fetch_containers_fallback_error": {
+      "message": "Container konnten nicht abgerufen werden"
+   },
+   "gtm_fetch_google_analytics_accounts_fallback_error": {
+      "message": "Abrufen der Google Analytics-Konten fehlgeschlagen"
+   },
+   "gtm_fetch_google_analytics_properties_fallback_error": {
+      "message": "Abrufen der Google Analytics-Assets fehlgeschlagen"
+   },
+   "gtm_fetch_google_analytics_web_streams_fallback_error": {
+      "message": "Abrufen der Google Analytics-Web-Streams fehlgeschlagen"
+   },
+   "gtm_fetch_server_containers_fallback_error": {
+      "message": "Abrufen der Google Tag Manager-Server-Container fehlgeschlagen"
+   },
+   "gtm_ga4_data_stream_label": {
+      "message": "Google Analytics-Datenstream"
+   },
+   "gtm_ga4_web_stream_toggle_label": {
+      "message": "Google Analytics-Events weiterleiten"
+   },
+   "gtm_ga_account_label": {
+      "message": "Google Analytics-Konto"
+   },
+   "gtm_ga_account_placeholder": {
+      "message": "Google Analytics-Konto auswählen"
+   },
+   "gtm_ga_data_stream_placeholder": {
+      "message": "Datenstream auswählen"
+   },
+   "gtm_google_auth_warning_body": {
+      "message": "Offenbar ist deine Google-Session während der Einrichtung inaktiv geworden. Melde dich erneut an, um dort fortzufahren, wo du aufgehört hast."
+   },
+   "gtm_google_auth_warning_primary_cta": {
+      "message": "Anmelden"
+   },
+   "gtm_google_auth_warning_title": {
+      "message": "Bitte melde dich erneut bei Google an, um fortzufahren"
+   },
+   "gtm_next_step_back_aria_label": {
+      "message": "Zurück"
+   },
+   "gtm_next_step_confirm_button": {
+      "message": "Bestätigen"
+   },
+   "gtm_next_step_event_setup_description": {
+      "message": "Mit dem Event-Setup-Tool kannst du Conversion-Events wie „Kauf“ oder „In den Einkaufswagen“ direkt von deinen Website-Seiten aus auswählen und sie auf sichere Weise an Meta senden."
+   },
+   "gtm_next_step_event_setup_error": {
+      "message": "Die Event-Einrichtung konnte nicht gestartet werden. Versuche es noch einmal oder wähle die manuelle Einrichtung aus."
+   },
+   "gtm_next_step_event_setup_title": {
+      "message": "Wichtige Conversion-Events an Meta senden"
+   },
+   "gtm_next_step_eyebrow": {
+      "message": "Handlung erforderlich"
+   },
+   "gtm_next_step_manual_setup_title": {
+      "message": "Manuelle Konfiguration"
+   },
+   "gtm_next_step_missing_pixel_error": {
+      "message": "Wähle eine Datensatz-ID aus, um fortzufahren"
+   },
+   "gtm_next_step_missing_url_error": {
+      "message": "Gib eine Website-URL ein, um fortzufahren"
+   },
+   "gtm_next_step_mount_timeout_error": {
+      "message": "Die Event-Einrichtung konnte auf dieser Seite nicht geöffnet werden. Versuche es noch einmal oder wähle die manuelle Einrichtung aus."
+   },
+   "gtm_next_step_nav_title": {
+      "message": "Deine Daten sicher verknüpfen"
+   },
+   "gtm_next_step_pixel_not_found_error": {
+      "message": "Wir konnten die ausgewählte Datensatz-ID auf dieser Seite nicht finden. Überprüfe die Website-URL oder wähle die manuelle Einrichtung aus."
+   },
+   "gtm_next_step_title": {
+      "message": "Deine Daten sicher verknüpfen"
+   },
+   "gtm_next_step_website_url_label": {
+      "message": "Website-URL"
+   },
+   "gtm_next_step_website_url_placeholder": {
+      "message": "Website-URL eingeben"
+   },
+   "gtm_pixel_business_fetch_error": {
+      "message": "Pixel-Informationen für Pixel „$1“ können nicht abgerufen werden. Du hast möglicherweise keine Zugriffsberechtigung für dieses Pixel. Details: „$2“"
+   },
+   "gtm_pixel_business_load_error": {
+      "message": "Datensatz „$1“ konnte nicht geladen werden. Stelle sicher, dass die Datensatz-ID korrekt ist und du berechtigt bist, sie zu sehen."
+   },
+   "gtm_pixel_business_no_business_error": {
+      "message": "Pixel „$1“ hat kein Eigentümerunternehmen. Das Pixel muss von einem Unternehmen beansprucht werden, um ein Conversions API-Zugriffstoken zu generieren."
+   },
+   "gtm_pixel_creation_accepting_terms_status": {
+      "message": "Erforderliche Nutzungsbedingungen werden akzeptiert …"
+   },
+   "gtm_pixel_creation_ad_account_limit_error": {
+      "message": "Dieses Werbekonto hat bereits ein Pixel."
+   },
+   "gtm_pixel_creation_adding_to_picker_status": {
+      "message": "Pixel wird zur Auswahl hinzugefügt …"
+   },
+   "gtm_pixel_creation_back": {
+      "message": "Zurück"
+   },
+   "gtm_pixel_creation_business_limit_error": {
+      "message": "Dieses Unternehmen hat sein Pixel-Limit erreicht."
+   },
+   "gtm_pixel_creation_cancel": {
+      "message": "Abbrechen"
+   },
+   "gtm_pixel_creation_check_failed_error": {
+      "message": "Wir konnten nicht prüfen, ob du dieses Pixel erstellen kannst. Versuche es noch einmal."
+   },
+   "gtm_pixel_creation_checking_eligibility_status": {
+      "message": "Es wird überprüft, ob der Eigentümer ein Pixel erstellen kann …"
+   },
+   "gtm_pixel_creation_checking_name_status": {
+      "message": "Es wird überprüft, ob dieser Pixel-Name verfügbar ist …"
+   },
+   "gtm_pixel_creation_create": {
+      "message": "Erstellen"
+   },
+   "gtm_pixel_creation_create_new": {
+      "message": "Neu erstellen"
+   },
+   "gtm_pixel_creation_creating_status": {
+      "message": "Pixel wird erstellt …"
+   },
+   "gtm_pixel_creation_failed_error": {
+      "message": "Wir konnten das Pixel nicht erstellen. Versuche es noch einmal."
+   },
+   "gtm_pixel_creation_help_center_link": {
+      "message": "Hilfebereich"
+   },
+   "gtm_pixel_creation_logged_out_error": {
+      "message": "Melde dich bei Facebook an, um ein Pixel zu erstellen."
+   },
+   "gtm_pixel_creation_name_label": {
+      "message": "Name des Pixels"
+   },
+   "gtm_pixel_creation_name_placeholder": {
+      "message": "Gib einen Pixel-Namen ein"
+   },
+   "gtm_pixel_creation_name_required_error": {
+      "message": "Gib einen Pixel-Namen ein."
+   },
+   "gtm_pixel_creation_name_too_long_error": {
+      "message": "Pixel-Name ist zu lang."
+   },
+   "gtm_pixel_creation_name_unavailable_error": {
+      "message": "Es gibt schon ein Pixel mit diesem Namen. Gib einen anderen Namen ein."
+   },
+   "gtm_pixel_creation_permission_error": {
+      "message": "Du bist nicht dazu berechtigt, ein Pixel für diese Auswahl zu erstellen."
+   },
+   "gtm_pixel_creation_privacy_disclosure": {
+      "message": "Um unsere Richtlinien einzuhalten und die Privatsphäre deiner Nutzer zu schützen, teile bei der Integration von Meta-Business-Tools bitte keine Daten, die direkt oder indirekt Gesundheitsdaten, Finanzinformationen, Informationen aus Verbraucherberichten oder andere Kategorien vertraulicher Informationen enthalten oder darauf basieren. Weitere Infos zu unzulässigen Informationen findest du im $1."
+   },
+   "gtm_pixel_creation_registration_failed_error": {
+      "message": "Das Pixel wurde erstellt, wir konnten es aber nicht zur Auswahl hinzufügen. Bitte versuche noch einmal, es hinzuzufügen."
+   },
+   "gtm_pixel_creation_returning_status": {
+      "message": "Zurück zur Einrichtung des Google Tag Managers …"
+   },
+   "gtm_pixel_creation_terms_disclosure": {
+      "message": "Indem du fortfährst, stimmst du den $1 zu"
+   },
+   "gtm_pixel_creation_terms_failed_error": {
+      "message": "Wir konnten den erforderlichen Nutzungsbedingungen nicht zustimmen. Versuche es noch einmal."
+   },
+   "gtm_pixel_creation_terms_link": {
+      "message": "Nutzungsbedingungen für Meta-Business-Tools."
+   },
+   "gtm_pixel_creation_title": {
+      "message": "Pixel erstellen"
+   },
+   "gtm_pixel_creation_try_add_again": {
+      "message": "Noch einmal hinzufügen"
+   },
+   "gtm_pixel_creation_try_again": {
+      "message": "Erneut versuchen"
+   },
+   "gtm_pixel_creation_unknown_outcome_error": {
+      "message": "Wir konnten nicht bestätigen, ob das Pixel erstellt wurde. Kehre zur Pixel-Auswahl zurück, aktualisiere sie und sieh im Events Manager nach, bevor du ein weiteres Pixel erstellst."
+   },
+   "gtm_pixel_dataset_id_label": {
+      "message": "Datensatz-ID"
+   },
+   "gtm_pixel_detected_on_page": {
+      "message": "Auf der Seite erkannt"
+   },
+   "gtm_pixel_load_more": {
+      "message": "Mehr Pixel laden …"
+   },
+   "gtm_pixel_no_pixels_detected": {
+      "message": "Auf dieser Seite wurden keine Pixel erkannt. Gib manuell eine Datensatz-ID ein."
+   },
+   "gtm_pixel_no_pixels_found": {
+      "message": "Keine Pixel gefunden"
+   },
+   "gtm_pixel_picker_dataset_id_numeric_error": {
+      "message": "Datensatz-ID sollte numerisch sein"
+   },
+   "gtm_pixel_picker_dataset_id_placeholder": {
+      "message": "Datensatz-ID eingeben"
+   },
+   "gtm_pixel_picker_enter_manually": {
+      "message": "Manuell eingeben"
+   },
+   "gtm_pixel_search_placeholder": {
+      "message": "Suche nach Pixeln"
+   },
+   "gtm_pixel_select_placeholder": {
+      "message": "Pixel auswählen"
+   },
+   "gtm_pixel_your_pixels": {
+      "message": "Deine Pixel"
+   },
+   "gtm_publish_asset_preparation_failed": {
+      "message": "Vorbereitung des Assets fehlgeschlagen"
+   },
+   "gtm_publish_asset_preparation_missing_ids": {
+      "message": "Asset-Vorbereitung ohne veröffentlichungsbereite IDs abgeschlossen"
+   },
+   "gtm_publish_automatic_advanced_matching_progress": {
+      "message": "Automatischer erweiterter Abgleich wird aktiviert …"
+   },
+   "gtm_publish_automatic_advanced_matching_warning": {
+      "message": "Der automatische erweiterte Abgleich konnte nicht aktiviert werden, aber die Google Tag Manager-Tags wurden veröffentlicht."
+   },
+   "gtm_publish_completed_with_warnings_title": {
+      "message": "Mit Warnungen veröffentlicht"
+   },
+   "gtm_publish_confirm_button": {
+      "message": "Bestätigen"
+   },
+   "gtm_publish_create_ga_account_and_property_progress": {
+      "message": "Google Analytics-Konto und -Asset werden erstellt …"
+   },
+   "gtm_publish_create_ga_property_progress": {
+      "message": "Google Analytics-Property wird erstellt …"
+   },
+   "gtm_publish_create_ga_stream_progress": {
+      "message": "Google Analytics-Web-Stream wird erstellt …"
+   },
+   "gtm_publish_create_gtm_account_and_web_container_progress": {
+      "message": "Google Tag Manager-Konto und Web-Container werden erstellt …"
+   },
+   "gtm_publish_create_server_container_progress": {
+      "message": "Server-Container wird erstellt …"
+   },
+   "gtm_publish_create_version_error": {
+      "message": "Container-Version „$1“ konnte nicht erstellt werden"
+   },
+   "gtm_publish_create_web_container_progress": {
+      "message": "Web-Container wird erstellt …"
+   },
+   "gtm_publish_failed_title": {
+      "message": "Veröffentlichen fehlgeschlagen"
+   },
+   "gtm_publish_fetch_pixel_business_progress": {
+      "message": "Pixel-Unternehmensinfos werden abgerufen …"
+   },
+   "gtm_publish_free_capig_opt_in_progress": {
+      "message": "Von Meta aktivierte Conversions API wird eingerichtet …"
+   },
+   "gtm_publish_free_capig_opt_in_warning": {
+      "message": "Die von Meta aktivierte Conversions API konnte nicht eingerichtet werden, aber die Google Tag Manager-Tags wurden veröffentlicht."
+   },
+   "gtm_publish_ga_account_recipe_flow_error": {
+      "message": "Für die Erstellung eines Google Analytics-Kontos ist ein rezeptgesteuerter Flow erforderlich"
+   },
+   "gtm_publish_generate_capi_token_progress": {
+      "message": "Zugriffstoken für Conversions API wird generiert …"
+   },
+   "gtm_publish_google_tag_manager_missing_ga_measurement_id": {
+      "message": "Mess-ID für Google Analytics"
+   },
+   "gtm_publish_google_tag_manager_missing_requirements": {
+      "message": "Keine Verbindung zu Google Tag Manager-Server: $1"
+   },
+   "gtm_publish_google_tag_manager_missing_server_container": {
+      "message": "Google Tag Manager-Server-Container"
+   },
+   "gtm_publish_google_tag_manager_missing_tagging_server_url": {
+      "message": "Tagging-Server-URL"
+   },
+   "gtm_publish_gtm_account_recipe_flow_error": {
+      "message": "Für die Erstellung eines Google Tag Manager-Kontos ist ein rezeptbasierter Flow erforderlich"
+   },
+   "gtm_publish_missing_ga_account_draft": {
+      "message": "Kein Google Analytics-Kontoentwurf"
+   },
+   "gtm_publish_missing_ga_account_for_property": {
+      "message": "Kein Google Analytics-Konto zur Asset-Erstellung ausgewählt"
+   },
+   "gtm_publish_missing_ga_property_draft": {
+      "message": "Kein Entwurf für eine Google Analytics-Asset"
+   },
+   "gtm_publish_missing_ga_property_for_stream": {
+      "message": "Keine Google Analytics-Property für die Stream-Erstellung ausgewählt"
+   },
+   "gtm_publish_missing_ga_stream_draft": {
+      "message": "Kein Google Analytics-Stream-Entwurf"
+   },
+   "gtm_publish_missing_google_auth": {
+      "message": "Nicht mit Google authentifiziert"
+   },
+   "gtm_publish_missing_gtm_account_draft": {
+      "message": "Kein Entwurf für Google Tag Manager-Konto"
+   },
+   "gtm_publish_missing_gtm_account_for_server_container": {
+      "message": "Für die Erstellung des Server-Containers wurde kein Google Tag Manager-Konto ausgewählt"
+   },
+   "gtm_publish_missing_gtm_account_for_web_container": {
+      "message": "Kein Google Tag Manager-Konto zur Erstellung des Web-Containers ausgewählt"
+   },
+   "gtm_publish_missing_pixel_id": {
+      "message": "Keine Datensatz-ID ausgewählt"
+   },
+   "gtm_publish_missing_required_asset": {
+      "message": "$1 fehlt. Füge ein solches Objekt über „Neu erstellen“ hinzu oder wähle ein vorhandenes aus."
+   },
+   "gtm_publish_missing_required_assets_error": {
+      "message": "Fehlende erforderliche Assets: $1"
+   },
+   "gtm_publish_missing_requirements_title": {
+      "message": "Anforderungen nicht erfüllt:"
+   },
+   "gtm_publish_missing_server_container_draft": {
+      "message": "Kein Server-Container-Entwurf"
+   },
+   "gtm_publish_missing_web_container_draft": {
+      "message": "Kein Web-Container-Entwurf"
+   },
+   "gtm_publish_no_workspaces_error": {
+      "message": "Es wurden keine Workspaces für den Container „$1“ bei „$2“ gefunden. Erstelle einen Workspace im Google Tag Manager und versuche es dann noch einmal."
+   },
+   "gtm_publish_pixel_label": {
+      "message": "Datensatz-ID: $1"
+   },
+   "gtm_publish_prepare_assets_progress": {
+      "message": "Assets werden vorbereitet …"
+   },
+   "gtm_publish_progress_complete": {
+      "message": "Veröffentlichung abgeschlossen."
+   },
+   "gtm_publish_progress_creating_datalayer_variables": {
+      "message": "Daten-Layer-Variablen werden erstellt …"
+   },
+   "gtm_publish_progress_creating_pixel_template_tag": {
+      "message": "Pixel-Vorlagentag wird erstellt …"
+   },
+   "gtm_publish_progress_creating_server_action_source": {
+      "message": "Seitenspezifische Handlungs-Quellenvariable wird erstellt …"
+   },
+   "gtm_publish_progress_creating_server_tag": {
+      "message": "Serverseitiges Tag wird erstellt …"
+   },
+   "gtm_publish_progress_creating_server_trigger": {
+      "message": "Serverseitiger Trigger wird erstellt …"
+   },
+   "gtm_publish_progress_creating_web_tags": {
+      "message": "Web-Tags werden erstellt …"
+   },
+   "gtm_publish_progress_creating_web_tags_web_only": {
+      "message": "Web-Tags werden erstellt …"
+   },
+   "gtm_publish_progress_creating_web_triggers": {
+      "message": "Web-Trigger werden erstellt …"
+   },
+   "gtm_publish_progress_enabling_builtin_variables": {
+      "message": "Integrierte Variablen werden aktiviert …"
+   },
+   "gtm_publish_progress_getting_web_workspace": {
+      "message": "Web-Workspace wird abgerufen …"
+   },
+   "gtm_publish_progress_getting_workspaces": {
+      "message": "Workspaces werden abgerufen …"
+   },
+   "gtm_publish_progress_importing_web_pixel_template": {
+      "message": "Web-Pixel-Vorlage wird importiert …"
+   },
+   "gtm_publish_progress_pixel_template_complete": {
+      "message": "Veröffentlichung der Pixel-Vorlage abgeschlossen."
+   },
+   "gtm_publish_progress_publishing_server_container": {
+      "message": "Server-Container wird veröffentlicht …"
+   },
+   "gtm_publish_progress_publishing_web_container": {
+      "message": "Web-Container wird veröffentlicht …"
+   },
+   "gtm_publish_progress_setting_up_server_template": {
+      "message": "Serverseitige Vorlage wird eingerichtet …"
+   },
+   "gtm_publish_progress_web_only_complete": {
+      "message": "Veröffentlichung nur für Web abgeschlossen."
+   },
+   "gtm_publish_published_button": {
+      "message": "Veröffentlicht"
+   },
+   "gtm_publish_publishing_button": {
+      "message": "Wird veröffentlicht …"
+   },
+   "gtm_publish_server_container_no_url_notice": {
+      "message": "Der Server-Container wird erstellt, aber serverseitiges Tagging wird erst veröffentlicht, wenn eine Tagging-Server-URL verfügbar ist."
+   },
+   "gtm_publish_success_message": {
+      "message": "Tags wurden erfolgreich veröffentlicht!"
+   },
+   "gtm_publish_unsupported_draft_asset": {
+      "message": "Das Erstellen von Entwurfen für $1 während der Veröffentlichung wird noch nicht unterstützt"
+   },
+   "gtm_publish_web_only_notice": {
+      "message": "Kein Server-Container ausgewählt. Es wird eine reine Web-Konfiguration veröffentlicht. Du kannst später einen Server-Container hinzufügen und veröffentlichen."
+   },
+   "gtm_reauthenticate": {
+      "message": "Erneut authentifizieren"
+   },
+   "gtm_review_setup_and_publish": {
+      "message": "Überprüfe deine Konfiguration und veröffentliche sie"
+   },
+   "gtm_setup_authenticate_button": {
+      "message": "Konten authentifizieren und abrufen"
+   },
+   "gtm_setup_button": {
+      "message": "Konfiguration"
+   },
+   "gtm_setup_complete_finish_button": {
+      "message": "Fertigstellen"
+   },
+   "gtm_setup_complete_manual_setup_link": {
+      "message": "Events manuell einrichten"
+   },
+   "gtm_setup_header_title": {
+      "message": "Deine Daten sicher verknüpfen"
+   },
+   "gtm_setup_prototype_entrypoint": {
+      "message": "GTM-Konfiguration (Prototyp)"
+   },
+   "gtm_setup_required_message": {
+      "message": "Du musst einen Web-Container im Google Tag Manager einrichten, um fortzufahren"
+   },
+   "gtm_setup_required_primary_cta": {
+      "message": "Zum Google Tag Manager"
+   },
+   "gtm_setup_required_secondary_cta": {
+      "message": "Erneut versuchen"
+   },
+   "gtm_setup_settings": {
+      "message": "Konfigurationseinstellungen"
+   },
+   "gtm_setup_summary_description": {
+      "message": "Ermöglicht die nahtlose Bereitstellung und Verwaltung von Tags sowie effizientes Event-Tracking ohne Code für bessere Anzeigenergebnisse."
+   },
+   "gtm_setup_warning_loading_label": {
+      "message": "Wird geladen …"
+   },
+   "gtm_web_container_label": {
+      "message": "Web-Container"
+   },
+   "gtm_web_container_placeholder": {
+      "message": "Wähle einen Web-Container aus"
+   },
+   "guidanceEventsAffectedBadge": {
+      "message": "$1 % der Events betroffen"
+   },
+   "guidanceMoreIssuesPlural": {
+      "message": "$1 weitere Probleme"
+   },
+   "guidanceMoreIssuesSingular": {
+      "message": "$1 weiteres Problem"
+   },
+   "guidanceViewAllButton": {
+      "message": "Alle ansehen"
+   },
+   "guidanceViewButton": {
+      "message": "Ansehen"
+   },
+   "highlightTooltipChooseAccount": {
+      "message": "Wähle ein Konto für die Anmeldung aus"
+   },
+   "highlightTooltipClickToContinue": {
+      "message": "Klicke hier, um fortzufahren"
+   },
+   "highlightTooltipSelectAll": {
+      "message": "Alle auswählen"
+   },
+   "idLabel": {
+      "message": "ID: $1"
+   },
+   "islandActionFailedMessage": {
+      "message": "Bitte schließe die Handlung manuell ab, um fortzufahren"
+   },
+   "islandActionRequiredMessage": {
+      "message": "Bitte schließe die Handlung ab, um fortzufahren"
+   },
+   "islandContinueFailed": {
+      "message": "Fortfahren nicht möglich. Öffne das Seitenleistenmenü und versuche es noch einmal."
+   },
+   "islandCurrentMilestoneLabel": {
+      "message": "Aktueller Schritt"
+   },
+   "islandExpandAction": {
+      "message": "Automatisierungsstatus einblenden"
+   },
+   "islandFBEConfirmBusinessAssetsMessage": {
+      "message": "Bestätige deine Unternehmens-ID, deinen Katalog und dein Pixel und akzeptiere die Berechtigungen im Pop-up-Fenster, um die Installation abzuschließen."
+   },
+   "islandMinimizeAction": {
+      "message": "Minimieren"
+   },
+   "islandPauseFailed": {
+      "message": "Anhalten nicht möglich. Öffne das Seitenleistenmenü und versuche es noch einmal."
+   },
+   "learnAboutManualAdvancedMatching": {
+      "message": "Weitere Infos zum manuellen erweiterten Abgleich"
+   },
+   "learnAboutValueAndCurrencyParameters": {
+      "message": "Wert und Währung im Meta-Pixel festlegen"
+   },
+   "learnHowToSetupAdvancedMatchingManually": {
+      "message": "Weitere Infos zur manuellen Einrichtung des erweiterten Abgleichs"
+   },
+   "learnMoreLink": {
+      "message": "Mehr dazu"
+   },
+   "loadingText": {
+      "message": "Wird geladen …"
+   },
+   "madaConnectorUnavailableError": {
+      "message": "Das ausgewählte CRM ist in $1 nicht verfügbar. Kehre zur CRM-Konfiguration zurück und versuche es noch einmal."
+   },
+   "madaImportDisclosureBody": {
+      "message": "Dieses Formular enthält Kundeninformationen wie E-Mail-Adresse und Telefonnummer. Personenbezogene Informationen wie E-Mail-Adresse und Telefonnummer werden gehasht, wenn sie in Metas Systeme eingespeist und für den Abgleich deiner Leads verwendet werden."
+   },
+   "madaInstallProviderTitle": {
+      "message": "Plugin $1 installieren"
+   },
+   "madaRecipeTitle": {
+      "message": "Status-Updates zu CRM-Leads mit Meta verknüpfen"
+   },
+   "madaReturnError": {
+      "message": "Konnte nicht zur CRM-Konfiguration zurückkehren. Versuche es noch einmal."
+   },
+   "madaReturnToCRMSetup": {
+      "message": "Zurück zur CRM-Konfiguration"
+   },
+   "madaReturnToEventsManager": {
+      "message": "Zum Events Manager zurückkehren"
+   },
+   "madaReturnToEventsManagerError": {
+      "message": "Konnte nicht zum Events Manager zurückkehren. Versuche es noch einmal."
+   },
+   "madaSetUpProviderTitle": {
+      "message": "$1-Plugin wird eingerichtet"
+   },
+   "madaSetupCompleteBody": {
+      "message": "Kehre nun zum Events Manager zurück, um diese Tabelle mit Meta zu verknüpfen."
+   },
+   "madaSetupCompleteTitle": {
+      "message": "CRM-Daten wurden in $1 importiert"
+   },
+   "madaStartingSetup": {
+      "message": "Konfiguration wird gestartet …"
+   },
+   "madaSyncLeadsTitle": {
+      "message": "CRM-Leads synchronisieren"
+   },
+   "mamStepExampleLabel": {
+      "message": "Beispiel: $1"
+   },
+   "missingEventsActiveSessionTooltip": {
+      "message": "Event-Einrichtung wird bereits durchgeführt"
+   },
+   "missingEventsTab": {
+      "message": "Fehlende Events"
+   },
+   "missingEventsTabSwitchTooltip": {
+      "message": "Bitte wechsle zu dem Tab zurück, in dem du die Event-Einrichtung gestartet hast"
+   },
+   "moreInformationHeader": {
+      "message": "Weitere Informationen"
+   },
+   "moreLabel": {
+      "message": "+ 1$ weitere"
+   },
+   "nextStepsHeader": {
+      "message": "Nächste Schritte"
+   },
+   "noEventsOnThisPageMessage": {
+      "message": "Es sind keine Events auf dieser Seite vorhanden. Klicke auf „Alle Events anzeigen“, um Events von anderen Seiten zu sehen."
+   },
+   "noPixelEventsDisclaimer": {
+      "message": "Es werden keine Pixel-Events getrackt und an Meta gesendet."
+   },
+   "noPixelEventsInfoButtonLabel": {
+      "message": "Warum keine Pixel-Events getrackt werden"
+   },
+   "noPixelEventsTooltipDescription": {
+      "message": "Aufgrund deiner aktuellen Browser-Einstellungen werden keine Event-Daten an diese Erweiterung oder an Meta gesendet, selbst wenn es auf deiner Website Aktivitäten gab."
+   },
+   "noPixelEventsTooltipEventsManagerLink": {
+      "message": "Events Manager"
+   },
+   "noPixelEventsTooltipFooter": {
+      "message": "Den aktuellen Status deiner Events und Datensätze kannst du dir hier ansehen:"
+   },
+   "noPixelEventsTooltipReasonCookies": {
+      "message": "Cookies wurden für diese Webseite abgelehnt"
+   },
+   "noPixelEventsTooltipReasonJavaScript": {
+      "message": "Javascript ist in deinem Browser deaktiviert"
+   },
+   "noPixelEventsTooltipReasonPermissions": {
+      "message": "Es wurden keine Berechtigungen erteilt"
+   },
+   "noPixelEventsTooltipReasonsHeader": {
+      "message": "Typische Gründe:"
+   },
+   "noPixelsFoundCardHeader": {
+      "message": "Keine Pixel auf dieser Seite gefunden"
+   },
+   "onThisPageHeader": {
+      "message": "Auf dieser Seite"
+   },
+   "optionalLabel": {
+      "message": "· Optional"
+   },
+   "overlayActionCompletedTitle": {
+      "message": "Handlung abgeschlossen"
+   },
+   "overlayCloseButton": {
+      "message": "Schließen"
+   },
+   "overlayDatasetCountPlural": {
+      "message": "Mehrere Datensätze"
+   },
+   "overlayDatasetCountSingular": {
+      "message": "1 Datensatz"
+   },
+   "overlayDescriptionBusiness": {
+      "message": "Wir haben eine Optimierung für aktuelle und zukünftige Datensätze in deinem Unternehmen gefunden:"
+   },
+   "overlayDescriptionPluralActions": {
+      "message": "Maßnahmen für 1 $, die du ergreifen kannst"
+   },
+   "overlayDescriptionPluralPixelsPluralActions": {
+      "message": "Auf dieser Seite gibt es $1 Pixel und $2 Aktionen, die du durchführen kannst."
+   },
+   "overlayDescriptionPluralPixelsSingularAction": {
+      "message": "Auf dieser Seite gibt es $1 Pixel und 1 Aktion, die du durchführen kannst."
+   },
+   "overlayDescriptionSingularAction": {
+      "message": "Wir haben eine Optimierung für dich gefunden:"
+   },
+   "overlayDescriptionSingularPixelPluralActions": {
+      "message": "Auf dieser Seite gibt es 1 Pixel und $1 Aktionen, die du durchführen kannst."
+   },
+   "overlayDescriptionSingularPixelSingularAction": {
+      "message": "Auf dieser Seite gibt es 1 Pixel und 1 Aktion, die du durchführen kannst."
+   },
+   "overlayFreeCapigEnabledLabel": {
+      "message": "Aktiviert"
+   },
+   "overlayGoBackButton": {
+      "message": "Zurück"
+   },
+   "overlayGreetingAfternoon": {
+      "message": "Guten Tag, $1"
+   },
+   "overlayGreetingEvening": {
+      "message": "Guten Abend, $1"
+   },
+   "overlayGreetingMorning": {
+      "message": "Guten Morgen, $1"
+   },
+   "overlayGtmSetupForMeCta": {
+      "message": "Für mich einrichten"
+   },
+   "overlayNotificationSettingsButton": {
+      "message": "Benachrichtigungseinstellungen"
+   },
+   "overlayNotificationSettingsDescription": {
+      "message": "Wähle aus, wie du über deine Konfiguration benachrichtigt werden möchtest. Du kannst das jederzeit im Seitenbereich ändern, indem du auf das Glockensymbol klickst."
+   },
+   "overlayNotificationSettingsTitle": {
+      "message": "Benachrichtigungseinstellungen"
+   },
+   "overlayNotificationsToggleDescription": {
+      "message": "Zeige Benachrichtigungen auf Seiten mit deinen Pixeln an"
+   },
+   "overlayNotificationsToggleLabel": {
+      "message": "Benachrichtigungen"
+   },
+   "overlayTitle": {
+      "message": "Meta Anzeigedaten-Ratgeber"
+   },
+   "overlayTitleRenameString": {
+      "message": "Meta Anzeigedaten-Ratgeber"
+   },
+   "overlayToggleDescription": {
+      "message": "Zeige beim Browsen Handlungen basierend auf deinem Kontext und deinem Pixel-Status an."
+   },
+   "overlayToggleOff": {
+      "message": "Kontextbezogene Benachrichtigungen sind deaktiviert"
+   },
+   "overlayToggleOn": {
+      "message": "Kontextbezogene Benachrichtigungen sind aktiviert"
+   },
+   "overlayViewAllButton": {
+      "message": "Alle ansehen"
+   },
+   "overlayViewDatasetButton": {
+      "message": "Datensatz ansehen"
+   },
+   "overlayViewDatasetsButton": {
+      "message": "Datensätze ansehen"
+   },
+   "pageIssueHeaderPlural": {
+      "message": "$1 Warnungen auf dieser Seite gefunden"
+   },
+   "pageIssueHeaderSingular": {
+      "message": "Warnung auf dieser Seite gefunden"
+   },
+   "pinExtensionBannerDescription": {
+      "message": "Fixiere den Meta Anzeigedaten-Ratgeber, um schnell darauf zugreifen zu können."
+   },
+   "pixelBackButton": {
+      "message": "Zurück"
+   },
+   "pixelCopyIdTitle": {
+      "message": "Datensatz-ID kopieren"
+   },
+   "pixelCopyIdTooltip": {
+      "message": "Datensatz-ID kopieren"
+   },
+   "pixelCustomConversionBadge": {
+      "message": "Selbstdefinierte Conversion"
+   },
+   "pixelErrorCommonStep1": {
+      "message": "Öffne den Code deiner Website."
+   },
+   "pixelErrorConflictingVersionsCardTitle": {
+      "message": "Entferne veraltete oder in Konflikt stehende Pixel"
+   },
+   "pixelErrorConflictingVersionsExample": {
+      "message": "Beispiel: n.version='2.0'"
+   },
+   "pixelErrorConflictingVersionsMessage": {
+      "message": "Entferne veraltete oder in Konflikt stehende Pixel"
+   },
+   "pixelErrorConflictingVersionsRecommendation": {
+      "message": "Auf dieser Seite wurden mehrere Pixel erkannt, deren Versionen miteinander in Konflikt stehen. Verwende nur eine Version des Meta-Pixels."
+   },
+   "pixelErrorConflictingVersionsStep2": {
+      "message": "Suche nach **n.version='** im Basiscode deiner Pixel-Installation"
+   },
+   "pixelErrorConflictingVersionsStep3": {
+      "message": "Stelle sicher, dass alle Pixel die gleiche Version verwenden"
+   },
+   "pixelErrorDuplicatePixelIdCardTitle": {
+      "message": "Doppelte Datensatz-ID entfernen"
+   },
+   "pixelErrorDuplicatePixelIdMessage": {
+      "message": "Doppelte Datensatz-ID entfernen"
+   },
+   "pixelErrorDuplicatePixelIdRecommendation": {
+      "message": "Eine Datensatz-ID ist doppelt vorhanden: $1. Jedes Pixel sollte nur einmal pro Seite initialisiert werden, um doppelte Daten zu vermeiden."
+   },
+   "pixelErrorDuplicatePixelIdStep2": {
+      "message": "Suche nach **fbq('init', $1)** im Basiscode deiner Pixel-Installation"
+   },
+   "pixelErrorDuplicatePixelIdStep3": {
+      "message": "Entferne das Duplikat **fbq('init', $1)**"
+   },
+   "pixelErrorFbqNoMethodNameCardTitle": {
+      "message": "Fehlender Methodenname in fbq()-Aufruf"
+   },
+   "pixelErrorFbqNoMethodNameExample": {
+      "message": "Beispiel: fbq('track', 'PageView')"
+   },
+   "pixelErrorFbqNoMethodNameMessage": {
+      "message": "Gib ein Argument für fbq{} an"
+   },
+   "pixelErrorFbqNoMethodNameRecommendation": {
+      "message": "Gib bei einem fbq()-Aufruf einen Methodennamen an. Beispiel: fbq('track', 'AddToCart')."
+   },
+   "pixelErrorFbqNoMethodNameStep2": {
+      "message": "Suche nach dem fbq()-Aufruf, dem ein Methodenname fehlt."
+   },
+   "pixelErrorFbqNoMethodNameStep3": {
+      "message": "Füge einen gültigen Methodennamen wie „track“ oder „init“ als erstes Argument hinzu."
+   },
+   "pixelErrorInvalidConsentActionCardTitle": {
+      "message": "Sende eine gültige Einwilligungsaktion"
+   },
+   "pixelErrorInvalidConsentActionMessage": {
+      "message": "Sende eine gültige Einwilligungsaktion"
+   },
+   "pixelErrorInvalidConsentActionRecommendation": {
+      "message": "„fbq('$1', ...);“ ist keine gültige fbq('consent', ...)-Handlung. Gültige Einwilligungshandlungen sind „grant“ und „revoke“. Überprüfe die Implementierung deiner Einwilligungsverwaltung."
+   },
+   "pixelErrorInvalidConsentActionStep2": {
+      "message": "Suche nach **fbq('$1', ...)**"
+   },
+   "pixelErrorInvalidConsentActionStep3": {
+      "message": "Aktualisiere den Methodennamen auf **revoke** oder **grant**"
+   },
+   "pixelErrorInvalidEventIdFormatCardTitle": {
+      "message": "Füge einen String-Wert für eventID hinzu"
+   },
+   "pixelErrorInvalidEventIdFormatMessage": {
+      "message": "Füge einen String-Wert für eventID hinzu"
+   },
+   "pixelErrorInvalidEventIdFormatRecommendation": {
+      "message": "Falscher „eventID“-Typ für Datensatz-ID: $1 für Event „'$2'“. Der „eventID“-Parameter muss eine Zeichenfolge sein. Beispiel: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})."
+   },
+   "pixelErrorInvalidEventIdFormatRecommendationGeneric": {
+      "message": "Falscher „eventID“-Typ für Datensatz-ID: $1. Der „eventID“-Parameter muss eine Zeichenfolge sein. Beispiel: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})."
+   },
+   "pixelErrorInvalidEventIdFormatStep2": {
+      "message": "Suche nach **fbq('track', '$1', ..., {eventID: ...})** und überprüfe, ob „eventID“ eine Zeichenfolge ist"
+   },
+   "pixelErrorInvalidEventIdFormatStep2Generic": {
+      "message": "Suche nach **fbq('track', ..., {eventID: ...})** und überprüfe, ob „eventID“ eine Zeichenfolge ist"
+   },
+   "pixelErrorInvalidEventIdFormatStep3": {
+      "message": "Konvertiere den eventID-Wert in eine Zeichenfolge"
+   },
+   "pixelErrorInvalidFbqMethodCardTitle": {
+      "message": "Ungültige Methode in fbq()-Aufruf"
+   },
+   "pixelErrorInvalidFbqMethodExample": {
+      "message": "Gültige Methoden: 'init', 'track', 'trackCustom', 'trackSingle', 'trackSingleCustom'"
+   },
+   "pixelErrorInvalidFbqMethodMessage": {
+      "message": "Verwende gültige fbq-Befehle"
+   },
+   "pixelErrorInvalidFbqMethodParameterCardTitle": {
+      "message": "Aktualisiere das Parameterformat"
+   },
+   "pixelErrorInvalidFbqMethodParameterExample": {
+      "message": "Beispiel: fbq('init', '123456789', {em: 'user@example.com', ph: '1234567890'}); // user_data muss ein Objekt sein"
+   },
+   "pixelErrorInvalidFbqMethodParameterMessage": {
+      "message": "Passe die Parameter an das erwartete Format an"
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendation": {
+      "message": "Der Aufruf von „fbq('$1', $2);“ mit dem Parameter „$3“ enthält einen ungültigen Wert „$4“."
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendationSimple": {
+      "message": "Ungültiger Parameter für fbq()-Methode."
+   },
+   "pixelErrorInvalidFbqMethodParameterStep2": {
+      "message": "Suche nach **fbq('$1', $2);**"
+   },
+   "pixelErrorInvalidFbqMethodParameterStep3": {
+      "message": "Ändere **$1** in einen gültigen Parameternamen"
+   },
+   "pixelErrorInvalidFbqMethodRecommendation": {
+      "message": "„fbq('$1', ...);“ ist kein gültiger fbq-Befehl. Verwende gültige fbq-Methoden wie „init“, „track“, „trackCustom“."
+   },
+   "pixelErrorInvalidFbqMethodStep2": {
+      "message": "Suche nach dem fbq()-Aufruf mit der ungültigen Methode „$1“."
+   },
+   "pixelErrorInvalidFbqMethodStep3": {
+      "message": "Ersetze sie durch einen gültigen Methodennamen wie „track“, „init“ oder „trackCustom“."
+   },
+   "pixelErrorInvalidJsonLdCardTitle": {
+      "message": "Aktualisiere das JSON-LD-Format"
+   },
+   "pixelErrorInvalidJsonLdMessage": {
+      "message": "Stelle sicher, dass JSON-LD richtig und gültig formatiert ist"
+   },
+   "pixelErrorInvalidJsonLdRecommendation": {
+      "message": "JSON-LD-Tag kann nicht verarbeitet werden. Fehlerhaftes JSON gefunden: „$1“. Stelle vor dem Senden an das Pixel sicher, dass das JSON-LD-Markup richtig formatiert und gültig ist."
+   },
+   "pixelErrorInvalidJsonLdStep2": {
+      "message": "Suche nach **$1**"
+   },
+   "pixelErrorInvalidJsonLdStep3": {
+      "message": "Stelle sicher, dass korrektes und gültiges JSON-Format verwendet wird"
+   },
+   "pixelErrorInvalidParamCardTitle": {
+      "message": "Aktualisiere den ungültigen Parameter für dein Event"
+   },
+   "pixelErrorInvalidParamExample": {
+      "message": "Beispiel: fbq('track', 'Purchase', {currency: 'USD', value: 30.00})"
+   },
+   "pixelErrorInvalidParamFormatCardTitle": {
+      "message": "Aktualisiere dein Parameterformat"
+   },
+   "pixelErrorInvalidParamFormatExample": {
+      "message": "Gängige Parameter: value, currency, content_ids, content_type etc. Die vollständige Liste findest du im Wiki: https://developers.facebook.com/docs/meta-pixel/reference/"
+   },
+   "pixelErrorInvalidParamFormatMessage": {
+      "message": "Aktualisiere dein Parameterformat"
+   },
+   "pixelErrorInvalidParamFormatRecommendation": {
+      "message": "Ungültiges Parameterformat für $1."
+   },
+   "pixelErrorInvalidParamFormatStep2": {
+      "message": "Suche nach **$1**"
+   },
+   "pixelErrorInvalidParamMessage": {
+      "message": "Entferne oder aktualisiere den ungültigen Parameter für dein Event"
+   },
+   "pixelErrorInvalidParamRecommendation": {
+      "message": "Parameter „$1“ ist für Event „$2“ ungültig."
+   },
+   "pixelErrorInvalidParamStep2": {
+      "message": "Suche nach **fbq('track', $1, ...)**"
+   },
+   "pixelErrorInvalidParamStep3": {
+      "message": "Entferne oder aktualisiere $1"
+   },
+   "pixelErrorInvalidPixelIdCardTitle": {
+      "message": "Gültige Datensatz-ID hinzufügen"
+   },
+   "pixelErrorInvalidPixelIdMessage": {
+      "message": "Gültige Datensatz-ID hinzufügen"
+   },
+   "pixelErrorInvalidPixelIdRecommendation": {
+      "message": "Deine Datensatz-ID $1 ist ungültig. Überprüfe im Meta Events Manager, ob die ID korrekt ist, und aktualisiere deinen Pixel-Code."
+   },
+   "pixelErrorInvalidPixelIdStep2": {
+      "message": "Suche nach **fbq('init', $1)** im Basiscode deiner Pixel-Installation"
+   },
+   "pixelErrorInvalidPixelIdStep3": {
+      "message": "Ersetze „$1“ mit einer gültigen ID, die im Meta Events Manager zu finden ist"
+   },
+   "pixelErrorMultiplePixelsCardTitle": {
+      "message": "Konsolidiere auf ein einziges Meta-Pixel"
+   },
+   "pixelErrorMultiplePixelsMessage": {
+      "message": "Konsolidiere auf ein einziges Meta-Pixel"
+   },
+   "pixelErrorMultiplePixelsRecommendation": {
+      "message": "Auf dieser Seite wurden mehrere Pixel erkannt. Mehrere Pixel können auf Konfigurationsprobleme hinweisen und ein nahtloses Event-Tracking verhindern."
+   },
+   "pixelErrorMultiplePixelsStep2": {
+      "message": "Suche nach **fbq('init', ...)** im Basiscode deiner Pixel-Installation"
+   },
+   "pixelErrorMultiplePixelsStep3": {
+      "message": "Entferne alle bis auf ein Pixel und aktualisiere deine Kampagnen, wenn ein Pixel doppelt verwendet wird"
+   },
+   "pixelErrorNegativeEventParamCardTitle": {
+      "message": "Füge 1 $ einen positiven Wert hinzu"
+   },
+   "pixelErrorNegativeEventParamMessage": {
+      "message": "Überprüfe deine Event-Daten zu „$1“"
+   },
+   "pixelErrorNegativeEventParamRecommendation": {
+      "message": "Der Parameter „$1“ für das Event „$2“ ist negativ. Event-Parameter wie Wert, Menge etc. sollten nicht negativ sein."
+   },
+   "pixelErrorNegativeEventParamStep2": {
+      "message": "Suche nach **fbq('track', $1)**"
+   },
+   "pixelErrorNegativeEventParamStep3": {
+      "message": "Ändere den Wert in eine positive Zahl"
+   },
+   "pixelErrorNoEventIdCardTitle": {
+      "message": "Füge Event-IDs hinzu"
+   },
+   "pixelErrorNoEventIdMessage": {
+      "message": "Gib eine Event-ID für Tracking und Deduplizierung an"
+   },
+   "pixelErrorNoEventIdRecommendation": {
+      "message": "Die „eventID“ des 4. Parameters für die Datensatz-ID $1 ist null oder leer. Gib eine Event-ID an. Beispiel: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})."
+   },
+   "pixelErrorNoEventIdStep2": {
+      "message": "Suche nach **fbq('track', ..., ..., ..., {})** und suche nach Stellen, an denen der 4. Parameter oder „eventID“ leer ist"
+   },
+   "pixelErrorNoEventIdStep3": {
+      "message": "Gib die Event-ID an oder entferne den vierten Parameter"
+   },
+   "pixelErrorNoEventNameCardTitle": {
+      "message": "Gib einen Namen für das Event an"
+   },
+   "pixelErrorNoEventNameExample": {
+      "message": "Beispiel: fbq('track', 'AddToCart')"
+   },
+   "pixelErrorNoEventNameMessage": {
+      "message": "Füge einen Event-Namen hinzu, um dein Event zu tracken"
+   },
+   "pixelErrorNoEventNameRecommendation": {
+      "message": "Fehlender Event-Name. Tracking-Events müssen mit einem Event-Namen fbq(\"track\", eventName) protokolliert werden. Beispiel: fbq('track', 'AddToCart')."
+   },
+   "pixelErrorNoEventNameStep2": {
+      "message": "Suche nach **fbq('track', '', ...)** oder **fbq('track', ' ', ...)**"
+   },
+   "pixelErrorNoEventNameStep3": {
+      "message": "Füge den Event-Namen hinzu"
+   },
+   "pixelErrorNonstandardEventCardTitle": {
+      "message": "Aktualisiere dein Nicht-Standard-Event"
+   },
+   "pixelErrorNonstandardEventMessage": {
+      "message": "Sende dein Nicht-Standard-Event mit „trackCustom“"
+   },
+   "pixelErrorNonstandardEventRecommendation": {
+      "message": "Du sendest ein Nicht-Standard-Event „$1“. Sende diese Events mit trackCustom. Rufe stattdessen fbq('trackCustom', ...) auf."
+   },
+   "pixelErrorNonstandardEventStep2": {
+      "message": "Suche nach **fbq('track', $1)**"
+   },
+   "pixelErrorNonstandardEventStep3": {
+      "message": "Ersetze durch **fbq('trackCustom', $1)**"
+   },
+   "pixelErrorPiiInvalidTypeCardTitle": {
+      "message": "Entferne ungültige Kundeninformationen"
+   },
+   "pixelErrorPiiInvalidTypeExample": {
+      "message": "Beispiel: **em**, **ph**, **fn**, **ln**, **db**, **ge**, **ct**, **zp**, **external_id** etc"
+   },
+   "pixelErrorPiiInvalidTypeMessage": {
+      "message": "Entferne ungültige Kundeninformationen"
+   },
+   "pixelErrorPiiInvalidTypeRecommendation": {
+      "message": "Für „$2“ wurde eine ungültige Angabe festgelegt ($1). Diese Daten werden nicht mit den Events für dieses Pixel gesendet."
+   },
+   "pixelErrorPiiInvalidTypeStep2": {
+      "message": "Suche nach **fbq('init', $1, {$2:...})**"
+   },
+   "pixelErrorPiiInvalidTypeStep3": {
+      "message": "Aktualisiere **$1** oder ersetze die Angabe durch gültige Informationen"
+   },
+   "pixelErrorPiiUnhashedPiiCardTitle": {
+      "message": "Sende E-Mails mit dem richtigen Schlüsselfeld"
+   },
+   "pixelErrorPiiUnhashedPiiMessage": {
+      "message": "Sende E-Mails mit dem richtigen Schlüsselfeld"
+   },
+   "pixelErrorPiiUnhashedPiiRecommendation": {
+      "message": "Der Wert für den Schlüssel „$1“ scheint personenbezogene Informationen zu enthalten. Diese Daten werden nicht mit Events für dieses Pixel gesendet. Es wird empfohlen, fbq('init', 'PIXEL_ID', {em: 'email@email.com', ...}) aufzurufen."
+   },
+   "pixelErrorPiiUnhashedPiiStep2": {
+      "message": "Suche nach **$1** und überprüfe, ob ein Wert auf eine E-Mail-Adresse festgelegt ist"
+   },
+   "pixelErrorPiiUnhashedPiiStep3": {
+      "message": "Aktualisiere **$1** auf **em**"
+   },
+   "pixelErrorRequiredParamMissingCardTitle": {
+      "message": "Füge fehlenden Parameter hinzu"
+   },
+   "pixelErrorRequiredParamMissingMessage": {
+      "message": "Füge deinem Event den fehlenden erforderlichen Parameter hinzu"
+   },
+   "pixelErrorRequiredParamMissingRecommendation": {
+      "message": "Der erforderliche Parameter „$1“ fehlt für das Event „$2“."
+   },
+   "pixelErrorRequiredParamMissingStep2": {
+      "message": "Suche nach **fbq('track', $1, ...)**"
+   },
+   "pixelErrorRequiredParamMissingStep3": {
+      "message": "Füge fehlenden Parameter hinzu"
+   },
+   "pixelErrorRestrictedEventCardTitle": {
+      "message": "Überprüfe blockierte Events"
+   },
+   "pixelErrorRestrictedEventMessage": {
+      "message": "Überprüfe im Events Manager blockierte Events"
+   },
+   "pixelErrorRestrictedEventRecommendation": {
+      "message": "Du versuchst, ein eingeschränktes Event zu senden. Das Event wurde unterdrückt."
+   },
+   "pixelErrorRestrictedEventStep1": {
+      "message": "Öffne den Tab „Einstellungen“ deines Datensatzes im Events Manager"
+   },
+   "pixelErrorRestrictedEventStep2": {
+      "message": "Öffne den Abschnitt „Traffic-Berechtigungen“ > „Websites“"
+   },
+   "pixelErrorRestrictedEventStep3": {
+      "message": "Überprüfe und aktualisiere blockierte Events oder sende keine blockierten Events mehr von deiner Website"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelCardTitle": {
+      "message": "Initialisiere dein Pixel"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelMessage": {
+      "message": "Initialisiere das Pixel, bevor du Metadaten festlegst"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendation": {
+      "message": "Es wird versucht, das Argument „$1“ für die nicht initialisierte Datensatz-ID $2 festzulegen. Initialisiere das Pixel, bevor du Metadaten festlegst. Rufe dazu zunächst fbq('init', '$3') auf."
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendationSimple": {
+      "message": "Versuche, für nicht initialisiertes Pixel Metadaten festzulegen."
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep2": {
+      "message": "Suche nach **fbq()**"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep3": {
+      "message": "Rufe zunächst **fbq('init', 'PIXEL_ID')** auf"
+   },
+   "pixelErrorSiteCodelessOptOutCardTitle": {
+      "message": "Aktiviere die Event-Einrichtung ohne Code"
+   },
+   "pixelErrorSiteCodelessOptOutMessage": {
+      "message": "Aktiviere das codefreie Einrichten von Events oder verwende die manuelle Pixel-Integration"
+   },
+   "pixelErrorSiteCodelessOptOutRecommendation": {
+      "message": "Für die Website wurde die Funktion deaktiviert. Die Codeless-Events-Oberfläche für das Pixel kann daher nicht geöffnet werden. Datensatz-ID: $1."
+   },
+   "pixelErrorSiteCodelessOptOutStep2": {
+      "message": "Suche nach **fbq('set', 'codeless', 'false', $1)**"
+   },
+   "pixelErrorSiteCodelessOptOutStep3": {
+      "message": "Entferne diese Zeile, um die Option wieder zu aktivieren, oder aktiviere sie explizit mit **fbq('set', 'codeless', 'true', $1);"
+   },
+   "pixelErrorUnableLoadFbqCardTitle": {
+      "message": "Entferne Werbeblocker"
+   },
+   "pixelErrorUnableLoadFbqMessage": {
+      "message": "Überprüfe deine Netzwerkverbindung und die Browserkonsole"
+   },
+   "pixelErrorUnableLoadFbqRecommendation": {
+      "message": "Es konnte kein fbq geladen werden. Möglicherweise verhindern Werbeblocker das Laden des Pixels."
+   },
+   "pixelErrorUnableLoadFbqStep1": {
+      "message": "Überprüfe deine Netzwerkverbindung"
+   },
+   "pixelErrorUnableLoadFbqStep2": {
+      "message": "Stelle sicher, dass Werbeblocker deaktiviert sind"
+   },
+   "pixelErrorUninitializedPixelCardTitle": {
+      "message": "Initialisiere dein Pixel"
+   },
+   "pixelErrorUninitializedPixelMessage": {
+      "message": "Initialisiere dein Pixel"
+   },
+   "pixelErrorUninitializedPixelRecommendation": {
+      "message": "Pixel $1 wurde nicht gefunden. Initialisiere das Pixel mit fbq('init', 'PIXEL_ID'), bevor du andere fbq-Methoden aufrufst."
+   },
+   "pixelErrorUninitializedPixelStep1": {
+      "message": "Rufe den Tab „Übersicht“ im Events Manager auf, um den Basiscode des Meta-Pixels zu kopieren"
+   },
+   "pixelErrorUninitializedPixelStep2": {
+      "message": "Füge den Meta-Pixel-Code zwischen den Tags \u003Chead> und \u003C/head> deiner Webseite ein"
+   },
+   "pixelErrorUnknownErrorMessage": {
+      "message": "Unbekannter Pixel-Fehler aufgetreten"
+   },
+   "pixelErrorUnknownErrorRecommendation": {
+      "message": "Weitere Details zu diesem Fehler findest du in der Browserkonsole."
+   },
+   "pixelErrorUnsupportedMetadataCardTitle": {
+      "message": "Entferne oder aktualisiere nicht unterstützte Metadaten-Felder"
+   },
+   "pixelErrorUnsupportedMetadataMessage": {
+      "message": "Entferne oder aktualisiere nicht unterstützte Metadaten-Felder"
+   },
+   "pixelErrorUnsupportedMetadataRecommendation": {
+      "message": "Nicht unterstütztes Metadaten-Argument: $1. Gültige Metadaten-Argumente sind „agent“, „automaticMatchingConfig“, „codeless“, „trackSingleOnly“, „cbData.oneTrustId“."
+   },
+   "pixelErrorUnsupportedMetadataStep2": {
+      "message": "Suche nach **fbq('set', $1)**"
+   },
+   "pixelErrorUnsupportedMetadataStep3": {
+      "message": "Ersetze dies mit einem gültigen Argument"
+   },
+   "pixelErrorUnverifiedEventCardTitle": {
+      "message": "Verifiziere deine Events"
+   },
+   "pixelErrorUnverifiedEventMessage": {
+      "message": "Überprüfe deine Events im Events Manager"
+   },
+   "pixelErrorUnverifiedEventRecommendation": {
+      "message": "Du versuchst, ein nicht verifiziertes Event zu senden. Das Event wurde blockiert. Weitere Informationen findest du im Events Manager."
+   },
+   "pixelErrorUnverifiedEventStep1": {
+      "message": "Öffne den Tab „Fehlerdiagnose“ deines Datensatzes im Events Manager"
+   },
+   "pixelErrorUnverifiedEventStep2": {
+      "message": "Verifiziere Events"
+   },
+   "pixelErrorUnwantedCustomDataCardTitle": {
+      "message": "Entferne potenzielle Verstöße"
+   },
+   "pixelErrorUnwantedCustomDataExample": {
+      "message": "Beispiel: fbq('track', 'Purchase', {...}) – Entferne die Felder ssn, credit_card, password"
+   },
+   "pixelErrorUnwantedCustomDataMessage": {
+      "message": "Entferne benutzerdefinierte Datenfelder mit potenziellen Verstößen"
+   },
+   "pixelErrorUnwantedCustomDataRecommendation": {
+      "message": "Aufgrund potenzieller Verstöße wurden Parameter aus benutzerdefinierten Daten entfernt. Du kannst dies im Events Manager überprüfen."
+   },
+   "pixelErrorUnwantedCustomDataStep2": {
+      "message": "Entferne Passwörter oder finanzielle Informationen. Weitere Informationen zu Verstößen findest du im Wiki"
+   },
+   "pixelErrorUnwantedEventNameCardTitle": {
+      "message": "Überprüfe Event-Namen"
+   },
+   "pixelErrorUnwantedEventNameExample": {
+      "message": "Beispiel: Falscher Event-Name wie 'CreditCardSubmit', 'PasswordEntered', 'SSNCollected'"
+   },
+   "pixelErrorUnwantedEventNameMessage": {
+      "message": "Stelle sicher, dass dein Event-Name keine unzulässigen Informationen enthält"
+   },
+   "pixelErrorUnwantedEventNameRecommendation": {
+      "message": "Dein Event wurde aufgrund von potenziellen Verstößen blockiert."
+   },
+   "pixelErrorUnwantedEventNameStep2": {
+      "message": "Suche nach **fbq('track', ...)**"
+   },
+   "pixelErrorUnwantedEventNameStep3": {
+      "message": "Überprüfe den Namen deines Events, um sicherzustellen, dass er keine unzulässigen Informationen enthält (z. B. Passwort, SSN, Kreditkarte usw.)"
+   },
+   "pixelErrorUnwantedUrlDataCardTitle": {
+      "message": "Überprüfe potenzielle Verstöße"
+   },
+   "pixelErrorUnwantedUrlDataExample": {
+      "message": "Beispiel:\n❌ Falsche URLs:\nhttps://beispiel.com/checkout?email=nutzer@test.com&ssn=123-45-6789\nhttps://beispiel.com/login?password=gehaim123&credit_card=4111...\n\n✅ Korrekte URLs:\nhttps://beispiel.com/checkout?order_id=12345\nhttps://beispiel.com/login (keine sensiblen Abfrageparameter)"
+   },
+   "pixelErrorUnwantedUrlDataMessage": {
+      "message": "Überprüfe die URL-Daten, um sicherzustellen, dass keine unzulässigen Informationen enthalten sind"
+   },
+   "pixelErrorUnwantedUrlDataRecommendation": {
+      "message": "URL-Abfrageparameter wurden aufgrund von möglichen Verstößen entfernt."
+   },
+   "pixelErrorUnwantedUrlDataStep2": {
+      "message": "Überprüfe deine URLs – sowohl die aktuelle Seite (dl) als auch den Referrer (rl) –, um sicherzustellen, dass keine sensiblen Informationen enthalten sind"
+   },
+   "pixelEventCountPlural": {
+      "message": "$1 Events"
+   },
+   "pixelEventCountSingular": {
+      "message": "$1 Event"
+   },
+   "pixelEventUnnamed": {
+      "message": "Event (unbenannt)"
+   },
+   "pixelHeaderPlural": {
+      "message": "$1 Pixel auf dieser Seite gefunden"
+   },
+   "pixelHeaderSingular": {
+      "message": "Pixel auf dieser Seite gefunden"
+   },
+   "pixelIdLabel": {
+      "message": "ID: $1"
+   },
+   "pixelLoadTime": {
+      "message": "$1 ms"
+   },
+   "pixelMetaPixelTitle": {
+      "message": "Meta-Pixel"
+   },
+   "pixelMissingFiresMessage": {
+      "message": "Auf der aktuellen Seite wurde kein Pixel ausgelöst. Auf anderen Seiten dieser Website wurden jedoch Pixel ausgelöst"
+   },
+   "pixelMissingFiresRecommendation": {
+      "message": "Füge dieser Seite Pixel-Tracking-Events hinzu oder überprüfe, ob vorhandene Pixel korrekt funktionieren"
+   },
+   "pixelNoEventsRecorded": {
+      "message": "Noch keine Events erfasst"
+   },
+   "pixelNotFiringMessage": {
+      "message": "Pixel $1 ist installiert, wurde aber in letzter Zeit nicht ausgelöst"
+   },
+   "pixelStatusActive": {
+      "message": "Aktiv"
+   },
+   "pixelStatusAutomaticallyDetected": {
+      "message": "Automatisch erkannt"
+   },
+   "pixelStatusError": {
+      "message": "Fehler"
+   },
+   "pixelStatusEventNotProcessed": {
+      "message": "Event nicht verarbeitet"
+   },
+   "pixelStatusEventReceived": {
+      "message": "Event empfangen"
+   },
+   "pixelStatusInactive": {
+      "message": "Inaktiv"
+   },
+   "pixelStatusReceived": {
+      "message": "Empfangen"
+   },
+   "pixelStatusSent": {
+      "message": "Event gesendet"
+   },
+   "pixelStatusWarning": {
+      "message": "Warnung"
+   },
+   "pixel_verification_action_needed": {
+      "message": "Handlung erforderlich"
+   },
+   "pixel_verification_browser_check_action_needed": {
+      "message": "Akzeptiere Cookies auf **deiner Website**"
+   },
+   "pixel_verification_browser_check_checking": {
+      "message": "Die Anfrage wird in **deinem Browser** gesucht"
+   },
+   "pixel_verification_browser_check_not_started": {
+      "message": "Suche nach der Anfrage in **deinem Browser**"
+   },
+   "pixel_verification_browser_check_passed": {
+      "message": "Hat die Anfrage in **deinem Browser** gesehen"
+   },
+   "pixel_verification_browser_check_unlock_store": {
+      "message": "Schalte **deinen Store** frei"
+   },
+   "pixel_verification_card_title": {
+      "message": "Deine Konfiguration wird bestätigt"
+   },
+   "pixel_verification_checking_description": {
+      "message": "Dies dauert normalerweise weniger als eine Minute und verifiziert, dass deine Website Events korrekt sendet."
+   },
+   "pixel_verification_checking_status": {
+      "message": "Events werden gesucht"
+   },
+   "pixel_verification_complete_status": {
+      "message": "Abgeschlossen"
+   },
+   "pixel_verification_done_button": {
+      "message": "Fertig"
+   },
+   "pixel_verification_eyebrow_last_step": {
+      "message": "Letzter Schritt"
+   },
+   "pixel_verification_invalid_url_error": {
+      "message": "Gib eine gültige Website-URL ein, die mit http:// oder https:// beginnt."
+   },
+   "pixel_verification_meta_check_action_needed": {
+      "message": "Aktualisiere **deine Website**"
+   },
+   "pixel_verification_meta_check_checking": {
+      "message": "Es wird überprüft, ob **Meta** deine Events empfängt"
+   },
+   "pixel_verification_meta_check_not_started": {
+      "message": "Überprüfe, ob **Meta** deine Events empfängt"
+   },
+   "pixel_verification_meta_check_passed": {
+      "message": "**Meta** hat deine Events erhalten"
+   },
+   "pixel_verification_meta_not_received_fix": {
+      "message": "Meta hat deine Events noch nicht erhalten. Lass deine Website geöffnet, aktualisiere die Seite und versuche es dann noch einmal."
+   },
+   "pixel_verification_missing_url_error": {
+      "message": "Gib deine Website-URL ein."
+   },
+   "pixel_verification_nav_title": {
+      "message": "Verifiziere deine Events"
+   },
+   "pixel_verification_no_events_sent_fix": {
+      "message": "Dein Pixel ist auf der Seite, hat aber keine Events gesendet. Akzeptiere das Cookie-Banner auf deiner Website und versuche es dann noch einmal."
+   },
+   "pixel_verification_open_description": {
+      "message": "Öffne deine Website, damit dein Pixel ausgelöst werden kann. Wir überprüfen, ob Meta das Event empfängt."
+   },
+   "pixel_verification_open_error": {
+      "message": "Wir konnten deine Website nicht öffnen. Überprüfe die URL und versuche es noch einmal."
+   },
+   "pixel_verification_open_title": {
+      "message": "Überprüfen, ob Events eingehen"
+   },
+   "pixel_verification_open_website_button": {
+      "message": "Website öffnen"
+   },
+   "pixel_verification_site_blocked_shopify_password": {
+      "message": "Dein Shop ist passwortgeschützt. Gib das Passwort auf der Shop-Seite ein oder deaktiviere es in Shopify, damit das Pixel geladen werden kann."
+   },
+   "pixel_verification_site_suffix": {
+      "message": "Website"
+   },
+   "pixel_verification_skip_button": {
+      "message": "Vorerst überspringen"
+   },
+   "pixel_verification_try_again_button": {
+      "message": "Erneut versuchen"
+   },
+   "pixel_verification_website_helper_shopify": {
+      "message": "Von deinem Shopify-Store übernommen. Du kannst sie ändern."
+   },
+   "pixel_verification_website_label": {
+      "message": "Website"
+   },
+   "preflightCancel": {
+      "message": "Abbrechen"
+   },
+   "preflightStepReview": {
+      "message": "Überprüfe die Assets, bevor es losgeht"
+   },
+   "recipeAddMoreFields": {
+      "message": "Mehr hinzufügen"
+   },
+   "recipeCancelAutomation": {
+      "message": "Automatisierung abbrechen"
+   },
+   "recipeCompleteActionToContinue": {
+      "message": "Schließe die Handlung ab, um fortzufahren"
+   },
+   "recipeErrorBackButton": {
+      "message": "Zur Startseite"
+   },
+   "recipeErrorMessage": {
+      "message": "Aufgrund eines unerwarteten Problems konnten wir die Automatisierung nicht starten. Bitte überprüfe deine Internetverbindung und versuche es später noch einmal."
+   },
+   "recipeErrorTitle": {
+      "message": "Bitte versuche es später noch einmal."
+   },
+   "recipeFailedStateDescription": {
+      "message": "Beim Abschließen dieser Aktion ist ein Problem aufgetreten. Du musst diese Aktion manuell abschließen, um mit deiner Einrichtung fortzufahren."
+   },
+   "recipeFbeOAuthPopupBlockedBody": {
+      "message": "Dein Browser hat das Verknüpfungsfenster von Meta blockiert. Wähle das Pop-up-Symbol in der Adressleiste aus, erlaube Pop-ups für diese Website und wähle dann „Erneut versuchen“ aus."
+   },
+   "recipeFbeOAuthPopupBlockedRetryButton": {
+      "message": "Erneut versuchen"
+   },
+   "recipeFbeOAuthPopupBlockedTitle": {
+      "message": "Pop-up blockiert"
+   },
+   "recipeFieldIdentifierLabel": {
+      "message": "ID"
+   },
+   "recipeFieldMappingInfoBoxTextLead": {
+      "message": "Bestätige den Namen und die Uhrzeit des Events und wähle mindestens ein ID-Feld aus (Lead-ID empfohlen), um fortzufahren."
+   },
+   "recipeFieldMappingInfoBoxTextOpportunity": {
+      "message": "Bestätige den Namen und die Uhrzeit des Events, um fortzufahren."
+   },
+   "recipeFieldOptionalLabel": {
+      "message": "Optional"
+   },
+   "recipeFieldsDropdownNoResultsFound": {
+      "message": "Keine Ergebnisse gefunden"
+   },
+   "recipeFieldsEventNameTooltipContent": {
+      "message": "Dieser Name wird den Leads in deinem CRM-Funnel zugeordnet. Sende alle Phasen, wenn sie aktualisiert werden."
+   },
+   "recipeFieldsEventNameTooltipExample": {
+      "message": "d. h."
+   },
+   "recipeFieldsEventNameTooltipExample1": {
+      "message": "Raw Lead von Meta"
+   },
+   "recipeFieldsEventNameTooltipExample2": {
+      "message": "Für das Marketing qualifizierter Lead"
+   },
+   "recipeFieldsEventNameTooltipExample3": {
+      "message": "Verkaufs-Opportunity"
+   },
+   "recipeFieldsEventNameTooltipExample4": {
+      "message": "Kunde"
+   },
+   "recipeFieldsEventNameTooltipLearnMore": {
+      "message": "Mehr dazu"
+   },
+   "recipeFieldsEventNameTooltipLearnMoreContinued": {
+      "message": "Infos zur Integration von Conversion-Leads."
+   },
+   "recipeFileABug": {
+      "message": "Fehler melden"
+   },
+   "recipeFileAnotherBug": {
+      "message": "Anderen Fehler melden"
+   },
+   "recipeIntroStartAutomationButton": {
+      "message": "Automatisierung starten"
+   },
+   "recipeMaibaCallerIndicator": {
+      "message": "Zurück zu MAIBA"
+   },
+   "recipeMarkAsComplete": {
+      "message": "Als abgeschlossen markieren"
+   },
+   "recipeMilestoneActionNeededStatus": {
+      "message": "Handlung erforderlich"
+   },
+   "recipeMilestoneCompleteStatus": {
+      "message": "Abgeschlossen"
+   },
+   "recipeMilestoneFailedStatus": {
+      "message": "Fehlgeschlagen"
+   },
+   "recipeMilestoneInProgressStatus": {
+      "message": "In Bearbeitung"
+   },
+   "recipeMilestonePausedStatus": {
+      "message": "Angehalten"
+   },
+   "recipeMilestoneStepFailedSuffix": {
+      "message": "· Schritt fehlgeschlagen"
+   },
+   "recipeOpportunityChoiceNo": {
+      "message": "nein"
+   },
+   "recipeOpportunityChoiceYes": {
+      "message": "ja"
+   },
+   "recipeOpportunityQuestionDropdownLabel": {
+      "message": "Nutzt du Opportunities?"
+   },
+   "recipeOpportunityQuestionInfoText": {
+      "message": "Opportunities synchronisieren den Deal-Status aus Salesforce mit Meta, damit Anzeigen für tatsächliche Umsatzergebnisse statt nur für Leads optimiert werden können."
+   },
+   "recipeOpportunityQuestionLearnMore": {
+      "message": "Mehr dazu"
+   },
+   "recipeOpportunityQuestionNo": {
+      "message": "Nein"
+   },
+   "recipeOpportunityQuestionYes": {
+      "message": "Ja"
+   },
+   "recipePause": {
+      "message": "Anhalten"
+   },
+   "recipeResume": {
+      "message": "Fortsetzen"
+   },
+   "recipeRetry": {
+      "message": "Erneut versuchen"
+   },
+   "recipeReturnToEventsManager": {
+      "message": "Zum Events Manager zurückkehren"
+   },
+   "recipeReturnToMaiba": {
+      "message": "Zurück zu MAIBA"
+   },
+   "recipeReturnToTab": {
+      "message": "Zurück zum Tab"
+   },
+   "recipeReturnToTabPrompt": {
+      "message": "Kehre zu dem Tab zurück, auf dem diese Automatisierung lief, und klicke dann auf „Weiter“."
+   },
+   "recipeStepFailed": {
+      "message": "Fehlgeschlagen"
+   },
+   "recipeStepNumber": {
+      "message": "Schritt $1"
+   },
+   "recipeStepSkipped": {
+      "message": "Übersprungen"
+   },
+   "recipeStepSkippedTooltip": {
+      "message": "Dieser Schritt wurde übersprungen, da er nicht mehr benötigt wird."
+   },
+   "recipeStepUserActionRequired": {
+      "message": "Handlung erforderlich"
+   },
+   "recipeSummaryHeaderTitle": {
+      "message": "Zusammenfassung"
+   },
+   "recipeSwitchToActiveTabHint": {
+      "message": "Klicke, um zum aktiven Tab zu wechseln und so die Automatisierung zu beschleunigen."
+   },
+   "recipeSwitchToTab": {
+      "message": "Zum Tab wechseln"
+   },
+   "recipeThanksForFeedback": {
+      "message": "Danke für dein Feedback"
+   },
+   "recipeVerifying": {
+      "message": "Wird verifiziert …"
+   },
+   "recipeViewInEventsManager": {
+      "message": "Im Events Manager ansehen"
+   },
+   "recipeViewReport": {
+      "message": "Automatisierungsübersicht ansehen"
+   },
+   "recipeWpAdminUrlInfoText": {
+      "message": "Gib deine Storefront- oder WordPress-Admin-URL ein. Wir finden das Admin-Dashboard automatisch."
+   },
+   "recipeWpAdminUrlInputLabel": {
+      "message": "Gib die URL deines WooCommerce-Stores ein"
+   },
+   "recipeWpAdminUrlInvalidError": {
+      "message": "Gib eine gültige Website-URL ein und versuche es noch einmal."
+   },
+   "recipeWpAdminUrlNotWordPressError": {
+      "message": "Wir konnten unter dieser URL keine WordPress-Website verifizieren. Überprüfe die Adresse und versuche es noch einmal."
+   },
+   "recipeWpAdminUrlPlaceholder": {
+      "message": "https://yoursite.com"
+   },
+   "recipeYourActionIsRequired": {
+      "message": "Handlung erforderlich"
+   },
+   "remove": {
+      "message": "Entfernen"
+   },
+   "remove_asset_button_label": {
+      "message": "Dieses Asset entfernen"
+   },
+   "remove_asset_button_required_label": {
+      "message": "Dieses Asset ist erforderlich und kann nicht entfernt werden"
+   },
+   "reportAiGenerated": {
+      "message": "KI-generiert"
+   },
+   "reportAutomationCountPlural": {
+      "message": "Automatisierungen für 1 $"
+   },
+   "reportAutomationCountSingular": {
+      "message": "Automatisierung für 1 $"
+   },
+   "reportAutomationPanelDescription": {
+      "message": "Überprüfe den Status, den Zeitplan und die während dieser Automatisierung ergriffenen Maßnahmen."
+   },
+   "reportAutomationSummaryDescription": {
+      "message": "Eine detaillierte Aufschlüsselung deiner Automatisierungserfahrung. Aus Datenschutzgründen wird dies nicht auf unserer Plattform gespeichert."
+   },
+   "reportAutomationSummaryTitle": {
+      "message": "Automatisierungsübersicht"
+   },
+   "reportCapturedDuringEmSelection": {
+      "message": "Auswahl im Events Manager"
+   },
+   "reportCapturedDuringGaSetup": {
+      "message": "Google Analytics-Konfiguration"
+   },
+   "reportCapturedDuringGtmSetup": {
+      "message": "GTM-Setup"
+   },
+   "reportCapturedDuringSfWebhook": {
+      "message": "Salesforce-Webhook-Integration"
+   },
+   "reportCapturedIdsCreatedDuringSession": {
+      "message": "Während deiner Session erstellt"
+   },
+   "reportCapturedIdsDescription": {
+      "message": "Während deiner Automatisierung wurde auf die folgenden IDs zugegriffen."
+   },
+   "reportCapturedIdsEmpty": {
+      "message": "Während dieser Automatisierung wurde auf keine ID zugegriffen."
+   },
+   "reportCapturedIdsExisting": {
+      "message": "Vorhanden"
+   },
+   "reportCapturedIdsHeading": {
+      "message": "Aufgerufene IDs"
+   },
+   "reportClickToCopy": {
+      "message": "Zum Kopieren klicken"
+   },
+   "reportCopied": {
+      "message": "Kopiert"
+   },
+   "reportCopyAll": {
+      "message": "Alle kopieren"
+   },
+   "reportDiagnosticImagesOmitted": {
+      "message": "Einige Diagnosebilder und Berichtsdetails wurden weggelassen, damit dieser gespeicherte Bericht innerhalb der Speicherlimits bleibt."
+   },
+   "reportDomainEventsManager": {
+      "message": "Events Manager"
+   },
+   "reportDomainGoogleAnalytics": {
+      "message": "Google Analytics"
+   },
+   "reportDomainGoogleTagManager": {
+      "message": "Google Tag Manager"
+   },
+   "reportDomainSalesforce": {
+      "message": "Salesforce"
+   },
+   "reportDomainStape": {
+      "message": "Stape"
+   },
+   "reportExportPdf": {
+      "message": "Zusammenfassung als PDF exportieren"
+   },
+   "reportExportPdfNote": {
+      "message": "Der Export kann bis zu 45 Sekunden dauern."
+   },
+   "reportFlowAutomationName": {
+      "message": "Automatisierungs-Flow"
+   },
+   "reportFlowIncompletePlural": {
+      "message": "Dieser Flow-Bericht ist unvollständig, da $1 Automatisierungsberichte nicht berücksichtigt werden konnten."
+   },
+   "reportFlowIncompleteSingular": {
+      "message": "Dieser Flow-Bericht ist unvollständig, da 1 Automatisierungsbericht nicht berücksichtigt werden konnte."
+   },
+   "reportFlowSummaryDescription": {
+      "message": "Überprüfe die Status, Zeitpläne und Maßnahmen, die für alle Automatisierungen in diesem Flow ergriffen wurden."
+   },
+   "reportFlowSummaryHeading": {
+      "message": "Übersicht des Ablaufs"
+   },
+   "reportIdCountPlural": {
+      "message": "IDs für 1 $"
+   },
+   "reportIdCountSingular": {
+      "message": "ID für 1 $"
+   },
+   "reportIdLabelAdAccountId": {
+      "message": "Werbekonto-ID"
+   },
+   "reportIdLabelBusinessId": {
+      "message": "Unternehmens-ID"
+   },
+   "reportIdLabelCustom": {
+      "message": "Benutzerdefinierte ID"
+   },
+   "reportIdLabelDatasetId": {
+      "message": "Datensatz-ID"
+   },
+   "reportIdLabelGaMeasurementId": {
+      "message": "Mess-ID für Google Analytics"
+   },
+   "reportIdLabelGtmAccountId": {
+      "message": "Google Tag Manager -Kontoname"
+   },
+   "reportIdLabelGtmContainerId": {
+      "message": "Google Tag Manager-Container-ID"
+   },
+   "reportIdLabelGtmServerContainerName": {
+      "message": "Google Tag Manager-Server-Container"
+   },
+   "reportIdLabelGtmWebContainerName": {
+      "message": "Google Tag Manager-Web-Container"
+   },
+   "reportIdLabelSgwDataPlaneUrl": {
+      "message": "Daten-Ebenen-URL für Signals Gateway"
+   },
+   "reportIdLabelSgwPixelId": {
+      "message": "Datensatz-ID für Signals Gateway"
+   },
+   "reportIdLabelWebhookIntegrationId": {
+      "message": "Webhook-Integrations-ID"
+   },
+   "reportIdLabelWebhookUrl": {
+      "message": "Webhook-URL"
+   },
+   "reportInProgress": {
+      "message": "In Bearbeitung"
+   },
+   "reportKeyScreenshotEndOfAutomation": {
+      "message": "Ende der Automatisierung"
+   },
+   "reportKeyScreenshotFinalState": {
+      "message": "Endgültiger Automatisierungsstatus"
+   },
+   "reportLabelActionsTaken": {
+      "message": "Ergriffene Maßnahmen"
+   },
+   "reportLabelAutomations": {
+      "message": "Automatisierungen"
+   },
+   "reportLabelDuration": {
+      "message": "Dauer"
+   },
+   "reportLabelStatus": {
+      "message": "Status"
+   },
+   "reportLabelTimeline": {
+      "message": "Chronik"
+   },
+   "reportMilestoneComplete": {
+      "message": "Abgeschlossen"
+   },
+   "reportNavHowWeUseData": {
+      "message": "So verwenden wir deine Daten"
+   },
+   "reportNavIdsAccessed": {
+      "message": "Aufgerufene IDs"
+   },
+   "reportNavPagesVisited": {
+      "message": "Besuchte Seiten und Domains"
+   },
+   "reportNavPrivacySecurity": {
+      "message": "Datenschutz und Sicherheit"
+   },
+   "reportNavSummary": {
+      "message": "Zusammenfassung"
+   },
+   "reportOverviewCapiGatewayDescription": {
+      "message": "Diese Automatisierung hat das Conversions API Gateway für serverseitiges Event-Tracking konfiguriert. Das Gateway sendet Event-Daten direkt von deinem Server an Meta, was die Datengenauigkeit und Qualität des Event-Abgleichs verbessert."
+   },
+   "reportOverviewCapiGatewayTitle": {
+      "message": "Konfiguration des Conversions API Gateway"
+   },
+   "reportOverviewDefaultDescription": {
+      "message": "Dieser Bericht fasst die während des Automatisierungsprozesses durchgeführten Handlungen zusammen."
+   },
+   "reportOverviewDefaultTitle": {
+      "message": "Automatisierung abgeschlossen"
+   },
+   "reportOverviewGtmServerDescription": {
+      "message": "Diese Automatisierung hat serverseitige Tags über den Google Tag Manager konfiguriert. Serverseitige Tags verbessern die Datenqualität, die Website-Performance und den Datenschutz der Nutzer, da Tags auf einem Server statt im Browser verarbeitet werden."
+   },
+   "reportOverviewGtmServerTitle": {
+      "message": "Serverseitige Konfiguration des Google Tag Managers"
+   },
+   "reportOverviewGtmWebDescription": {
+      "message": "Diese Automatisierung erstellte einen Google Tag Manager-Web-Container und konfigurierte ihn für deine Website. Mit dem Container kannst du Marketing-Tags, Analysen und Tracking-Pixel verwalten, ohne den Code deiner Website zu ändern."
+   },
+   "reportOverviewGtmWebTitle": {
+      "message": "Konfiguration des Google Tag Manager-Web-Containers"
+   },
+   "reportOverviewMetaPixelDescription": {
+      "message": "Im Rahmen dieser Automatisierung wurde das Meta-Pixel auf deiner Website installiert und verifiziert. Das Pixel trackt Besucheraktivitäten, um die Effektivität deiner Anzeigen zu messen, Zielgruppen aufzubauen und die Anzeigenauslieferung zu optimieren."
+   },
+   "reportOverviewMetaPixelTitle": {
+      "message": "Meta-Pixel-Installation"
+   },
+   "reportOverviewSalesforceDescription": {
+      "message": "Im Rahmen dieser Automatisierung wurden Meta CRM-CAPI-Webhooks in deiner Salesforce-Instanz konfiguriert. Die Webhook-Integration sendet CRM-Events aus Salesforce direkt an Meta, wodurch ein besseres Anzeigen-Targeting und eine bessere Messung durch serverseitiges Event-Sharing möglich wird."
+   },
+   "reportOverviewSalesforceTitle": {
+      "message": "Konfiguration des Salesforce CRM-CAPI-Webhooks"
+   },
+   "reportPagesDescription": {
+      "message": "Während des Automatisierungserlebnisses wurden die folgenden Seiten besucht."
+   },
+   "reportPagesDescriptionShort": {
+      "message": "Während deiner Automatisierung wurden die folgenden Seiten besucht."
+   },
+   "reportPagesEmpty": {
+      "message": "Während dieser Automatisierung wurden keine Seiten besucht."
+   },
+   "reportPagesHeading": {
+      "message": "Besuchte Seiten und Domains"
+   },
+   "reportRecipeNameGaCreateAccount": {
+      "message": "Google Analytics-Konto erstellen"
+   },
+   "reportRecipeNameGtmCreateAccount": {
+      "message": "GTM-Konto erstellen"
+   },
+   "reportRecipeNameGtmProvisionServer": {
+      "message": "GTM-Server-Container bereitstellen"
+   },
+   "reportRecipeNameInstallFacebookForWoocommerce": {
+      "message": "Facebook für WooCommerce installieren"
+   },
+   "reportRecipeNameSalesforceWebhook": {
+      "message": "Salesforce CRM-Webhook einrichten"
+   },
+   "reportRecipeNameSgwGtmSetup": {
+      "message": "Signals Gateway mit GTM einrichten"
+   },
+   "reportRecipeNameShopifyProductSync": {
+      "message": "Shopify-Produktsynchronisierung"
+   },
+   "reportRecipeNameUpdateFacebookForWoocommerce": {
+      "message": "Facebook für WooCommerce aktualisieren"
+   },
+   "reportStatusFailed": {
+      "message": "Fehlgeschlagen"
+   },
+   "reportStatusSetupIncomplete": {
+      "message": "Konfiguration unvollständig"
+   },
+   "reportStatusSuccess": {
+      "message": "Erfolg"
+   },
+   "reportSummaryDescription": {
+      "message": "Überprüfe die während deiner Automatisierung ergriffenen Status, Zeitleisten und Maßnahmen."
+   },
+   "reportSummaryFailureDescription": {
+      "message": "Die Automatisierung konnte nicht erfolgreich abgeschlossen werden. Überprüfe die Chronik und die Ressourcen, die vor dem Fehler erstellt wurden."
+   },
+   "reportSummaryHeading": {
+      "message": "Zusammenfassung"
+   },
+   "reportTimelineStarted": {
+      "message": "Gestartet bei 1 $"
+   },
+   "reportTitleFailure": {
+      "message": "Automatisierung fehlgeschlagen: $1"
+   },
+   "reportTitleFlow": {
+      "message": "Zusammenfassung des Automatisierungsablaufs"
+   },
+   "reportTitleSuccess": {
+      "message": "Automatisierungsübersicht: 1 $"
+   },
+   "required": {
+      "message": "Erforderlich"
+   },
+   "requiredLabel": {
+      "message": "· Erforderlich"
+   },
+   "resolutionStepAddingMissingEventsTitle": {
+      "message": "Fehlende Events werden hinzugefügt"
+   },
+   "resolutionStepClickToCopy": {
+      "message": "Zum Kopieren klicken"
+   },
+   "resolutionStepConfirmNewEvents": {
+      "message": "Bestätige neue Events"
+   },
+   "resolutionStepEnableAAMEventsTitle": {
+      "message": "Automatischen erweiterten Abgleich aktivieren"
+   },
+   "resolutionStepEnableMAMEventsTitle": {
+      "message": "Manuellen erweiterten Abgleich einrichten"
+   },
+   "resolutionStepInvalidValueCurrencyTitle": {
+      "message": "Wert und Währung aktualisieren"
+   },
+   "resolutionStepLeaveTabOpen": {
+      "message": "Lass diesen Tab geöffnet"
+   },
+   "resolutionStepOpenEventSetupTool": {
+      "message": "Öffne das Event-Setup-Tool für deine Website"
+   },
+   "resolutionStepOpenWebsiteCode": {
+      "message": "Öffne den Code deiner Website."
+   },
+   "resolutionStepSearchFbqInit": {
+      "message": "Suche nach **fbq('init'...)**, um zu sehen, wo du das Meta-Pixel verwendest."
+   },
+   "resolutionStepSearchFbqTrackPurchase": {
+      "message": "Suche nach dem getrackten Einkaufs-Event deines Pixels."
+   },
+   "resolutionStepUpdateCodeBlock": {
+      "message": "Aktualisiere den Codeblock, um die nachstehenden Daten für den erweiterten Abgleich als dritten Parameter aufzunehmen."
+   },
+   "resolutionStepUpdateCurrencyField": {
+      "message": "Aktualisiere das Feld „Währung“."
+   },
+   "resolutionStepUpdateValueField": {
+      "message": "Aktualisiere das Feld „Wert“."
+   },
+   "resolutionStepUserActionRequired": {
+      "message": "Nutzerhandlung erforderlich"
+   },
+   "resolutionStepValueFieldInformation": {
+      "message": "Angaben im Feld „Wert“:"
+   },
+   "resolutionStepValueFieldRequirement1": {
+      "message": "Muss ein numerischer Wert größer 0 sein"
+   },
+   "resolutionStepValueFieldRequirement2": {
+      "message": "Darf einen Dezimalpunkt enthalten (z. B. 9.99 oder 9)."
+   },
+   "resolutionStepValueFieldRequirement3": {
+      "message": "Gib keine zusätzlichen Ziffern, Sonderzeichen oder Symbole im Währungsparameter an."
+   },
+   "resolutionStepsDefault": {
+      "message": "Lösungsschritte"
+   },
+   "restoreEventAction": {
+      "message": "Wiederherstellen"
+   },
+   "reviewSuggestionsEmpty": {
+      "message": "Aktuell keine vorgeschlagenen Events."
+   },
+   "reviewSuggestionsIneligible": {
+      "message": "Vorgeschlagene Events sind für dieses Pixel noch nicht verfügbar."
+   },
+   "reviewSuggestionsLoading": {
+      "message": "Vorgeschlagene Events werden geladen …"
+   },
+   "ruleOperator_eq": {
+      "message": "ist gleich"
+   },
+   "ruleOperator_gt": {
+      "message": "ist größer als"
+   },
+   "ruleOperator_gte": {
+      "message": "ist größer als oder gleich"
+   },
+   "ruleOperator_i_contains": {
+      "message": "enthält"
+   },
+   "ruleOperator_i_greater_than_or_equal": {
+      "message": "ist größer als oder gleich"
+   },
+   "ruleOperator_i_is_any": {
+      "message": "ist einer der Werte"
+   },
+   "ruleOperator_i_less_than_or_equal": {
+      "message": "ist kleiner als oder gleich"
+   },
+   "ruleOperator_i_not_contains": {
+      "message": "enthält nicht"
+   },
+   "ruleOperator_lt": {
+      "message": "ist kleiner als"
+   },
+   "ruleOperator_lte": {
+      "message": "ist kleiner als oder gleich"
+   },
+   "ruleOperator_neq": {
+      "message": "ist nicht gleich"
+   },
+   "ruleOperator_or": {
+      "message": "oder"
+   },
+   "ruleOperator_regex_match": {
+      "message": "stimmt überein mit"
+   },
+   "screenshotGalleryDisclaimer": {
+      "message": "Screenshots werden nur auf deinem Gerät gespeichert und gelöscht, wenn du die Session beendest."
+   },
+   "screenshotGalleryTimeDaysAgo": {
+      "message": "Vor $1 Tag"
+   },
+   "screenshotGalleryTimeHoursAgo": {
+      "message": "Vor $1 Std."
+   },
+   "screenshotGalleryTimeJustNow": {
+      "message": "gerade eben"
+   },
+   "screenshotGalleryTimeMinutesAgo": {
+      "message": "Vor $1 Min."
+   },
+   "selector_load_more": {
+      "message": "Mehr laden …"
+   },
+   "selector_no_options_available": {
+      "message": "Keine Optionen verfügbar"
+   },
+   "selector_no_results_found": {
+      "message": "Keine Ergebnisse gefunden"
+   },
+   "selector_select_placeholder": {
+      "message": "-- Auswählen --"
+   },
+   "server_container_creation_title": {
+      "message": "Server-Container"
+   },
+   "server_container_name_label": {
+      "message": "Container-Name"
+   },
+   "server_container_tagging_url_label": {
+      "message": "Tagging-Server-URL"
+   },
+   "settingsDescription": {
+      "message": "Verwalte ganz einfach deine Meta-Pixel-Konfiguration und optimiere ihre Funktionsweise."
+   },
+   "settingsErrorOccurred": {
+      "message": "Ein Fehler ist aufgetreten"
+   },
+   "settingsGeneralDescription": {
+      "message": "Passe die Funktionsweise des Meta Anzeigedaten-Ratgebers an."
+   },
+   "settingsGeneralDescriptionRenameString": {
+      "message": "Passe an, wie der Meta Anzeigedaten-Ratgeber für dich funktioniert."
+   },
+   "settingsOverlayNotificationsDescription": {
+      "message": "Zeige kontextbezogene Overlay-Benachrichtigungen auf Seiten mit deinen Pixeln an"
+   },
+   "settingsOverlayNotificationsTitle": {
+      "message": "Overlay-Benachrichtigungen"
+   },
+   "settingsTitle": {
+      "message": "Einstellungen"
+   },
+   "settingsWaitSpeedFast": {
+      "message": "Schnell"
+   },
+   "settingsWaitSpeedFastDescription": {
+      "message": "Weniger als 1 Sekunde"
+   },
+   "settingsWaitSpeedMedium": {
+      "message": "Mittel"
+   },
+   "settingsWaitSpeedMediumDescription": {
+      "message": "2–3 Sekunden"
+   },
+   "settingsWaitSpeedSlow": {
+      "message": "Langsam"
+   },
+   "settingsWaitSpeedSlowDescription": {
+      "message": "Über 5 Sekunden"
+   },
+   "settingsWaitTimeBetweenActionsTitle": {
+      "message": "Wartezeit zwischen Aktionen"
+   },
+   "setupAddingAllEventsLabel": {
+      "message": "Alle Events werden hinzugefügt"
+   },
+   "setupAddingPixelEventsCardTitle": {
+      "message": "Pixel-Events werden hinzugefügt"
+   },
+   "setupComplete": {
+      "message": "Einrichtung abgeschlossen"
+   },
+   "setupDetailsHeader": {
+      "message": "Konfigurationsdetails"
+   },
+   "setupDetailsInfoTooltip": {
+      "message": "Zu Beginn der Automatisierung werden die folgenden Schritte für dich abgeschlossen."
+   },
+   "setupHowItWorksDescription": {
+      "message": "Meta AI scannt deine Website, identifiziert wichtige Conversion-Events wie Käufe, „In den Einkaufswagen“-Events oder Leads und fügt sie automatisch als Pixel-Events hinzu. Kein Programmieren erforderlich."
+   },
+   "setupHowItWorksLabel": {
+      "message": "Funktionsweise"
+   },
+   "setupPixelEventsAddedHeader": {
+      "message": "Pixel-Events hinzugefügt"
+   },
+   "setupPixelEventsAddedSubtitle": {
+      "message": "Jetzt kannst du dich zurücklehnen und zusehen, wie deine Kampagnen-Performance steigt."
+   },
+   "setupPixelEventsHeader": {
+      "message": "Pixel-Events einrichten"
+   },
+   "setupReturnToPreviousPage": {
+      "message": "Zurück zur vorherigen Seite"
+   },
+   "setup_failed": {
+      "message": "Konfiguration fehlgeschlagen"
+   },
+   "setup_requirements": {
+      "message": "Voraussetzungen für die Konfiguration"
+   },
+   "shopifyCrossingHeading": {
+      "message": "Shopify-Store auswählen, um fortzufahren"
+   },
+   "shopifyLoginManualContinuePrompt": {
+      "message": "Bitte melde dich bei Shopify an. Ich kann deine Shopify-Login-Informationen nicht für dich eingeben. Wenn du fertig bist, klicke hier auf „Weiter“."
+   },
+   "shopifyPreflightAdAccountLabel": {
+      "message": "Werbekonto"
+   },
+   "shopifyPreflightAlreadyRunning": {
+      "message": "In einem anderen Fenster wird bereits eine Shopify-Konfiguration ausgeführt. Beende oder brich diese ab, bevor du eine weitere startest."
+   },
+   "shopifyPreflightBusinessLabel": {
+      "message": "Unternehmen"
+   },
+   "shopifyPreflightCatalogLabel": {
+      "message": "Katalog"
+   },
+   "shopifyPreflightConfirmHeading": {
+      "message": "Bestätige deine Konfiguration"
+   },
+   "shopifyPreflightConfirmSubheading": {
+      "message": "Überprüfe die Assets und den Shopify-Store für diese Konfiguration."
+   },
+   "shopifyPreflightContinueNoLaunch": {
+      "message": "Wir konnten deine Shopify-Konfiguration nicht fortsetzen. Bitte schließe dieses Panel und starte erneut über den Events Manager."
+   },
+   "shopifyPreflightDatasetLabel": {
+      "message": "Datensatz"
+   },
+   "shopifyPreflightDatasetUnknown": {
+      "message": "Wir helfen dir während der Konfiguration bei der Auswahl."
+   },
+   "shopifyPreflightDeeplinkUnavailable": {
+      "message": "Wir konnten Shopify nicht öffnen, um die Einrichtung fortzusetzen. Bitte versuche es noch einmal."
+   },
+   "shopifyPreflightPartialChoices": {
+      "message": "Wir konnten nicht alle deine Meta-Assets laden, daher werden einige Optionen nicht angezeigt. Du kannst fortfahren, wir richten dann den Rest bei der Konfiguration ein."
+   },
+   "shopifyPreflightReopen": {
+      "message": "Shopify erneut öffnen"
+   },
+   "shopifyPreflightSelectStoreRequired": {
+      "message": "Wähle einen Shopify-Store aus, um fortfahren zu können."
+   },
+   "shopifyPreflightStatusConnected": {
+      "message": "Verknüpft"
+   },
+   "shopifyPreflightStatusCurrent": {
+      "message": "Aktuell"
+   },
+   "shopifyPreflightStatusInstalled": {
+      "message": "Installiert"
+   },
+   "shopifyPreflightStoreLabel": {
+      "message": "Shopify-Store"
+   },
+   "shopifyPreflightTabClosed": {
+      "message": "Der Shopify-Tab wurde geschlossen. Öffne ihn erneut, um fortzufahren. Deine Auswahl bleibt erhalten."
+   },
+   "shopifyPreflightTermsBusinessToolsLinkLabel": {
+      "message": "Nutzungsbedingungen für Business-Tools"
+   },
+   "shopifyPreflightTermsConsentLabel": {
+      "message": "Ich stimme den Nutzungsbedingungen für Produktkataloge und Business-Tools von Meta zu"
+   },
+   "shopifyPreflightTermsProductCatalogLinkLabel": {
+      "message": "Nutzungsbedingungen für Produktkataloge"
+   },
+   "shopifyPreflightUnavailable": {
+      "message": "Wir konnten die Konfigurationsauswahl nicht laden. Brich diese Konfiguration ab und versuche es noch einmal."
+   },
+   "shopifyProductSyncIntroStep1SubA": {
+      "message": "Öffne die Shopify-Admin-Anmeldeseite"
+   },
+   "shopifyProductSyncIntroStep1SubB": {
+      "message": "Melde dich beim Shopify-Adminbereich deines Stores an"
+   },
+   "shopifyProductSyncIntroStep1Title": {
+      "message": "Beim Shopify-Adminbereich anmelden"
+   },
+   "shopifyProductSyncIntroStep2SubA": {
+      "message": "Klicke auf **Produkte**"
+   },
+   "shopifyProductSyncIntroStep2SubB": {
+      "message": "Klicke auf den Tab **Alle**"
+   },
+   "shopifyProductSyncIntroStep2SubC": {
+      "message": "Wähle alle Produkte aus"
+   },
+   "shopifyProductSyncIntroStep2Title": {
+      "message": "Produkte identifizieren"
+   },
+   "shopifyProductSyncIntroStep3SubA": {
+      "message": "Klicke auf **Weitere Optionen**"
+   },
+   "shopifyProductSyncIntroStep3SubB": {
+      "message": "Klicke auf **In Vertriebskanäle einschließen**"
+   },
+   "shopifyProductSyncIntroStep3SubC": {
+      "message": "Wähle **Facebook und Instagram** aus"
+   },
+   "shopifyProductSyncIntroStep3SubD": {
+      "message": "Klicke auf **Produkte einschließen**"
+   },
+   "shopifyProductSyncIntroStep3Title": {
+      "message": "Produkte einschließen"
+   },
+   "showAllEvents": {
+      "message": "Alle Events anzeigen"
+   },
+   "showAllPixels": {
+      "message": "Alle Pixel anzeigen"
+   },
+   "showAllWarnings": {
+      "message": "Alle Warnungen anzeigen"
+   },
+   "showLess": {
+      "message": "Weniger anzeigen"
+   },
+   "showLessEvents": {
+      "message": "Weniger Events anzeigen"
+   },
+   "showMore": {
+      "message": "Mehr anzeigen"
+   },
+   "stepResumeTooltip": {
+      "message": "Achte darauf, die oben genannte Handlung manuell abzuschließen, bevor du fortfährst."
+   },
+   "storeReviewPromptDismiss": {
+      "message": "Bewertungsanfrage verwerfen"
+   },
+   "storeReviewPromptLink": {
+      "message": "Bewertung abgeben"
+   },
+   "storeReviewPromptText": {
+      "message": "Findest du den Meta Anzeigedaten-Ratgeber nützlich?"
+   },
+   "suggestionButtonTextLabel": {
+      "message": "Der Button-Text lautet „$1“"
+   },
+   "suggestionExampleUrlsLabel": {
+      "message": "Beispiel-URLs: $1"
+   },
+   "switcherCatalogSingular": {
+      "message": "$1 Katalog"
+   },
+   "switcherCatalogsPlural": {
+      "message": "$1 Kataloge"
+   },
+   "switcherPixelsPlural": {
+      "message": "$1 Pixel"
+   },
+   "switcherPixelsSingular": {
+      "message": "$1 Pixel"
+   },
+   "testEventsHeader": {
+      "message": "Test-Events"
+   },
+   "topActionsSectionHeader": {
+      "message": "Deine Top-Handlungen"
+   },
+   "topActionsSectionSubHeader": {
+      "message": "Basierend auf deiner Konfiguration"
+   },
+   "topActionsSectionSubHeaderForBusinessPrefix": {
+      "message": "Basierend auf deiner Konfiguration für"
+   },
+   "triggerEventDetection": {
+      "message": "Vorgeschlagene Events erkennen"
+   },
+   "useMetaEventSetupToolForWeb": {
+      "message": "Event-Setup-Tool von Meta für das Web verwenden"
+   },
+   "verificationFailedCancelButton": {
+      "message": "Automatisierung abbrechen"
+   },
+   "verificationFailedMessage": {
+      "message": "Wir konnten den Status dieser Aktion nicht ermitteln. Sollte der Fehler weiterhin auftreten, kannst du die Automatisierung abbrechen und mit der manuellen Einrichtung fortfahren."
+   },
+   "verificationFailedTitle": {
+      "message": "Bitte versuche es noch einmal"
+   },
+   "verificationFailedTryAgainButton": {
+      "message": "Erneut versuchen"
+   },
+   "verificationInProgressMessage": {
+      "message": "Es wird überprüft, ob die Aktion abgeschlossen ist"
+   },
+   "warningsHeader": {
+      "message": "Warnungen"
+   },
+   "webEventsProcessedBody": {
+      "message": "$1 Events gefunden. Du kannst sie auf der Seite „Einstellungen“ bestätigen."
+   },
+   "webEventsProcessedHeader": {
+      "message": "Web-Events verarbeitet"
+   },
+   "webEventsReviewCta": {
+      "message": "Events überprüfen"
+   },
+   "web_container_creation_title": {
+      "message": "Web-Container"
+   },
+   "web_container_name_label": {
+      "message": "Container-Name"
+   },
+   "what_we_will_create_title": {
+      "message": "Was wir für dich erstellen"
+   },
+   "wixIntroStep1SubA": {
+      "message": "Öffne die Wix-Anmeldeseite unter **users.wix.com**"
+   },
+   "wixIntroStep1SubB": {
+      "message": "Melde dich bei dem Wix-Konto für deine Website an"
+   },
+   "wixIntroStep1Title": {
+      "message": "Bei Wix anmelden"
+   },
+   "wixIntroStep2SubA": {
+      "message": "Öffne die **Einstellungen** und dann **Marketing-Integrationen**"
+   },
+   "wixIntroStep2SubB": {
+      "message": "Klicke neben **Meta-Pixel und CAPI** auf **Verknüpfen**"
+   },
+   "wixIntroStep2SubC": {
+      "message": "Wähle dein Business-Portfolio, deine Facebook-Seite und deinen Datensatz aus und klicke dann auf **Fertig**"
+   },
+   "wixIntroStep2Title": {
+      "message": "Meta-Pixel verknüpfen"
+   },
+   "wixPreflightAlreadyRunning": {
+      "message": "In einem anderen Fenster wird bereits eine Konfiguration ausgeführt. Beende sie oder brich sie ab, bevor du eine weitere startest."
+   },
+   "wixPreflightBusinessLabel": {
+      "message": "Unternehmen"
+   },
+   "wixPreflightConfirmHeading": {
+      "message": "Bestätige deine Konfiguration"
+   },
+   "wixPreflightContinueNoLaunch": {
+      "message": "Diese Konfiguration ist nicht mehr aktiv. Bitte starte sie noch einmal."
+   },
+   "wixPreflightDatasetLabel": {
+      "message": "Datensatz"
+   },
+   "wixPreflightPartialChoices": {
+      "message": "Wir konnten nicht alle deine Meta-Assets laden. Daher werden einige Optionen nicht angezeigt. Du kannst fortfahren, wir richten den Rest dann später ein."
+   },
+   "wixPreflightStartCta": {
+      "message": "Wix-Einrichtung starten"
+   },
+   "wixPreflightUnavailable": {
+      "message": "Wir konnten die Konfigurationsauswahl nicht laden. Brich diese Konfiguration ab und versuche es noch einmal."
+   },
+   "wooCommerceIntroSetUpForMeButton": {
+      "message": "Für mich einrichten"
+   },
+   "wooCommerceIntroStep1SubA": {
+      "message": "Öffne deinen WordPress-Administrationsbereich"
+   },
+   "wooCommerceIntroStep1SubB": {
+      "message": "Melde dich bei deinem WordPress-Konto an"
+   },
+   "wooCommerceIntroStep1Title": {
+      "message": "Bei WordPress anmelden"
+   },
+   "wooCommerceIntroStep2SubA": {
+      "message": "Wähle in der linken Seitenleiste **Plugins** und dann **Plugins hinzufügen** aus"
+   },
+   "wooCommerceIntroStep2SubB": {
+      "message": "Klicke auf **Plugin hinzufügen**"
+   },
+   "wooCommerceIntroStep2SubC": {
+      "message": "Gehe zur Suchleiste oben auf der Seite"
+   },
+   "wooCommerceIntroStep2SubD": {
+      "message": "Suche nach dem Meta for WooCommerce-Plugin"
+   },
+   "wooCommerceIntroStep2SubE": {
+      "message": "Scrolle zum Meta for WooCommerce-Plugin und klicke auf **Jetzt installieren**"
+   },
+   "wooCommerceIntroStep2Title": {
+      "message": "Plugin installieren"
+   },
+   "wooCommerceIntroStep3SubA": {
+      "message": "Klicke nach der Installation von Meta for WooCommerce auf **Aktivieren**"
+   },
+   "wooCommerceIntroStep3SubB": {
+      "message": "Rufe im linken Seitenbereich die Seite **Plugins** auf"
+   },
+   "wooCommerceIntroStep3SubC": {
+      "message": "Scrolle zum Meta for WooCommerce-Plugin und klicke auf **Konfigurieren**"
+   },
+   "wooCommerceIntroStep3SubD": {
+      "message": "Klicke auf dem Konfigurationsbildschirm auf **Los geht’s**"
+   },
+   "wooCommerceIntroStep3Title": {
+      "message": "Plugin aktivieren"
+   },
+   "wooCommercePreflightAdAccountLabel": {
+      "message": "Werbekonto"
+   },
+   "wooCommercePreflightAlreadyRunning": {
+      "message": "In einem anderen Fenster wird bereits eine Konfiguration ausgeführt. Beende sie oder brich sie ab, bevor du eine weitere startest."
+   },
+   "wooCommercePreflightBusinessLabel": {
+      "message": "Unternehmen"
+   },
+   "wooCommercePreflightCatalogLabel": {
+      "message": "Katalog"
+   },
+   "wooCommercePreflightConfirmHeading": {
+      "message": "Bestätige deine Konfiguration"
+   },
+   "wooCommercePreflightContinueNoLaunch": {
+      "message": "Diese Konfiguration ist nicht mehr aktiv. Bitte starte sie noch einmal."
+   },
+   "wooCommercePreflightDatasetLabel": {
+      "message": "Datensatz"
+   },
+   "wooCommercePreflightInvalidStoreUrl": {
+      "message": "Wir konnten unter dieser URL keine WordPress-Seite finden. Überprüfe die URL deines Stores und versuche es dann noch einmal."
+   },
+   "wooCommercePreflightPartialChoices": {
+      "message": "Wir konnten nicht alle deine Meta-Assets laden. Daher werden einige Optionen nicht angezeigt. Du kannst fortfahren, wir richten den Rest dann später ein."
+   },
+   "wooCommercePreflightStartCta": {
+      "message": "WooCommerce-Einrichtung starten"
+   },
+   "wooCommercePreflightUnavailable": {
+      "message": "Wir konnten die Konfigurationsauswahl nicht laden. Brich diese Konfiguration ab und versuche es noch einmal."
+   },
+   "wooCommerceUpdateIntroStep2SubA": {
+      "message": "Öffne die Seite „Plugins hinzufügen“"
+   },
+   "wooCommerceUpdateIntroStep2SubB": {
+      "message": "Scrolle zum Meta for WooCommerce-Plugin"
+   },
+   "wooCommerceUpdateIntroStep2SubC": {
+      "message": "Klicke auf **Jetzt aktualisieren**"
+   },
+   "wooCommerceUpdateIntroStep2Title": {
+      "message": "Plugin aktualisieren"
+   }
+}

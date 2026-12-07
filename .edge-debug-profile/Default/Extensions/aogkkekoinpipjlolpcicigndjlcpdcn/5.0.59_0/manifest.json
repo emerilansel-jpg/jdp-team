@@ -1,0 +1,58 @@
+{
+   "action": {
+      "default_icon": {
+         "19": "images/icon-19.png",
+         "38": "images/icon-38.png"
+      },
+      "default_popup": "popup.html",
+      "default_title": "__MSG_appName__"
+   },
+   "background": {
+      "service_worker": "bg-sw.js"
+   },
+   "content_scripts": [ {
+      "all_frames": false,
+      "css": [ "styles/contentscript.css" ],
+      "js": [ "scripts/contentscript.js" ],
+      "matches": [ "*://*.dropified.com/*", "*://*.aliexpress.com/*", "*://*.aliexpress.us/*", "*://*.aliexpress.ru/*", "*://*.alibaba.com/*", "*://*.alipay.com/*", "*://*.ebay.com/*", "*://*.ebay.co.uk/*" ],
+      "run_at": "document_end"
+   } ],
+   "declarative_net_request": {
+      "rule_resources": [ {
+         "enabled": true,
+         "id": "ruleset_1",
+         "path": "scripts/rules_1.json"
+      } ]
+   },
+   "default_locale": "en",
+   "description": "__MSG_appDescription__",
+   "externally_connectable": {
+      "ids": [ "*" ],
+      "matches": [ "*://*.dropified.com/*", "*://*.aliexpress.com/*" ]
+   },
+   "homepage_url": "https://app.dropified.com",
+   "host_permissions": [ "*://*.dropified.com/*", "*://*.aliexpress.com/*", "*://*.aliexpress.us/*", "*://*.aliexpress.ru/*", "*://*.facebook.com/marketplace/*", "*://*.alibaba.com/*", "*://*.alipay.com/*", "*://*.ebay.com/*", "*://*.ebay.co.uk/*" ],
+   "icons": {
+      "128": "images/icon-128.png",
+      "16": "images/icon-16.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiPtLOE/23n3smSgrMkgGpOyce5aWVTO1I484p8akBXfgKqgtu1ctq6g/W8KJyaxy6KHK5gobgAtrKPHr5jqWZM6kM8z7394cO+j9fJGbj468HRIj4g6mmU4+9dgEpb3c9jLCjdzE99GM4ofTO49PA6nKSWJ8EGWixAWDqpD9TI1lMOoW2kXRgsSA0xjxnuaURzIoGG42G+6MisZAB/WxG6lKB6dnnp7ILgFc/SSW4RtLhZzjnz9qhQuTe2OEGa90cHxbeMDv8vFZLlAabHbwXaKhKIrrxdtBk66BP2f6Xmj9BOcfv/YRyF+C9JpiefHd+4NLXC11M2OZOZEE7UwH4wIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "optional_host_permissions": [ "https://*.myshopify.com/*" ],
+   "options_page": "options.html",
+   "permissions": [ "activeTab", "tabs", "storage", "contextMenus", "webRequest", "scripting", "alarms", "declarativeNetRequest", "cookies" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "5.0.59",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "styles/ebay_quick_save_button.css", "audit.html" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "styles/spinner.css", "styles/epacket.css", "styles/hint.min.css", "styles/loader.gif", "images/*" ],
+      "use_dynamic_url": true
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "scripts/inject_script.js", "scripts/inject_sh_cart.js" ]
+   } ]
+}

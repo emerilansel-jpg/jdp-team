@@ -1,0 +1,54 @@
+{
+   "action": {
+      "default_icon": "images/icon128.png",
+      "default_title": "Similarweb"
+   },
+   "background": {
+      "service_worker": "background/background.js"
+   },
+   "content_scripts": [ {
+      "css": [ "content/content.css" ],
+      "exclude_matches": [ "*://figma.com/design", "*://figma.com/design/*", "*://www.figma.com/design", "*://www.figma.com/design/*", "*://figma.com/slides", "*://figma.com/slides/*", "*://www.figma.com/slides", "*://www.figma.com/slides/*", "*://figma.com/draw", "*://figma.com/draw/*", "*://www.figma.com/draw", "*://www.figma.com/draw/*", "*://figma.com/figjam", "*://figma.com/figjam/*", "*://www.figma.com/figjam", "*://www.figma.com/figjam/*", "*://figma.com/make", "*://figma.com/make/*", "*://www.figma.com/make", "*://www.figma.com/make/*", "*://figma.com/buzz", "*://figma.com/buzz/*", "*://www.figma.com/buzz", "*://www.figma.com/buzz/*", "*://figma.com/file", "*://figma.com/file/*", "*://*.figma.com/file", "*://*.figma.com/file/*", "*://figma.com/files", "*://figma.com/files/*", "*://*.figma.com/files", "*://*.figma.com/files/*", "*://figma.com/board", "*://figma.com/board/*", "*://*.figma.com/board", "*://*.figma.com/board/*", "*://figma.com/proto", "*://figma.com/proto/*", "*://*.figma.com/proto", "*://*.figma.com/proto/*", "*://figma.com/deck", "*://figma.com/deck/*", "*://*.figma.com/deck", "*://*.figma.com/deck/*", "*://figma.com/embed", "*://figma.com/embed/*", "*://*.figma.com/embed", "*://*.figma.com/embed/*" ],
+      "js": [ "content/content.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start"
+   }, {
+      "all_frames": true,
+      "exclude_matches": [ "*://figma.com/design", "*://figma.com/design/*", "*://www.figma.com/design", "*://www.figma.com/design/*", "*://figma.com/slides", "*://figma.com/slides/*", "*://www.figma.com/slides", "*://www.figma.com/slides/*", "*://figma.com/draw", "*://figma.com/draw/*", "*://www.figma.com/draw", "*://www.figma.com/draw/*", "*://figma.com/figjam", "*://figma.com/figjam/*", "*://www.figma.com/figjam", "*://www.figma.com/figjam/*", "*://figma.com/make", "*://figma.com/make/*", "*://www.figma.com/make", "*://www.figma.com/make/*", "*://figma.com/buzz", "*://figma.com/buzz/*", "*://www.figma.com/buzz", "*://www.figma.com/buzz/*", "*://figma.com/file", "*://figma.com/file/*", "*://*.figma.com/file", "*://*.figma.com/file/*", "*://figma.com/files", "*://figma.com/files/*", "*://*.figma.com/files", "*://*.figma.com/files/*", "*://figma.com/board", "*://figma.com/board/*", "*://*.figma.com/board", "*://*.figma.com/board/*", "*://figma.com/proto", "*://figma.com/proto/*", "*://*.figma.com/proto", "*://*.figma.com/proto/*", "*://figma.com/deck", "*://figma.com/deck/*", "*://*.figma.com/deck", "*://*.figma.com/deck/*", "*://figma.com/embed", "*://figma.com/embed/*", "*://*.figma.com/embed", "*://*.figma.com/embed/*", "*://figma.com/site", "*://figma.com/site/*", "*://www.figma.com/site", "*://www.figma.com/site/*" ],
+      "js": [ "frame/frame.js" ],
+      "match_about_blank": true,
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_end"
+   }, {
+      "all_frames": true,
+      "exclude_matches": [ "*://figma.com/design", "*://figma.com/design/*", "*://www.figma.com/design", "*://www.figma.com/design/*", "*://figma.com/slides", "*://figma.com/slides/*", "*://www.figma.com/slides", "*://www.figma.com/slides/*", "*://figma.com/draw", "*://figma.com/draw/*", "*://www.figma.com/draw", "*://www.figma.com/draw/*", "*://figma.com/figjam", "*://figma.com/figjam/*", "*://www.figma.com/figjam", "*://www.figma.com/figjam/*", "*://figma.com/make", "*://figma.com/make/*", "*://www.figma.com/make", "*://www.figma.com/make/*", "*://figma.com/buzz", "*://figma.com/buzz/*", "*://www.figma.com/buzz", "*://www.figma.com/buzz/*", "*://figma.com/file", "*://figma.com/file/*", "*://*.figma.com/file", "*://*.figma.com/file/*", "*://figma.com/board", "*://figma.com/board/*", "*://*.figma.com/board", "*://*.figma.com/board/*", "*://figma.com/proto", "*://figma.com/proto/*", "*://*.figma.com/proto", "*://*.figma.com/proto/*", "*://figma.com/deck", "*://figma.com/deck/*", "*://*.figma.com/deck", "*://*.figma.com/deck/*", "*://figma.com/embed", "*://figma.com/embed/*", "*://*.figma.com/embed", "*://*.figma.com/embed/*", "*://figma.com/site", "*://figma.com/site/*", "*://www.figma.com/site", "*://www.figma.com/site/*" ],
+      "js": [ "frame_start/frame_start.js" ],
+      "match_about_blank": true,
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "default_locale": "en",
+   "description": "__MSG_description__",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "images/icon128.png",
+      "16": "images/icon16.png",
+      "48": "images/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqDnrEbZrYDRt09ISTwAqvRtcnRG9wMcuEgAnu8HmpVBZgl/KVKe8LK/A7EjujU2+RUDxgiiKcT6WlYxb8ryb7Z7WHEMSwkNtZwdRQJDfI+WvG41au2tG+Wwz3oWjoz0+stZpU+p7AVWWFVpqazjntnQ0PSuean1ruSlZKLDC2nKhl/IQZuZOdSgoFoVgN8FeHOiwxE9m9Lr/E/UTku3cSreHU3ixrOUVTlSSKlOkbfLZd4FXaq756f8saLhi2LTfDS+chNAl9XfQ06mCvgHeyw3l1SG9Kxq1TNSB81/71UMt5D3CF5Vg7g3qrKt5hhcrkwdg5xAf4X8Zs/fZaHExxwIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_name__",
+   "options_ui": {
+      "page": "options/options.html"
+   },
+   "permissions": [ "scripting", "storage", "tabs", "webNavigation", "webRequest" ],
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "6.12.26",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "images/*", "fonts/*", "panel/panel.html", "frame_ant/frame_ant.js" ]
+   } ]
+}

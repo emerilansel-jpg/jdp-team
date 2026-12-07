@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "Pogledaj istoriju izmena"
+   },
+   "about_donate": {
+      "message": "Časti me kafom"
+   },
+   "about_eyebrow": {
+      "message": "Poruka programera · od 2011"
+   },
+   "about_featMarksDesc": {
+      "message": "Opcioni inicijali prikazani ispred naziva svakog pretraživača."
+   },
+   "about_featMarksTitle": {
+      "message": "Dvoslovne oznake"
+   },
+   "about_featReplaceDesc": {
+      "message": "Pronađi/zameni + regex transformacije pre pretrage."
+   },
+   "about_featReplaceTitle": {
+      "message": "Zamena teksta"
+   },
+   "about_featSidePanelDesc": {
+      "message": "Uvek prisutna tabla sa funkcijom \"Pretraži svuda\"."
+   },
+   "about_featSidePanelTitle": {
+      "message": "Bočna tabla"
+   },
+   "about_featSyncDesc": {
+      "message": "Ugrađena sinhronizacija pregledača; nikada ne prolazi kroz naše servere."
+   },
+   "about_featSyncTitle": {
+      "message": "Sinhronizacija između pregledača"
+   },
+   "about_footerTagline": {
+      "message": "napravljeno uz istrajno strpljenje"
+   },
+   "about_p1": {
+      "message": "Zdravo! Više od decenije održavam ovo proširenje besplatno iz čiste ljubavi prema programiranju. Mali znak zahvalnosti (poput kafe!) sigurno bi dao poticaj ovom hobistom programeru. 🥸☕️🙌💻"
+   },
+   "about_p2": {
+      "message": "Napravio sam ovo proširenje 2011. godine da bih efikasnije pretraživao veb koristeći samo miš. Bio sam otac bebe i pregledanje veba sa sofe jednom rukom, dok sam drugom držao bebu, bilo je veoma sporo i naporno. Tražio sam nešto što bi mi pomoglo i nisam ništa pronašao. Zato sam napravio ovo proširenje."
+   },
+   "about_p3": {
+      "message": "v3 je potpuno prepisivanje od nule — trajalo je mnogo duže nego što bih voleo da priznam. Uklanja gomilu starih grešaka i konačno donosi ono što ste tražili: ugnežđene fascikle, više skupova i temelje za sinhronizaciju i bočnu tablu."
+   },
+   "about_p5": {
+      "message": "Evo jedine prave promene u priči: počevši od v3.1 uvodim Pro. Tako projekat konačno plaća svoju kafu — servere na koje se oslanjaju sinhronizacija i bočna tabla, uz stalno održavanje koje zahteva svako ažuriranje pregledača. Besplatni plan zadržava sve što danas radi, a vaši pretraživači i vaši podaci ostaju vaši — ništa se nikada ne prodaje. Kada je merenje upotrebe uključeno, proširenje prijavljuje usluzi Google Analytics (Google): domen pretraživača koji ste koristili — samo host, kao duckduckgo.com, nikada vaš upit, izabrani tekst, punu adresu ni ime pretraživača (a privatni ili intranet host može sam po sebi otkriti internu uslugu); prebrojavanje toga koje su se radnje dogodile — pretraga, otvaranje stranice podešavanja, table ili iskačućeg prozora, ili dodavanje pretraživača iz kataloga (beleži se i koja je stavka našeg kataloga u pitanju); jezik vašeg pregledača; porodicu pregledača u kojoj radi (Chrome, Firefox ili Edge), verziju proširenja i vaš plan (besplatni ili Pro); i trajni nasumični identifikator sačuvan na vašem uređaju, zajedno sa ID-jem sesije, koji povezuju te događaje kroz ponovna pokretanja i sesije. Nikada ne uključuje to šta tražite niti sajtove koje posećujete — ali pošto je taj identifikator trajan, ovo su pseudonimni podaci, ne anonimni. A ako ne želite ili vam ne treba Pro, i dalje me možete častiti kafom — to zaista drži svetla upaljenim. ☕️"
+   },
+   "about_title": {
+      "message": "O ovom proširenju"
+   },
+   "about_v31Title": {
+      "message": "Šta donosi v3.1"
+   },
+   "advanced_eyebrow": {
+      "message": "Globalno ponašanje"
+   },
+   "advanced_groupNewTab": {
+      "message": "Ponašanje nove kartice"
+   },
+   "advanced_groupReliability": {
+      "message": "Pouzdanost"
+   },
+   "advanced_groupRightClick": {
+      "message": "Meni desnog klika"
+   },
+   "advanced_proPreviewNote": {
+      "message": "Besplatno u v3.0 kao pregled — postaje Pro u v3.1."
+   },
+   "advanced_sub": {
+      "message": "Podrazumevane vrednosti koje važe za svaki pretraživač u svakom skupu."
+   },
+   "background_openOnNewTab": {
+      "message": "Otvori rezultate u novoj kartici"
+   },
+   "background_options": {
+      "message": "Opcije"
+   },
+   "background_searchEverywhere": {
+      "message": "Pretraži svuda"
+   },
+   "background_searchStringOn": {
+      "message": "Pretraži '%s' pomoću "
+   },
+   "background_selectActiveSet": {
+      "message": "Izaberi aktivni skup"
+   },
+   "catalog_addSelected": {
+      "message": "Dodaj izabrane"
+   },
+   "catalog_addedMessageMany": {
+      "message": "%s pretraživača dodato u skup"
+   },
+   "catalog_addedMessageOne": {
+      "message": "1 pretraživač dodat u skup"
+   },
+   "catalog_addedTitle": {
+      "message": "Pretraživači dodati"
+   },
+   "catalog_alreadyAdded": {
+      "message": "Već dodato"
+   },
+   "catalog_browseButton": {
+      "message": "Prelistaj katalog"
+   },
+   "catalog_colName": {
+      "message": "Naziv"
+   },
+   "catalog_featured": {
+      "message": "Istaknuto"
+   },
+   "catalog_filterLanguage": {
+      "message": "Jezik"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "Filtriraj po nazivu ili URL-u"
+   },
+   "catalog_filterType": {
+      "message": "Tip"
+   },
+   "catalog_loadError": {
+      "message": "Učitavanje kataloga nije uspelo"
+   },
+   "catalog_loading": {
+      "message": "Učitavanje kataloga…"
+   },
+   "catalog_noResults": {
+      "message": "Nijedan pretraživač ne odgovara vašim filterima."
+   },
+   "catalog_presetCount": {
+      "message": "%s pretraživača"
+   },
+   "catalog_selectedCount": {
+      "message": "%s izabrano"
+   },
+   "catalog_title": {
+      "message": "Prelistaj katalog"
+   },
+   "common_active": {
+      "message": "Aktivan"
+   },
+   "common_cancel": {
+      "message": "Otkaži"
+   },
+   "common_confirm": {
+      "message": "Potvrdi"
+   },
+   "common_delete": {
+      "message": "Obriši"
+   },
+   "common_enterKey": {
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "Naziv"
+   },
+   "common_ok": {
+      "message": "OK"
+   },
+   "common_preview": {
+      "message": "Pregled"
+   },
+   "common_save": {
+      "message": "Sačuvaj"
+   },
+   "common_searchEngines": {
+      "message": "Pretraživači"
+   },
+   "common_setIsEmpty": {
+      "message": "Skup je prazan"
+   },
+   "common_unknownError": {
+      "message": "Nepoznata greška"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "Prevlačenje stavke %s je otkazano."
+   },
+   "dnd_dropFailed": {
+      "message": "Nije moguće premestiti %s."
+   },
+   "dnd_dropped": {
+      "message": "Stavka %s je spuštena."
+   },
+   "dnd_droppedInto": {
+      "message": "Stavka %s je premeštena u %s."
+   },
+   "dnd_instructions": {
+      "message": "Da biste podigli pretraživač ili fasciklu, pritisnite razmak ili Enter na ručici za prevlačenje. Strelicama nagore i nadole birate poziciju, a strelicama nalevo i nadesno menjate nivo ugnežđenja. Ponovo pritisnite razmak ili Enter da spustite, ili Escape da otkažete."
+   },
+   "dnd_overInto": {
+      "message": "Pozicija %s u %s."
+   },
+   "dnd_overRoot": {
+      "message": "Pozicija %s na najvišem nivou."
+   },
+   "dnd_pickedUp": {
+      "message": "Stavka %s je podignuta."
+   },
+   "dnd_roleDescription": {
+      "message": "može da se prevuče"
+   },
+   "engineList_dropInside": {
+      "message": "Spustite unutra →"
+   },
+   "engineList_emptyFolder": {
+      "message": "Prazna fascikla. Koristite meni ⋯ da dodate pretraživač."
+   },
+   "engineList_emptyTopLevel": {
+      "message": "Nema pretraživača. Koristite dugmad iznad ili ispod da dodate jedan."
+   },
+   "engineList_maxDepthReached": {
+      "message": "Dostignuta maksimalna dubina fascikli"
+   },
+   "error_boundaryBody": {
+      "message": "Stranica je naišla na neočekivanu grešku. Ponovo učitajte da biste nastavili — vaša sačuvana podešavanja su bezbedna."
+   },
+   "error_boundaryReload": {
+      "message": "Ponovo učitaj"
+   },
+   "error_boundaryTitle": {
+      "message": "Nešto je pošlo naopako"
+   },
+   "error_genericTitle": {
+      "message": "Greška"
+   },
+   "error_retry": {
+      "message": "Pokušaj ponovo"
+   },
+   "error_validationTitle": {
+      "message": "Greška validacije"
+   },
+   "extDescription": {
+      "message": "Označite tekst, desni klik, pretražite — na pretraživačima po izboru. Grupišite ih, menjajte skupove ili ih sve pokrenite odjednom."
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "Prevucite fasciklu da biste promenili redosled"
+   },
+   "group_folderActions": {
+      "message": "Akcije fascikle"
+   },
+   "help_createUrlIntro": {
+      "message": "Da biste napravili URL za pretragu, sledite ove korake:"
+   },
+   "help_createUrlOutro": {
+      "message": "Sada, kada koristite ovu funkciju, \"%s\" će biti dinamički zamenjen tekstom koji ste označili."
+   },
+   "help_createUrlStep1": {
+      "message": "Posetite omiljenu pretraživačku mašinu ili veb-sajt na kojem želite da vršite pretrage."
+   },
+   "help_createUrlStep2": {
+      "message": "U polju za pretragu unesite termin \"TESTSEARCH\" i pokrenite pretragu."
+   },
+   "help_createUrlStep3": {
+      "message": "Kada se učitaju rezultati, kopirajte URL iz adresne linije. Trebalo bi da sadrži \"TESTSEARCH\"."
+   },
+   "help_createUrlStep4": {
+      "message": "Zamenite \"TESTSEARCH\" u URL-u sa \"%s\". Ovaj čuvar mesta biće zamenjen vašim stvarnim terminima pretrage."
+   },
+   "help_createUrlStep5": {
+      "message": "Nalepite ovaj izmenjeni URL u konfiguraciju pretraživača gde piše \"URL za pretragu\"."
+   },
+   "help_createUrlStep6": {
+      "message": "Dodelite ovom pretraživaču naziv koji će vam pomoći da ga identifikujete u meniju."
+   },
+   "help_createUrlTitle": {
+      "message": "Kako napraviti URL za pretragu?"
+   },
+   "help_exampleCopied": {
+      "message": "kopirali ste"
+   },
+   "help_exampleLabel": {
+      "message": "Primer"
+   },
+   "help_exampleSaved": {
+      "message": "čuvate"
+   },
+   "help_eyebrow": {
+      "message": "Da sve radi kako treba"
+   },
+   "help_howToHeadline": {
+      "message": "Pronađite čuvar mesta. Zamenite ga sa"
+   },
+   "help_permAlarms": {
+      "message": "Alarmi"
+   },
+   "help_permClipboard": {
+      "message": "Privremena memorija (samo Firefox)"
+   },
+   "help_permContextMenus": {
+      "message": "Kontekstni meniji"
+   },
+   "help_permHostPermissions": {
+      "message": "Dozvole domaćina"
+   },
+   "help_permStorage": {
+      "message": "Skladište"
+   },
+   "help_permissionsIntro": {
+      "message": "Ovo proširenje zahteva sledeće dozvole da bi funkcionisalo:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "Možete pročitati više o dozvolama prateći"
+   },
+   "help_permissionsThisLink": {
+      "message": "ovaj link."
+   },
+   "help_permissionsTitle": {
+      "message": "Razumevanje dozvola"
+   },
+   "help_sub": {
+      "message": "Celo proširenje počiva na jednom triku: URL za pretragu sa čuvarom mesta. Kada napravite jedan, sve ostalo se samo složi."
+   },
+   "help_title": {
+      "message": "Pomoć"
+   },
+   "importExport_backupDescription": {
+      "message": "Pravimo lokalnu rezervnu kopiju pre svakog uvoza."
+   },
+   "importExport_backupSavedAt": {
+      "message": "Poslednja rezervna kopija"
+   },
+   "importExport_backupTitle": {
+      "message": "Rezervna kopija i vraćanje"
+   },
+   "importExport_copied": {
+      "message": "JSON kopiran u privremenu memoriju"
+   },
+   "importExport_copyFailed": {
+      "message": "Nije moguće kopirati u privremenu memoriju"
+   },
+   "importExport_copyJson": {
+      "message": "Kopiraj JSON"
+   },
+   "importExport_description": {
+      "message": "Preuzmite konfiguraciju ili uvezite JSON datoteku. Automatski prepoznajemo stariji ili novi format."
+   },
+   "importExport_downloadBackup": {
+      "message": "Preuzmi rezervnu kopiju"
+   },
+   "importExport_downloadJson": {
+      "message": "Preuzmi JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "Sačuvajte kopiju vaše trenutne v3 konfiguracije."
+   },
+   "importExport_exportTitle": {
+      "message": "Izvezi konfiguraciju"
+   },
+   "importExport_eyebrow": {
+      "message": "Prenesite podatke"
+   },
+   "importExport_fileReadFailed": {
+      "message": "Nije moguće pročitati izabranu datoteku."
+   },
+   "importExport_fileTooLarge": {
+      "message": "Ta datoteka je prevelika da bi bila izvoz podešavanja (najviše 5 MB)."
+   },
+   "importExport_fixErrors": {
+      "message": "Ispravite greške validacije i pokušajte ponovo."
+   },
+   "importExport_fixInEditor": {
+      "message": "Ispravite probleme u datoteci i pokušajte ponovo."
+   },
+   "importExport_formatLegacy": {
+      "message": "Stariji (v2.x) format"
+   },
+   "importExport_formatNew": {
+      "message": "Novi v3 format"
+   },
+   "importExport_importButton": {
+      "message": "Proveri i uvezi"
+   },
+   "importExport_importDescription": {
+      "message": "Nalepite ili otpremite JSON. Stariji v2 izvozi se automatski konvertuju."
+   },
+   "importExport_importFailed": {
+      "message": "Uvoz nije uspeo — vaša trenutna podešavanja nisu promenjena."
+   },
+   "importExport_importSuccess": {
+      "message": "Uvoz završen. Vaša konfiguracija je ažurirana."
+   },
+   "importExport_importTitle": {
+      "message": "Uvezi konfiguraciju"
+   },
+   "importExport_invalidJson": {
+      "message": "Nije moguće parsirati JSON. Proverite sintaksu."
+   },
+   "importExport_noBackup": {
+      "message": "Nema sačuvane rezervne kopije"
+   },
+   "importExport_problemTitle": {
+      "message": "Potrebna akcija"
+   },
+   "importExport_restoreBackup": {
+      "message": "Vrati rezervnu kopiju"
+   },
+   "importExport_restoreFailed": {
+      "message": "Nije moguće vratiti rezervnu kopiju. Snimak je nevažeći."
+   },
+   "importExport_restoreSuccess": {
+      "message": "Rezervna kopija vraćena."
+   },
+   "importExport_successTitle": {
+      "message": "Sve je u redu"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "Nalepite JSON konfiguracije ovde"
+   },
+   "importExport_title": {
+      "message": "Uvezi i izvezi podešavanja"
+   },
+   "importExport_unknownFormat": {
+      "message": "Nepoznat format. Očekuju se v3 skupovi ili stariji searchEngines niz."
+   },
+   "importExport_uploadJson": {
+      "message": "Otpremite JSON datoteku"
+   },
+   "importExport_validationErrors": {
+      "message": "Greške validacije"
+   },
+   "migration_failedBody": {
+      "message": "Vaša prethodna podešavanja su bezbedna. Otvorite podešavanja proširenja da ih vratite."
+   },
+   "migration_failedTitle": {
+      "message": "Migracija nije uspela"
+   },
+   "migration_successBody": {
+      "message": "Vaša podešavanja su nadograđena na novi format."
+   },
+   "migration_successTitle": {
+      "message": "Migracija uspešna"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "Vaša podešavanja su nadograđena, ali neke stavke nisu mogle da se prenesu. Otvorite podešavanja proširenja da pregledate šta je preskočeno."
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "Migracija je završena — neke stavke su preskočene"
+   },
+   "nav_about": {
+      "message": "O programu"
+   },
+   "nav_advancedSettings": {
+      "message": "Napredna podešavanja"
+   },
+   "nav_colorSchemeDark": {
+      "message": "Tamna"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "Šema boja"
+   },
+   "nav_colorSchemeLight": {
+      "message": "Svetla"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "Promeni šemu boja (trenutna: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "Sistemska"
+   },
+   "nav_copyrightLabel": {
+      "message": "Autorska prava"
+   },
+   "nav_feedbackLabel": {
+      "message": "Povratne informacije"
+   },
+   "nav_help": {
+      "message": "Pomoć"
+   },
+   "nav_importExportSettings": {
+      "message": "Uvezi i izvezi podešavanja"
+   },
+   "nav_loadingColorScheme": {
+      "message": "Učitavanje prekidača šeme boja"
+   },
+   "nav_migrationRecovery": {
+      "message": "Проблеми при преласку на v3.0?"
+   },
+   "nav_proCardBody": {
+      "message": "Besplatni plan zadržava sve vaše podatke."
+   },
+   "nav_proCardTitle": {
+      "message": "Pro stiže u v3.1."
+   },
+   "nav_searchEngines": {
+      "message": "Pretraživači"
+   },
+   "nav_searchSettings": {
+      "message": "Pretraži podešavanja..."
+   },
+   "nav_sectionCore": {
+      "message": "Osnovno"
+   },
+   "nav_sectionData": {
+      "message": "Podaci i pomoć"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "Bočna tabla"
+   },
+   "nav_sync": {
+      "message": "Sinhronizacija"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "Veb-sajt proširenja"
+   },
+   "options_addFolder": {
+      "message": "Dodaj fasciklu"
+   },
+   "options_addSearchEngine": {
+      "message": "Dodaj pretraživač"
+   },
+   "options_advancedOptions": {
+      "message": "Napredne opcije"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 Napredna transformacija teksta"
+   },
+   "options_captureGroups": {
+      "message": "Grupe hvatanja"
+   },
+   "options_clearSeparator": {
+      "message": "Obriši razdvajač"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "Da li ste sigurni da želite da obrišete grupu \"%s\"?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "Da li ste sigurni da želite da obrišete grupu \"%s\"?\nOvo će takođe obrisati sve podređene stavke u ovoj grupi."
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "Da li ste sigurni da želite da obrišete \"%s\"?"
+   },
+   "options_deleteGroup": {
+      "message": "Obriši grupu"
+   },
+   "options_deleteGroupTitle": {
+      "message": "Obriši grupu"
+   },
+   "options_deleteSearchEngine": {
+      "message": "Obriši pretraživač"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "Obriši pretraživač"
+   },
+   "options_editSearchEngine": {
+      "message": "Uredi pretraživač"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "Omogući 'Pretraži svuda'"
+   },
+   "options_enterName": {
+      "message": "Unesite naziv"
+   },
+   "options_enterRegexPattern": {
+      "message": "Unesite regex obrazac"
+   },
+   "options_enterTextToTest": {
+      "message": "Unesite tekst za testiranje sa regularnim izrazom"
+   },
+   "options_example": {
+      "message": "Primer"
+   },
+   "options_findAndReplaceText": {
+      "message": "Pronađi i zameni tekst"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "Molimo ispravite greške sintakse u regularnom izrazu."
+   },
+   "options_focusNewTab": {
+      "message": "Fokusiraj novu karticu pri otvaranju"
+   },
+   "options_focusNewTabDesc": {
+      "message": "Kada je isključeno, rezultati se tiho otvaraju u pozadini."
+   },
+   "options_from": {
+      "message": "iz"
+   },
+   "options_howItOpens": {
+      "message": "Kako se otvara"
+   },
+   "options_incognitoMode": {
+      "message": "Incognito mod"
+   },
+   "options_invalidRegex": {
+      "message": "Nevažeći regularni izraz"
+   },
+   "options_invalidRegularExpression": {
+      "message": "Nevažeći regularni izraz"
+   },
+   "options_keepAlive": {
+      "message": "Održavaj service worker aktivnim"
+   },
+   "options_keepAliveDesc": {
+      "message": "Podrazumevano uključeno. Održava pozadinski proces proširenja budnim kako bi prva pretraga, odmah nakon što je pregledač bio neaktivan, radila već na prvi klik. Isključivanje može učiniti da taj prvi klik bude progutan — moraćete da kliknete ponovo — u zamenu za malu uštedu energije u pozadini."
+   },
+   "options_matchText": {
+      "message": "Traži tekst"
+   },
+   "options_matchTextDescription": {
+      "message": "Tekst ili obrazac za pretragu u odabranom tekstu."
+   },
+   "options_matchTextExample": {
+      "message": "Primer"
+   },
+   "options_matchTextExampleResult": {
+      "message": "uklanja [DRAFT] i svaki sledeći razmak."
+   },
+   "options_matchTextRegexOff": {
+      "message": "Ako je Koristi regex isključen, ovo je obična niska."
+   },
+   "options_matchTextRegexOn": {
+      "message": "Ako je Koristi regex uključen, ovo je regularni izraz."
+   },
+   "options_nameRequired": {
+      "message": "Naziv je obavezan"
+   },
+   "options_newTabPosition": {
+      "message": "Položaj nove kartice:"
+   },
+   "options_openInIncognito": {
+      "message": "Otvori u incognito modu"
+   },
+   "options_openIncognito": {
+      "message": "Incognito"
+   },
+   "options_openIncognitoSub": {
+      "message": "Otvara u privatnom prozoru. Pregledač to mora dozvoliti."
+   },
+   "options_openNewWindow": {
+      "message": "Otvori rezultate u novom prozoru"
+   },
+   "options_openNewWindowDesc": {
+      "message": "Otvara svaki rezultat u zasebnom prozoru pregledača umesto u kartici. Ima prioritet nad gornjim opcijama za novu karticu."
+   },
+   "options_openNormal": {
+      "message": "Običan prozor"
+   },
+   "options_openNormalSub": {
+      "message": "Otvara rezultate u vašem trenutnom prozoru."
+   },
+   "options_openResultsInNewTab": {
+      "message": "Otvori rezultate u novoj kartici"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "Isključeno → rezultati zamenjuju trenutnu karticu."
+   },
+   "options_original": {
+      "message": "Originalno"
+   },
+   "options_pattern": {
+      "message": "Obrazac"
+   },
+   "options_positionEnd": {
+      "message": "Kraj trake kartica"
+   },
+   "options_positionNext": {
+      "message": "Pored trenutne kartice"
+   },
+   "options_positionStart": {
+      "message": "Početak trake kartica"
+   },
+   "options_preview": {
+      "message": "Pregled"
+   },
+   "options_regexNotSupported": {
+      "message": "Ovaj obrazac nije podržan u regex mašini proširenja (RE2). Povratne reference (\\1) i lookaround provere ((?=…), (?\u003C=…)) nisu dostupne — sa ovim obrascem pretraga bi se izvršila bez zamene."
+   },
+   "options_regularExpression": {
+      "message": "Regularni izraz"
+   },
+   "options_renameGroup": {
+      "message": "Preimenuj grupu"
+   },
+   "options_replaceWith": {
+      "message": "Zameni sa"
+   },
+   "options_replaceWithDescription": {
+      "message": "Šta umetnuti umesto podudaranja."
+   },
+   "options_replaceWithEmpty": {
+      "message": "Ostavite prazno da biste u potpunosti uklonili podudareni tekst."
+   },
+   "options_replaceWithGroups": {
+      "message": "Kada koristite regex, možete koristiti $$1, $$2 itd. za referenciranje grupa hvatanja."
+   },
+   "options_replacementText": {
+      "message": "Tekst zamene"
+   },
+   "options_result": {
+      "message": "Rezultat"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "Omogućava pretraživanje svim pretraživačima u trenutnom skupu odjednom"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "Dodaj stavku \"Pretraži svuda\" i u podmeni svake fascikle."
+   },
+   "options_searchEverywhereItem": {
+      "message": "Prikaži stavku \"Pretraži svuda\""
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "Pretražuje odabrani tekst u svim pretraživačima aktivnog skupa odjednom. Podrazumevano uključeno za skupove sa dva ili više pretraživača."
+   },
+   "options_searchEverywhereTitle": {
+      "message": "Pretraži svuda"
+   },
+   "options_selectNewTab": {
+      "message": "Automatski izaberi novu karticu"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "Prikaži 'Pretraži svuda' za sve grupe"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "Prikaži prekidač skupova u kontekstnom meniju"
+   },
+   "options_tabPositionEnd": {
+      "message": "Na kraju"
+   },
+   "options_tabPositionNext": {
+      "message": "Posle trenutne kartice"
+   },
+   "options_tabPositionPrevious": {
+      "message": "Pre trenutne kartice"
+   },
+   "options_tabPositionStart": {
+      "message": "Na početku"
+   },
+   "options_tabSettings": {
+      "message": "Podešavanja kartica"
+   },
+   "options_tabSettingsDescription": {
+      "message": "Podesite kako se rezultati pretrage otvaraju u karticama pregledača"
+   },
+   "options_tabSettingsTitle": {
+      "message": "Podešavanja kartica"
+   },
+   "options_testText": {
+      "message": "Testni tekst"
+   },
+   "options_textReplacement": {
+      "message": "Zamena teksta"
+   },
+   "options_textToMatch": {
+      "message": "Tekst za podudaranje"
+   },
+   "options_transformationHelp": {
+      "message": "Pomoć za transformaciju"
+   },
+   "options_transformed": {
+      "message": "Transformisano"
+   },
+   "options_updateRegex": {
+      "message": "Ažuriraj RegEx"
+   },
+   "options_urlDescription": {
+      "message": "Koristite %s kao čuvar mesta za upit pretrage"
+   },
+   "options_urlPreviewLabel": {
+      "message": "Kuda ide vaš odabrani tekst"
+   },
+   "options_urlRequired": {
+      "message": "URL je obavezan"
+   },
+   "options_urlValidOk": {
+      "message": "URL izgleda dobro · sadrži čuvar mesta %s"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "Zamenili smo %s primerom vrednosti i rezultat nije važeći URL. Možete ipak sačuvati, ali pretraga može da ne uspe."
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "URL nema čuvar mesta %s, pa pojam pretrage nema gde da ode. Možete ipak sačuvati ovaj pretraživač, ali neće ništa pretraživati."
+   },
+   "options_urlWarningTitle": {
+      "message": "Ovaj URL možda neće raditi"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "Ovaj URL koristi šemu koja nije http ili https. Radi vaše bezbednosti biće blokiran kada pokrenete pretragu."
+   },
+   "options_usePlusSign": {
+      "message": "Koristi znak plus za razmake"
+   },
+   "options_useRegex": {
+      "message": "Koristi regex"
+   },
+   "options_useRegexDescription": {
+      "message": "Uključite ovo da biste dozvolili regularne izraze u polju Traži tekst. Korisno za fleksibilno podudaranje i ekstrakciju delova niske."
+   },
+   "options_useRegexForReplacement": {
+      "message": "Koristi regex za zamenu teksta"
+   },
+   "options_validateAndTestRegex": {
+      "message": "Proveri i testiraj RegEx"
+   },
+   "options_validateRegex": {
+      "message": "Proveri RegEx"
+   },
+   "options_wordSeparator": {
+      "message": "Razdvajač reči"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "Znak koji se koristi umesto razmaka u URL-u pretrage (npr. '+', '-', '_'). Ostavite prazno za ništa."
+   },
+   "options_wordSeparatorError": {
+      "message": "Razdvajač reči mora biti jedan znak"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "Greška pri dodavanju pretraživača"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "Greška pri dodavanju fascikle"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "Nije moguće dodati fasciklu"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "Nije moguće premestiti fasciklu"
+   },
+   "panel_discardChanges": {
+      "message": "Odbaci promene"
+   },
+   "panel_editing": {
+      "message": "Uređivanje"
+   },
+   "panel_maxDepthReached": {
+      "message": "Dostignuta maksimalna dubina ugnežđavanja (%s)"
+   },
+   "panel_newFolderName": {
+      "message": "Nova fascikla"
+   },
+   "panel_parentNotFound": {
+      "message": "Nadređena fascikla nije pronađena"
+   },
+   "panel_retrySave": {
+      "message": "Pokušaj ponovo sačuvati"
+   },
+   "panel_saveErrorTitle": {
+      "message": "Greška pri čuvanju"
+   },
+   "panel_savedAt": {
+      "message": "sačuvano %s"
+   },
+   "panel_setNotFound": {
+      "message": "Skup nije pronađen"
+   },
+   "popup_activeInMenu": {
+      "message": "Aktivan u meniju"
+   },
+   "popup_emptySetDisabled": {
+      "message": "Ovaj skup je prazan — dodajte pretraživač da biste ga koristili"
+   },
+   "popup_enginesSuffix": {
+      "message": "pretraživača"
+   },
+   "popup_openSettings": {
+      "message": "Otvori podešavanja"
+   },
+   "popup_openSidepanel": {
+      "message": "Otvori bočnu tablu"
+   },
+   "popup_selectActiveSet": {
+      "message": "Izaberi aktivni skup"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "Dodato · globalno"
+   },
+   "preview_eyebrow": {
+      "message": "Šta će meni prikazati"
+   },
+   "preview_folders": {
+      "message": "fascikli"
+   },
+   "preview_inMenuNow": {
+      "message": "Trenutno u meniju"
+   },
+   "preview_items": {
+      "message": "stavki"
+   },
+   "preview_notRealMenu": {
+      "message": "Pregled · nije pravi meni"
+   },
+   "preview_searchEverywhere": {
+      "message": "Pretraži svuda"
+   },
+   "preview_switchSet": {
+      "message": "Promeni aktivni skup"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · PREGLED"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · USKORO"
+   },
+   "pro_learnMore": {
+      "message": "Saznaj više o Pro planu"
+   },
+   "recovery_bannerDismiss": {
+      "message": "Одбаци"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "Ваша оригинална подешавања су безбедна. Отворите опоравак да их вратите."
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "Надоградња на v3.0 није завршена"
+   },
+   "recovery_bannerOpen": {
+      "message": "Отвори опоравак"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "Ваша подешавања су надограђена, али неколико ставки је прескочено. Отворите опоравак да их прегледате."
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "Неке ставке су прескочене током надоградње"
+   },
+   "recovery_contact": {
+      "message": "Контактирајте подршку"
+   },
+   "recovery_description": {
+      "message": "Ваша оригинална подешавања се увек чувају безбедно. Ако надоградња на v3.0 није пренела све, овде их можете опоравити."
+   },
+   "recovery_downloadQuarantine": {
+      "message": "Преузми остављене податке"
+   },
+   "recovery_emptyBody": {
+      "message": "Нема шта да се опорави — или су ваша подешавања већ исправно надограђена, или је ово нова инсталација. Оригинални подаци се никада не бришу."
+   },
+   "recovery_emptyTitle": {
+      "message": "Нема пронађених ранијих података"
+   },
+   "recovery_eyebrow": {
+      "message": "Опоравак"
+   },
+   "recovery_failedBody": {
+      "message": "Ваша v3.0 подешавања нису могла бити направљена из старих података, па ништа није промењено. Ваша оригинална подешавања су приказана испод — пратите кораке да их вратите."
+   },
+   "recovery_failedReasonLabel": {
+      "message": "Детаљи"
+   },
+   "recovery_failedTitle": {
+      "message": "Надоградња на v3.0 није завршена"
+   },
+   "recovery_legacyBody": {
+      "message": "Ово је ваша оригинална v2 конфигурација, сачувана управо онаква каква је била. Копирајте је или преузмите пре опоравка, да увек имате резервну копију."
+   },
+   "recovery_legacyEmpty": {
+      "message": "Ваша оригинална подешавања немају сачуване претраживаче."
+   },
+   "recovery_legacyTitle": {
+      "message": "Ваша оригинална подешавања"
+   },
+   "recovery_openImport": {
+      "message": "Отвори Увоз / Извоз"
+   },
+   "recovery_quarantineBody": {
+      "message": "Претходна v3.0 конфигурација је изгледала неисправно и остављена је по страни уместо да буде обрисана. Преузмите је да је прегледате или опоравите."
+   },
+   "recovery_quarantineTitle": {
+      "message": "Копија ваших v3.0 података је остављена по страни"
+   },
+   "recovery_quotaBody": {
+      "message": "Ваша оригинална подешавања премашују простор за складиштење који прегледач дозвољава овом додатку. v3.0 није могла бити направљена без прекорачења тог ограничења, па ништа није промењено. Направите резервну копију оригиналних података испод, затим уклоните неке претраживаче или групе да се вратите испод ограничења пре увоза."
+   },
+   "recovery_quotaTitle": {
+      "message": "Ваша подешавања су превелика за миграцију"
+   },
+   "recovery_startFreshBody": {
+      "message": "Као последње решење, подесите неколико претраживача из почетка, извезите резултат и упоредите га са оригиналним подацима изнад да ручно обновите остало."
+   },
+   "recovery_startFreshTitle": {
+      "message": "Почните испочетка и упоредите"
+   },
+   "recovery_step1Body": {
+      "message": "Користите Копирај или Преузми изнад да сачувате оригиналне податке на безбедном месту."
+   },
+   "recovery_step1Title": {
+      "message": "1 · Направите резервну копију оригиналних подешавања"
+   },
+   "recovery_step2Body": {
+      "message": "Отворите Увоз / Извоз и налепите или отпремите оригиналне податке да их унесете у v3.0."
+   },
+   "recovery_step2Title": {
+      "message": "2 · Пробајте увоз"
+   },
+   "recovery_step3Body": {
+      "message": "Ако увоз пријави проблеме, валидатор тачно наводи које уносе треба исправити пре него што се могу увезти."
+   },
+   "recovery_step3Title": {
+      "message": "3 · Проверите шта је пошло наопако"
+   },
+   "recovery_step4Body": {
+      "message": "Пошаљите нам своја оригинална подешавања преко контакт формулара и помоћи ћемо вам да их опоравите."
+   },
+   "recovery_step4Title": {
+      "message": "4 · Још увек заглављени? Контактирајте нас"
+   },
+   "recovery_stepsTitle": {
+      "message": "Како да опоравите"
+   },
+   "recovery_title": {
+      "message": "Проблеми при преласку на v3.0?"
+   },
+   "recovery_warningsBody": {
+      "message": "Ваша подешавања су надограђена, али ове ставке нису могле бити пренете. Прегледајте их испод — можете поново додати оно што вам треба."
+   },
+   "recovery_warningsTitle": {
+      "message": "Неке ставке су прескочене током надоградње"
+   },
+   "row_dragToReorder": {
+      "message": "Prevucite da biste promenili redosled"
+   },
+   "row_engineActions": {
+      "message": "Akcije pretraživača"
+   },
+   "row_incognitoTitle": {
+      "message": "Otvara se u incognito modu"
+   },
+   "row_regexModeTitle": {
+      "message": "Regex mod aktivan"
+   },
+   "row_textReplacementTitle": {
+      "message": "Zamena teksta aktivna"
+   },
+   "save_error": {
+      "message": "Čuvanje nije uspelo"
+   },
+   "save_saved": {
+      "message": "Sačuvano"
+   },
+   "save_saving": {
+      "message": "Čuvanje…"
+   },
+   "save_unsaved": {
+      "message": "Nesačuvano"
+   },
+   "searchEngines_eyebrow": {
+      "message": "Pretraživači · vaša lista"
+   },
+   "searchEngines_hidePreview": {
+      "message": "Sakrij pregled"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "Ovaj skup ima %s pretraživača. Razmislite o podeli na zasebne skupove — meni desnog klika ostaje kratak, a skupove menjate iz iskačućeg prozora."
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "To je mnogo pretraživača"
+   },
+   "searchEngines_showPreview": {
+      "message": "Prikaži pregled"
+   },
+   "searchEngines_sub": {
+      "message": "Sastavite listu odredišta koja se prikazuje u meniju desnog klika. Prevucite da promenite redosled, a fascikle ugnezdite do 5 nivoa dubine."
+   },
+   "searchEngines_togglePreview": {
+      "message": "Uključi/isključi pregled"
+   },
+   "sets_activeSetTooltip": {
+      "message": "Ovo je aktivni skup — on se učitava u kontekstni meni. Da biste ga promenili, koristite iskačući prozor ili prekidač skupova u kontekstnom meniju."
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "Nije moguće obrisati aktivni skup"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "Nije moguće obrisati skup"
+   },
+   "sets_clearColor": {
+      "message": "Bez boje"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "Da li ste sigurni da želite da obrišete skup \"%s\"?"
+   },
+   "sets_createNewSet": {
+      "message": "Napravi novi skup"
+   },
+   "sets_deleteSet": {
+      "message": "Obriši skup"
+   },
+   "sets_deleteSetTitle": {
+      "message": "Obriši skup"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "Ne možete obrisati trenutno aktivni skup. Najpre pređite na drugi skup."
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "Ne možete obrisati poslednji preostali skup."
+   },
+   "sets_eyebrow": {
+      "message": "Skupovi"
+   },
+   "sets_inMenu": {
+      "message": "U meniju"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "Naziv novog skupa"
+   },
+   "sets_proLimitNote": {
+      "message": "Besplatni planovi od v3.1 koriste najviše 2 skupa — vaši dodatni skupovi ostaju, samo za pregled."
+   },
+   "sets_renameSet": {
+      "message": "Preimenuj skup"
+   },
+   "sets_seePro": {
+      "message": "Pogledaj Pro"
+   },
+   "sets_setColor": {
+      "message": "Boja skupa"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "Uvek prisutna tabla"
+   },
+   "sidepanelPage_footnote": {
+      "message": "Pretraživačima i skupovima upravljaš na stranici $ENGINES$ — tabla preuzima izmene čim ih napraviš.",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "Pretraživači"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "Kako radi"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "Padajuća lista na vrhu prebacuje između istih skupova koje koristiš u iskačućem prozoru."
+   },
+   "sidepanelPage_step1Title": {
+      "message": "Izaberi skup"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "Ništa ne moraš da označiš na stranici — tabla pretražuje ono što ukucaš."
+   },
+   "sidepanelPage_step2Title": {
+      "message": "Ukucaj upit"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "Enter (ili dugme za pretragu) šalje upit svim pretraživačima u skupu — svaki se otvara u zasebnoj kartici. Klikni na jedan pretraživač sa liste da pretražuješ samo njime."
+   },
+   "sidepanelPage_step3Title": {
+      "message": "Pritisni $KEY$ za pretragu svima",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "Usidrena površina za pretragu koja stoji uz sve što čitate."
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "Otvara se u incognito modu"
+   },
+   "sidepanel_previewBanner": {
+      "message": "Isprobaj besplatno do v3.1"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "Regex mod aktivan"
+   },
+   "sidepanel_searchAll": {
+      "message": "Pretraži sve"
+   },
+   "sidepanel_searchHint": {
+      "message": "Pritisni Enter za pretragu na svim pretraživačima, ili klikni na jedan ispod."
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "Pretraži…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "Pretraži ovim pretraživačem"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "Zamena teksta aktivna"
+   },
+   "sync_bannerBody": {
+      "message": "Sinhronizacija je dostupna i trenutno isključena za ovaj uređaj. Uključite je da biste preslikali podešavanja na druge uređaje prijavljene na vaš pregledač."
+   },
+   "sync_bannerTitle": {
+      "message": "Sinhronizacija pregledača dostupna"
+   },
+   "sync_deviceCardBody": {
+      "message": "Kada je omogućena, čuvanje se šalje na browser.storage.sync posle kratkog kašnjenja bez blokiranja lokalnog čuvanja."
+   },
+   "sync_deviceCardTitle": {
+      "message": "Sinhronizuj ovaj uređaj"
+   },
+   "sync_howBody": {
+      "message": "Sinhronizacija koristi ugrađenu sinhronizaciju naloga pregledača. Lokalna čuvanja se dešavaju prvo (debounce 500ms). Ako je sinhronizacija uključena, posebno slanje se pokreće ~5s posle poslednjeg čuvanja."
+   },
+   "sync_howTitle": {
+      "message": "Kako funkcioniše"
+   },
+   "sync_intro": {
+      "message": "Sinhronizacija čuva komprimovanu kopiju vaših podešavanja u browser.storage.sync. Lokalno skladište ostaje izvor istine; sinhronizacija je opciona po uređaju."
+   },
+   "sync_lastPush": {
+      "message": "Poslednje slanje $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "Poslednje slanje nije uspelo: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "Vaši pretraživači, fascikle i skupovi, preslikani na svaki pregledač na koji se prijavite — putem ugrađene sinhronizacije naloga vašeg pregledača. Bez servera, bez žrtvovanja privatnosti."
+   },
+   "sync_lockCta": {
+      "message": "Saznaj više o Pro planu"
+   },
+   "sync_lockTitle": {
+      "message": "Sinhronizacija stiže uz Pro u v3.1"
+   },
+   "sync_pushButton": {
+      "message": "Pošalji na sve uređaje"
+   },
+   "sync_pushHint": {
+      "message": "Odmah prepisuje sinhronizovanu kopiju podešavanjima ovog uređaja."
+   },
+   "sync_sizeLabel": {
+      "message": "Veličina:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / ograničenje $LIMIT$",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "Onemogućena"
+   },
+   "sync_statusEnabled": {
+      "message": "Omogućena"
+   },
+   "sync_statusFailed": {
+      "message": "Poslednje slanje nije uspelo"
+   },
+   "sync_statusLabel": {
+      "message": "Status:"
+   },
+   "sync_statusPending": {
+      "message": "Na čekanju"
+   },
+   "sync_statusTooLarge": {
+      "message": "Preveliko za sinhronizaciju"
+   },
+   "sync_title": {
+      "message": "Sinhronizacija"
+   },
+   "sync_toastSkippedBody": {
+      "message": "Podešavanja sačuvana. Sinhronizacija preskočena — konfiguracija je prevelika za sinhronizaciju pregledača."
+   },
+   "sync_toastSkippedTitle": {
+      "message": "Sinhronizacija preskočena"
+   },
+   "sync_tooLargeHint": {
+      "message": "Vaša konfiguracija premašuje ograničenje veličine za sinhronizaciju. Uklonite neke pretraživače ili fascikle da biste nastavili sinhronizaciju."
+   }
+}

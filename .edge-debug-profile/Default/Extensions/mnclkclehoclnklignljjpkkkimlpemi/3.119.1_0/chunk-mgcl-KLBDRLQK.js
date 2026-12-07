@@ -1,0 +1,1 @@
+function r(e){return arguments.length===0?{_tag:"Ok",value:void 0}:{_tag:"Ok",value:e}}function t(e){return{_tag:"Err",error:e}}function u(e){return e._tag==="Ok"}function n(e){return e._tag==="Err"}export{r as a,t as b,u as c,n as d};

@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "Changelog bekijken"
+   },
+   "about_donate": {
+      "message": "Trakteer me op een kopje koffie"
+   },
+   "about_eyebrow": {
+      "message": "Een woordje van de ontwikkelaar · sinds 2011"
+   },
+   "about_featMarksDesc": {
+      "message": "Optionele initialen die vóór elke zoekmachinenaam worden getoond."
+   },
+   "about_featMarksTitle": {
+      "message": "Markeringschips van 2 letters"
+   },
+   "about_featReplaceDesc": {
+      "message": "Zoeken/vervangen + regex-transformaties vóór het zoeken."
+   },
+   "about_featReplaceTitle": {
+      "message": "Tekstvervanging"
+   },
+   "about_featSidePanelDesc": {
+      "message": "Altijd-aan-paneel met 'Overal zoeken'."
+   },
+   "about_featSidePanelTitle": {
+      "message": "Zijpaneel"
+   },
+   "about_featSyncDesc": {
+      "message": "Ingebouwde browsersynchronisatie; loopt nooit via onze servers."
+   },
+   "about_featSyncTitle": {
+      "message": "Synchronisatie tussen browsers"
+   },
+   "about_footerTagline": {
+      "message": "gebouwd met aanhoudend geduld"
+   },
+   "about_p1": {
+      "message": "Hallo! Al meer dan een decennium houd ik deze extensie gratis uit pure liefde voor programmeren. Een klein blijk van waardering (zoals een kopje koffie!) zou deze hobbyontwikkelaar zeker stimuleren. 🥸☕️🙌💻"
+   },
+   "about_p2": {
+      "message": "Ik heb deze extensie in 2011 gemaakt om efficiënter op het web te kunnen zoeken met alleen de muis. Ik was vader van een baby en surfen op de bank met één hand, terwijl ik mijn baby met de andere arm vasthield, was erg langzaam en vervelend. Ik zocht naar iets dat me kon helpen en vond niets. Dus maakte ik deze extensie."
+   },
+   "about_p3": {
+      "message": "v3 is een volledige herschrijving, van de grond af opnieuw opgebouwd — het heeft veel langer geduurd dan ik zou willen toegeven. Het ruimt een stapel oude bugs op en brengt eindelijk de dingen waar u al zo lang om vraagt: geneste mappen, meerdere sets, en de basis voor synchronisatie en een zijpaneel."
+   },
+   "about_p5": {
+      "message": "Er verandert maar één ding echt aan het verhaal: vanaf v3.1 introduceer ik Pro. Zo betaalt het project eindelijk zijn eigen kopje koffie — de servers waarop synchronisatie en het zijpaneel steunen, plus het gestage onderhoud dat elke browserupdate vergt. Het gratis abonnement behoudt alles wat het nu doet, en uw zoekmachines en uw gegevens blijven van u — er wordt nooit iets verkocht. Wanneer gebruiksgegevens aanstaan, rapporteert de extensie aan Google Analytics (Google): het domein van de gebruikte zoekmachine — alleen de host, zoals duckduckgo.com, nooit uw zoekopdracht, de geselecteerde tekst, het volledige adres of de naam van de zoekmachine (en een privé- of intranethost kan op zichzelf al een interne dienst prijsgeven); een telling van welke acties plaatsvonden — een zoekopdracht, het openen van de instellingenpagina, het paneel of de pop-up, of het toevoegen van een zoekmachine uit de catalogus (waarbij ook wordt vastgelegd welk catalogusitem het was); de taal van uw browser; in welke browserfamilie ze draait (Chrome, Firefox of Edge), de versie van de extensie en uw abonnement (gratis of Pro); en een blijvende willekeurige identificator die op uw apparaat is opgeslagen, samen met een sessie-id, die deze gebeurtenissen koppelen over herstarts en sessies heen. Het bevat nooit wat u zoekt of welke sites u bezoekt — maar omdat die identificator blijvend is, zijn deze gegevens pseudoniem, niet anoniem. En als u Pro niet wilt of nodig hebt, kunt u me nog altijd op een kopje koffie trakteren — het houdt echt de boel draaiende. ☕️"
+   },
+   "about_title": {
+      "message": "Over deze extensie"
+   },
+   "about_v31Title": {
+      "message": "Wat v3.1 brengt"
+   },
+   "advanced_eyebrow": {
+      "message": "Globaal gedrag"
+   },
+   "advanced_groupNewTab": {
+      "message": "Gedrag van nieuw tabblad"
+   },
+   "advanced_groupReliability": {
+      "message": "Betrouwbaarheid"
+   },
+   "advanced_groupRightClick": {
+      "message": "Rechtsklikmenu"
+   },
+   "advanced_proPreviewNote": {
+      "message": "Gratis in v3.0 als preview — wordt Pro in v3.1."
+   },
+   "advanced_sub": {
+      "message": "Standaardinstellingen die gelden voor elke zoekmachine in elke set."
+   },
+   "background_openOnNewTab": {
+      "message": "Resultaten openen in nieuw tabblad"
+   },
+   "background_options": {
+      "message": "Opties"
+   },
+   "background_searchEverywhere": {
+      "message": "Overal zoeken"
+   },
+   "background_searchStringOn": {
+      "message": "'%s' zoeken met "
+   },
+   "background_selectActiveSet": {
+      "message": "Actieve set selecteren"
+   },
+   "catalog_addSelected": {
+      "message": "Geselecteerde toevoegen"
+   },
+   "catalog_addedMessageMany": {
+      "message": "%s zoekmachines toegevoegd aan set"
+   },
+   "catalog_addedMessageOne": {
+      "message": "1 zoekmachine toegevoegd aan set"
+   },
+   "catalog_addedTitle": {
+      "message": "Zoekmachines toegevoegd"
+   },
+   "catalog_alreadyAdded": {
+      "message": "Al toegevoegd"
+   },
+   "catalog_browseButton": {
+      "message": "Catalogus bladeren"
+   },
+   "catalog_colName": {
+      "message": "Naam"
+   },
+   "catalog_featured": {
+      "message": "Aanbevolen"
+   },
+   "catalog_filterLanguage": {
+      "message": "Taal"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "Filteren op naam of URL"
+   },
+   "catalog_filterType": {
+      "message": "Type"
+   },
+   "catalog_loadError": {
+      "message": "Catalogus laden mislukt"
+   },
+   "catalog_loading": {
+      "message": "Catalogus laden…"
+   },
+   "catalog_noResults": {
+      "message": "Geen zoekmachines komen overeen met uw filters."
+   },
+   "catalog_presetCount": {
+      "message": "%s zoekmachines"
+   },
+   "catalog_selectedCount": {
+      "message": "%s geselecteerd"
+   },
+   "catalog_title": {
+      "message": "Catalogus bladeren"
+   },
+   "common_active": {
+      "message": "Actief"
+   },
+   "common_cancel": {
+      "message": "Annuleren"
+   },
+   "common_confirm": {
+      "message": "Bevestigen"
+   },
+   "common_delete": {
+      "message": "Verwijderen"
+   },
+   "common_enterKey": {
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "Naam"
+   },
+   "common_ok": {
+      "message": "OK"
+   },
+   "common_preview": {
+      "message": "Voorbeeld"
+   },
+   "common_save": {
+      "message": "Opslaan"
+   },
+   "common_searchEngines": {
+      "message": "Zoekmachines"
+   },
+   "common_setIsEmpty": {
+      "message": "Set is leeg"
+   },
+   "common_unknownError": {
+      "message": "Onbekende fout"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "Slepen van %s geannuleerd."
+   },
+   "dnd_dropFailed": {
+      "message": "Kan %s niet verplaatsen."
+   },
+   "dnd_dropped": {
+      "message": "%s losgelaten."
+   },
+   "dnd_droppedInto": {
+      "message": "%s verplaatst naar %s."
+   },
+   "dnd_instructions": {
+      "message": "Druk op spatie of enter op de sleepgreep om een zoekmachine of map op te pakken. Gebruik de pijltjestoetsen omhoog en omlaag om een positie te kiezen, en de pijltjestoetsen links en rechts om het nestniveau te wijzigen. Druk nogmaals op spatie of enter om los te laten, of op escape om te annuleren."
+   },
+   "dnd_overInto": {
+      "message": "Positie %s in %s."
+   },
+   "dnd_overRoot": {
+      "message": "Positie %s op het hoogste niveau."
+   },
+   "dnd_pickedUp": {
+      "message": "%s opgepakt."
+   },
+   "dnd_roleDescription": {
+      "message": "versleepbaar"
+   },
+   "engineList_dropInside": {
+      "message": "Hierin neerzetten →"
+   },
+   "engineList_emptyFolder": {
+      "message": "Lege map. Gebruik het ⋯-menu om een zoekmachine toe te voegen."
+   },
+   "engineList_emptyTopLevel": {
+      "message": "Nog geen zoekmachines. Gebruik de knoppen boven of onder om er een toe te voegen."
+   },
+   "engineList_maxDepthReached": {
+      "message": "Maximale mapdiepte bereikt"
+   },
+   "error_boundaryBody": {
+      "message": "De pagina liep tegen een onverwachte fout aan. Herlaad om verder te gaan — uw opgeslagen instellingen zijn veilig."
+   },
+   "error_boundaryReload": {
+      "message": "Herladen"
+   },
+   "error_boundaryTitle": {
+      "message": "Er is iets misgegaan"
+   },
+   "error_genericTitle": {
+      "message": "Fout"
+   },
+   "error_retry": {
+      "message": "Opnieuw proberen"
+   },
+   "error_validationTitle": {
+      "message": "Validatiefout"
+   },
+   "extDescription": {
+      "message": "Selecteer tekst, rechtsklik, zoek — op de zoekmachines die u kiest. Groepeer ze, wissel van set of vuur ze allemaal tegelijk af."
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "Map slepen om te herordenen"
+   },
+   "group_folderActions": {
+      "message": "Map-acties"
+   },
+   "help_createUrlIntro": {
+      "message": "Volg deze stappen om een zoek-URL te maken:"
+   },
+   "help_createUrlOutro": {
+      "message": "Nu wordt \"%s\" dynamisch vervangen door de tekst die u hebt gemarkeerd."
+   },
+   "help_createUrlStep1": {
+      "message": "Bezoek uw favoriete zoekmachine of website waar u zoekopdrachten wilt uitvoeren."
+   },
+   "help_createUrlStep2": {
+      "message": "Voer in de zoekbalk de term \"TESTSEARCH\" in en start de zoekopdracht."
+   },
+   "help_createUrlStep3": {
+      "message": "Nadat de zoekresultaten zijn geladen, kopieert u de URL uit de adresbalk. Deze moet \"TESTSEARCH\" bevatten."
+   },
+   "help_createUrlStep4": {
+      "message": "Vervang \"TESTSEARCH\" in de URL door \"%s\". Deze plaatshouder wordt vervangen door uw werkelijke zoektermen."
+   },
+   "help_createUrlStep5": {
+      "message": "Plak deze gewijzigde URL in de zoekmachineconfiguratie waar staat \"Zoek-URL\"."
+   },
+   "help_createUrlStep6": {
+      "message": "Geef deze zoekmachine een naam waarmee u hem kunt identificeren in het menu."
+   },
+   "help_createUrlTitle": {
+      "message": "Hoe maak je een zoek-URL?"
+   },
+   "help_exampleCopied": {
+      "message": "u kopieerde"
+   },
+   "help_exampleLabel": {
+      "message": "Voorbeeld"
+   },
+   "help_exampleSaved": {
+      "message": "u slaat op"
+   },
+   "help_eyebrow": {
+      "message": "Goed instellen"
+   },
+   "help_howToHeadline": {
+      "message": "Zoek de plaatshouder op. Vervang deze door"
+   },
+   "help_permAlarms": {
+      "message": "Alarmen"
+   },
+   "help_permClipboard": {
+      "message": "Klembord (alleen Firefox)"
+   },
+   "help_permContextMenus": {
+      "message": "Contextmenu's"
+   },
+   "help_permHostPermissions": {
+      "message": "Hostmachtigingen"
+   },
+   "help_permStorage": {
+      "message": "Opslag"
+   },
+   "help_permissionsIntro": {
+      "message": "Deze extensie vereist de volgende machtigingen om te functioneren:"
+   },
+   "help_permissionsLearnMore": {
+      "message": "U kunt meer lezen over machtigingen via"
+   },
+   "help_permissionsThisLink": {
+      "message": "deze link."
+   },
+   "help_permissionsTitle": {
+      "message": "Machtigingen begrijpen"
+   },
+   "help_sub": {
+      "message": "De hele extensie draait om één truc: een zoek-URL met een plaatshouder. Zodra u er één hebt gemaakt, valt de rest op zijn plek."
+   },
+   "help_title": {
+      "message": "Help"
+   },
+   "importExport_backupDescription": {
+      "message": "We maken een lokale back-up vóór elke import."
+   },
+   "importExport_backupSavedAt": {
+      "message": "Laatste back-up"
+   },
+   "importExport_backupTitle": {
+      "message": "Back-up en herstel"
+   },
+   "importExport_copied": {
+      "message": "JSON naar klembord gekopieerd"
+   },
+   "importExport_copyFailed": {
+      "message": "Kon niet naar klembord kopiëren"
+   },
+   "importExport_copyJson": {
+      "message": "JSON kopiëren"
+   },
+   "importExport_description": {
+      "message": "Download uw configuratie of importeer een JSON-bestand. We detecteren automatisch het verouderde of nieuwe formaat."
+   },
+   "importExport_downloadBackup": {
+      "message": "Back-up downloaden"
+   },
+   "importExport_downloadJson": {
+      "message": "JSON downloaden"
+   },
+   "importExport_exportDescription": {
+      "message": "Een kopie van uw huidige v3-configuratie opslaan."
+   },
+   "importExport_exportTitle": {
+      "message": "Configuratie exporteren"
+   },
+   "importExport_eyebrow": {
+      "message": "Verplaats uw gegevens"
+   },
+   "importExport_fileReadFailed": {
+      "message": "Kon het geselecteerde bestand niet lezen."
+   },
+   "importExport_fileTooLarge": {
+      "message": "Dat bestand is te groot om een instellingen-export te zijn (max. 5 MB)."
+   },
+   "importExport_fixErrors": {
+      "message": "Corrigeer de validatiefouten en probeer het opnieuw."
+   },
+   "importExport_fixInEditor": {
+      "message": "Corrigeer de problemen in uw bestand en probeer het opnieuw."
+   },
+   "importExport_formatLegacy": {
+      "message": "Verouderd formaat (v2.x)"
+   },
+   "importExport_formatNew": {
+      "message": "Nieuw v3-formaat"
+   },
+   "importExport_importButton": {
+      "message": "Valideren en importeren"
+   },
+   "importExport_importDescription": {
+      "message": "JSON plakken of uploaden. Verouderde v2-exports worden automatisch geconverteerd."
+   },
+   "importExport_importFailed": {
+      "message": "Import mislukt — uw huidige instellingen zijn niet gewijzigd."
+   },
+   "importExport_importSuccess": {
+      "message": "Import voltooid. Uw configuratie is bijgewerkt."
+   },
+   "importExport_importTitle": {
+      "message": "Configuratie importeren"
+   },
+   "importExport_invalidJson": {
+      "message": "Kon JSON niet verwerken. Controleer de syntaxis."
+   },
+   "importExport_noBackup": {
+      "message": "Nog geen back-up opgeslagen"
+   },
+   "importExport_problemTitle": {
+      "message": "Actie vereist"
+   },
+   "importExport_restoreBackup": {
+      "message": "Back-up herstellen"
+   },
+   "importExport_restoreFailed": {
+      "message": "Back-up kon niet worden hersteld. De momentopname is ongeldig."
+   },
+   "importExport_restoreSuccess": {
+      "message": "Back-up hersteld."
+   },
+   "importExport_successTitle": {
+      "message": "Alles in orde"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "Configuratie-JSON hier plakken"
+   },
+   "importExport_title": {
+      "message": "Instellingen importeren en exporteren"
+   },
+   "importExport_unknownFormat": {
+      "message": "Onbekend formaat. Verwacht v3-sets of verouderde searchEngines-array."
+   },
+   "importExport_uploadJson": {
+      "message": "JSON-bestand uploaden"
+   },
+   "importExport_validationErrors": {
+      "message": "Validatiefouten"
+   },
+   "migration_failedBody": {
+      "message": "Uw vorige instellingen zijn veilig. Open de instellingen van de extensie om ze te herstellen."
+   },
+   "migration_failedTitle": {
+      "message": "Migratie mislukt"
+   },
+   "migration_successBody": {
+      "message": "Uw instellingen zijn bijgewerkt naar het nieuwe formaat."
+   },
+   "migration_successTitle": {
+      "message": "Migratie geslaagd"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "Uw instellingen zijn bijgewerkt, maar sommige items konden niet worden overgenomen. Open de instellingen van de extensie om te bekijken wat is overgeslagen."
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "Migratie voltooid — sommige items zijn overgeslagen"
+   },
+   "nav_about": {
+      "message": "Over"
+   },
+   "nav_advancedSettings": {
+      "message": "Geavanceerde instellingen"
+   },
+   "nav_colorSchemeDark": {
+      "message": "Donker"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "Kleurenthema"
+   },
+   "nav_colorSchemeLight": {
+      "message": "Licht"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "Kleurenthema wisselen (huidig: %s)"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "Systeem"
+   },
+   "nav_copyrightLabel": {
+      "message": "Auteursrecht"
+   },
+   "nav_feedbackLabel": {
+      "message": "Feedback"
+   },
+   "nav_help": {
+      "message": "Help"
+   },
+   "nav_importExportSettings": {
+      "message": "Instellingen importeren en exporteren"
+   },
+   "nav_loadingColorScheme": {
+      "message": "Kleurenthema-schakelaar laden"
+   },
+   "nav_migrationRecovery": {
+      "message": "Problemen bij overstap naar v3.0?"
+   },
+   "nav_proCardBody": {
+      "message": "Het gratis abonnement behoudt al uw gegevens."
+   },
+   "nav_proCardTitle": {
+      "message": "Pro komt in v3.1."
+   },
+   "nav_searchEngines": {
+      "message": "Zoekmachines"
+   },
+   "nav_searchSettings": {
+      "message": "Instellingen doorzoeken..."
+   },
+   "nav_sectionCore": {
+      "message": "Basis"
+   },
+   "nav_sectionData": {
+      "message": "Gegevens & Help"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "Zijpaneel"
+   },
+   "nav_sync": {
+      "message": "Synchronisatie"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "Extensiewebsite"
+   },
+   "options_addFolder": {
+      "message": "Map toevoegen"
+   },
+   "options_addSearchEngine": {
+      "message": "Zoekmachine toevoegen"
+   },
+   "options_advancedOptions": {
+      "message": "Geavanceerde opties"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 Geavanceerde teksttransformatie"
+   },
+   "options_captureGroups": {
+      "message": "Opvanggroepen"
+   },
+   "options_clearSeparator": {
+      "message": "Scheidingsteken wissen"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "Weet u zeker dat u de groep \"%s\" wilt verwijderen?"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "Weet u zeker dat u de groep \"%s\" wilt verwijderen?\nHiermee worden ook alle onderliggende items in deze groep verwijderd."
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "Weet u zeker dat u \"%s\" wilt verwijderen?"
+   },
+   "options_deleteGroup": {
+      "message": "Groep verwijderen"
+   },
+   "options_deleteGroupTitle": {
+      "message": "Groep verwijderen"
+   },
+   "options_deleteSearchEngine": {
+      "message": "Zoekmachine verwijderen"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "Zoekmachine verwijderen"
+   },
+   "options_editSearchEngine": {
+      "message": "Zoekmachine bewerken"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "'Overal zoeken' inschakelen"
+   },
+   "options_enterName": {
+      "message": "Naam invoeren"
+   },
+   "options_enterRegexPattern": {
+      "message": "Regex-patroon invoeren"
+   },
+   "options_enterTextToTest": {
+      "message": "Tekst invoeren om te testen tegen de reguliere expressie"
+   },
+   "options_example": {
+      "message": "Voorbeeld"
+   },
+   "options_findAndReplaceText": {
+      "message": "Tekst zoeken en vervangen"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "Corrigeer de syntaxfouten in uw reguliere expressie."
+   },
+   "options_focusNewTab": {
+      "message": "Nieuw tabblad focussen bij openen"
+   },
+   "options_focusNewTabDesc": {
+      "message": "Indien uitgeschakeld, openen resultaten stil op de achtergrond."
+   },
+   "options_from": {
+      "message": "van"
+   },
+   "options_howItOpens": {
+      "message": "Hoe het opent"
+   },
+   "options_incognitoMode": {
+      "message": "Incognito-modus"
+   },
+   "options_invalidRegex": {
+      "message": "Ongeldig regulier expressie"
+   },
+   "options_invalidRegularExpression": {
+      "message": "Ongeldige reguliere expressie"
+   },
+   "options_keepAlive": {
+      "message": "Service worker actief houden"
+   },
+   "options_keepAliveDesc": {
+      "message": "Standaard aan. Houdt het achtergrondproces van de extensie wakker zodat de eerste zoekopdracht, meteen nadat de browser inactief is geweest, bij de eerste klik werkt. Uitschakelen kan ervoor zorgen dat die eerste klik wordt ingeslikt — u moet dan opnieuw klikken — in ruil voor een kleine besparing op achtergrondstroom."
+   },
+   "options_matchText": {
+      "message": "Te zoeken tekst"
+   },
+   "options_matchTextDescription": {
+      "message": "De tekst of het patroon om in uw geselecteerde tekst te zoeken."
+   },
+   "options_matchTextExample": {
+      "message": "Voorbeeld"
+   },
+   "options_matchTextExampleResult": {
+      "message": "verwijdert [DRAFT] en eventuele volgende spatie."
+   },
+   "options_matchTextRegexOff": {
+      "message": "Als Regex gebruiken uit staat, is dit een gewone string."
+   },
+   "options_matchTextRegexOn": {
+      "message": "Als Regex gebruiken aan staat, is dit een reguliere expressie."
+   },
+   "options_nameRequired": {
+      "message": "Naam is verplicht"
+   },
+   "options_newTabPosition": {
+      "message": "Positie van nieuw tabblad:"
+   },
+   "options_openInIncognito": {
+      "message": "Openen in incognito-modus"
+   },
+   "options_openIncognito": {
+      "message": "Incognito"
+   },
+   "options_openIncognitoSub": {
+      "message": "Openen in een privévenster. De browser moet dit toestaan."
+   },
+   "options_openNewWindow": {
+      "message": "Resultaten openen in nieuw venster"
+   },
+   "options_openNewWindowDesc": {
+      "message": "Opent elk resultaat in een apart browservenster in plaats van een tabblad. Heeft voorrang op de tabblad-opties hierboven."
+   },
+   "options_openNormal": {
+      "message": "Normaal venster"
+   },
+   "options_openNormalSub": {
+      "message": "Resultaten openen in uw huidige venster."
+   },
+   "options_openResultsInNewTab": {
+      "message": "Resultaten openen in nieuw tabblad"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "Uit → resultaten vervangen het huidige tabblad."
+   },
+   "options_original": {
+      "message": "Origineel"
+   },
+   "options_pattern": {
+      "message": "Patroon"
+   },
+   "options_positionEnd": {
+      "message": "Einde van de tabblad-balk"
+   },
+   "options_positionNext": {
+      "message": "Naast huidig tabblad"
+   },
+   "options_positionStart": {
+      "message": "Begin van de tabblad-balk"
+   },
+   "options_preview": {
+      "message": "Voorbeeld"
+   },
+   "options_regexNotSupported": {
+      "message": "Dit patroon wordt niet ondersteund door de regex-engine van de extensie (RE2). Terugverwijzingen (\\1) en lookarounds ((?=…), (?\u003C=…)) zijn niet beschikbaar — met dit patroon zou de zoekopdracht zonder de vervanging worden uitgevoerd."
+   },
+   "options_regularExpression": {
+      "message": "Reguliere expressie"
+   },
+   "options_renameGroup": {
+      "message": "Groep hernoemen"
+   },
+   "options_replaceWith": {
+      "message": "Vervangen door"
+   },
+   "options_replaceWithDescription": {
+      "message": "Wat in te voegen in plaats van de overeenkomst."
+   },
+   "options_replaceWithEmpty": {
+      "message": "Laat leeg om de overeenkomende tekst volledig te verwijderen."
+   },
+   "options_replaceWithGroups": {
+      "message": "Bij gebruik van regex kunt u $$1, $$2, enz. gebruiken om naar opvanggroepen te verwijzen."
+   },
+   "options_replacementText": {
+      "message": "Vervangende tekst"
+   },
+   "options_result": {
+      "message": "Resultaat"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "Hiermee kunt u met alle zoekmachines in de huidige set tegelijk zoeken"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "Voegt ook een 'Overal zoeken'-item toe in het submenu van elke map."
+   },
+   "options_searchEverywhereItem": {
+      "message": "Item 'Overal zoeken' tonen"
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "Zoekt de geselecteerde tekst in één keer in elke zoekmachine van de actieve set. Staat standaard aan voor sets met twee of meer zoekmachines."
+   },
+   "options_searchEverywhereTitle": {
+      "message": "Overal zoeken"
+   },
+   "options_selectNewTab": {
+      "message": "Nieuw tabblad automatisch selecteren"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "'Overal zoeken' voor alle groepen tonen"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "Setschakelaar tonen in contextmenu"
+   },
+   "options_tabPositionEnd": {
+      "message": "Aan het einde"
+   },
+   "options_tabPositionNext": {
+      "message": "Na huidig tabblad"
+   },
+   "options_tabPositionPrevious": {
+      "message": "Vóór huidig tabblad"
+   },
+   "options_tabPositionStart": {
+      "message": "Aan het begin"
+   },
+   "options_tabSettings": {
+      "message": "Tabblad-instellingen"
+   },
+   "options_tabSettingsDescription": {
+      "message": "Configureer hoe zoekresultaten worden geopend in browsertabbladen"
+   },
+   "options_tabSettingsTitle": {
+      "message": "Tabblad-instellingen"
+   },
+   "options_testText": {
+      "message": "Testtekst"
+   },
+   "options_textReplacement": {
+      "message": "Tekstvervanging"
+   },
+   "options_textToMatch": {
+      "message": "Te vergelijken tekst"
+   },
+   "options_transformationHelp": {
+      "message": "Transformatiehulp"
+   },
+   "options_transformed": {
+      "message": "Getransformeerd"
+   },
+   "options_updateRegex": {
+      "message": "RegEx bijwerken"
+   },
+   "options_urlDescription": {
+      "message": "Gebruik %s als plaatshouder voor de zoekopdracht"
+   },
+   "options_urlPreviewLabel": {
+      "message": "Waar uw selectie naartoe gaat"
+   },
+   "options_urlRequired": {
+      "message": "URL is verplicht"
+   },
+   "options_urlValidOk": {
+      "message": "URL ziet er goed uit · bevat de %s plaatshouder"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "We hebben %s vervangen door een voorbeeldwaarde en het resultaat is geen geldige URL. U kunt toch opslaan, maar de zoekopdracht kan mislukken."
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "De URL heeft geen %s plaatshouder, dus de zoekterm heeft nergens naartoe. U kunt deze zoekmachine toch opslaan, maar hij zoekt niets."
+   },
+   "options_urlWarningTitle": {
+      "message": "Deze URL werkt mogelijk niet"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "Deze URL gebruikt een ander schema dan http of https. Voor uw veiligheid wordt deze geblokkeerd wanneer u de zoekopdracht uitvoert."
+   },
+   "options_usePlusSign": {
+      "message": "Plusteken gebruiken voor spaties"
+   },
+   "options_useRegex": {
+      "message": "Regex gebruiken"
+   },
+   "options_useRegexDescription": {
+      "message": "Schakel dit in om reguliere expressies toe te staan in Te zoeken tekst. Handig voor flexibele overeenkomsten en het extraheren van delen van een string."
+   },
+   "options_useRegexForReplacement": {
+      "message": "Regex gebruiken voor tekstvervanging"
+   },
+   "options_validateAndTestRegex": {
+      "message": "RegEx valideren en testen"
+   },
+   "options_validateRegex": {
+      "message": "RegEx valideren"
+   },
+   "options_wordSeparator": {
+      "message": "Woordscheidingsteken"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "Teken dat wordt gebruikt in plaats van spaties in de zoek-URL (bijv. '+', '-', '_'). Laat leeg voor geen."
+   },
+   "options_wordSeparatorError": {
+      "message": "Woordscheidingsteken moet één enkel teken zijn"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "Zoekmachine toevoegen mislukt"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "Map toevoegen mislukt"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "Kan map niet toevoegen"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "Kan map niet verplaatsen"
+   },
+   "panel_discardChanges": {
+      "message": "Wijzigingen verwerpen"
+   },
+   "panel_editing": {
+      "message": "Bewerken"
+   },
+   "panel_maxDepthReached": {
+      "message": "Maximale mapdiepte (%s) bereikt"
+   },
+   "panel_newFolderName": {
+      "message": "Nieuwe map"
+   },
+   "panel_parentNotFound": {
+      "message": "Bovenliggende map niet gevonden"
+   },
+   "panel_retrySave": {
+      "message": "Opslaan opnieuw proberen"
+   },
+   "panel_saveErrorTitle": {
+      "message": "Opslagfout"
+   },
+   "panel_savedAt": {
+      "message": "opgeslagen %s"
+   },
+   "panel_setNotFound": {
+      "message": "Set niet gevonden"
+   },
+   "popup_activeInMenu": {
+      "message": "Actief in menu"
+   },
+   "popup_emptySetDisabled": {
+      "message": "Deze set is leeg — voeg een zoekmachine toe om hem te gebruiken"
+   },
+   "popup_enginesSuffix": {
+      "message": "zoekmachines"
+   },
+   "popup_openSettings": {
+      "message": "Instellingen openen"
+   },
+   "popup_openSidepanel": {
+      "message": "Zijpaneel openen"
+   },
+   "popup_selectActiveSet": {
+      "message": "Actieve set selecteren"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "Toegevoegd · globaal"
+   },
+   "preview_eyebrow": {
+      "message": "Wat het menu toont"
+   },
+   "preview_folders": {
+      "message": "mappen"
+   },
+   "preview_inMenuNow": {
+      "message": "Nu in menu"
+   },
+   "preview_items": {
+      "message": "items"
+   },
+   "preview_notRealMenu": {
+      "message": "Voorbeeld · geen echt menu"
+   },
+   "preview_searchEverywhere": {
+      "message": "Overal zoeken"
+   },
+   "preview_switchSet": {
+      "message": "Actieve set wisselen"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · PREVIEW"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · BINNENKORT"
+   },
+   "pro_learnMore": {
+      "message": "Meer over Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "Sluiten"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "Je oorspronkelijke instellingen zijn veilig. Open het herstel om ze terug te halen."
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "De overstap naar v3.0 is niet voltooid"
+   },
+   "recovery_bannerOpen": {
+      "message": "Herstel openen"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "Je instellingen zijn bijgewerkt, maar een paar items zijn overgeslagen. Open het herstel om ze te bekijken."
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "Sommige items zijn tijdens de upgrade overgeslagen"
+   },
+   "recovery_contact": {
+      "message": "Contact met ondersteuning"
+   },
+   "recovery_description": {
+      "message": "Je oorspronkelijke instellingen worden altijd veilig bewaard. Als bij de overstap naar v3.0 niet alles is meegenomen, herstel het dan hier."
+   },
+   "recovery_downloadQuarantine": {
+      "message": "Apart gezette gegevens downloaden"
+   },
+   "recovery_emptyBody": {
+      "message": "Er is niets te herstellen — je instellingen zijn al netjes bijgewerkt, of dit is een nieuwe installatie. Oorspronkelijke gegevens worden nooit verwijderd."
+   },
+   "recovery_emptyTitle": {
+      "message": "Geen oude gegevens gevonden"
+   },
+   "recovery_eyebrow": {
+      "message": "Herstel"
+   },
+   "recovery_failedBody": {
+      "message": "Je v3.0-instellingen konden niet uit je oude gegevens worden opgebouwd, dus er is niets gewijzigd. Je oorspronkelijke instellingen staan hieronder — volg de stappen om ze terug te halen."
+   },
+   "recovery_failedReasonLabel": {
+      "message": "Details"
+   },
+   "recovery_failedTitle": {
+      "message": "De overstap naar v3.0 is niet voltooid"
+   },
+   "recovery_legacyBody": {
+      "message": "Dit is je oorspronkelijke v2-configuratie, precies zoals ze was bewaard. Kopieer of download ze voordat je herstelt, zodat je altijd een back-up hebt."
+   },
+   "recovery_legacyEmpty": {
+      "message": "Je oorspronkelijke instellingen bevatten geen opgeslagen zoekmachines."
+   },
+   "recovery_legacyTitle": {
+      "message": "Je oorspronkelijke instellingen"
+   },
+   "recovery_openImport": {
+      "message": "Importeren / Exporteren openen"
+   },
+   "recovery_quarantineBody": {
+      "message": "Een eerdere v3.0-configuratie leek ongeldig en is apart gezet in plaats van verwijderd. Download hem om te bekijken of te herstellen."
+   },
+   "recovery_quarantineTitle": {
+      "message": "Een kopie van je v3.0-gegevens is apart gezet"
+   },
+   "recovery_quotaBody": {
+      "message": "Je oorspronkelijke instellingen zijn groter dan de opslagruimte die de browser deze extensie toestaat. v3.0 kon niet worden opgebouwd zonder die limiet te overschrijden, dus er is niets gewijzigd. Maak hieronder een back-up van je oorspronkelijke gegevens en verwijder daarna enkele zoekmachines of groepen om onder de limiet te komen voordat je importeert."
+   },
+   "recovery_quotaTitle": {
+      "message": "Je instellingen zijn te groot om over te zetten"
+   },
+   "recovery_startFreshBody": {
+      "message": "Als laatste redmiddel stel je een paar zoekmachines vanaf nul in, exporteer je het resultaat en vergelijk je het met je oorspronkelijke gegevens hierboven om de rest handmatig op te bouwen."
+   },
+   "recovery_startFreshTitle": {
+      "message": "Opnieuw beginnen en vergelijken"
+   },
+   "recovery_step1Body": {
+      "message": "Gebruik Kopiëren of Downloaden hierboven om je oorspronkelijke gegevens veilig op te slaan."
+   },
+   "recovery_step1Title": {
+      "message": "1 · Maak een back-up van je oorspronkelijke instellingen"
+   },
+   "recovery_step2Body": {
+      "message": "Open Importeren / Exporteren en plak of upload je oorspronkelijke gegevens om ze in v3.0 te zetten."
+   },
+   "recovery_step2Title": {
+      "message": "2 · Probeer importeren"
+   },
+   "recovery_step3Body": {
+      "message": "Als de import problemen meldt, geeft de validator precies aan welke items je moet corrigeren voordat ze kunnen worden geïmporteerd."
+   },
+   "recovery_step3Title": {
+      "message": "3 · Controleer wat er misging"
+   },
+   "recovery_step4Body": {
+      "message": "Stuur ons je oorspronkelijke instellingen via het contactformulier, dan helpen we je ze te herstellen."
+   },
+   "recovery_step4Title": {
+      "message": "4 · Nog steeds vast? Neem contact op"
+   },
+   "recovery_stepsTitle": {
+      "message": "Zo herstel je"
+   },
+   "recovery_title": {
+      "message": "Problemen bij overstap naar v3.0?"
+   },
+   "recovery_warningsBody": {
+      "message": "Je instellingen zijn bijgewerkt, maar deze items konden niet worden overgenomen. Bekijk ze hieronder — je kunt alles wat je nog nodig hebt opnieuw toevoegen."
+   },
+   "recovery_warningsTitle": {
+      "message": "Sommige items zijn tijdens de upgrade overgeslagen"
+   },
+   "row_dragToReorder": {
+      "message": "Slepen om te herordenen"
+   },
+   "row_engineActions": {
+      "message": "Zoekmachine-acties"
+   },
+   "row_incognitoTitle": {
+      "message": "Opent in incognito-modus"
+   },
+   "row_regexModeTitle": {
+      "message": "Regex-modus actief"
+   },
+   "row_textReplacementTitle": {
+      "message": "Tekstvervanging actief"
+   },
+   "save_error": {
+      "message": "Opslaan mislukt"
+   },
+   "save_saved": {
+      "message": "Opgeslagen"
+   },
+   "save_saving": {
+      "message": "Opslaan…"
+   },
+   "save_unsaved": {
+      "message": "Niet opgeslagen"
+   },
+   "searchEngines_eyebrow": {
+      "message": "Zoekmachines · uw lijst"
+   },
+   "searchEngines_hidePreview": {
+      "message": "Voorbeeld verbergen"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "Deze set heeft %s zoekmachines. Overweeg ze op te splitsen in aparte sets — uw rechtsklikmenu blijft kort en u wisselt van set via het pop-upvenster."
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "Dat zijn veel zoekmachines"
+   },
+   "searchEngines_showPreview": {
+      "message": "Voorbeeld tonen"
+   },
+   "searchEngines_sub": {
+      "message": "Stel de lijst met bestemmingen samen die in het rechtsklikmenu verschijnt. Sleep om te herordenen, nest mappen tot 5 niveaus diep."
+   },
+   "searchEngines_togglePreview": {
+      "message": "Voorbeeld in-/uitschakelen"
+   },
+   "sets_activeSetTooltip": {
+      "message": "Dit is de actieve set — dit is de set die in het contextmenu wordt geladen. Om het te wijzigen, gebruik het pop-upvenster of de setschakelaar in het contextmenu."
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "Kan actieve set niet verwijderen"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "Kan set niet verwijderen"
+   },
+   "sets_clearColor": {
+      "message": "Geen kleur"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "Weet u zeker dat u set \"%s\" wilt verwijderen?"
+   },
+   "sets_createNewSet": {
+      "message": "Nieuwe set maken"
+   },
+   "sets_deleteSet": {
+      "message": "Set verwijderen"
+   },
+   "sets_deleteSetTitle": {
+      "message": "Set verwijderen"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "U kunt de momenteel actieve set niet verwijderen. Schakel eerst naar een andere set."
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "U kunt de laatste resterende set niet verwijderen."
+   },
+   "sets_eyebrow": {
+      "message": "Sets"
+   },
+   "sets_inMenu": {
+      "message": "In menu"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "Nieuwe setnaam"
+   },
+   "sets_proLimitNote": {
+      "message": "Gratis abonnementen gebruiken vanaf v3.1 maximaal 2 sets — uw extra sets blijven bestaan, alleen-lezen."
+   },
+   "sets_renameSet": {
+      "message": "Set hernoemen"
+   },
+   "sets_seePro": {
+      "message": "Bekijk Pro"
+   },
+   "sets_setColor": {
+      "message": "Setkleur"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "Altijd-aan-paneel"
+   },
+   "sidepanelPage_footnote": {
+      "message": "Zoekmachines en sets beheert u op de pagina $ENGINES$ — het paneel neemt wijzigingen direct over.",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "Zoekmachines"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "Zo werkt het"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "De keuzelijst bovenaan wisselt tussen dezelfde sets die u in het pop-upvenster gebruikt."
+   },
+   "sidepanelPage_step1Title": {
+      "message": "Kies een set"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "U hoeft niets op de pagina te selecteren — het paneel zoekt op wat u typt."
+   },
+   "sidepanelPage_step2Title": {
+      "message": "Typ uw zoekopdracht"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "Enter (of de zoekknop) stuurt uw zoekopdracht naar alle zoekmachines in de set — elke opent in een eigen tabblad. Klik op één zoekmachine in de lijst om alleen daarmee te zoeken."
+   },
+   "sidepanelPage_step3Title": {
+      "message": "Druk op $KEY$ om met alle te zoeken",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "Een vastgezet zoekpaneel dat naast alles staat wat u leest."
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "Opent in incognito-modus"
+   },
+   "sidepanel_previewBanner": {
+      "message": "Gratis te proberen tot v3.1"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "Regex-modus actief"
+   },
+   "sidepanel_searchAll": {
+      "message": "Alles zoeken"
+   },
+   "sidepanel_searchHint": {
+      "message": "Druk op Enter om met alle zoekmachines te zoeken, of klik er hieronder één aan."
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "Zoeken…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "Zoeken met deze zoekmachine"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "Tekstvervanging actief"
+   },
+   "sync_bannerBody": {
+      "message": "Synchronisatie is beschikbaar en momenteel uitgeschakeld voor dit apparaat. Schakel het in om instellingen te spiegelen naar andere apparaten die zijn aangemeld bij uw browser."
+   },
+   "sync_bannerTitle": {
+      "message": "Browser-synchronisatie beschikbaar"
+   },
+   "sync_deviceCardBody": {
+      "message": "Wanneer ingeschakeld, worden opgeslagen gegevens naar browser.storage.sync verzonden na een korte vertraging zonder lokale opslag te blokkeren."
+   },
+   "sync_deviceCardTitle": {
+      "message": "Dit apparaat synchroniseren"
+   },
+   "sync_howBody": {
+      "message": "Synchronisatie gebruikt de ingebouwde accountsynchronisatie van uw browser. Lokale opslag vindt eerst plaats (debounce 500ms). Als synchronisatie is ingeschakeld, wordt ~5s na het laatste opslaan een afzonderlijke synchronisatie-push uitgevoerd."
+   },
+   "sync_howTitle": {
+      "message": "Hoe het werkt"
+   },
+   "sync_intro": {
+      "message": "Synchronisatie slaat een gecomprimeerde kopie van uw instellingen op in browser.storage.sync. Lokale opslag blijft de bron van waarheid; synchronisatie is optioneel per apparaat."
+   },
+   "sync_lastPush": {
+      "message": "Laatste push $TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "Laatste push mislukt: $REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "Uw zoekmachines, mappen en sets, gespiegeld naar elke browser waarbij u bent aangemeld — via de ingebouwde accountsynchronisatie van uw browser. Geen server, geen privacycompromis."
+   },
+   "sync_lockCta": {
+      "message": "Meer over Pro"
+   },
+   "sync_lockTitle": {
+      "message": "Synchronisatie komt met Pro in v3.1"
+   },
+   "sync_pushButton": {
+      "message": "Naar alle apparaten pushen"
+   },
+   "sync_pushHint": {
+      "message": "Overschrijft onmiddellijk de gesynchroniseerde kopie met de instellingen van dit apparaat."
+   },
+   "sync_sizeLabel": {
+      "message": "Grootte:"
+   },
+   "sync_sizeValue": {
+      "message": "~$USED$ / $LIMIT$ limiet",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "Uitgeschakeld"
+   },
+   "sync_statusEnabled": {
+      "message": "Ingeschakeld"
+   },
+   "sync_statusFailed": {
+      "message": "Laatste push mislukt"
+   },
+   "sync_statusLabel": {
+      "message": "Status:"
+   },
+   "sync_statusPending": {
+      "message": "In behandeling"
+   },
+   "sync_statusTooLarge": {
+      "message": "Te groot om te synchroniseren"
+   },
+   "sync_title": {
+      "message": "Synchronisatie"
+   },
+   "sync_toastSkippedBody": {
+      "message": "Instellingen opgeslagen. Synchronisatie overgeslagen — configuratie is te groot voor browser-synchronisatie."
+   },
+   "sync_toastSkippedTitle": {
+      "message": "Synchronisatie overgeslagen"
+   },
+   "sync_tooLargeHint": {
+      "message": "Uw configuratie overschrijdt de synchronisatiegrootte-limiet. Verwijder enkele zoekmachines of mappen om de synchronisatie te hervatten."
+   }
+}

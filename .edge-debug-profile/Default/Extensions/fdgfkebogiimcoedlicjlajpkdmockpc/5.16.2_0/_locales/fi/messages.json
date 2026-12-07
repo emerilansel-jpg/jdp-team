@@ -1,0 +1,4451 @@
+{
+   "aamConfirmButton": {
+      "message": "Vahvista"
+   },
+   "aamEditButton": {
+      "message": "Muokkaa"
+   },
+   "aamFieldCityStatePostal": {
+      "message": "Kaupunki, osavaltio, postinumero"
+   },
+   "aamFieldCountry": {
+      "message": "Maa"
+   },
+   "aamFieldDateOfBirth": {
+      "message": "Syntymäaika"
+   },
+   "aamFieldEmail": {
+      "message": "Sähköposti"
+   },
+   "aamFieldExternalId": {
+      "message": "Ulkoinen tunnus"
+   },
+   "aamFieldFirstLastName": {
+      "message": "Etu- ja sukunimi"
+   },
+   "aamFieldGender": {
+      "message": "Sukupuoli"
+   },
+   "aamFieldPhoneNumber": {
+      "message": "Puhelinnumero"
+   },
+   "aamInfoDescription": {
+      "message": "Automaattisessa edistyneessä vastaavuuksien haussa käytetään yrityksellesi luovutettua asiakasdataa, kuten sähköpostiosoitetta tai puhelinnumeroa, jotta vierailijat voidaan yhdistää myös Meta-käyttäjiin."
+   },
+   "aamNoEditPermissionTooltip": {
+      "message": "Ei muokkausoikeutta. Ota yhteyttä ylläpitäjään."
+   },
+   "aamStepConfirmFieldsDescription": {
+      "message": "Vahvista lähetettävät kentät"
+   },
+   "aamStepUserActionRequired": {
+      "message": "Käyttäjän toimenpide vaaditaan"
+   },
+   "aboutAdvancedMatchingForWeb": {
+      "message": "Tietoja edistyneestä vastaavuuksien hausta verkossa"
+   },
+   "aboutEventSetupTool": {
+      "message": "Tietoja tapahtumien määritystyökalusta"
+   },
+   "acceptedEventsEmpty": {
+      "message": "Ei vielä hyväksyttyjä tapahtumia."
+   },
+   "acceptedEventsTab": {
+      "message": "Hyväksytyt tapahtumat"
+   },
+   "actionAddMissingEventsCtaLabel": {
+      "message": "Määritä minulle"
+   },
+   "actionAddMissingEventsDescription": {
+      "message": "Paranna helposti mainostesi tehokkuutta ja analyysin tarkkuutta lisäämällä määritykseesi puuttuvat tapahtumat."
+   },
+   "actionAddMissingEventsHeader": {
+      "message": "Lisää puuttuvia tapahtumia"
+   },
+   "actionAutomatableValueLabel": {
+      "message": "Automatisoitavissa"
+   },
+   "actionBigCommerceSignalsSetupCtaLabel": {
+      "message": "Aloita"
+   },
+   "actionBigCommerceSignalsSetupDescription": {
+      "message": "Yhdistä BigCommerce-kauppasi Metaan pikselitapahtumien lähettämiseksi. Automaatio kirjautuu kauppaasi, yhdistää Meta-pikselin ja vahvistaa, että tapahtumat aktivoituvat."
+   },
+   "actionBigCommerceSignalsSetupHeader": {
+      "message": "Määritä Meta-pikseli BigCommercessa"
+   },
+   "actionCAPIGTMAutomatedSetupHeader": {
+      "message": "Konversio-API:n automaattinen yhdistäminen Google Tag Manageriin voi pienentää tuloskohtaista hintaasi"
+   },
+   "actionCAPIGTMProductRecommendationHeader": {
+      "message": "Jaa tietosi turvallisesti Google Tag Managerin kautta"
+   },
+   "actionCAPIGTMSetupDescription": {
+      "message": "Tämä virtaviivaistaa tunnisteiden käyttöönottoa ja hallintaa, minkä ansiosta tapahtumia voi seurata tehokkaasti ilman koodimuutoksia ja markkinoinnin tehokkuus paranee."
+   },
+   "actionCAPIGTMSetupHeader": {
+      "message": "Määritä konversio-API Google Tag Managerin avulla"
+   },
+   "actionCAPIGeneralSetupDescription": {
+      "message": "Maksimoi sivustollasi analysoitu data ja pienennä tuloskohtaista hintaa"
+   },
+   "actionCAPIGeneralSetupHeader": {
+      "message": "Määritä konversio-API"
+   },
+   "actionCAPISalesforceCRMSetupDescription": {
+      "message": "Automaattinen määritys mahdollistaa tarkan ja reaaliaikaisen palvelinten välisen tapahtumaseurannan saumatta asiakastietojen ja markkinoinnin parantamiseksi."
+   },
+   "actionCAPISalesforceCRMSetupHeader": {
+      "message": "Määritä konversio-API Salesforce-asiakkuudenhallintajärjestelmän kanssa"
+   },
+   "actionCAPIShopifyAutomatedSetupHeader": {
+      "message": "Konversio-API:n automaattinen yhdistäminen Shopifyhin voi pienentää tuloskohtaista hintaasi"
+   },
+   "actionCardDatasetTooltip": {
+      "message": "Tarkastele tätä tietojoukkoa tapahtumien hallinnassa"
+   },
+   "actionCatalogUpsellCtaLabel": {
+      "message": "Lisää tuotteita"
+   },
+   "actionCatalogUpsellDescription": {
+      "message": "Houkuttele uusia kohderyhmiä ja tarjoa yksilöllinen ostokokemus, joka räätälöidään käyttäytymisen ja kiinnostuksen kohteiden perusteella. Sitouta asiakkaita ja saa heidät siirtymään harkinnasta ostoon monenlaisilla mainosmuodoilla."
+   },
+   "actionCatalogUpsellHeader": {
+      "message": "Lisää tuotteita Meta-luetteloon ja maksimoi mainostesi tehokkuus"
+   },
+   "actionFixInvalidValueCurrencyDescription": {
+      "message": "Virheellisten arvo- ja valuuttaparametrien korjaaminen sivusto-ostotapahtumissa mahdollistaa tarkan raportoinnin ja paremman kampanjan optimoinnin."
+   },
+   "actionFixInvalidValueCurrencyHeader": {
+      "message": "Korjaa virheelliset arvo- ja valuuttaparametrit"
+   },
+   "actionFreeCAPIGOneClickDatasetDescription": {
+      "message": "Yhdistä tämä tietojoukko konversio-API:hin Metan kautta. Tämä toimii Meta-pikselin kanssa ja lähettää verkkotapahtumia Metan palvelinpuolelle kestävämmän tehokkuuden tarjoamiseksi."
+   },
+   "actionFreeCAPIGOneClickDescription": {
+      "message": "Yhdistä kaikki uudet ja olemassa olevat tietojoukot konversio-API:hin Metan kautta. Tämä toimii Meta-pikselin kanssa ja lähettää verkkotapahtumat Metan palvelinpuolelle kestävämmän tehokkuuden tarjoamiseksi."
+   },
+   "actionFreeCAPIGOneClickHeader": {
+      "message": "Metan käyttöön ottama konversio-API"
+   },
+   "actionFreeCAPIGOneClickTooltip": {
+      "message": "Kun klikkaat tätä, tälle yritykselle otetaan käyttöön Metan ylläpitämä palvelinpuolen tapahtumien jakelu. Voit muuttaa tätä myöhemmin tapahtumien hallinnassa."
+   },
+   "actionFreeCAPIGOneClickTooltipAccountOwned": {
+      "message": "Klikkaaminen ottaa käyttöön Metan ylläpitämän palvelinpuolen tapahtumien jakelun tälle tietojoukolle. Voit muuttaa tätä myöhemmin tapahtumien hallinnassa."
+   },
+   "actionFreeCAPIGOneClickValueLift": {
+      "message": "17,8 % pienempi tuloskohtainen hinta"
+   },
+   "actionFreeCAPIGOneClickViewDetails": {
+      "message": "Katso tiedot"
+   },
+   "actionFreeCAPIGScopedOptInTooltip": {
+      "message": "Klikkaaminen ottaa käyttöön Metan ylläpitämän palvelinpuolen tapahtumien jakelun sovellettaville tietojoukoille. Voit muuttaa tätä myöhemmin Business Managerissa."
+   },
+   "actionInstallFacebookForWooCommerceCtaLabel": {
+      "message": "Aloita"
+   },
+   "actionInstallFacebookForWooCommercePluginDescription": {
+      "message": "Meta for WooCommerce pitää kauppasi synkronoituina Facebookiin, Instagramiin ja WhatsAppiin. Sinulla on vähemmän ylläpitotehtäviä, ja yrityksesi saa enemmän aikaa."
+   },
+   "actionInstallFacebookForWooCommercePluginHeader": {
+      "message": "Asenna Meta for WooCommerce -liitännäinen"
+   },
+   "actionInstallFacebookForWooCommercePluginSubtitle": {
+      "message": "Säästä aikaa ja näytä oikeat tuotteet oikeille henkilöille."
+   },
+   "actionSetupMamAamDescription": {
+      "message": "Edistynyt vastaavuuksien haku tuo mainoksillesi lisää konversioita, jotta voit tavoittaa entistä enemmän käyttäjiä uudelleenmarkkinoinnin kampanjoilla."
+   },
+   "actionSetupMamAamHeader": {
+      "message": "Määritä edistynyt vastaavuuksien haku"
+   },
+   "actionShopifyProductSyncCtaLabel": {
+      "message": "Aloita"
+   },
+   "actionShopifyProductSyncDescription": {
+      "message": "Osaa tämän sivun sisältötunnuksista ei voida yhdistää luettelosi tuotteisiin. Lisää puuttuvat tuotteet käyttämällä Shopifyn tuotteiden synkronointia."
+   },
+   "actionShopifyProductSyncHeader": {
+      "message": "Synkronoi puuttuvat tuotteet Shopifysta"
+   },
+   "actionSignalsGatewayGTMSetupDescription": {
+      "message": "Tämä mahdollistaa tarkan ja reaaliaikaisen palvelinten välisen tapahtumaseurannan saumatta asiakastietojen ja markkinoinnin parantamiseksi."
+   },
+   "actionSignalsGatewayGTMSetupHeader": {
+      "message": "Määritä Signals Gateway Pixel Google Tag Managerin avulla"
+   },
+   "actionSurfaceCanceling": {
+      "message": "Metan mainosdataneuvoja peruuttaa automaatiota"
+   },
+   "actionSurfaceChooseOption": {
+      "message": "Jatka valitsemalla vaihtoehto sivupaneelista."
+   },
+   "actionSurfaceChooseSalesforcePreference": {
+      "message": "Valitse, miten Salesforce-mahdollisuuksiasi tulisi käsitellä."
+   },
+   "actionSurfaceCompleteForm": {
+      "message": "Jatka täyttämällä pyydetyt tiedot sivupaneeliin."
+   },
+   "actionSurfaceEnterWordPressAdminUrl": {
+      "message": "Jatka antamalla WordPressin ylläpidon URL-osoite."
+   },
+   "actionSurfaceFailed": {
+      "message": "Metan mainosdataneuvojan automaatio epäonnistui"
+   },
+   "actionSurfaceInputRequired": {
+      "message": "Metan mainosdataneuvoja on keskeytetty ja tarvitsee syötteesi. Katso klikkaamalla, mitä tarvitaan."
+   },
+   "actionSurfaceInterrupted": {
+      "message": "Metan mainosdataneuvojan automaatio keskeytyi"
+   },
+   "actionSurfaceMapFields": {
+      "message": "Jatka kartoittamalla pakolliset kentät sivupaneelissa."
+   },
+   "actionSurfacePaused": {
+      "message": "Metan mainosdataneuvojan automaatio on keskeytetty"
+   },
+   "actionSurfacePixelDetected": {
+      "message": "Meta-pikseli havaittu"
+   },
+   "actionSurfacePixelEvents": {
+      "message": "Havaitut Meta-pikselitapahtumat: $1"
+   },
+   "actionSurfaceRetryRequired": {
+      "message": "Metan mainosdataneuvoja haluaa sinun yrittävän uudelleen tai peruuttavan"
+   },
+   "actionSurfaceReviewOAuth": {
+      "message": "Valitse, yritetäänkö yhteyttä muodostaa uudelleen vai peruutetaanko se."
+   },
+   "actionSurfaceRunning": {
+      "message": "Metan mainosdataneuvojan automaatio on käynnissä"
+   },
+   "actionUpdateFacebookForWooCommerceCtaLabel": {
+      "message": "Päivitä liitännäinen"
+   },
+   "actionUpdateFacebookForWooCommercePluginDescription": {
+      "message": "Päivitä nyt, jotta saat viimeisimmät parannukset ja jotta voit jatkaa kauppasi synkronoimista sujuvasti Facebookiin, Instagramiin ja WhatsAppiin."
+   },
+   "actionUpdateFacebookForWooCommercePluginHeader": {
+      "message": "Päivitä Meta for WooCommerce -liitännäinen"
+   },
+   "actionUpdateFacebookForWooCommercePluginSubtitle": {
+      "message": "Liitännäisesi uusi versio on valmis."
+   },
+   "actionWixSignalsSetupCtaLabel": {
+      "message": "Aloita"
+   },
+   "actionWixSignalsSetupDescription": {
+      "message": "Yhdistä Wix-sivustosi Metaan pikselitapahtumien lähettämiseksi. Automaatio kirjautuu Wixiin, yhdistää pikselin ja vahvistaa, että tapahtumat aktivoituvat."
+   },
+   "actionWixSignalsSetupHeader": {
+      "message": "Määritä Meta-pikseli Wixissä"
+   },
+   "actionWooCommerceSetupDescription": {
+      "message": "Asenna tai päivitä Meta for WooCommerce -liitännäinen, jotta voit yhdistää WooCommerce-kauppasi Metaan ja synkronoida tuotteesi."
+   },
+   "actionWooCommerceSetupHeader": {
+      "message": "Määritä Meta WooCommercelle"
+   },
+   "addMissingEventsAddEventsButton": {
+      "message": "Lisää tapahtumia"
+   },
+   "addMissingEventsCancel": {
+      "message": "Peruuta"
+   },
+   "addMissingEventsCardConsent": {
+      "message": "Kun tämä on käytössä, sallit Metan lisätä ja hallinnoida [vakiotapahtumia]($1) automaattisesti sivustollasi. Voit tarkistaa tapahtumat ja poistaa tämän ominaisuuden käytöstä koska tahansa [täällä]($2)."
+   },
+   "addMissingEventsCardConsentMiddle": {
+      "message": "sivustollesi. Voit tarkistaa tapahtumat ja poistaa tämän ominaisuuden käytöstä koska tahansa"
+   },
+   "addMissingEventsCardConsentPrefix": {
+      "message": "Kun tämä on käytössä, sallit tekoälyn lisätä ja hallinnoida seuraavia:"
+   },
+   "addMissingEventsCardDatasetLabel": {
+      "message": "Tietojoukko:"
+   },
+   "addMissingEventsCardDetectionDescription": {
+      "message": "Tämä ominaisuus havaitsee vakiotapahtumia sivustoltasi ja lähettää ne turvallisesti Metalle."
+   },
+   "addMissingEventsCardEditButton": {
+      "message": "Muokkaa"
+   },
+   "addMissingEventsCardEnableAllButton": {
+      "message": "Ota käyttöön"
+   },
+   "addMissingEventsCardEnableButton": {
+      "message": "Ota käyttöön"
+   },
+   "addMissingEventsCardEnabledSuccessTitle": {
+      "message": "Automaattiset tapahtumat otettu käyttöön"
+   },
+   "addMissingEventsCardEnablingLoadingTitle": {
+      "message": "Otetaan automaattisia tapahtumia käyttöön..."
+   },
+   "addMissingEventsCardHeader": {
+      "message": "Paranna mainostuloksia ottamalla käyttöön automaattiset tapahtumat"
+   },
+   "addMissingEventsCardHereLink": {
+      "message": "täältä"
+   },
+   "addMissingEventsCardRecommendedHeader": {
+      "message": "Lisää suositellut tapahtumat automaattisesti"
+   },
+   "addMissingEventsCardReviewAllEventsLink": {
+      "message": "Tarkista kaikki $1 tapahtumaa"
+   },
+   "addMissingEventsCardReviewAllEventsSuffix": {
+      "message": "tapahtumien hallinnassa"
+   },
+   "addMissingEventsCardReviewButton": {
+      "message": "Tarkista"
+   },
+   "addMissingEventsCardStandardEventsLink": {
+      "message": "vakiotapahtumien"
+   },
+   "addMissingEventsCardSuggestedEventsMore": {
+      "message": "+$1 lisää"
+   },
+   "addMissingEventsCardSuggestedEventsTooltipHeader": {
+      "message": "Suositellut tapahtumat"
+   },
+   "addMissingEventsDescription": {
+      "message": "Automaattiset tapahtumat havaitsevat vakiotapahtumia sivustoltasi ja lähettävät ne turvallisesti Metalle."
+   },
+   "addMissingEventsHeader": {
+      "message": "Lisää puuttuvia tapahtumia"
+   },
+   "addMissingEventsMoreDatasets": {
+      "message": "$1 muuta tietojoukkoa"
+   },
+   "addMissingEventsNextSteps": {
+      "message": "Seuraavat vaiheet"
+   },
+   "addMissingEventsPotentialBadge": {
+      "message": "Potentiaalinen tuloskohtainen hinta on 1 % pienempi"
+   },
+   "addMissingEventsReviewConfirmButton": {
+      "message": "Vahvista ja määritä"
+   },
+   "addMissingEventsReviewConsent": {
+      "message": "Kun automaattiset tapahtumat ovat käytössä, sallit Metan lisätä ja hallinnoida [vakiotapahtumia]($1) automaattisesti sivustollasi. Voit tarkistaa tapahtumat ja poistaa tämän ominaisuuden käytöstä koska tahansa [täällä]($2)."
+   },
+   "addMissingEventsReviewDatasetsHeader": {
+      "message": "Valitse käytettävät tietojoukot"
+   },
+   "addMissingEventsReviewEnableError": {
+      "message": "Automaattisia tapahtumia ei voitu ottaa käyttöön valituille tietojoukoille. Yritä uudelleen."
+   },
+   "addMissingEventsReviewTitle": {
+      "message": "Hyväksy suositellut tapahtumat automaattisesti"
+   },
+   "addMissingEventsSetUpForMe": {
+      "message": "Määritä puolestani"
+   },
+   "addMissingEventsSubtitle": {
+      "message": "Paranna mainosten tuloksia lisäämällä puuttuvat pikselitapahtumat, jotta voit aloittaa konversiotapahtumien seurannan ja optimoinnin."
+   },
+   "addMissingEventsTimeEstimate": {
+      "message": "\u003C 1 min"
+   },
+   "add_more_label": {
+      "message": "Lisää muita"
+   },
+   "additionalRecommendation": {
+      "message": "lisäsuositusta"
+   },
+   "additionalRecommendations": {
+      "message": "lisää suosituksia"
+   },
+   "agenticActionAskUserSelect": {
+      "message": "Pyytää sinua valitsemaan"
+   },
+   "agenticActionBcVerifyPixelFire": {
+      "message": "Vahvista, että pikseli aktivoituu"
+   },
+   "agenticActionBcVerifyPixelFireActive": {
+      "message": "Vahvistetaan, että pikseli aktivoituu"
+   },
+   "agenticActionBcVerifyPixelFirePast": {
+      "message": "Vahvistettu, että pikseli aktivoituu"
+   },
+   "agenticActionCaptureDropdown": {
+      "message": "Tallenna avattavan valikon vaihtoehdot kohteesta $1"
+   },
+   "agenticActionCaptureDropdownActive": {
+      "message": "Tallennetaan avattavan valikon vaihtoehtoja kohteesta $1"
+   },
+   "agenticActionCaptureDropdownPast": {
+      "message": "Tallennettu avattavan valikon vaihtoehdot kohteesta $1"
+   },
+   "agenticActionCaptureStoreAsDetail": {
+      "message": "Tallenna nimellä $1"
+   },
+   "agenticActionClick": {
+      "message": "Klikkaa $1"
+   },
+   "agenticActionClickActive": {
+      "message": "Klikataan $1"
+   },
+   "agenticActionClickPast": {
+      "message": "$1 klikattu"
+   },
+   "agenticActionCloseTab": {
+      "message": "Sulje välilehti $1"
+   },
+   "agenticActionCloseTabActive": {
+      "message": "Suljetaan $1"
+   },
+   "agenticActionCloseTabPast": {
+      "message": "$1 suljettu"
+   },
+   "agenticActionCopyMatchDetail": {
+      "message": "Vastaa: $1"
+   },
+   "agenticActionCopyMatchingText": {
+      "message": "Kopioi vastaava teksti välimuistiin $1"
+   },
+   "agenticActionCopyMatchingTextActive": {
+      "message": "Kopioidaan vastaavaa tekstiä välimuistiin $1"
+   },
+   "agenticActionCopyMatchingTextPast": {
+      "message": "Kopioitu vastaava teksti välimuistiin $1"
+   },
+   "agenticActionCopyTextFromTarget": {
+      "message": "Kopioi teksti kohteesta $1 välimuistiin $2"
+   },
+   "agenticActionCopyTextFromTargetActive": {
+      "message": "Kopioidaan tekstiä kohteesta $1 välimuistiin $2"
+   },
+   "agenticActionCopyTextFromTargetPast": {
+      "message": "Kopioitu teksti kohteesta $1 välimuistiin $2"
+   },
+   "agenticActionCopyVisibleText": {
+      "message": "Kopioi näkyvä teksti välimuistiin $1"
+   },
+   "agenticActionCopyVisibleTextActive": {
+      "message": "Kopioidaan näkyvää tekstiä välimuistiin $1"
+   },
+   "agenticActionCopyVisibleTextPast": {
+      "message": "Kopioitu näkyvä teksti välimuistiin $1"
+   },
+   "agenticActionGetDropdownOptions": {
+      "message": "Lue vaihtoehdot kohteesta $1"
+   },
+   "agenticActionGoToUrl": {
+      "message": "Siirry osoitteeseen $1"
+   },
+   "agenticActionHover": {
+      "message": "Siirrä osoitin kohteen $1 päälle"
+   },
+   "agenticActionLcGenerateCapiAccessToken": {
+      "message": "Luo käyttötunnus"
+   },
+   "agenticActionLcGenerateCapiAccessTokenActive": {
+      "message": "Käyttötunnuksen luominen"
+   },
+   "agenticActionLcGenerateCapiAccessTokenPast": {
+      "message": "Käyttötunnus luotiin"
+   },
+   "agenticActionMultiClick": {
+      "message": "Klikkaa $1 elementtiä"
+   },
+   "agenticActionMultiClickActive": {
+      "message": "Klikataan $1 elementtiä"
+   },
+   "agenticActionMultiClickPast": {
+      "message": "Klikattu $1 elementtiä"
+   },
+   "agenticActionNeededTitle": {
+      "message": "Toimenpiteitä tarvitaan"
+   },
+   "agenticActionOpenNewTab": {
+      "message": "Avaa uusi välilehti"
+   },
+   "agenticActionOpenPage": {
+      "message": "Avaa uusi sivu"
+   },
+   "agenticActionOpenPageActive": {
+      "message": "Avataan uusi sivu"
+   },
+   "agenticActionOpenPagePast": {
+      "message": "Avattu uusi sivu"
+   },
+   "agenticActionOpenRelativePath": {
+      "message": "Avaa suhteellinen polku"
+   },
+   "agenticActionOpenRelativePathActive": {
+      "message": "Avataan suhteellinen polku"
+   },
+   "agenticActionOpenRelativePathPast": {
+      "message": "Avattu suhteellinen polku"
+   },
+   "agenticActionOpenTab": {
+      "message": "Avaa välilehti kohteeseen $1"
+   },
+   "agenticActionOpenTabActive": {
+      "message": "Avataan uusi välilehti"
+   },
+   "agenticActionOpenTabDestinationDetail": {
+      "message": "Kohde: $1"
+   },
+   "agenticActionOpenTabPast": {
+      "message": "Avattu uusi välilehti"
+   },
+   "agenticActionPaste": {
+      "message": "Liitä kohteeseen $1"
+   },
+   "agenticActionPasteSourceDetail": {
+      "message": "Lähteen välimuisti: $1"
+   },
+   "agenticActionPasteText": {
+      "message": "Liitä tallennettu teksti kohteeseen $1"
+   },
+   "agenticActionPasteTextActive": {
+      "message": "Liitetään tallennettu teksti kohteeseen $1"
+   },
+   "agenticActionPasteTextPast": {
+      "message": "Tallennettu teksti liitetty kohteeseen $1"
+   },
+   "agenticActionReloadPage": {
+      "message": "Lataa sivu uudelleen"
+   },
+   "agenticActionReloadPageActive": {
+      "message": "Ladataan sivua uudelleen"
+   },
+   "agenticActionReloadPagePast": {
+      "message": "Sivu ladattiin uudelleen"
+   },
+   "agenticActionScrollBottom": {
+      "message": "Vieritä alas"
+   },
+   "agenticActionScrollBottomActive": {
+      "message": "Vieritetään sivun alaosaan"
+   },
+   "agenticActionScrollBottomPast": {
+      "message": "Vieritetty sivun alaosaan"
+   },
+   "agenticActionScrollElementPercent": {
+      "message": "Vieritä $1–$2 %"
+   },
+   "agenticActionScrollIntoViewDetail": {
+      "message": "Vieritä ennen kuin olet vuorovaikutuksessa näytön ulkopuolisen elementin kanssa."
+   },
+   "agenticActionScrollPercent": {
+      "message": "Vieritä kohtaan $1%"
+   },
+   "agenticActionScrollPercentActive": {
+      "message": "Vieritetään $1 kohtaan $2"
+   },
+   "agenticActionScrollPercentPage": {
+      "message": "sivu"
+   },
+   "agenticActionScrollPercentPast": {
+      "message": "Vieritetty $1 kohtaan $2"
+   },
+   "agenticActionScrollTo": {
+      "message": "Vieritä kohtaan $1"
+   },
+   "agenticActionScrollToActive": {
+      "message": "Vieritetään kohtaan $1"
+   },
+   "agenticActionScrollToPast": {
+      "message": "Vieritetty kohtaan $1"
+   },
+   "agenticActionScrollTop": {
+      "message": "Vieritä ylös"
+   },
+   "agenticActionScrollTopActive": {
+      "message": "Vieritetään sivun yläosaan"
+   },
+   "agenticActionScrollTopPast": {
+      "message": "Vieritetty sivun yläosaan"
+   },
+   "agenticActionSelect": {
+      "message": "Valitse $1 kohteessa $2"
+   },
+   "agenticActionSelectActive": {
+      "message": "Valitaan $1 kohteessa $2"
+   },
+   "agenticActionSelectPast": {
+      "message": "Valittu $1 kohteessa $2"
+   },
+   "agenticActionSfAskOpportunityPreference": {
+      "message": "Kysy mahdollisuuksien seurannasta"
+   },
+   "agenticActionSfAskOpportunityPreferenceActive": {
+      "message": "Kysytään mahdollisuuksien seurannasta"
+   },
+   "agenticActionSfAskOpportunityPreferencePast": {
+      "message": "Kysyttiin mahdollisuuksien seurannasta"
+   },
+   "agenticActionSfConfirmFieldMappings": {
+      "message": "Vahvista kenttien yhdistäminen"
+   },
+   "agenticActionSfConfirmFieldMappingsActive": {
+      "message": "Vahvistetaan kenttien yhdistämistä"
+   },
+   "agenticActionSfConfirmFieldMappingsPast": {
+      "message": "Vahvistettu kenttien yhdistäminen"
+   },
+   "agenticActionSfGetFieldMappings": {
+      "message": "Hanki suositellut kenttien yhdistämistavat"
+   },
+   "agenticActionSfGetFieldMappingsActive": {
+      "message": "Haetaan suositeltuja kenttien yhdistämistapoja"
+   },
+   "agenticActionSfGetFieldMappingsPast": {
+      "message": "Haettiin suositeltuja kenttien yhdistämistapoja"
+   },
+   "agenticActionSfMutateWebhookIntegration": {
+      "message": "Määritä webhook-integraatio"
+   },
+   "agenticActionSfMutateWebhookIntegrationActive": {
+      "message": "Määritetään webhook-integraatiota"
+   },
+   "agenticActionSfMutateWebhookIntegrationPast": {
+      "message": "Määritä webhook-integraatio"
+   },
+   "agenticActionSwitchTab": {
+      "message": "Siirry välilehdelle $1"
+   },
+   "agenticActionSwitchTabActive": {
+      "message": "Vaihdetaan välilehdelle $1"
+   },
+   "agenticActionSwitchTabPast": {
+      "message": "Vaihdettu välilehdelle $1"
+   },
+   "agenticActionTypeInto": {
+      "message": "Kirjoita kohteeseen $1"
+   },
+   "agenticActionTypeIntoActive": {
+      "message": "Kirjoitetaan kohteeseen $1"
+   },
+   "agenticActionTypeIntoPast": {
+      "message": "Kirjoitettu kohteeseen $1"
+   },
+   "agenticActionWaitForPageUpdate": {
+      "message": "Odota, että sivu päivittyy"
+   },
+   "agenticActionWcClickGetStarted": {
+      "message": "Aloita"
+   },
+   "agenticActionWcEnsureWordpressAdminUrl": {
+      "message": "Varmista WordPress Adminin URL-osoite"
+   },
+   "agenticActionWcOAuthStatus": {
+      "message": "Tarkista yhteyden tila"
+   },
+   "agenticActionWcOpenWordpressAdminTab": {
+      "message": "Avaa WordPress-hallinta"
+   },
+   "agenticActionWcPluginStatus": {
+      "message": "Tarkista liitännäisen tila"
+   },
+   "agenticActionWcStartFbeOauthAndWait": {
+      "message": "Aloita Meta-resurssien yhdistäminen"
+   },
+   "agenticActionWcWaitFbeOauthComplete": {
+      "message": "Odotetaan, että viimeistelet yhdistämisen"
+   },
+   "agenticActionWixVerifyPixelFire": {
+      "message": "Vahvista, että pikseli aktivoituu"
+   },
+   "agenticActionWixVerifyPixelFireActive": {
+      "message": "Vahvistetaan, että pikseli aktivoituu"
+   },
+   "agenticActionWixVerifyPixelFirePast": {
+      "message": "Vahvistettu, että pikseli aktivoituu"
+   },
+   "agenticAskUserSelectDescriptionFallback": {
+      "message": "Jatka valitsemalla vaihtoehto."
+   },
+   "agenticAskUserSelectFieldLabel": {
+      "message": "Vaihtoehto"
+   },
+   "agenticAskUserSelectPlaceholder": {
+      "message": "Valitse vaihtoehto"
+   },
+   "agenticConnectionFailed": {
+      "message": "Yhteyttä ei voi muodostaa uudelleen. Päivitä sivu."
+   },
+   "agenticConnectionReconnecting": {
+      "message": "Yhteys katkesi. Muodostetaan yhteyttä uudelleen... ($1/$2)"
+   },
+   "agenticDefaultWaitPrompt": {
+      "message": "Suorita pyydetty toiminto."
+   },
+   "agenticElementNameOnly": {
+      "message": "”$1”"
+   },
+   "agenticElementNounAccordion": {
+      "message": "haitari"
+   },
+   "agenticElementNounBanner": {
+      "message": "banneri"
+   },
+   "agenticElementNounButton": {
+      "message": "painike"
+   },
+   "agenticElementNounCard": {
+      "message": "kortti"
+   },
+   "agenticElementNounCell": {
+      "message": "solu"
+   },
+   "agenticElementNounCheckbox": {
+      "message": "valintaruutu"
+   },
+   "agenticElementNounChip": {
+      "message": "lastu"
+   },
+   "agenticElementNounDialog": {
+      "message": "valintaikkuna"
+   },
+   "agenticElementNounDropdown": {
+      "message": "avattava valikko"
+   },
+   "agenticElementNounElement": {
+      "message": "elementti"
+   },
+   "agenticElementNounFileInput": {
+      "message": "tiedostosyöte"
+   },
+   "agenticElementNounImage": {
+      "message": "kuva"
+   },
+   "agenticElementNounInputField": {
+      "message": "syötekenttä"
+   },
+   "agenticElementNounItem": {
+      "message": "kohde"
+   },
+   "agenticElementNounLink": {
+      "message": "linkki"
+   },
+   "agenticElementNounMenu": {
+      "message": "valikko"
+   },
+   "agenticElementNounOption": {
+      "message": "vaihtoehto"
+   },
+   "agenticElementNounPanel": {
+      "message": "paneeli"
+   },
+   "agenticElementNounRadioButton": {
+      "message": "valintapainike"
+   },
+   "agenticElementNounRow": {
+      "message": "rivi"
+   },
+   "agenticElementNounStep": {
+      "message": "vaihe"
+   },
+   "agenticElementNounSubmitButton": {
+      "message": "Lähetä-painike"
+   },
+   "agenticElementNounTab": {
+      "message": "välilehti"
+   },
+   "agenticElementNounTextArea": {
+      "message": "tekstialue"
+   },
+   "agenticElementNounTile": {
+      "message": "ruutu"
+   },
+   "agenticElementNounToggle": {
+      "message": "valitsin"
+   },
+   "agenticElementWithName": {
+      "message": "”$1” $2"
+   },
+   "agenticErrorApi": {
+      "message": "Tekoälypalveluun ei saada yhteyttä. Yritetäänkö uudelleen?"
+   },
+   "agenticErrorProhibitedSite": {
+      "message": "Automaatiota ei voida jatkaa tällä sivustolla. Sivun sisältöä ei lähetetty."
+   },
+   "agenticErrorRateLimit": {
+      "message": "Tekoälypalvelu on varattu. Odota tai yritä hetken kuluttua uudelleen."
+   },
+   "agenticErrorTimeout": {
+      "message": "Tekoälyllä kestää odotettua kauemmin. Yritetäänkö uudelleen?"
+   },
+   "agenticErrorTitle": {
+      "message": "Virhe"
+   },
+   "agenticErrorUnknown": {
+      "message": "Jokin meni pieleen. Yritetäänkö uudelleen?"
+   },
+   "agenticErrorUrlCheckUnavailable": {
+      "message": "Emme voineet suorittaa sivuston turvallisuustarkistusta. Yritä uudelleen."
+   },
+   "agenticNavigationPageLoadFailed": {
+      "message": "Sivun lataaminen ei onnistunut. Yritetään uudelleen..."
+   },
+   "agenticNavigationReorienting": {
+      "message": "Sivu vaihtui odottamatta. Palataan..."
+   },
+   "agenticPleaseCompleteAction": {
+      "message": "Jatka viimeistelemällä toiminto"
+   },
+   "agenticReconnectNow": {
+      "message": "Yhdistä uudelleen"
+   },
+   "agenticResyncWithPage": {
+      "message": "Synkronoi uudelleen sivun kanssa"
+   },
+   "agenticScrollPercentFallback": {
+      "message": "pyydetty prosenttiarvo"
+   },
+   "agenticSessionCanceled": {
+      "message": "Peruutettu"
+   },
+   "agenticStartSetupAgain": {
+      "message": "Aloita määritys uudelleen"
+   },
+   "agenticTabFallbackById": {
+      "message": "välilehti $1"
+   },
+   "agenticTabFallbackSelected": {
+      "message": "valittu välilehti"
+   },
+   "agenticThinking": {
+      "message": "Mietitään…"
+   },
+   "agenticTryAgain": {
+      "message": "Yritä uudelleen"
+   },
+   "agenticVerbClick": {
+      "message": "Klikkaa"
+   },
+   "agenticVerbCopyText": {
+      "message": "Kopioi teksti"
+   },
+   "agenticVerbEnterText": {
+      "message": "Kirjoita teksti"
+   },
+   "agenticVerbPasteText": {
+      "message": "Liitä teksti"
+   },
+   "agenticVerbReadDropdown": {
+      "message": "Lue avattavan valikon vaihtoehdot"
+   },
+   "agenticVerbScrollToElement": {
+      "message": "Vieritä elementtiin"
+   },
+   "agenticVerbSelectOption": {
+      "message": "Valitse vaihtoehto"
+   },
+   "agenticViewHelpArticle": {
+      "message": "Näytä tukiartikkeli"
+   },
+   "agenticWaitingForAction": {
+      "message": "Odotetaan toimintoasi…"
+   },
+   "allRecommendationsHeader": {
+      "message": "Kaikki suositukset"
+   },
+   "attentionCardBody": {
+      "message": "Automaatiosi on keskeytetty, kunnes vastaat."
+   },
+   "attentionCardTitle": {
+      "message": "Metan mainosdataneuvoja tarvitsee syötteesi"
+   },
+   "automatableBadge": {
+      "message": "Automatisoi"
+   },
+   "automationDismiss": {
+      "message": "Ohita"
+   },
+   "automationFlowCompleteTitle": {
+      "message": "Määritä Google Tag Manager"
+   },
+   "automationHydrationCanceled": {
+      "message": "Tämä automaatio peruutettiin ennen sen valmistumista."
+   },
+   "automationHydrationChecking": {
+      "message": "Tarkistetaan automaation tilaa..."
+   },
+   "automationHydrationComplete": {
+      "message": "Tämä automaatio on päättynyt. Sen tallennettu raportti on edelleen saatavilla Metan mainosdataneuvojassa."
+   },
+   "automationHydrationFailed": {
+      "message": "Tämä automaatio keskeytyi ennen valmistumista."
+   },
+   "automationHydrationInterrupted": {
+      "message": "Tämä automaatio keskeytyi. Tarkista sen edistyminen ennen kuin yrität uudelleen."
+   },
+   "automationHydrationNeedsConfirmation": {
+      "message": "Tämä automaatio keskeytyi vaiheen aikana, joka on saattanut muuttaa ulkoista palvelua. Tarkista kyseinen palvelu ennen kuin aloitat uudelleen."
+   },
+   "automationHydrationRestoring": {
+      "message": "Palautetaan viimeisintä automaation edistymistä..."
+   },
+   "automationHydrationRetryable": {
+      "message": "Tämä automaatio keskeytyi ennen kuin se teki muutoksia. Voit aloittaa sen uudelleen."
+   },
+   "automationHydrationSucceeded": {
+      "message": "Tämä automaatio onnistui."
+   },
+   "automationReportUnavailable": {
+      "message": "Tämän automaation raportti ei ole enää saatavilla."
+   },
+   "automationReviewDetails": {
+      "message": "Näytä tiedot"
+   },
+   "automationRunningElsewhereDescription": {
+      "message": "Avaa Metan mainosdataneuvoja kyseisessä ikkunassa, jotta voit katsoa edistymisen tai vastata."
+   },
+   "automationRunningElsewhereTitle": {
+      "message": "Automaatio on käynnissä toisessa ikkunassa"
+   },
+   "automationSuccessFeedbackCommentPlaceholder": {
+      "message": "Valinnainen: lisää kommentti"
+   },
+   "automationSuccessFeedbackFallbackName": {
+      "message": "Automaatio"
+   },
+   "automationSuccessFeedbackPromptTitle": {
+      "message": "Millainen tämä tulos oli?"
+   },
+   "automationSuccessFeedbackStarLabel": {
+      "message": "tähtiluokitus"
+   },
+   "automationSuccessFeedbackSubmitError": {
+      "message": "Palautetta ei voitu lähettää"
+   },
+   "automationSuccessNegativeFeedbackTitle": {
+      "message": "Kerro meille, mitä on tapahtunut"
+   },
+   "automationSuccessPositiveFeedbackTitle": {
+      "message": "Kirjoita arvostelu"
+   },
+   "automationSuccessReviewOnChromeWebStoreLink": {
+      "message": "Arvostele Chromen verkkokaupassa"
+   },
+   "automationSuccessReviewOnEdgeAddOnsLink": {
+      "message": "Arvostele Microsoft Edge -lisäosissa"
+   },
+   "automationSuccessSentimentNegativeLabel": {
+      "message": "Se ei mennyt hyvin"
+   },
+   "automationSuccessSentimentPositiveLabel": {
+      "message": "Se meni hyvin"
+   },
+   "automationSuccessSentimentQuestion": {
+      "message": "Miten onnistuimme?"
+   },
+   "automationSuccessWriteFeedbackLink": {
+      "message": "Lähetä meille palautetta"
+   },
+   "automationTabGroupClosed": {
+      "message": "Automaatio-välilehden ryhmä suljettiin, joten automaatio pysäytettiin."
+   },
+   "backgroundPopupActionFailed": {
+      "message": "Toimintoa ei voitu suorittaa. Yritä uudelleen."
+   },
+   "backgroundPopupGoToAutomation": {
+      "message": "Avaa sivupaneeli"
+   },
+   "backgroundPopupInputBody": {
+      "message": "Automaatiosi on keskeytetty, kunnes vastaat sivupaneelissa."
+   },
+   "backgroundPopupNeedsInput": {
+      "message": "Keskeytetty – odottaa sinua"
+   },
+   "backgroundPopupNotNow": {
+      "message": "Ei nyt"
+   },
+   "bigCommerceIntroStep1SubA": {
+      "message": "Avaa BigCommercen sisäänkirjautumissivu osoitteessa **login.bigcommerce.com**"
+   },
+   "bigCommerceIntroStep1SubB": {
+      "message": "Kirjaudu kauppasi BigCommerce-hallintaan"
+   },
+   "bigCommerceIntroStep1Title": {
+      "message": "Kirjaudu BigCommerceen"
+   },
+   "bigCommerceIntroStep2SubA": {
+      "message": "Siirry **asetuksiin** ja valitse **Data solutions**"
+   },
+   "bigCommerceIntroStep2SubB": {
+      "message": "Klikkaa kohdan **Meta Pixel** vierestä **Connect**"
+   },
+   "bigCommerceIntroStep2SubC": {
+      "message": "Valitse yrityksesi, mainostilisi ja pikselisi ja klikkaa sitten **Done**"
+   },
+   "bigCommerceIntroStep2Title": {
+      "message": "Yhdistä Meta-pikseli"
+   },
+   "bigCommercePreflightAdAccountLabel": {
+      "message": "Mainostili"
+   },
+   "bigCommercePreflightAlreadyRunning": {
+      "message": "Määritys on jo käynnissä toisessa ikkunassa. Viimeistele tai peruuta se ennen uuden määrityksen aloittamista."
+   },
+   "bigCommercePreflightBusinessLabel": {
+      "message": "Yritys"
+   },
+   "bigCommercePreflightConfirmHeading": {
+      "message": "Vahvista määrityksesi"
+   },
+   "bigCommercePreflightContinueNoLaunch": {
+      "message": "Tämä määritys ei ole enää aktiivinen. Aloita uudelleen."
+   },
+   "bigCommercePreflightDatasetLabel": {
+      "message": "Tietojoukko"
+   },
+   "bigCommercePreflightPartialChoices": {
+      "message": "Emme pystyneet lataamaan kaikkia Meta-resurssejasi, joten joitakin valintoja ei näytetä. Voit jatkaa, ja määritämme loput myöhemmin."
+   },
+   "bigCommercePreflightStartCta": {
+      "message": "Aloita BigCommercen määritys"
+   },
+   "bigCommercePreflightUnavailable": {
+      "message": "Emme pystyneet lataamaan määritysvalintoja. Peruuta tämä määritys ja yritä uudelleen."
+   },
+   "business_scope_selector_ad_account_id": {
+      "message": "Mainostilin tunnus: $1"
+   },
+   "business_scope_selector_business_assets": {
+      "message": "Yritysresurssit"
+   },
+   "business_scope_selector_business_id": {
+      "message": "Yrityksen tunnus: $1"
+   },
+   "business_scope_selector_child_error": {
+      "message": "Emme voineet ladata tämän yrityksen mainostilejä."
+   },
+   "business_scope_selector_empty_assets": {
+      "message": "Tällä yrityksellä ei ole yhtään mainostiliä saatavilla."
+   },
+   "business_scope_selector_empty_root": {
+      "message": "Ei saatavilla olevia yrityksiä tai mainostilejä."
+   },
+   "business_scope_selector_empty_search": {
+      "message": "Ei vastaavia yrityksiä tai mainostilejä"
+   },
+   "business_scope_selector_label": {
+      "message": "Yritys tai mainostili"
+   },
+   "business_scope_selector_placeholder": {
+      "message": "Valitse yritys tai mainostili"
+   },
+   "business_scope_selector_retry": {
+      "message": "Yritä uudelleen"
+   },
+   "business_scope_selector_root_error": {
+      "message": "Yrityksiäsi ja mainostilejäsi ei voitu ladata."
+   },
+   "business_scope_selector_search_placeholder": {
+      "message": "Hae yrityksiä ja mainostilejä"
+   },
+   "buttonLoading": {
+      "message": "Ladataan"
+   },
+   "buttonStartEventSetupTool": {
+      "message": "Määritä tapahtumat"
+   },
+   "buttonTroubleshootPixel": {
+      "message": "Pikselin vianmääritys"
+   },
+   "cancelAutomationCancelButton": {
+      "message": "Peruuta automaatio"
+   },
+   "cancelAutomationCancellingButton": {
+      "message": "Peruutetaan…"
+   },
+   "cancelAutomationFeedbackOtherPlaceholder": {
+      "message": "Kerro lisää"
+   },
+   "cancelAutomationFeedbackQuestion": {
+      "message": "Miksi lopetit?"
+   },
+   "cancelAutomationFeedbackReasonChangesOrDataAccess": {
+      "message": "Olen huolissani muutoksista tai tietojen käytöstä"
+   },
+   "cancelAutomationFeedbackReasonContinueLater": {
+      "message": "Jatka myöhemmin"
+   },
+   "cancelAutomationFeedbackReasonNeedsAccessOrApproval": {
+      "message": "Tarvitaan käyttöoikeus tai hyväksyntä"
+   },
+   "cancelAutomationFeedbackReasonNoLongerNeedsSetup": {
+      "message": "En enää tarvitse tätä määritystä"
+   },
+   "cancelAutomationFeedbackReasonOther": {
+      "message": "Muu"
+   },
+   "cancelAutomationFeedbackReasonPreferManualControl": {
+      "message": "Teen sen mieluummin manuaalisesti"
+   },
+   "cancelAutomationFeedbackReasonSomethingNotWorking": {
+      "message": "Jokin ei toimi"
+   },
+   "cancelAutomationFeedbackReasonTakingTooLong": {
+      "message": "Se kesti liian kauan"
+   },
+   "cancelAutomationFeedbackSkipButton": {
+      "message": "Ohita"
+   },
+   "cancelAutomationFromVerificationCancelButton": {
+      "message": "Peruuta automaatio"
+   },
+   "cancelAutomationFromVerificationMessage": {
+      "message": "Emme edelleenkään pystyneet vahvistamaan tämän toiminnon tilaa. Peruuta automaatio, jos haluat tehdä määrityksen manuaalisesti."
+   },
+   "cancelAutomationFromVerificationTitle": {
+      "message": "Peruuta automaatio"
+   },
+   "cancelAutomationFromVerificationTryAgainButton": {
+      "message": "Yritä uudelleen"
+   },
+   "cancelAutomationResumeButton": {
+      "message": "Jatka automaatiota"
+   },
+   "cancelAutomationTitle": {
+      "message": "Haluatko varmasti sulkea ja peruuttaa automaation?"
+   },
+   "cancelSetupCancelButton": {
+      "message": "Peruuta määritys"
+   },
+   "cancelSetupResumeButton": {
+      "message": "Jatka määritystä"
+   },
+   "cancelSetupTitle": {
+      "message": "Haluatko varmasti sulkea ja peruuttaa määrityksen?"
+   },
+   "capiFieldCity": {
+      "message": "Kaupunki"
+   },
+   "capiFieldClickId": {
+      "message": "Klikkaustunnus"
+   },
+   "capiFieldCountry": {
+      "message": "Maa"
+   },
+   "capiFieldDateOfBirth": {
+      "message": "Syntymäaika"
+   },
+   "capiFieldEmail": {
+      "message": "Sähköposti"
+   },
+   "capiFieldEventName": {
+      "message": "Tapahtuman nimi"
+   },
+   "capiFieldEventTime": {
+      "message": "Tapahtuman ajankohta"
+   },
+   "capiFieldExternalId": {
+      "message": "Ulkoinen tunnus"
+   },
+   "capiFieldFirstName": {
+      "message": "Etunimi"
+   },
+   "capiFieldGender": {
+      "message": "Sukupuoli"
+   },
+   "capiFieldLastName": {
+      "message": "Sukunimi"
+   },
+   "capiFieldLeadId": {
+      "message": "Meta-liidin tunnus"
+   },
+   "capiFieldPhone": {
+      "message": "Puhelinnumero"
+   },
+   "capiFieldState": {
+      "message": "Osavaltio"
+   },
+   "capiFieldZipCode": {
+      "message": "Postinumero"
+   },
+   "catalogConnectedTo": {
+      "message": "Yhdistetty $1 pikseliin"
+   },
+   "catalogConnections": {
+      "message": "Yhteydet"
+   },
+   "catalogCsvHeaderHowToFix": {
+      "message": "Korjaamisohjeet"
+   },
+   "catalogCsvHeaderIssueType": {
+      "message": "Ongelman tyyppi"
+   },
+   "catalogCsvHeaderMoreInfo": {
+      "message": "Lisätiedot"
+   },
+   "catalogCsvHeaderSampleType": {
+      "message": "Esimerkkityyppi"
+   },
+   "catalogCsvHeaderSampleValue": {
+      "message": "Esimerkkiarvo"
+   },
+   "catalogCsvHeaderTotalReceived": {
+      "message": "Vastaanotettu yhteensä"
+   },
+   "catalogCsvHowToFixText": {
+      "message": "Katso ohjeet tuotteiden lisäämiseen luetteloosi: https://www.facebook.com/business/help/384041892421495?id=725943027795860"
+   },
+   "catalogCsvMoreInfoText": {
+      "message": "Lisää näiden sisältötunnusten tuotteet luetteloosi tai varmista, että lähetät tapahtumissasi oikeita sisältötunnuksia"
+   },
+   "catalogCsvUnmatchedEvents": {
+      "message": "Tapahtumia, joille ei ole vastaavuuksia"
+   },
+   "catalogEventNameAddToCart": {
+      "message": "Ostoskoriin lisäämiset"
+   },
+   "catalogEventNameAddToWishlist": {
+      "message": "Toivelistalle lisäämiset"
+   },
+   "catalogEventNameInitiateCheckout": {
+      "message": "Maksamisen aloittamiset"
+   },
+   "catalogEventNameLead": {
+      "message": "Liidit"
+   },
+   "catalogEventNamePurchase": {
+      "message": "Ostot"
+   },
+   "catalogEventNameSearch": {
+      "message": "Haut"
+   },
+   "catalogEventNameSubscribe": {
+      "message": "Tilaukset"
+   },
+   "catalogEventNameViewContent": {
+      "message": "Sivun katselut"
+   },
+   "catalogFooterManageConnection": {
+      "message": "Hallinnoi yhteyttä"
+   },
+   "catalogFooterViewInCommerceManager": {
+      "message": "Katso kaupankäynnin hallinnassa"
+   },
+   "catalogLiveMatchCount": {
+      "message": "$1/$2 tuotteelle löydetty vastaavuus"
+   },
+   "catalogLoadError": {
+      "message": "Luettelodatan lataaminen epäonnistui"
+   },
+   "catalogManageCatalogConnections": {
+      "message": "Hallinnoi luetteloyhteyttä"
+   },
+   "catalogMatchRate": {
+      "message": "Luettelon vastaavuusosuus $1 %"
+   },
+   "catalogMatchRateAdsImpactedBody": {
+      "message": "Kun vastaavuusosuus on $1%, mainosten kohdentamiseen on saatavilla rajoitettu määrä tuotteita. Tämä voi pienentää kohderyhmiä, kasvattaa kustannuksia ja vähentää myyntiä."
+   },
+   "catalogMatchRateAdsImpactedFollowup": {
+      "message": "Katso alta, miten voit parantaa vastaavuusosuuttasi."
+   },
+   "catalogMatchRateAdsImpactedTitle": {
+      "message": "Tämä voi vaikuttaa mainoksiisi"
+   },
+   "catalogMatchRateByEventHeader": {
+      "message": "Tuoteosumat tapahtuman mukaan"
+   },
+   "catalogMatchRateDescription": {
+      "message": "tuotevuorovaikutuksista vastaa tämän luettelon tuotteita"
+   },
+   "catalogMatchRateHeader": {
+      "message": "Luettelon vastaavuusosuus"
+   },
+   "catalogMatchRateImproveStep1Body": {
+      "message": "Varmista, että kaikki tuotteesi ovat luettelossasi."
+   },
+   "catalogMatchRateImproveStep1Title": {
+      "message": "Tarkista synkronoidut tuotteet"
+   },
+   "catalogMatchRateImproveStep2Body": {
+      "message": "Tuotetunnusten tulisi vastata täysin luetteloasi."
+   },
+   "catalogMatchRateImproveStep2Title": {
+      "message": "Vahvista tuotetunnukset"
+   },
+   "catalogMatchRateImproveStep3Body": {
+      "message": "Varmista, että pikselisi ja konversiotapahtumasi toimivat oikein."
+   },
+   "catalogMatchRateImproveStep3Title": {
+      "message": "Vahvista tapahtuman määritys"
+   },
+   "catalogMatchRateImproveTitle": {
+      "message": "Paranna tuotteidesi vastaavuusosuutta"
+   },
+   "catalogMatchRateLearnMore": {
+      "message": "Lue lisää"
+   },
+   "catalogMatchRateMissing": {
+      "message": "Puuttuu"
+   },
+   "catalogMatchRateTimeframe": {
+      "message": "Kaikilla yhdistetyillä sivustoilla 28 viime päivän aikana"
+   },
+   "catalogMatchRateWarning": {
+      "message": "Suosittelemme pitämään luettelon vastaavuusosuuden yli 90 prosentissa."
+   },
+   "catalogMenuCopyCatalogId": {
+      "message": "Kopioi luettelotunnus"
+   },
+   "catalogMenuGiveFeedback": {
+      "message": "Anna palautetta"
+   },
+   "catalogMenuGoToCatalog": {
+      "message": "Siirry luetteloon"
+   },
+   "catalogMenuMoreOptions": {
+      "message": "Lisää vaihtoehtoja"
+   },
+   "catalogMoreCatalogs": {
+      "message": "Yli $1 luetteloa"
+   },
+   "catalogOnboardingBannerLearnMore": {
+      "message": "Näytä"
+   },
+   "catalogOnboardingBannerText": {
+      "message": "Voit nyt nähdä luettelosi yhdessä pikseleiden kanssa, ja niille on saatavilla samat kuntotarkistukset ja varoitukset."
+   },
+   "catalogPixelAssociatedWebsites": {
+      "message": "Liitetyt sivustot"
+   },
+   "catalogPixelConnectionDetailsHeader": {
+      "message": "Pikselin yhdistämisen tiedot"
+   },
+   "catalogPixelProducts": {
+      "message": "Tuotteet"
+   },
+   "catalogProductImageAlt": {
+      "message": "Tuotekuva"
+   },
+   "catalogProductMatchedBadge": {
+      "message": "Vastaava"
+   },
+   "catalogProductNotMatchedBadge": {
+      "message": "Ei vastaava"
+   },
+   "catalogProductsSectionTitle": {
+      "message": "Tällä sivulla olevat tuotteet"
+   },
+   "catalogUnmatchedAddProductsDescription": {
+      "message": "Henkilöt ovat vuorovaikutuksessa sellaisten sivustosi tuotteiden kanssa, jotka eivät vastaa mitään pikseliisi yhdistettyä luetteloa. Varmista, että kaikki sivustosi tuotteet on lisätty luetteloosi"
+   },
+   "catalogUnmatchedAddProductsLink": {
+      "message": "Opi lisäämään tuotteita"
+   },
+   "catalogUnmatchedAddProductsTitle": {
+      "message": "Lisää vuorovaikutuksessa olleita tuotteita luetteloon"
+   },
+   "catalogUnmatchedContentIdColumnHeader": {
+      "message": "Sisältötunnus"
+   },
+   "catalogUnmatchedDescription": {
+      "message": "Lisää näiden sisältötunnusten tuotteet luetteloosi tai varmista, että olet lähettämässä tapahtumissasi oikeita sisältötunnuksia."
+   },
+   "catalogUnmatchedDownloadList": {
+      "message": "Lataa lista"
+   },
+   "catalogUnmatchedOtherWaysHeader": {
+      "message": "Muita tapoja korjata tämä ongelma"
+   },
+   "catalogUnmatchedRecommendationsHeader": {
+      "message": "Suositukset"
+   },
+   "catalogUnmatchedSendContentIdDescription": {
+      "message": "Tarkista, että olet lähettämässä oikeaa sisältötunnusta, joka vastaa tässä luettelossa tai muussa pikseliisi yhdistetyssä luettelossa olevaa tuotetta."
+   },
+   "catalogUnmatchedSendContentIdTitle": {
+      "message": "Lähetä vastaava sisältötunnus"
+   },
+   "catalogUnmatchedTitle": {
+      "message": "Osa sisältötunnuksista ei vastaa luetteloita"
+   },
+   "catalogUnmatchedTopInteractionsHeader": {
+      "message": "Yleisimmät vuorovaikutukset, joissa on ongelmia"
+   },
+   "catalogUnmatchedTotalReceivedColumnHeader": {
+      "message": "Vastaanotettu yhteensä"
+   },
+   "catalogWarningsFromPixel": {
+      "message": "Pikselistä $1"
+   },
+   "catalogWarningsHeader": {
+      "message": "Varoitukset"
+   },
+   "catalogWarningsUnmatchedProductsDescription": {
+      "message": "Sisältötunnuksia, jotka eivät vastaa mitään luetteloa"
+   },
+   "catalogWarningsUnmatchedProductsHeader": {
+      "message": "Tuotteita, joille ei ole vastaavuutta"
+   },
+   "confirmEventsToSetUpHeader": {
+      "message": "Vahvista tapahtumat, jotka haluat määrittää"
+   },
+   "continueButton": {
+      "message": "Jatka"
+   },
+   "continueToNextDatasetButton": {
+      "message": "Jatka seuraavaan tietojoukkoon"
+   },
+   "copyToClipboardCopied": {
+      "message": "Kopioitu."
+   },
+   "copyToClipboardTitle": {
+      "message": "Kopioi leikepöydälle"
+   },
+   "copyWebhookUrlTitle": {
+      "message": "Tämä on vain POST-pyyntöjä hyväksyvä webhook-päätepiste. Kopioi se Salesforcen määritykseen klikkaamalla tätä. Älä avaa sitä selaimessa."
+   },
+   "create_new_asset_already_added": {
+      "message": "Jo lisätty"
+   },
+   "create_new_asset_button": {
+      "message": "Luo uusi"
+   },
+   "customConversionActionSourceLabel": {
+      "message": "Toiminnon lähde"
+   },
+   "customConversionEventLabel": {
+      "message": "Tapahtuma"
+   },
+   "customConversionNameLabel": {
+      "message": "Nimi"
+   },
+   "customConversionRulesLabel": {
+      "message": "Säännöt"
+   },
+   "customConversionValueFormat": {
+      "message": "$1 $"
+   },
+   "customConversionValueLabel": {
+      "message": "Oletusarvo"
+   },
+   "datasetIdPrefix": {
+      "message": "Tunnus: $1"
+   },
+   "datasetsAffected": {
+      "message": "Vaikuttaa $1 tietojoukkoon"
+   },
+   "debug_gtm_pixel_verification_button": {
+      "message": "Esikatsele GTM-pikselin vahvistusta"
+   },
+   "debug_gtm_pixel_verification_label": {
+      "message": "GTM-pikselin vahvistus: tietojoukon tunnus"
+   },
+   "debug_gtm_pixel_verification_placeholder": {
+      "message": "Tietojoukon tunnus..."
+   },
+   "disconnectEventAction": {
+      "message": "Katkaise yhteys"
+   },
+   "disconnectedEventsEmpty": {
+      "message": "Ei tapahtumia, joiden yhteys on katkaistu"
+   },
+   "disconnectedEventsTab": {
+      "message": "Tapahtumat, joiden yhteys on katkaistu"
+   },
+   "dismissEventAction": {
+      "message": "Hylkää"
+   },
+   "dismissedEventsEmpty": {
+      "message": "Ei ohitettuja tapahtumia."
+   },
+   "dismissedEventsTab": {
+      "message": "Ohitetut tapahtumat"
+   },
+   "dropdownSearchPlaceholder": {
+      "message": "Haku"
+   },
+   "dropdownTagIdentifier": {
+      "message": "Tunniste"
+   },
+   "dropdownTagRecommended": {
+      "message": "Suositeltu"
+   },
+   "duplicateEventMessage": {
+      "message": "Tapahtuma $1 aktivoitui $2 kertaa samanlaisilla tiedoilla, mikä voi aiheuttaa seurantaongelmia"
+   },
+   "duplicateEventRecommendation": {
+      "message": "Tarkista pikselin toteutus ja varmista, ettei tapahtumia käynnistetä useita kertoja tahattomasti. Näin käy usein, kun sama tapahtumakoodi suoritetaan useita kertoja tai kun pikseli alustetaan useamman kuin yhden kerran."
+   },
+   "emptyActionsStateDescriptionPart1": {
+      "message": "Avaa"
+   },
+   "emptyActionsStateDescriptionPart2": {
+      "message": "tehokkuusmahdollisuuksien tarkistamiseksi"
+   },
+   "emptyActionsStateEventsManagerLink": {
+      "message": "Tapahtumien hallinta"
+   },
+   "emptyActionsStateTitle": {
+      "message": "Ei toimintoja saatavilla"
+   },
+   "enableFreeCAPIGButton": {
+      "message": "Määritä"
+   },
+   "error_generic": {
+      "message": "Tapahtui virhe"
+   },
+   "estLaunchFailedError": {
+      "message": "Tapahtuman määritystä ei voitu aloittaa. Yritä uudelleen."
+   },
+   "estLaunchMountTimeoutError": {
+      "message": "Tapahtuman määritystä ei voitu avata tällä sivulla."
+   },
+   "estLaunchPixelNotFoundError": {
+      "message": "Emme löytäneet tämän tietojoukon pikseliä tältä sivulta. Lataa sivu uudelleen ja yritä sitten uudelleen."
+   },
+   "estOpenInEventsManagerButton": {
+      "message": "Avaa tapahtumien hallinta"
+   },
+   "estPixelInIframeNotice": {
+      "message": "Tämä Meta-pikseli suoritetaan upotetussa kehyksessä tällä sivulla, joten tapahtuman määritys ei ehkä avaudu täällä. Jos se ei avaudu, määritä tapahtumat tapahtumien hallinnassa."
+   },
+   "estPixelNotFiredNotice": {
+      "message": "Meta-pikseli ei ole vielä aktivoitunut tällä sivulla. Jos sivu kysyy evästesuostumusta, hyväksy se ja lataa sivu uudelleen ennen tapahtumien määrittämistä."
+   },
+   "estRetryInNewTabButton": {
+      "message": "Kokeile uudella välilehdellä"
+   },
+   "estSuccessCardLabel": {
+      "message": "Automaattiset tapahtumat otettu käyttöön"
+   },
+   "eventDeduplicated": {
+      "message": "Kaksoiskappale poistettu"
+   },
+   "eventDetailsAdvancedMatchingHeader": {
+      "message": "Edistyneen vastaavuuksien haun parametrit lähetetty"
+   },
+   "eventDetailsBrowserOnlyAriaLabel": {
+      "message": "Parametri vain selaindatassa"
+   },
+   "eventDetailsBrowserOnlyBadge": {
+      "message": "Vain selain"
+   },
+   "eventDetailsCustomParamsHeader": {
+      "message": "Mukautetut parametrit"
+   },
+   "eventDetailsDpoHeader": {
+      "message": "Tietojenkäsittelyn parametrit lähetetty"
+   },
+   "eventDetailsDpoWarning": {
+      "message": "Koska tietojenkäsittelyn vaihtoehdot lähetetään, mukautetut konversiot tai luettelon palaute eivät ehkä toimi."
+   },
+   "eventDetailsEventIdLabel": {
+      "message": "Tapahtumatunnus"
+   },
+   "eventDetailsEventInfoHeader": {
+      "message": "Tapahtuman tiedot"
+   },
+   "eventDetailsFrameIFrame": {
+      "message": "IFrame"
+   },
+   "eventDetailsFrameLabel": {
+      "message": "Kehys"
+   },
+   "eventDetailsFrameWindow": {
+      "message": "Ikkuna"
+   },
+   "eventDetailsLoadTimeLabel": {
+      "message": "Latausaika"
+   },
+   "eventDetailsPixelCodeLabel": {
+      "message": "Pikselikoodi"
+   },
+   "eventDetailsPixelLocationLabel": {
+      "message": "Pikselin sijainti"
+   },
+   "eventDetailsServerOnlyAriaLabel": {
+      "message": "Parametri vain palvelindatassa"
+   },
+   "eventDetailsServerOnlyBadge": {
+      "message": "Vain palvelin"
+   },
+   "eventDetailsSetupMethodAutomatic": {
+      "message": "Automaattinen"
+   },
+   "eventDetailsSetupMethodLabel": {
+      "message": "Määritystapa"
+   },
+   "eventDetailsSetupMethodManual": {
+      "message": "Manuaalinen"
+   },
+   "eventDetailsUrlCalledLabel": {
+      "message": "URL-osoite kutsuttiin"
+   },
+   "eventsHeader": {
+      "message": "Tapahtumat"
+   },
+   "eventsOnThisPageHeader": {
+      "message": "Tapahtumat tällä sivulla"
+   },
+   "extensionDescription": {
+      "message": "Metan mainosdataneuvoja automatisoi sivusto- ja markkinointitietojesi yhdistämisen Metaan mainostehokkuuden parantamiseksi. Kehittäjiä ei tarvita."
+   },
+   "extensionName": {
+      "message": "Metan mainosdataneuvoja"
+   },
+   "feedbackAddButton": {
+      "message": "Lisää"
+   },
+   "feedbackAttachScreenshots": {
+      "message": "Liitä ruutukaappauksia"
+   },
+   "feedbackAutomaticScreenshot": {
+      "message": "Automaattinen ruutukaappaus"
+   },
+   "feedbackDeleteAttachment": {
+      "message": "Poista liite"
+   },
+   "feedbackDescriptionPlaceholder": {
+      "message": "Kuvaile palautetta tarkasti"
+   },
+   "feedbackDropdownLabel": {
+      "message": "Anna palautetta"
+   },
+   "feedbackErrorScreenshotLabel": {
+      "message": "Ruutukaappaus virheestä"
+   },
+   "feedbackPageDescription": {
+      "message": "Auta meitä kehittymään ilmoittamalla ongelmista tai antamalla palautetta."
+   },
+   "feedbackPagePrivacyLink": {
+      "message": "Katso, miten käytämme näitä tietoja."
+   },
+   "feedbackPageTitle": {
+      "message": "Lähetä palautetta"
+   },
+   "feedbackReceivedSubTitle": {
+      "message": "Kiitos, että teit tästä kokemuksesta paremman."
+   },
+   "feedbackReceivedTitle": {
+      "message": "Palaute vastaanotettiin"
+   },
+   "feedbackReturnToPreviousPage": {
+      "message": "Palaa edelliselle sivulle"
+   },
+   "feedbackSelectorTypeBug": {
+      "message": "Virhe"
+   },
+   "feedbackSelectorTypeFeatureRequest": {
+      "message": "Ominaisuuspyyntö"
+   },
+   "feedbackSelectorTypeGeneralFeedback": {
+      "message": "Yleinen palaute"
+   },
+   "feedbackSelectorTypeQuestion": {
+      "message": "Millainen palaute?"
+   },
+   "feedbackStoredLocally": {
+      "message": "Tallennettu paikallisesti"
+   },
+   "feedbackSubmitButton": {
+      "message": "Lähetä"
+   },
+   "feedbackSubmitDisabledTooltip": {
+      "message": "Täytä kaikki pakolliset kentät, jotta voit lähettää palautetta"
+   },
+   "feedbackSubmittingButton": {
+      "message": "Lähetetään…"
+   },
+   "feedbackTitleLabel": {
+      "message": "Palautteen otsikko"
+   },
+   "feedbackUploadButton": {
+      "message": "Lataa"
+   },
+   "fieldItemCopyTooltip": {
+      "message": "Kopioi $1"
+   },
+   "fieldItemHide": {
+      "message": "Piilota"
+   },
+   "fieldItemShow": {
+      "message": "Näytä"
+   },
+   "freeCapigCardPillFree": {
+      "message": "Ilmainen"
+   },
+   "freeCapigCardPillOneClickSetup": {
+      "message": "Määritys yhdellä klikkauksella"
+   },
+   "freeCapigCardPillSupportedByMeta": {
+      "message": "Metan tukema"
+   },
+   "freeCapigL2AppliesToPrefix": {
+      "message": "Koskee"
+   },
+   "freeCapigL2BusinessDescription": {
+      "message": "Tämä yhdistää kaikki yritysportfoliosi uudet ja olemassa olevat tietojoukot konversio-API:hin Metan avulla."
+   },
+   "freeCapigL2ConnectsBusinessNote": {
+      "message": "Tämä yhdistää kaikki Business Manager -tunnuksesi nykyiset ja tulevat tietojoukot verkon konversio-API:hin."
+   },
+   "freeCapigL2DisableNote": {
+      "message": "Voit poistaa tämän käytöstä koska tahansa tapahtumien hallinnassa."
+   },
+   "freeCapigL2MoreDatasets": {
+      "message": "+$1 lisää"
+   },
+   "freeCapigL2OverlayHeader": {
+      "message": "Yhdistä konversio-API:hin Metan avulla"
+   },
+   "freeCapigL2ReturnHome": {
+      "message": "Palaa etusivulle"
+   },
+   "freeCapigL2SeeTermsLabel": {
+      "message": "Katso ehdot"
+   },
+   "freeCapigL2SetupDetailsHeader": {
+      "message": "Mitä teemme hyväksesi?"
+   },
+   "freeCapigL2SetupStep1": {
+      "message": "Meta määrittää palvelinpuolen yhteyden taustalla."
+   },
+   "freeCapigL2SetupStep2": {
+      "message": "Pikselitapahtumasi päivittyvät automaattisesti konversio-API:hin"
+   },
+   "freeCapigL2SetupStep3": {
+      "message": "Seuraa palvelinpuolen tapahtumia entistä luotettavammin!"
+   },
+   "freeCapigL2SuccessExplainerEMLink": {
+      "message": "tapahtumien hallinnassa"
+   },
+   "freeCapigL2SuccessExplainerPrefix": {
+      "message": "Muutokset astuvat voimaan seitsemän päivän kuluessa. Tutustu muutoksiin ja muokkaa niitä"
+   },
+   "freeCapigL2SuccessExplainerSuffix": {
+      "message": "koska tahansa."
+   },
+   "freeCapigL2SuccessOverlayExplainerPrefix": {
+      "message": "Yrityksen $1 muutokset astuvat voimaan seitsemän päivän kuluessa. Tutustu muutoksiin ja muokkaa niitä"
+   },
+   "freeCapigL2SuccessOverlayScopeAfterLabel": {
+      "message": "astuvat voimaan seitsemän päivän kuluessa. Tutustu muutoksiin ja muokkaa niitä"
+   },
+   "freeCapigL2SuccessOverlayScopePrefix": {
+      "message": "Muutokset kohteelle"
+   },
+   "freeCapigL2SuccessTitle": {
+      "message": "Konversio-API otettu käyttöön"
+   },
+   "freeCapigL2TermsBusinessToolsTermsLink": {
+      "message": "yritystyökalujen käyttöehdot"
+   },
+   "freeCapigL2TermsDisclosureMiddle": {
+      "message": "ja"
+   },
+   "freeCapigL2TermsDisclosurePrefix": {
+      "message": "Kun jatkat, valtuutat ja ohjeistat Metan määrittämään Metan käyttöön ottaman konversio-API:n integraation puolestasi. Lisäksi hyväksyt, että integraation käyttöön sovelletaan Metan"
+   },
+   "freeCapigL2TermsPlatformTermsLink": {
+      "message": "alustaehtoja"
+   },
+   "freeCapigManagementAccountPrefix": {
+      "message": "Voit koska tahansa katkaista tämän tietojoukon yhteyden kohdassa"
+   },
+   "freeCapigManagementBusinessManagerLink": {
+      "message": "Business Manageriin"
+   },
+   "freeCapigManagementDatasetSettingsLink": {
+      "message": "tietojoukon asetukset"
+   },
+   "freeCapigManagementLearnHowItWorksLink": {
+      "message": "tutustu toimintaperiaatteeseen"
+   },
+   "freeCapigManagementOr": {
+      "message": "tai"
+   },
+   "freeCapigManagementPrefix": {
+      "message": "Voit koska tahansa katkaista yksittäisten tietojoukkojen yhteyden tai poistaa koko portfolion yhteyden käytöstä kohdassa"
+   },
+   "freeCapigOptInErrorMessage": {
+      "message": "Konversio-API:tä ei voitu ottaa käyttöön. Yritä uudelleen tai määritä tämä tapahtumien hallinnasta."
+   },
+   "freeCapigOptInLoadingLabel": {
+      "message": "Otetaan käyttöön…"
+   },
+   "freeCapigOptInSuccessTitle": {
+      "message": "Konversio-API on otettu käyttöön!"
+   },
+   "freeCapigSetupCompleteTitle": {
+      "message": "Konversio-API Meta-määrityksellä"
+   },
+   "ga_account_creation_title": {
+      "message": "Google Analytics -tili"
+   },
+   "ga_account_display_name_label": {
+      "message": "Tilin nimi"
+   },
+   "ga_property_creation_title": {
+      "message": "Google Analytics -omaisuus"
+   },
+   "ga_property_display_name_label": {
+      "message": "Omaisuuden nimi"
+   },
+   "ga_property_time_zone_label": {
+      "message": "Aikavyöhyke"
+   },
+   "ga_stream_creation_title": {
+      "message": "Google Analytics -verkkostriimi"
+   },
+   "ga_stream_display_name_label": {
+      "message": "Striimin nimi"
+   },
+   "ga_stream_url_label": {
+      "message": "Sivuston URL-osoite"
+   },
+   "go_back": {
+      "message": "Takaisin"
+   },
+   "gtmAccountSelectorLabel": {
+      "message": "Google Tag Manager -tili"
+   },
+   "gtmAccountSelectorPlaceholder": {
+      "message": "Valitse tili"
+   },
+   "gtmChooseHostingProvider": {
+      "message": "Valitse ylläpitopalvelu:"
+   },
+   "gtmCreateNewServerContainer": {
+      "message": "Luo uusi palvelinsäilö"
+   },
+   "gtmHostingGoogleBullet1": {
+      "message": "Kehittäjää ei tarvita"
+   },
+   "gtmHostingGoogleBullet2": {
+      "message": "noin 30 minuuttia"
+   },
+   "gtmHostingGoogleBullet3": {
+      "message": "Maksa pilviresursseista"
+   },
+   "gtmHostingGoogleBullet4": {
+      "message": "Täysin mukautettavissa"
+   },
+   "gtmHostingGoogleDescription": {
+      "message": "Integroi Google Tag Manager suoraan järjestelmääsi, jotta voit käyttää tunnisteita sujuvammin ja hallinnoida niitä. Tämä sopii hyvin niille, jotka hallinnoivat tunnisteiden käyttöä mieluiten Googlen natiivityökaluilla."
+   },
+   "gtmHostingGoogleLabel": {
+      "message": "Google"
+   },
+   "gtmHostingStapeBullet1": {
+      "message": "Kehittäjää ei tarvita"
+   },
+   "gtmHostingStapeBullet2": {
+      "message": "noin 15 minuuttia"
+   },
+   "gtmHostingStapeBullet3": {
+      "message": "Saatavilla freemium-tilaus"
+   },
+   "gtmHostingStapeBullet4": {
+      "message": "Tilauspohjainen hinnoittelu"
+   },
+   "gtmHostingStapeDescription": {
+      "message": "Stape yksinkertaistaa palvelinsäilön määrittämistä ja huolehtii sen ylläpidosta puolestasi. Tarjolla on maksuton taso."
+   },
+   "gtmHostingStapeLabel": {
+      "message": "Stape"
+   },
+   "gtmInvalidUrlError": {
+      "message": "Anna kelvollinen URL-osoite."
+   },
+   "gtmServerConnectionOptionGoogleTagManager": {
+      "message": "Google Tag Manager"
+   },
+   "gtmServerConnectionOptionMetaEnabledCapig": {
+      "message": "Metan konversio-API (suositeltu)"
+   },
+   "gtmServerConnectionOptionNone": {
+      "message": "Ei mitään"
+   },
+   "gtmServerConnectionSelectorLabel": {
+      "message": "Palvelinyhteys"
+   },
+   "gtmServerContainerLabel": {
+      "message": "Palvelinsäilö"
+   },
+   "gtmServerContainerNotProvisionedWarning": {
+      "message": "Tätä palvelinta ei ole valmisteltu"
+   },
+   "gtmServerContainerPlaceholder": {
+      "message": "Valitse palvelinsäilö"
+   },
+   "gtmStepAnalyticsStream": {
+      "message": "Analyysidatavirta"
+   },
+   "gtmStepGtmAccount": {
+      "message": "GTM-tili"
+   },
+   "gtmStepPreExistingTooltip": {
+      "message": "Tämä resurssi oli jo olemassa, tai se automatisoitiin API:n kautta."
+   },
+   "gtmStepProvisionedServerContainer": {
+      "message": "Valmisteltu palvelinsäilö"
+   },
+   "gtmStepPublished": {
+      "message": "Julkaistu"
+   },
+   "gtmStepServerContainer": {
+      "message": "Palvelinsäilö"
+   },
+   "gtmStepWebContainer": {
+      "message": "Verkkosäilö"
+   },
+   "gtmTaggingServerUrlLabel": {
+      "message": "Tunnistepalvelimen URL-osoite"
+   },
+   "gtmTaggingServerUrlPlaceholder": {
+      "message": "https://tunnistepalvelu.esimerkki.com"
+   },
+   "gtm_account_creation_title": {
+      "message": "Google Tag Manager -tili"
+   },
+   "gtm_account_name_label": {
+      "message": "Tilin nimi"
+   },
+   "gtm_action_needed": {
+      "message": "Toimenpiteitä tarvitaan"
+   },
+   "gtm_ai_setup_loading": {
+      "message": "Viimeistellään määritystä..."
+   },
+   "gtm_api_fetch_accounts_error": {
+      "message": "Tilien hakeminen ei onnistunut. Yritä uudelleen tai tarkista Google Tag Managerin käyttöoikeus."
+   },
+   "gtm_api_fetch_containers_error": {
+      "message": "Tilin $1 säilöjen noutaminen epäonnistui. Yritä uudelleen tai tarkista Google Tag Manager -oikeudet."
+   },
+   "gtm_api_fetch_data_streams_error": {
+      "message": "Omaisuuden $1 tietovirtojen nouto epäonnistui"
+   },
+   "gtm_api_fetch_ga_accounts_error": {
+      "message": "Google Analytics -tilien haku ei onnistunut"
+   },
+   "gtm_api_fetch_ga_properties_error": {
+      "message": "Google Analytics -omaisuuksien hakeminen ei onnistunut. Yritä uudelleen tai tarkista Google Analytics -käyttöoikeutesi."
+   },
+   "gtm_api_get_token_error": {
+      "message": "Tunnusta ei saatu"
+   },
+   "gtm_api_invalid_token_response": {
+      "message": "Virheellinen tunnusvastaus"
+   },
+   "gtm_automatic_advanced_matching_label": {
+      "message": "Yhdenmukaista automaattisesti tärkeimmät asiakastiedot, kuten sähköpostiosoite ja puhelinnumero, sivustoltasi mainosten jakelun parantamiseksi."
+   },
+   "gtm_availability_load_error": {
+      "message": "Google Tag Manager -resurssien lataaminen ei onnistunut"
+   },
+   "gtm_availability_no_account_error": {
+      "message": "Google Tag Manager -tiliä ei löytynyt."
+   },
+   "gtm_availability_no_web_container_error": {
+      "message": "Google Tag Managerista ei löydetty verkkosäilöä."
+   },
+   "gtm_capi_token_error": {
+      "message": "Konversio-API:n käyttötunnuksen luominen epäonnistui. Varmista, että olet tämän pikselin yrityksen ylläpitäjä."
+   },
+   "gtm_dataset_label": {
+      "message": "Tietojoukko"
+   },
+   "gtm_fetch_accounts_fallback_error": {
+      "message": "Tilien hakeminen epäonnistui"
+   },
+   "gtm_fetch_containers_fallback_error": {
+      "message": "Säilöjen hakeminen epäonnistui"
+   },
+   "gtm_fetch_google_analytics_accounts_fallback_error": {
+      "message": "Google Analytics -tilien haku ei onnistunut"
+   },
+   "gtm_fetch_google_analytics_properties_fallback_error": {
+      "message": "Google Analytics -omaisuuksien haku ei onnistunut"
+   },
+   "gtm_fetch_google_analytics_web_streams_fallback_error": {
+      "message": "Google Analytics -verkkostriimien haku ei onnistunut"
+   },
+   "gtm_fetch_server_containers_fallback_error": {
+      "message": "Google Tag Manager -palvelinsäilöjen noutaminen ei onnistunut"
+   },
+   "gtm_ga4_data_stream_label": {
+      "message": "Google Analytics -tietovirta"
+   },
+   "gtm_ga4_web_stream_toggle_label": {
+      "message": "Välitä Google Analytics -tapahtumat"
+   },
+   "gtm_ga_account_label": {
+      "message": "Google Analytics -tili"
+   },
+   "gtm_ga_account_placeholder": {
+      "message": "Valitse Google Analytics -tili"
+   },
+   "gtm_ga_data_stream_placeholder": {
+      "message": "Valitse datavirta"
+   },
+   "gtm_google_auth_warning_body": {
+      "message": "Näyttää siltä, että Google-istuntosi on jäänyt passiiviseksi määrityksen aikana. Kirjaudu takaisin sisään, jotta voit jatkaa siitä, mihin jäit."
+   },
+   "gtm_google_auth_warning_primary_cta": {
+      "message": "Kirjaudu sisään"
+   },
+   "gtm_google_auth_warning_title": {
+      "message": "Jatka kirjautumalla takaisin Googleen"
+   },
+   "gtm_next_step_back_aria_label": {
+      "message": "Takaisin"
+   },
+   "gtm_next_step_confirm_button": {
+      "message": "Vahvista"
+   },
+   "gtm_next_step_event_setup_description": {
+      "message": "Tapahtuman määritystyökalun avulla voit valita suoraan sivustosi sivuilta konversiotapahtumia, kuten ostoja tai ostoskoriin lisäämisiä, ja lähettää ne turvallisesti Metalle."
+   },
+   "gtm_next_step_event_setup_error": {
+      "message": "Tapahtuman määritystä ei voitu aloittaa. Yritä uudelleen tai valitse manuaalinen määritys."
+   },
+   "gtm_next_step_event_setup_title": {
+      "message": "Lähetä tärkeimmät konversiotapahtumat Metalle"
+   },
+   "gtm_next_step_eyebrow": {
+      "message": "Toimenpiteitä tarvitaan"
+   },
+   "gtm_next_step_manual_setup_title": {
+      "message": "Manuaalinen määritys"
+   },
+   "gtm_next_step_missing_pixel_error": {
+      "message": "Jatka valitsemalla tietojoukon tunnus"
+   },
+   "gtm_next_step_missing_url_error": {
+      "message": "Jatka antamalla sivuston URL-osoite"
+   },
+   "gtm_next_step_mount_timeout_error": {
+      "message": "Tapahtuman määritystä ei voitu avata tällä sivulla. Yritä uudelleen tai valitse manuaalinen määritys."
+   },
+   "gtm_next_step_nav_title": {
+      "message": "Yhdistä datasi turvallisesti"
+   },
+   "gtm_next_step_pixel_not_found_error": {
+      "message": "Valittua tietojoukon tunnusta ei löytynyt tältä sivulta. Tarkista sivuston URL-osoite tai valitse manuaalinen määritys."
+   },
+   "gtm_next_step_title": {
+      "message": "Yhdistä datasi turvallisesti"
+   },
+   "gtm_next_step_website_url_label": {
+      "message": "Sivuston URL-osoite"
+   },
+   "gtm_next_step_website_url_placeholder": {
+      "message": "Anna sivuston URL-osoite"
+   },
+   "gtm_pixel_business_fetch_error": {
+      "message": "Pikselin $1 pikselitietoja ei voitu hakea. Sinulla ei välttämättä ole tämän pikselin käyttöoikeutta. Tiedot: $2"
+   },
+   "gtm_pixel_business_load_error": {
+      "message": "Tietojoukkoa $1 ei voitu ladata. Tarkista, että tietojoukon tunnus on oikein ja että sinulla on oikeus tarkastella sitä."
+   },
+   "gtm_pixel_business_no_business_error": {
+      "message": "Pikselillä $1 ei ole omistavaa yritystä. Yrityksen on varattava pikseli, jotta konversio-API:n käyttötunnus voidaan luoda."
+   },
+   "gtm_pixel_creation_accepting_terms_status": {
+      "message": "Hyväksytään pakollisia ehtoja..."
+   },
+   "gtm_pixel_creation_ad_account_limit_error": {
+      "message": "Tällä mainostilillä on jo pikseli."
+   },
+   "gtm_pixel_creation_adding_to_picker_status": {
+      "message": "Lisätään Pikseliä valitsimeen..."
+   },
+   "gtm_pixel_creation_back": {
+      "message": "Takaisin"
+   },
+   "gtm_pixel_creation_business_limit_error": {
+      "message": "Tämä yritys on saavuttanut Pikselirajansa."
+   },
+   "gtm_pixel_creation_cancel": {
+      "message": "Peruuta"
+   },
+   "gtm_pixel_creation_check_failed_error": {
+      "message": "Emme pystyneet tarkistamaan, voitko luoda tämän pikselin. Yritä uudelleen."
+   },
+   "gtm_pixel_creation_checking_eligibility_status": {
+      "message": "Tarkistetaan, voiko tämä omistaja luoda Pikselin..."
+   },
+   "gtm_pixel_creation_checking_name_status": {
+      "message": "Tarkistetaan, onko tämä pikselin nimi saatavilla..."
+   },
+   "gtm_pixel_creation_create": {
+      "message": "Luo"
+   },
+   "gtm_pixel_creation_create_new": {
+      "message": "Luo uusi"
+   },
+   "gtm_pixel_creation_creating_status": {
+      "message": "Luodaan Pikseliä..."
+   },
+   "gtm_pixel_creation_failed_error": {
+      "message": "Pikseliä ei voitu luoda. Yritä uudelleen."
+   },
+   "gtm_pixel_creation_help_center_link": {
+      "message": "ohje- ja tukikeskus"
+   },
+   "gtm_pixel_creation_logged_out_error": {
+      "message": "Kirjaudu Facebookiin, jotta voit luoda pikselin."
+   },
+   "gtm_pixel_creation_name_label": {
+      "message": "Pikselin nimi"
+   },
+   "gtm_pixel_creation_name_placeholder": {
+      "message": "Anna pikselille nimi"
+   },
+   "gtm_pixel_creation_name_required_error": {
+      "message": "Anna Pikselin nimi."
+   },
+   "gtm_pixel_creation_name_too_long_error": {
+      "message": "Pikselin nimi on liian pitkä."
+   },
+   "gtm_pixel_creation_name_unavailable_error": {
+      "message": "Tämänniminen Pikseli on jo olemassa. Anna toinen nimi."
+   },
+   "gtm_pixel_creation_permission_error": {
+      "message": "Sinulla ei ole oikeutta luoda pikseliä tälle valinnalle."
+   },
+   "gtm_pixel_creation_privacy_disclosure": {
+      "message": "Noudata käytäntöjämme ja auta suojaamaan käyttäjiesi yksityisyyttä. Älä jaa tietoja, jotka sisältävät terveyteen liittyviä, taloudellisia, kuluttajaraporttien tai muihin luokkiin kuuluvia arkaluontoisia tietoja tai jotka perustuvat näihin tietoihin suoraan tai muulla tavoin, kun integroit Meta-yritystyökalut. Lue lisää kielletyistä tiedoista täällä: $1."
+   },
+   "gtm_pixel_creation_registration_failed_error": {
+      "message": "Pikseli luotiin, mutta sitä ei voitu lisätä valitsimeen. Yritä lisätä se uudelleen."
+   },
+   "gtm_pixel_creation_returning_status": {
+      "message": "Palataan Google Tag Manager -määritykseen..."
+   },
+   "gtm_pixel_creation_terms_disclosure": {
+      "message": "Jatkamalla hyväksyt $1"
+   },
+   "gtm_pixel_creation_terms_failed_error": {
+      "message": "Pakollisia käyttöehtoja ei voitu hyväksyä. Yritä uudelleen."
+   },
+   "gtm_pixel_creation_terms_link": {
+      "message": "Meta-yritystyökalujen käyttöehdot."
+   },
+   "gtm_pixel_creation_title": {
+      "message": "Luo Pikseli"
+   },
+   "gtm_pixel_creation_try_add_again": {
+      "message": "Yritä lisätä se uudelleen"
+   },
+   "gtm_pixel_creation_try_again": {
+      "message": "Yritä uudelleen"
+   },
+   "gtm_pixel_creation_unknown_outcome_error": {
+      "message": "Emme voineet vahvistaa, luotiinko pikseli. Palaa pikselin valintaan, päivitä se, tarkista tapahtumien hallinta ja luo vasta sitten toinen pikseli."
+   },
+   "gtm_pixel_dataset_id_label": {
+      "message": "Tietojoukon tunnus"
+   },
+   "gtm_pixel_detected_on_page": {
+      "message": "Havaittu sivulla"
+   },
+   "gtm_pixel_load_more": {
+      "message": "Lataa lisää pikseleitä..."
+   },
+   "gtm_pixel_no_pixels_detected": {
+      "message": "Tällä sivulla ei havaittu pikseleitä. Anna tietojoukon tunnus manuaalisesti."
+   },
+   "gtm_pixel_no_pixels_found": {
+      "message": "Pikseleitä ei löytynyt"
+   },
+   "gtm_pixel_picker_dataset_id_numeric_error": {
+      "message": "Tietojoukon tunnuksen on oltava numero"
+   },
+   "gtm_pixel_picker_dataset_id_placeholder": {
+      "message": "Anna tietojoukon tunnus"
+   },
+   "gtm_pixel_picker_enter_manually": {
+      "message": "Syötä manuaalisesti"
+   },
+   "gtm_pixel_search_placeholder": {
+      "message": "Hae pikseleitä"
+   },
+   "gtm_pixel_select_placeholder": {
+      "message": "Valitse pikseli"
+   },
+   "gtm_pixel_your_pixels": {
+      "message": "Omat pikselisi"
+   },
+   "gtm_publish_asset_preparation_failed": {
+      "message": "Resurssin valmistelu epäonnistui"
+   },
+   "gtm_publish_asset_preparation_missing_ids": {
+      "message": "Resurssit valmisteltu ilman julkaisuvalmiita tunnuksia"
+   },
+   "gtm_publish_automatic_advanced_matching_progress": {
+      "message": "Otetaan automaattista edistynyttä vastaavuuksien hakua käyttöön..."
+   },
+   "gtm_publish_automatic_advanced_matching_warning": {
+      "message": "Automaattista edistynyttä vastaavuuksien hakua ei voitu ottaa käyttöön, mutta Google Tag Manager -tunnisteet julkaistiin."
+   },
+   "gtm_publish_completed_with_warnings_title": {
+      "message": "Julkaistu varoituksilla"
+   },
+   "gtm_publish_confirm_button": {
+      "message": "Vahvista"
+   },
+   "gtm_publish_create_ga_account_and_property_progress": {
+      "message": "Luodaan Google Analytics -tiliä ja -omaisuutta..."
+   },
+   "gtm_publish_create_ga_property_progress": {
+      "message": "Luodaan Google Analytics -omaisuutta…"
+   },
+   "gtm_publish_create_ga_stream_progress": {
+      "message": "Luodaan Google Analytics -verkkostriimiä…"
+   },
+   "gtm_publish_create_gtm_account_and_web_container_progress": {
+      "message": "Luodaan Google Tag Manager -tiliä ja verkkosäilöä..."
+   },
+   "gtm_publish_create_server_container_progress": {
+      "message": "Luodaan palvelinsäilöä..."
+   },
+   "gtm_publish_create_version_error": {
+      "message": "Säilön version $1 luonti epäonnistui"
+   },
+   "gtm_publish_create_web_container_progress": {
+      "message": "Luodaan verkkosäilöä..."
+   },
+   "gtm_publish_failed_title": {
+      "message": "Julkaiseminen ei onnistunut"
+   },
+   "gtm_publish_fetch_pixel_business_progress": {
+      "message": "Haetaan pikselin yritystietoja..."
+   },
+   "gtm_publish_free_capig_opt_in_progress": {
+      "message": "Määritetään Metan konversio-API:tä..."
+   },
+   "gtm_publish_free_capig_opt_in_warning": {
+      "message": "Metan käyttöön ottamaa konversio-API:tä ei voitu määrittää, mutta Google Tag Manager -tunnisteet julkaistiin."
+   },
+   "gtm_publish_ga_account_recipe_flow_error": {
+      "message": "Google Analytics -tilin luonti vaatii reseptipohjaisen työnkulun"
+   },
+   "gtm_publish_generate_capi_token_progress": {
+      "message": "Luodaan konversio-API:n käyttötunnusta..."
+   },
+   "gtm_publish_google_tag_manager_missing_ga_measurement_id": {
+      "message": "Google Analytics -analyysitunnus"
+   },
+   "gtm_publish_google_tag_manager_missing_requirements": {
+      "message": "Google Tag Manager -palvelimen yhteys puuttuu: $1"
+   },
+   "gtm_publish_google_tag_manager_missing_server_container": {
+      "message": "Google Tag Manager -palvelinsäilö"
+   },
+   "gtm_publish_google_tag_manager_missing_tagging_server_url": {
+      "message": "Merkintäpalvelimen URL-osoite"
+   },
+   "gtm_publish_gtm_account_recipe_flow_error": {
+      "message": "Google Tag Manager -tilin luonti vaatii reseptipohjaisen työnkulun"
+   },
+   "gtm_publish_missing_ga_account_draft": {
+      "message": "Ei Google Analytics -tililuonnosta"
+   },
+   "gtm_publish_missing_ga_account_for_property": {
+      "message": "Omaisuuden luomista varten ei ole valittu Google Analytics -tiliä"
+   },
+   "gtm_publish_missing_ga_property_draft": {
+      "message": "Ei Google Analytics -omaisuusluonnosta"
+   },
+   "gtm_publish_missing_ga_property_for_stream": {
+      "message": "Striimin luomista varten ei ole valittu Google Analytics -omaisuutta"
+   },
+   "gtm_publish_missing_ga_stream_draft": {
+      "message": "Ei Google Analytics -striimiluonnosta"
+   },
+   "gtm_publish_missing_google_auth": {
+      "message": "Ei todennettu Googlen avulla"
+   },
+   "gtm_publish_missing_gtm_account_draft": {
+      "message": "Ei Google Tag Manager -tililuonnosta"
+   },
+   "gtm_publish_missing_gtm_account_for_server_container": {
+      "message": "Ei valittua Google Tag Manager -tiliä palvelinsäilön luomista varten"
+   },
+   "gtm_publish_missing_gtm_account_for_web_container": {
+      "message": "Verkkosäilön luomista varten ei ole valittu Google Tag Manager -tiliä"
+   },
+   "gtm_publish_missing_pixel_id": {
+      "message": "Ei valittua tietojoukon tunnusta"
+   },
+   "gtm_publish_missing_required_asset": {
+      "message": "$1 puuttuu. Lisää se Luo uusi -vaihtoehdolla tai valitse olemassa oleva resurssi."
+   },
+   "gtm_publish_missing_required_assets_error": {
+      "message": "Pakolliset resurssit puuttuvat: $1"
+   },
+   "gtm_publish_missing_requirements_title": {
+      "message": "Puuttuvat vaatimukset:"
+   },
+   "gtm_publish_missing_server_container_draft": {
+      "message": "Ei palvelinsäilön luonnosta"
+   },
+   "gtm_publish_missing_web_container_draft": {
+      "message": "Ei verkkosäilön luonnosta"
+   },
+   "gtm_publish_no_workspaces_error": {
+      "message": "Säilölle $1 ei löytynyt työtiloja kohteessa $2. Luo työtila Google Tag Managerissa ja yritä sitten uudelleen."
+   },
+   "gtm_publish_pixel_label": {
+      "message": "Tietojoukon tunnus: $1"
+   },
+   "gtm_publish_prepare_assets_progress": {
+      "message": "Valmistellaan resursseja..."
+   },
+   "gtm_publish_progress_complete": {
+      "message": "Julkaisu onnistui."
+   },
+   "gtm_publish_progress_creating_datalayer_variables": {
+      "message": "Luodaan tietokerroksen muuttujia..."
+   },
+   "gtm_publish_progress_creating_pixel_template_tag": {
+      "message": "Luodaan pikselimallitunnistetta..."
+   },
+   "gtm_publish_progress_creating_server_action_source": {
+      "message": "Luodaan palvelinpuolen toiminnon lähteen muuttujaa..."
+   },
+   "gtm_publish_progress_creating_server_tag": {
+      "message": "Luodaan palvelinpuolen tagiä..."
+   },
+   "gtm_publish_progress_creating_server_trigger": {
+      "message": "Luodaan palvelinpuolen liipaisinta..."
+   },
+   "gtm_publish_progress_creating_web_tags": {
+      "message": "Luodaan verkkotageja..."
+   },
+   "gtm_publish_progress_creating_web_tags_web_only": {
+      "message": "Luodaan verkkotageja..."
+   },
+   "gtm_publish_progress_creating_web_triggers": {
+      "message": "Luodaan verkkokäynnistimiä..."
+   },
+   "gtm_publish_progress_enabling_builtin_variables": {
+      "message": "Otetaan sisäänrakennettuja muuttujia käyttöön..."
+   },
+   "gtm_publish_progress_getting_web_workspace": {
+      "message": "Haetaan verkkotyötilaa..."
+   },
+   "gtm_publish_progress_getting_workspaces": {
+      "message": "Haetaan työtiloja…"
+   },
+   "gtm_publish_progress_importing_web_pixel_template": {
+      "message": "Tuodaan verkkopikselimallia..."
+   },
+   "gtm_publish_progress_pixel_template_complete": {
+      "message": "Pikselimallin julkaisu on valmis."
+   },
+   "gtm_publish_progress_publishing_server_container": {
+      "message": "Julkaistaan palvelinsäilöä..."
+   },
+   "gtm_publish_progress_publishing_web_container": {
+      "message": "Julkaistaan verkkosäilöä..."
+   },
+   "gtm_publish_progress_setting_up_server_template": {
+      "message": "Määritetään palvelinpuolen mallia..."
+   },
+   "gtm_publish_progress_web_only_complete": {
+      "message": "Julkaisu vain verkossa on valmis."
+   },
+   "gtm_publish_published_button": {
+      "message": "Julkaistu"
+   },
+   "gtm_publish_publishing_button": {
+      "message": "Julkaistaan..."
+   },
+   "gtm_publish_server_container_no_url_notice": {
+      "message": "Palvelinsäilö luodaan, mutta palvelinpuolen tunnisteita ei julkaista ennen kuin tunnistepalvelimen URL-osoite on saatavilla."
+   },
+   "gtm_publish_success_message": {
+      "message": "Tagien julkaiseminen onnistui!"
+   },
+   "gtm_publish_unsupported_draft_asset": {
+      "message": "Resurssin $1 luonnoksen luontia julkaisun aikana ei vielä tueta"
+   },
+   "gtm_publish_web_only_notice": {
+      "message": "Palvelinsäilöä ei ole valittu. Vain verkkotapahtumien määritys julkaistaan. Voit lisätä ja julkaista palvelinsäilön myöhemmin."
+   },
+   "gtm_reauthenticate": {
+      "message": "Todenna uudelleen"
+   },
+   "gtm_review_setup_and_publish": {
+      "message": "Tarkista määrityksesi ja julkaise"
+   },
+   "gtm_setup_authenticate_button": {
+      "message": "Todenna ja hae tilit"
+   },
+   "gtm_setup_button": {
+      "message": "Määritä"
+   },
+   "gtm_setup_complete_finish_button": {
+      "message": "Valmis"
+   },
+   "gtm_setup_complete_manual_setup_link": {
+      "message": "Määritä tapahtumat manuaalisesti"
+   },
+   "gtm_setup_header_title": {
+      "message": "Yhdistä datasi turvallisesti"
+   },
+   "gtm_setup_prototype_entrypoint": {
+      "message": "GTM-määritys (prototyyppi)"
+   },
+   "gtm_setup_required_message": {
+      "message": "Sinun on määritettävä verkkosäilö Google Tag Managerissa, jotta voit jatkaa"
+   },
+   "gtm_setup_required_primary_cta": {
+      "message": "Siirry Google Tag Manageriin"
+   },
+   "gtm_setup_required_secondary_cta": {
+      "message": "Yritä uudelleen"
+   },
+   "gtm_setup_settings": {
+      "message": "Määritysasetukset"
+   },
+   "gtm_setup_summary_description": {
+      "message": "Mahdollistaa tunnisteiden käyttöönoton ja hallinnoinnin sekä tehokkaan tapahtumien seurannan saumattomasti ilman koodia mainostulosten parantamiseksi."
+   },
+   "gtm_setup_warning_loading_label": {
+      "message": "Ladataan…"
+   },
+   "gtm_web_container_label": {
+      "message": "Verkkosäilö"
+   },
+   "gtm_web_container_placeholder": {
+      "message": "Valitse verkkosäilö"
+   },
+   "guidanceEventsAffectedBadge": {
+      "message": "Vaikuttaa $1 prosentiin tapahtumista"
+   },
+   "guidanceMoreIssuesPlural": {
+      "message": "$1 muuta ongelmaa"
+   },
+   "guidanceMoreIssuesSingular": {
+      "message": "$1 muu ongelma"
+   },
+   "guidanceViewAllButton": {
+      "message": "Näytä kaikki"
+   },
+   "guidanceViewButton": {
+      "message": "Näytä"
+   },
+   "highlightTooltipChooseAccount": {
+      "message": "Valitse tili, johon haluat kirjautua"
+   },
+   "highlightTooltipClickToContinue": {
+      "message": "Jatka klikkaamalla tästä"
+   },
+   "highlightTooltipSelectAll": {
+      "message": "Valitse kaikki"
+   },
+   "idLabel": {
+      "message": "Tunnus: $1"
+   },
+   "islandActionFailedMessage": {
+      "message": "Jatka viimeistelemällä toiminto manuaalisesti"
+   },
+   "islandActionRequiredMessage": {
+      "message": "Jatka viimeistelemällä toiminto"
+   },
+   "islandContinueFailed": {
+      "message": "Jatkaminen ei onnistunut. Avaa sivupaneeli ja yritä uudelleen."
+   },
+   "islandCurrentMilestoneLabel": {
+      "message": "Nykyinen vaihe"
+   },
+   "islandExpandAction": {
+      "message": "Laajenna automaatiotila"
+   },
+   "islandFBEConfirmBusinessAssetsMessage": {
+      "message": "Viimeistele asennus vahvistamalla yritystunnus, luettelo ja pikseli ja hyväksymällä oikeudet ponnahdusikkunassa."
+   },
+   "islandMinimizeAction": {
+      "message": "Pienennä"
+   },
+   "islandPauseFailed": {
+      "message": "Keskeyttäminen ei onnistunut. Avaa sivupaneeli ja yritä uudelleen."
+   },
+   "learnAboutManualAdvancedMatching": {
+      "message": "Lisätietoja manuaalisesta edistyneestä vastaavuuksien hausta"
+   },
+   "learnAboutValueAndCurrencyParameters": {
+      "message": "Määritä arvo ja valuutta Meta-pikselissä"
+   },
+   "learnHowToSetupAdvancedMatchingManually": {
+      "message": "Katso ohjeet edistyneen vastaavuuksien haun määrittämiseen manuaalisesti"
+   },
+   "learnMoreLink": {
+      "message": "Lue lisää"
+   },
+   "loadingText": {
+      "message": "Ladataan…"
+   },
+   "madaConnectorUnavailableError": {
+      "message": "Valittu asiakkuudenhallintajärjestelmä ei ole saatavilla kohteessa $1. Palaa asiakkuudenhallintajärjestelmän määritykseen ja yritä uudelleen."
+   },
+   "madaImportDisclosureBody": {
+      "message": "Tämä taulukko sisältää asiakastietoja, kuten sähköpostiosoitteen ja puhelinnumeron. Henkilötiedot, kuten sähköpostiosoite ja puhelinnumero, hajautetaan, kun ne tuodaan Metan järjestelmiin ja niitä käytetään liidivastaavuuksien löytämiseen."
+   },
+   "madaInstallProviderTitle": {
+      "message": "Asennetaan $1-liitännäistä"
+   },
+   "madaRecipeTitle": {
+      "message": "Yhdistä asiakkuudenhallintajärjestelmän liidien tilapäivitykset Metaan"
+   },
+   "madaReturnError": {
+      "message": "Asiakkuudenhallintajärjestelmän määritykseen ei voitu palata. Yritä uudelleen."
+   },
+   "madaReturnToCRMSetup": {
+      "message": "Palaa asiakkuudenhallintajärjestelmän määritykseen"
+   },
+   "madaReturnToEventsManager": {
+      "message": "Palaa tapahtumien hallintaan"
+   },
+   "madaReturnToEventsManagerError": {
+      "message": "Tapahtumien hallintaan ei voitu palata. Yritä uudelleen."
+   },
+   "madaSetUpProviderTitle": {
+      "message": "Määritetään $1-liitännäistä"
+   },
+   "madaSetupCompleteBody": {
+      "message": "Palaa seuraavaksi tapahtumien hallintaan yhdistämään tämä taulukko Metaan."
+   },
+   "madaSetupCompleteTitle": {
+      "message": "Asiakkuudenhallintajärjestelmän data tuotu kohteeseen $1"
+   },
+   "madaStartingSetup": {
+      "message": "Aloitetaan määritystä..."
+   },
+   "madaSyncLeadsTitle": {
+      "message": "Asiakkuudenhallintajärjestelmän liidien synkronointi"
+   },
+   "mamStepExampleLabel": {
+      "message": "Esimerkki: $1"
+   },
+   "missingEventsActiveSessionTooltip": {
+      "message": "Tapahtuman määritys on jo käynnissä"
+   },
+   "missingEventsTab": {
+      "message": "Puuttuvat tapahtumat"
+   },
+   "missingEventsTabSwitchTooltip": {
+      "message": "Siirry takaisin välilehdelle, jossa aloitit tapahtuman määrityksen"
+   },
+   "moreInformationHeader": {
+      "message": "Lisätietoja"
+   },
+   "moreLabel": {
+      "message": "$1 lisää"
+   },
+   "nextStepsHeader": {
+      "message": "Seuraavat vaiheet"
+   },
+   "noEventsOnThisPageMessage": {
+      "message": "Tällä sivulla ei ole tapahtumia. Klikkaa Näytä kaikki tapahtumat, jos haluat nähdä muiden sivujen tapahtumat."
+   },
+   "noPixelEventsDisclaimer": {
+      "message": "Pikselitapahtumia ei seurata eikä lähetetä Metalle."
+   },
+   "noPixelEventsInfoButtonLabel": {
+      "message": "Miksi pikselitapahtumia ei seurata?"
+   },
+   "noPixelEventsTooltipDescription": {
+      "message": "Metalle ei lähetetä tapahtumadataa tämän istunnon aikana, vaikka sivustollasi olisi ollut toimintaa."
+   },
+   "noPixelEventsTooltipEventsManagerLink": {
+      "message": "Tapahtumien hallinta"
+   },
+   "noPixelEventsTooltipFooter": {
+      "message": "Jos haluat katsoa tapahtumiesi ja tietojoukkojesi kulloisenkin tilan, voit tarkastella niitä kohdassa"
+   },
+   "noPixelEventsTooltipReasonCookies": {
+      "message": "Evästeet hylätty tällä verkkosivulla"
+   },
+   "noPixelEventsTooltipReasonJavaScript": {
+      "message": "JavaScript ei ole käytössä selaimessasi"
+   },
+   "noPixelEventsTooltipReasonPermissions": {
+      "message": "Oikeuksia ei myönnetty"
+   },
+   "noPixelEventsTooltipReasonsHeader": {
+      "message": "Tyypillisiä syitä ovat muun muassa seuraavat:"
+   },
+   "noPixelsFoundAdBlockerTooltip": {
+      "message": "Pikselipyyntö saatetaan estää. Kokeile poistaa käytöstä kaikki mainosten estot ja päivitä sivu."
+   },
+   "noPixelsFoundCSPTooltip": {
+      "message": "Sivustosi CSP-asetukset saattavat estää Meta-pikselin pyynnöt. Varmista, että connect.facebook.net on sallittu komentosarjoille ja www.facebook.com on sallittu pikselin pyynnöille."
+   },
+   "noPixelsFoundCardHeader": {
+      "message": "Sivulta ei löydy pikseleitä"
+   },
+   "noPixelsFoundCookiesTooltip": {
+      "message": "Jos pikselisi latautuu ehdollisesti käyttäjän suostumuksen perusteella, tavallisesti sivun lataamisen yhteydessä näkyvässä bannerissa, varmista, että suostumus on annettu."
+   },
+   "noPixelsFoundNotInstalledTooltip": {
+      "message": "Pikselin peruskoodi tai fbq('track', 'PageView')-kutsu saattaa puuttua tältä sivulta. Varmista, että molemmat on otettu käyttöön oikein."
+   },
+   "noPixelsFoundReasonAdBlocker": {
+      "message": "Mainosten esto saattaa häiritä"
+   },
+   "noPixelsFoundReasonCSP": {
+      "message": "Sisällön turvallisuuskäytäntö saattaa estää pikselipyynnöt"
+   },
+   "noPixelsFoundReasonCookies": {
+      "message": "Et ehkä ole hyväksynyt tämän sivuston evästeitä"
+   },
+   "noPixelsFoundReasonNotInstalled": {
+      "message": "Pikseliä ei ehkä ole asennettu tälle sivustolle"
+   },
+   "noPixelsOrCatalogsDetected": {
+      "message": "Pikseliä tai luetteloita ei havaittu"
+   },
+   "onThisPageHeader": {
+      "message": "Tällä sivulla"
+   },
+   "optionalLabel": {
+      "message": "· Valinnainen"
+   },
+   "overlayActionCompletedTitle": {
+      "message": "Toiminto suoritettu"
+   },
+   "overlayCloseButton": {
+      "message": "Sulje"
+   },
+   "overlayDatasetCountPlural": {
+      "message": "Useita tietojoukkoja"
+   },
+   "overlayDatasetCountSingular": {
+      "message": "1 tietojoukko"
+   },
+   "overlayDescriptionBusiness": {
+      "message": "Löysimme optimoinnin yrityksesi nykyisille ja tuleville tietojoukoille:"
+   },
+   "overlayDescriptionPluralActions": {
+      "message": "$1 mahdollista toimenpidettä"
+   },
+   "overlayDescriptionPluralPixelsPluralActions": {
+      "message": "Tällä sivulla on $1 pikseliä ja $2 toimintoa, jotka voit tehdä."
+   },
+   "overlayDescriptionPluralPixelsSingularAction": {
+      "message": "Tällä sivulla on $1 pikseliä ja 1 toiminto, jonka voit tehdä."
+   },
+   "overlayDescriptionSingularAction": {
+      "message": "Löysimme sinulle optimoinnin:"
+   },
+   "overlayDescriptionSingularPixelPluralActions": {
+      "message": "Tällä sivulla on 1 pikseli ja $1 toimintoa, jotka voit tehdä."
+   },
+   "overlayDescriptionSingularPixelSingularAction": {
+      "message": "Tällä sivulla on 1 pikseli ja 1 toiminto, jonka voit tehdä."
+   },
+   "overlayFreeCapigEnabledLabel": {
+      "message": "Käytössä"
+   },
+   "overlayGoBackButton": {
+      "message": "Takaisin"
+   },
+   "overlayGreetingAfternoon": {
+      "message": "Hyvää iltapäivää, $1"
+   },
+   "overlayGreetingEvening": {
+      "message": "Hyvää iltaa, $1"
+   },
+   "overlayGreetingMorning": {
+      "message": "Hyvää huomenta, $1"
+   },
+   "overlayGtmSetupForMeCta": {
+      "message": "Määritä puolestani"
+   },
+   "overlayNotificationSettingsButton": {
+      "message": "Ilmoitusasetukset"
+   },
+   "overlayNotificationSettingsDescription": {
+      "message": "Valitse, miten saat ilmoituksia määrityksestäsi. Voit hallinnoida tätä milloin tahansa sivupaneelissa klikkaamalla kellokuvaketta."
+   },
+   "overlayNotificationSettingsTitle": {
+      "message": "Ilmoitusasetukset"
+   },
+   "overlayNotificationsToggleDescription": {
+      "message": "Näytä ilmoitukset sivuilla, joilla on pikseleitäsi"
+   },
+   "overlayNotificationsToggleLabel": {
+      "message": "Ilmoitukset"
+   },
+   "overlayTitle": {
+      "message": "Metan mainosdataneuvoja"
+   },
+   "overlayTitleRenameString": {
+      "message": "Metan mainosdataneuvoja"
+   },
+   "overlayToggleDescription": {
+      "message": "Näytä toimintoja asiayhteyden ja pikselin tilan perusteella selaamisen aikana."
+   },
+   "overlayToggleOff": {
+      "message": "Asiayhteyden perusteella näytettävät ilmoitukset eivät ole käytössä"
+   },
+   "overlayToggleOn": {
+      "message": "Asiayhteyden perusteella näytettävät ilmoitukset ovat käytössä"
+   },
+   "overlayViewAllButton": {
+      "message": "Katso kaikki"
+   },
+   "overlayViewDatasetButton": {
+      "message": "Näytä tietojoukko"
+   },
+   "overlayViewDatasetsButton": {
+      "message": "Katso tietojoukot"
+   },
+   "pageIssueHeaderPlural": {
+      "message": "Sivulta löytyi $1 varoitusta"
+   },
+   "pageIssueHeaderSingular": {
+      "message": "Sivulta löytyi varoitus"
+   },
+   "pinExtensionBannerDescription": {
+      "message": "Nopeuta käyttöä kiinnittämällä Metan mainosdataneuvoja."
+   },
+   "pixelBackButton": {
+      "message": "Takaisin"
+   },
+   "pixelCopyIdTitle": {
+      "message": "Kopioi tietojoukon tunnus"
+   },
+   "pixelCopyIdTooltip": {
+      "message": "Kopioi tietojoukon tunnus"
+   },
+   "pixelCustomConversionBadge": {
+      "message": "Mukautettu konversio"
+   },
+   "pixelErrorCommonStep1": {
+      "message": "Avaa sivustosi koodi."
+   },
+   "pixelErrorConflictingVersionsCardTitle": {
+      "message": "Poista vanhat tai ristiriitaiset pikselit"
+   },
+   "pixelErrorConflictingVersionsExample": {
+      "message": "Esimerkki: n.version='2.0'"
+   },
+   "pixelErrorConflictingVersionsMessage": {
+      "message": "Poista vanhat tai ristiriitaiset pikselit"
+   },
+   "pixelErrorConflictingVersionsRecommendation": {
+      "message": "Tällä sivulla havaittiin useita pikseleitä, joilla on ristiriitaisia versioita. Käytä vain yhtä Meta-pikselin versiota."
+   },
+   "pixelErrorConflictingVersionsStep2": {
+      "message": "Hae **n.version='** pikselin asennuksen peruskoodista"
+   },
+   "pixelErrorConflictingVersionsStep3": {
+      "message": "Varmista, että versiot ovat samat kaikille pikseleille"
+   },
+   "pixelErrorDuplicatePixelIdCardTitle": {
+      "message": "Poista kopioitu tietojoukon tunnus"
+   },
+   "pixelErrorDuplicatePixelIdMessage": {
+      "message": "Poista kopioitu tietojoukon tunnus"
+   },
+   "pixelErrorDuplicatePixelIdRecommendation": {
+      "message": "Tietojoukkotunnus $1 on kaksoiskappale. Kukin pikseli tulisi alustaa vain kerran sivua kohden, jotta kaksoiskappaleita ei synny."
+   },
+   "pixelErrorDuplicatePixelIdStep2": {
+      "message": "Hae **fbq('init', $1)** pikselin asennuksen peruskoodista"
+   },
+   "pixelErrorDuplicatePixelIdStep3": {
+      "message": "Poista kaksinkertainen **fbq('init', $1)**"
+   },
+   "pixelErrorFbqNoMethodNameCardTitle": {
+      "message": "fbq()-kutsusta puuttuu menetelmän nimi"
+   },
+   "pixelErrorFbqNoMethodNameExample": {
+      "message": "Esimerkki: fbq('track', 'PageView')"
+   },
+   "pixelErrorFbqNoMethodNameMessage": {
+      "message": "Anna argumentti kohteelle fbq{}"
+   },
+   "pixelErrorFbqNoMethodNameRecommendation": {
+      "message": "Anna menetelmän nimi, kun fbq() kutsutaan. Esimerkki: fbq('track', 'AddToCart')."
+   },
+   "pixelErrorFbqNoMethodNameStep2": {
+      "message": "Etsi fbq() -kutsu, josta puuttuu menetelmän nimi."
+   },
+   "pixelErrorFbqNoMethodNameStep3": {
+      "message": "Lisää ensimmäiseksi argumentiksi kelvollinen menetelmän nimi, kuten track tai init."
+   },
+   "pixelErrorInvalidConsentActionCardTitle": {
+      "message": "Lähetä kelvollinen suostumustoiminto"
+   },
+   "pixelErrorInvalidConsentActionMessage": {
+      "message": "Lähetä kelvollinen suostumustoiminto"
+   },
+   "pixelErrorInvalidConsentActionRecommendation": {
+      "message": "fbq('$1', ...) ei ole kelvollinen fbq('consent', ...) -toiminto. Kelvolliset suostumustoiminnot ovat grant ja revoke. Tarkista suostumuksen hallinnan toteutus."
+   },
+   "pixelErrorInvalidConsentActionStep2": {
+      "message": "Hae **fbq('$1', ...)**"
+   },
+   "pixelErrorInvalidConsentActionStep3": {
+      "message": "Päivitä menetelmän nimeksi **revoke** tai **grant**"
+   },
+   "pixelErrorInvalidEventIdFormatCardTitle": {
+      "message": "Lisää eventID:lle merkkijonoarvo"
+   },
+   "pixelErrorInvalidEventIdFormatMessage": {
+      "message": "Lisää eventID:lle merkkijonoarvo"
+   },
+   "pixelErrorInvalidEventIdFormatRecommendation": {
+      "message": "Virheellinen eventID-tyyppi tietojoukon tunnukselle $1 tapahtumalle $2. eventID-parametrin on oltava merkkijono. Esimerkki: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'}})."
+   },
+   "pixelErrorInvalidEventIdFormatRecommendationGeneric": {
+      "message": "Virheellinen eventID-tyyppi tietojoukon tunnukselle $1. eventID-parametrin on oltava merkkijono. Esimerkki: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'}})."
+   },
+   "pixelErrorInvalidEventIdFormatStep2": {
+      "message": "Hae **fbq('track', '$1', ..., {eventID: ...})** ja tarkista, onko eventID merkkijono"
+   },
+   "pixelErrorInvalidEventIdFormatStep2Generic": {
+      "message": "Hae **fbq('track', ..., {eventID: ...})** ja tarkista, onko eventID merkkijono"
+   },
+   "pixelErrorInvalidEventIdFormatStep3": {
+      "message": "Muunna eventID-arvo merkkijonotyyppiseksi"
+   },
+   "pixelErrorInvalidFbqMethodCardTitle": {
+      "message": "Virheellinen menetelmä fbq()-kutsussa"
+   },
+   "pixelErrorInvalidFbqMethodExample": {
+      "message": "Kelvolliset menetelmät: init, track, trackCustom, trackSingle, trackSingleCustom"
+   },
+   "pixelErrorInvalidFbqMethodMessage": {
+      "message": "Käytä kelvollisia fbq-komentoja"
+   },
+   "pixelErrorInvalidFbqMethodParameterCardTitle": {
+      "message": "Päivitä parametrin muoto"
+   },
+   "pixelErrorInvalidFbqMethodParameterExample": {
+      "message": "Esimerkki: fbq('init', '123456789', {em: 'user@example.com', ph: '1234567890'}); // user_data-parametrin täytyy olla objekti"
+   },
+   "pixelErrorInvalidFbqMethodParameterMessage": {
+      "message": "Odotetun muodon vastaavat parametrit"
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendation": {
+      "message": "Kutsussa fbq('$1', $2); parametrille $3 on annettu virheellinen arvo $4."
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendationSimple": {
+      "message": "Virheellinen fbq()-menetelmäparametri."
+   },
+   "pixelErrorInvalidFbqMethodParameterStep2": {
+      "message": "Hae **fbq('$1', $2);**"
+   },
+   "pixelErrorInvalidFbqMethodParameterStep3": {
+      "message": "Päivitä **$1** kelvolliseksi parametrinimeksi"
+   },
+   "pixelErrorInvalidFbqMethodRecommendation": {
+      "message": "fbq('$1', ...) ei ole kelvollinen fbq-komento. Käytä kelvollisia fbq-menetelmiä, kuten ”init”, ”track” ja ”trackCustom”."
+   },
+   "pixelErrorInvalidFbqMethodStep2": {
+      "message": "Etsi fbq() kutsu, jossa on virheellinen menetelmä $1."
+   },
+   "pixelErrorInvalidFbqMethodStep3": {
+      "message": "Korvaa se kelvollisella menetelmän nimellä, kuten track, init tai trackCustom."
+   },
+   "pixelErrorInvalidJsonLdCardTitle": {
+      "message": "Päivitä JSON-LD-muoto"
+   },
+   "pixelErrorInvalidJsonLdMessage": {
+      "message": "Varmista, että JSON-LD on muotoiltu oikein ja on kelvollinen"
+   },
+   "pixelErrorInvalidJsonLdRecommendation": {
+      "message": "JSON-LD-tunnistetta ei voitu jäsentää. Virheellinen JSON löydettiin: $1. Varmista, että JSON-LD-merkintä on muotoiltu oikein ja kelvollinen ennen kuin lähetät pikseliin."
+   },
+   "pixelErrorInvalidJsonLdStep2": {
+      "message": "Hae **$1**"
+   },
+   "pixelErrorInvalidJsonLdStep3": {
+      "message": "Oikea muoto ja kelvollinen JSON"
+   },
+   "pixelErrorInvalidParamCardTitle": {
+      "message": "Päivitä tapahtumasi virheellinen parametri"
+   },
+   "pixelErrorInvalidParamExample": {
+      "message": "Esimerkki: fbq('track', 'Purchase', {currency: 'USD', value: 30.00})"
+   },
+   "pixelErrorInvalidParamFormatCardTitle": {
+      "message": "Päivitä parametrin muoto"
+   },
+   "pixelErrorInvalidParamFormatExample": {
+      "message": "Yleisiä parametreja ovat esimerkiksi value, currency, content_ids ja content_type. Täysi lista on wikissä: https://developers.facebook.com/docs/meta-pixel/reference/"
+   },
+   "pixelErrorInvalidParamFormatMessage": {
+      "message": "Päivitä parametrin muoto"
+   },
+   "pixelErrorInvalidParamFormatRecommendation": {
+      "message": "Virheellinen parametrin muoto seuraavalle: $1."
+   },
+   "pixelErrorInvalidParamFormatStep2": {
+      "message": "Hae **$1**"
+   },
+   "pixelErrorInvalidParamMessage": {
+      "message": "Poista tai päivitä tapahtumasi virheellinen parametri"
+   },
+   "pixelErrorInvalidParamRecommendation": {
+      "message": "Parametri $1 ei kelpaa tapahtumalle $2."
+   },
+   "pixelErrorInvalidParamStep2": {
+      "message": "Hae **fbq('track', $1, ...)**"
+   },
+   "pixelErrorInvalidParamStep3": {
+      "message": "Poista tai päivitä $1"
+   },
+   "pixelErrorInvalidPixelIdCardTitle": {
+      "message": "Lisää kelvollinen tietojoukon tunnus"
+   },
+   "pixelErrorInvalidPixelIdMessage": {
+      "message": "Lisää kelvollinen tietojoukkotunnus"
+   },
+   "pixelErrorInvalidPixelIdRecommendation": {
+      "message": "Tietojoukon tunnuksesi $1 on virheellinen. Varmista, että tunnus on oikein Metan tapahtumien hallinnassa, ja päivitä pikselin koodi."
+   },
+   "pixelErrorInvalidPixelIdStep2": {
+      "message": "Hae **fbq('init', $1)** pikselin asennuksen peruskoodista"
+   },
+   "pixelErrorInvalidPixelIdStep3": {
+      "message": "Korvaa $1 kelvollisella arvolla, jonka voi löytää Metan tapahtumien hallinnasta"
+   },
+   "pixelErrorMultiplePixelsCardTitle": {
+      "message": "Yhdistä yhteen Meta-pikseliin"
+   },
+   "pixelErrorMultiplePixelsMessage": {
+      "message": "Yhdistä yhteen Meta-pikseliin"
+   },
+   "pixelErrorMultiplePixelsRecommendation": {
+      "message": "Tällä sivulla havaittiin useita pikseleitä. Useat pikselit voivat olla merkki määritysongelmista ja estää tapahtumien saumattoman seurannan."
+   },
+   "pixelErrorMultiplePixelsStep2": {
+      "message": "Hae **fbq('init', ...)** pikselin asennuksen peruskoodista"
+   },
+   "pixelErrorMultiplePixelsStep3": {
+      "message": "Poista kaikki pikselit paitsi yksi. Muista päivittää kampanjasi, jos pikselin kaksoiskappale on käytössä."
+   },
+   "pixelErrorNegativeEventParamCardTitle": {
+      "message": "Lisää kohteeseen $1 positiivinen arvo"
+   },
+   "pixelErrorNegativeEventParamMessage": {
+      "message": "Tarkista $1-tapahtumatiedot"
+   },
+   "pixelErrorNegativeEventParamRecommendation": {
+      "message": "Parametri $1 on negatiivinen tapahtumassa $2. Tapahtumaparametrien eli esimerkiksi arvon ja määrän ei tulisi olla negatiivisia."
+   },
+   "pixelErrorNegativeEventParamStep2": {
+      "message": "Hae **fbq('track', $1)**"
+   },
+   "pixelErrorNegativeEventParamStep3": {
+      "message": "Päivitä arvo positiiviseksi luvuksi"
+   },
+   "pixelErrorNoEventIdCardTitle": {
+      "message": "Lisää tapahtumatunnukset"
+   },
+   "pixelErrorNoEventIdMessage": {
+      "message": "Sisällytä tapahtumatunnus seurantaa ja kaksoiskappaleiden poistamista varten"
+   },
+   "pixelErrorNoEventIdRecommendation": {
+      "message": "Havaitsimme, että eventID-kohdassa lukee nolla tai se on tyhjä tietojoukon $1 neljännessä parametrissa. Sisällytä mukaan tapahtumatunnus. Esimerkki: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'}})."
+   },
+   "pixelErrorNoEventIdStep2": {
+      "message": "Hae **fbq('track', ..., ..., ..., {})** ja etsi kohta, jossa neljäs parametri on tyhjä tai jossa eventID-kohta on tyhjä"
+   },
+   "pixelErrorNoEventIdStep3": {
+      "message": "Määritä tapahtuman tunnus tai poista neljäs parametri"
+   },
+   "pixelErrorNoEventNameCardTitle": {
+      "message": "Lisää tapahtuman nimi"
+   },
+   "pixelErrorNoEventNameExample": {
+      "message": "Esimerkki: fbq('track', 'AddToCart')"
+   },
+   "pixelErrorNoEventNameMessage": {
+      "message": "Seuraa tapahtumaasi lisäämällä tapahtuman nimi"
+   },
+   "pixelErrorNoEventNameRecommendation": {
+      "message": "Tapahtuman nimi puuttuu. Seurantatapahtumat on kirjattava tapahtuman nimellä muodossa fbq('track', eventName). Esimerkki: fbq(’track’, ’AddToCart’)."
+   },
+   "pixelErrorNoEventNameStep2": {
+      "message": "Hae **fbq('track', '', ...)** tai **fbq('track', ' ', ...)**"
+   },
+   "pixelErrorNoEventNameStep3": {
+      "message": "Lisää tapahtuman nimi"
+   },
+   "pixelErrorNonstandardEventCardTitle": {
+      "message": "Päivitä vakiotapahtumiin kuulumaton tapahtuma"
+   },
+   "pixelErrorNonstandardEventMessage": {
+      "message": "Lähetä muu kuin vakiotapahtuma käyttämällä trackCustom-tyyppiä"
+   },
+   "pixelErrorNonstandardEventRecommendation": {
+      "message": "Lähetät $1-tapahtumaa, joka ei ole vakiotapahtuma. Lähetä tällaiset tapahtumat käyttämällä trackCustom-menetelmää. Kutsu sen sijaan fbq('trackCustom', ...)."
+   },
+   "pixelErrorNonstandardEventStep2": {
+      "message": "Hae **fbq('track', $1)**"
+   },
+   "pixelErrorNonstandardEventStep3": {
+      "message": "Korvaa toiminnolla **fbq('trackCustom', $1)**"
+   },
+   "pixelErrorPiiInvalidTypeCardTitle": {
+      "message": "Poista virheelliset asiakastiedot"
+   },
+   "pixelErrorPiiInvalidTypeExample": {
+      "message": "Esimerkki: **em**, **ph**, **fn**, **ln**, **db**, **ge**, **ct**, **zp**, **external_id** jne."
+   },
+   "pixelErrorPiiInvalidTypeMessage": {
+      "message": "Poista virheelliset asiakastiedot"
+   },
+   "pixelErrorPiiInvalidTypeRecommendation": {
+      "message": "Kohteelle $2 määritettiin virheellinen $1. Näitä tietoja ei lähetetä minkään tämän pikselin tapahtumien yhteydessä."
+   },
+   "pixelErrorPiiInvalidTypeStep2": {
+      "message": "Hae **fbq('init', $1, {$2:...})**"
+   },
+   "pixelErrorPiiInvalidTypeStep3": {
+      "message": "Päivitä **$1** tai korvaa kelvollisilla tiedoilla"
+   },
+   "pixelErrorPiiUnhashedPiiCardTitle": {
+      "message": "Lähetä sähköpostit oikealla avainkentällä"
+   },
+   "pixelErrorPiiUnhashedPiiMessage": {
+      "message": "Lähetä sähköpostit oikealla avainkentällä"
+   },
+   "pixelErrorPiiUnhashedPiiRecommendation": {
+      "message": "$1:n arvo vaikuttaa henkilötiedoilta. Näitä tietoja ei lähetetä tämän pikselin tapahtumien yhteydessä. Suositeltu tapa on kutsua fbq(’init’, ’PIXEL_ID', {em: 'email@email.com', ...})."
+   },
+   "pixelErrorPiiUnhashedPiiStep2": {
+      "message": "Hae **$1** ja katso, onko joksikin arvoksi määritetty sähköpostiosoite"
+   },
+   "pixelErrorPiiUnhashedPiiStep3": {
+      "message": "Päivitä **$1** muotoon **em**"
+   },
+   "pixelErrorRequiredParamMissingCardTitle": {
+      "message": "Lisää puuttuva parametri"
+   },
+   "pixelErrorRequiredParamMissingMessage": {
+      "message": "Lisää puuttuva pakollinen parametri tapahtumaasi"
+   },
+   "pixelErrorRequiredParamMissingRecommendation": {
+      "message": "Pakollinen parametri $1 puuttuu tapahtumasta $2."
+   },
+   "pixelErrorRequiredParamMissingStep2": {
+      "message": "Hae **fbq('track', $1, ...)**"
+   },
+   "pixelErrorRequiredParamMissingStep3": {
+      "message": "Lisää puuttuva parametri"
+   },
+   "pixelErrorRestrictedEventCardTitle": {
+      "message": "Tarkista estetyt tapahtumat"
+   },
+   "pixelErrorRestrictedEventMessage": {
+      "message": "Tarkista estetyt tapahtumat tapahtumien hallinnassa"
+   },
+   "pixelErrorRestrictedEventRecommendation": {
+      "message": "Yrität lähettää rajoitettua tapahtumaa. Tapahtuma estettiin."
+   },
+   "pixelErrorRestrictedEventStep1": {
+      "message": "Siirry tapahtumien hallinnan tietojoukon Asetukset-välilehdelle"
+   },
+   "pixelErrorRestrictedEventStep2": {
+      "message": "Siirry kohtaan Liikenneoikeudet > Sivustot-osio"
+   },
+   "pixelErrorRestrictedEventStep3": {
+      "message": "Tarkista ja päivitä estetyt tapahtumat tai lopeta estettyjen tapahtumien lähettäminen sivustoltasi"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelCardTitle": {
+      "message": "Alusta pikselisi"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelMessage": {
+      "message": "Alusta pikseli ennen metatietojen asettamista"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendation": {
+      "message": "Yritetään määrittää argumentti $1 alustamattomalle tietojoukkotunnukselle $2. Alusta pikseli ennen metadatan määrittämistä. Kutsu ensin fbq('init', '$3')."
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendationSimple": {
+      "message": "Yritetään määrittää metatietoja alustamattomalle pikselille."
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep2": {
+      "message": "Hae **fbq()**"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep3": {
+      "message": "Kutsu ensin **fbq('init', 'PIXEL_ID')**"
+   },
+   "pixelErrorSiteCodelessOptOutCardTitle": {
+      "message": "Ota kooditon tapahtuman määritys käyttöön"
+   },
+   "pixelErrorSiteCodelessOptOutMessage": {
+      "message": "Ota käyttöön kooditon tapahtumien määritys tai käytä manuaalista pikselin integraatiota"
+   },
+   "pixelErrorSiteCodelessOptOutRecommendation": {
+      "message": "Pikselin koodittomien tapahtumien käyttöliittymää ei voitu avata sivuston kieltäytymisen takia. Tietojoukon tunnus: $1."
+   },
+   "pixelErrorSiteCodelessOptOutStep2": {
+      "message": "Hae **fbq('set', 'codeless', 'false', $1)**"
+   },
+   "pixelErrorSiteCodelessOptOutStep3": {
+      "message": "Poista tämä tämä rivi, jotta se voidaan ottaa käyttöön uudelleen tai erikseen: **fbq('set', 'codeless', 'true', $1);"
+   },
+   "pixelErrorUnableLoadFbqCardTitle": {
+      "message": "Poista mainosten estot"
+   },
+   "pixelErrorUnableLoadFbqMessage": {
+      "message": "Tarkista verkkoyhteys ja selaimen konsoli"
+   },
+   "pixelErrorUnableLoadFbqRecommendation": {
+      "message": "Ei voitu ladata fbq:ta. Mainosten esto-ohjelmat voivat myös estää pikselin lataamisen."
+   },
+   "pixelErrorUnableLoadFbqStep1": {
+      "message": "Tarkista verkkoyhteys"
+   },
+   "pixelErrorUnableLoadFbqStep2": {
+      "message": "Varmista, että mainosten estot on poistettu käytöstä"
+   },
+   "pixelErrorUninitializedPixelCardTitle": {
+      "message": "Alusta pikselisi"
+   },
+   "pixelErrorUninitializedPixelMessage": {
+      "message": "Alusta pikselisi"
+   },
+   "pixelErrorUninitializedPixelRecommendation": {
+      "message": "Pikseliä $1 ei löytynyt. Alusta pikseli fbq('init', 'PIXEL_ID') ennen muiden fbq-menetelmien kutsumista."
+   },
+   "pixelErrorUninitializedPixelStep1": {
+      "message": "Siirry tapahtumien hallinnan Yleiskatsaus-välilehdelle ja kopioi Meta-pikselin peruskoodi"
+   },
+   "pixelErrorUninitializedPixelStep2": {
+      "message": "Liitä Meta-pikselin koodi verkkosivusi tunnisteiden \u003Chead> ja \u003C/head> väliin"
+   },
+   "pixelErrorUnknownErrorMessage": {
+      "message": "Tapahtui tuntematon pikselivirhe"
+   },
+   "pixelErrorUnknownErrorRecommendation": {
+      "message": "Katso selaimen konsolista lisätietoja tästä virheestä."
+   },
+   "pixelErrorUnsupportedMetadataCardTitle": {
+      "message": "Poista tai päivitä metatietokentät, joita ei tueta"
+   },
+   "pixelErrorUnsupportedMetadataMessage": {
+      "message": "Poista tai päivitä metatietokentät, joita ei tueta"
+   },
+   "pixelErrorUnsupportedMetadataRecommendation": {
+      "message": "Metatietoargumentti, jota ei tueta: $1. Kelvolliset metatietoargumentit ovat agent, automaticMatchingConfig, codeless, trackSingleOnly ja cbData.oneTrustId."
+   },
+   "pixelErrorUnsupportedMetadataStep2": {
+      "message": "Hae **fbq('set', $1)**"
+   },
+   "pixelErrorUnsupportedMetadataStep3": {
+      "message": "Korvaa kelvollisella argumentilla"
+   },
+   "pixelErrorUnverifiedEventCardTitle": {
+      "message": "Vahvista tapahtumasi"
+   },
+   "pixelErrorUnverifiedEventMessage": {
+      "message": "Vahvista tapahtumat tapahtumien hallinnassa"
+   },
+   "pixelErrorUnverifiedEventRecommendation": {
+      "message": "Yrität lähettää vahvistamatonta tapahtumaa. Tapahtuma estettiin. Lue lisätietoja tapahtumien hallinnasta."
+   },
+   "pixelErrorUnverifiedEventStep1": {
+      "message": "Siirry tapahtumien hallinnan tietojoukon Vianmääritys-välilehdelle"
+   },
+   "pixelErrorUnverifiedEventStep2": {
+      "message": "Vahvista tapahtumat"
+   },
+   "pixelErrorUnwantedCustomDataCardTitle": {
+      "message": "Poista mahdolliset rikkomukset"
+   },
+   "pixelErrorUnwantedCustomDataExample": {
+      "message": "Esimerkki: fbq('track', 'Purchase', {...}) – Poista kentät ssn, credit_card ja password"
+   },
+   "pixelErrorUnwantedCustomDataMessage": {
+      "message": "Poista mukautetut tietokentät, joissa on mahdollisia rikkomuksia"
+   },
+   "pixelErrorUnwantedCustomDataRecommendation": {
+      "message": "Parametreja poistettiin mukautetuista tiedoista mahdollisten rikkomusten vuoksi. Tarkista tapahtumien hallinnassa."
+   },
+   "pixelErrorUnwantedCustomDataStep2": {
+      "message": "Poista salasana tai mikä tahansa taloudellinen tieto ja katso muita rikkomustyyppejä wikissä"
+   },
+   "pixelErrorUnwantedEventNameCardTitle": {
+      "message": "Tarkista tapahtumien nimet"
+   },
+   "pixelErrorUnwantedEventNameExample": {
+      "message": "Esimerkki: väärät tapahtumanimet, kuten CreditCardSubmit, PasswordEntered ja SSNCollected"
+   },
+   "pixelErrorUnwantedEventNameMessage": {
+      "message": "Varmista, että tapahtumasi nimi ei sisällä kiellettyjä tietoja"
+   },
+   "pixelErrorUnwantedEventNameRecommendation": {
+      "message": "Tapahtumasi estettiin mahdollisten rikkomusten vuoksi."
+   },
+   "pixelErrorUnwantedEventNameStep2": {
+      "message": "Hae **fbq('track', ...)**"
+   },
+   "pixelErrorUnwantedEventNameStep3": {
+      "message": "Tarkista tapahtumasi nimi, jotta se ei sisällä kiellettyjä tietoja, kuten salasanaa, henkilötunnusta tai luottokorttia"
+   },
+   "pixelErrorUnwantedUrlDataCardTitle": {
+      "message": "Tarkista mahdolliset rikkomukset"
+   },
+   "pixelErrorUnwantedUrlDataExample": {
+      "message": "Esimerkki:\n❌ Väärät URL-osoitteet:\nhttps://example.com/checkout?email=user@test.com&ssn=123-45-6789\nhttps://example.com/login?password=secret123&credit_card=4111...\n\n✅ Oikeat URL-osoitteet:\nhttps://example.com/checkout?order_id=12345\nhttps://example.com/login (ei arkaluontoisia kyselyparametreja)"
+   },
+   "pixelErrorUnwantedUrlDataMessage": {
+      "message": "Tarkista URL-tiedot sen varmistamiseksi, etteivät ne sisällä kiellettyjä tietoja"
+   },
+   "pixelErrorUnwantedUrlDataRecommendation": {
+      "message": "URL-kyselyparametrit poistettiin mahdollisten rikkomusten vuoksi."
+   },
+   "pixelErrorUnwantedUrlDataStep2": {
+      "message": "Tarkista URL-osoitteesi: tarkista sekä nykyinen sivu eli dl että viittaaja eli rl sen varmistamiseksi, ettei arkaluontoisia tietoja ole"
+   },
+   "pixelEventCountPlural": {
+      "message": "$1 tapahtumaa"
+   },
+   "pixelEventCountSingular": {
+      "message": "$1 tapahtuma"
+   },
+   "pixelEventUnnamed": {
+      "message": "Tapahtuma (nimetön)"
+   },
+   "pixelHeaderPlural": {
+      "message": "Sivulta löytyi $1 pikseliä"
+   },
+   "pixelHeaderSingular": {
+      "message": "Sivulta löytyi pikseli"
+   },
+   "pixelIdLabel": {
+      "message": "Tunnus: $1"
+   },
+   "pixelLoadTime": {
+      "message": "$1 ms"
+   },
+   "pixelMetaPixelTitle": {
+      "message": "Meta-pikseli"
+   },
+   "pixelMissingFiresMessage": {
+      "message": "Pikseleitä ei ole aktivoitunut nykyisellä sivulla, mutta pikseleitä on aktivoitunut tämän sivuston muilla sivuilla"
+   },
+   "pixelMissingFiresRecommendation": {
+      "message": "Harkitse pikselin seurantatapahtumien lisäämistä tälle sivulle tai tarkista, että nykyiset pikselit toimivat oikein"
+   },
+   "pixelNoEventsRecorded": {
+      "message": "Ei vielä kirjattuja tapahtumia"
+   },
+   "pixelNotFiringMessage": {
+      "message": "Pikseli $1 on asennettu, mutta se ei ole aktivoitunut viime aikoina"
+   },
+   "pixelStatusActive": {
+      "message": "Aktiivinen"
+   },
+   "pixelStatusAutomaticallyDetected": {
+      "message": "Automaattisesti havaittu"
+   },
+   "pixelStatusError": {
+      "message": "Virhe"
+   },
+   "pixelStatusEventNotProcessed": {
+      "message": "Tapahtumaa ei käsitelty"
+   },
+   "pixelStatusEventReceived": {
+      "message": "Tapahtuma vastaanotettu"
+   },
+   "pixelStatusInactive": {
+      "message": "Ei-aktiivinen"
+   },
+   "pixelStatusReceived": {
+      "message": "Vastaanotettu"
+   },
+   "pixelStatusSent": {
+      "message": "Tapahtuma lähetetty"
+   },
+   "pixelStatusWarning": {
+      "message": "Varoitus"
+   },
+   "pixel_verification_action_needed": {
+      "message": "Toimenpiteitä tarvitaan"
+   },
+   "pixel_verification_browser_check_action_needed": {
+      "message": "Hyväksy evästeet **sivustollasi**"
+   },
+   "pixel_verification_browser_check_checking": {
+      "message": "Pyyntöä tarkistetaan **selaimessasi**"
+   },
+   "pixel_verification_browser_check_not_started": {
+      "message": "Tarkista pyyntö **selaimestasi**"
+   },
+   "pixel_verification_browser_check_passed": {
+      "message": "Nähty pyyntö **selaimessasi**"
+   },
+   "pixel_verification_browser_check_unlock_store": {
+      "message": "Avaa **kauppasi** lukitus"
+   },
+   "pixel_verification_card_title": {
+      "message": "Määritystä vahvistetaan"
+   },
+   "pixel_verification_checking_description": {
+      "message": "Tämä kestää yleensä alle minuutin ja varmistaa, että sivustosi lähettää tapahtumia oikein."
+   },
+   "pixel_verification_checking_status": {
+      "message": "Tarkistetaan tapahtumia"
+   },
+   "pixel_verification_complete_status": {
+      "message": "Valmis"
+   },
+   "pixel_verification_done_button": {
+      "message": "Valmis"
+   },
+   "pixel_verification_eyebrow_last_step": {
+      "message": "Viimeinen vaihe"
+   },
+   "pixel_verification_invalid_url_error": {
+      "message": "Anna kelvollinen sivuston URL-osoite, jonka alussa on http:// tai https://."
+   },
+   "pixel_verification_meta_check_action_needed": {
+      "message": "Päivitä **sivustosi**"
+   },
+   "pixel_verification_meta_check_checking": {
+      "message": "Tarkistetaan, että **Meta** vastaanottaa tapahtumasi"
+   },
+   "pixel_verification_meta_check_not_started": {
+      "message": "Tarkista, että **Meta** vastaanottaa tapahtumasi"
+   },
+   "pixel_verification_meta_check_passed": {
+      "message": "**Meta** vastaanotti tapahtumasi"
+   },
+   "pixel_verification_meta_not_received_fix": {
+      "message": "Meta ei ole vielä vastaanottanut tapahtumiasi. Pidä sivustosi avoinna, päivitä sivu ja yritä sitten uudelleen."
+   },
+   "pixel_verification_missing_url_error": {
+      "message": "Anna sivustosi URL-osoite."
+   },
+   "pixel_verification_nav_title": {
+      "message": "Vahvista tapahtumasi"
+   },
+   "pixel_verification_no_events_sent_fix": {
+      "message": "Pikselisi on sivulla, mutta se ei ole lähettänyt tapahtumia. Hyväksy evästebanneri sivustollasi ja yritä sitten uudelleen."
+   },
+   "pixel_verification_open_description": {
+      "message": "Avaa sivusto, jotta pikseli voi aktivoitua. Tarkistamme, että Meta vastaanottaa tapahtuman."
+   },
+   "pixel_verification_open_error": {
+      "message": "Emme voineet avata sivustoasi. Tarkista URL-osoite ja yritä uudelleen."
+   },
+   "pixel_verification_open_title": {
+      "message": "Tarkista, että tapahtumia saadaan"
+   },
+   "pixel_verification_open_website_button": {
+      "message": "Avaa sivusto"
+   },
+   "pixel_verification_site_blocked_shopify_password": {
+      "message": "Kauppasi on suojattu salasanalla. Syötä salasana kauppasivulla tai poista se käytöstä Shopifyssa, jotta pikseli voidaan ladata."
+   },
+   "pixel_verification_site_suffix": {
+      "message": "Sivusto"
+   },
+   "pixel_verification_skip_button": {
+      "message": "Ohita toistaiseksi"
+   },
+   "pixel_verification_try_again_button": {
+      "message": "Yritä uudelleen"
+   },
+   "pixel_verification_website_helper_shopify": {
+      "message": "Shopify-kaupastasi. Voit muuttaa tätä."
+   },
+   "pixel_verification_website_label": {
+      "message": "Sivusto"
+   },
+   "preflightCancel": {
+      "message": "Peruuta"
+   },
+   "preflightStepReview": {
+      "message": "Tarkista ennen kuin aloitamme"
+   },
+   "recipeAddMoreFields": {
+      "message": "Lisää muita"
+   },
+   "recipeCancelAutomation": {
+      "message": "Peruuta automaatio"
+   },
+   "recipeCompleteActionToContinue": {
+      "message": "Jatka viimeistelemällä toiminto"
+   },
+   "recipeErrorBackButton": {
+      "message": "Siirry aloitussivulle"
+   },
+   "recipeErrorMessage": {
+      "message": "Automaatiota ei voitu aloittaa odottamattoman ongelman vuoksi. Tarkista internetyhteys ja yritä myöhemmin uudelleen."
+   },
+   "recipeErrorTitle": {
+      "message": "Yritä myöhemmin uudelleen."
+   },
+   "recipeFailedStateDescription": {
+      "message": "Ongelma toimintoa suoritettaessa. Sinun on suoritettava tämä toiminto manuaalisesti, jos haluat jatkaa määritystä."
+   },
+   "recipeFbeOAuthPopupBlockedBody": {
+      "message": "Selaimesi esti Metan yhteysikkunan. Valitse osoitepalkissa näkyvä ponnahduskuvake, salli ponnahdusikkunat tällä sivustolla ja valitse Yritä uudelleen."
+   },
+   "recipeFbeOAuthPopupBlockedRetryButton": {
+      "message": "Yritä uudelleen"
+   },
+   "recipeFbeOAuthPopupBlockedTitle": {
+      "message": "Ponnahdusikkuna estetty"
+   },
+   "recipeFieldIdentifierLabel": {
+      "message": "Tunniste"
+   },
+   "recipeFieldMappingInfoBoxTextLead": {
+      "message": "Jatka vahvistamalla tapahtuman nimi ja tapahtuman aika ja valitsemalla vähintään yksi tunnistekenttä. Liiditunnus on suositeltu kenttä."
+   },
+   "recipeFieldMappingInfoBoxTextOpportunity": {
+      "message": "Jatka vahvistamalla tapahtuman nimi ja tapahtuman aika."
+   },
+   "recipeFieldOptionalLabel": {
+      "message": "Valinnainen"
+   },
+   "recipeFieldsDropdownNoResultsFound": {
+      "message": "Ei hakutuloksia"
+   },
+   "recipeFieldsEventNameTooltipContent": {
+      "message": "Tämä nimi liittyy asiakkuudenhallintajärjestelmän suppilossasi oleviin liideihin. Lähetä kaikki vaiheet sitä mukaa kun ne päivittyvät."
+   },
+   "recipeFieldsEventNameTooltipExample": {
+      "message": "eli"
+   },
+   "recipeFieldsEventNameTooltipExample1": {
+      "message": "Raakaliidi Metalta"
+   },
+   "recipeFieldsEventNameTooltipExample2": {
+      "message": "Markkinoinnin hyväksymä liidi"
+   },
+   "recipeFieldsEventNameTooltipExample3": {
+      "message": "Myyntimahdollisuus"
+   },
+   "recipeFieldsEventNameTooltipExample4": {
+      "message": "Asiakas"
+   },
+   "recipeFieldsEventNameTooltipLearnMore": {
+      "message": "Lue lisää"
+   },
+   "recipeFieldsEventNameTooltipLearnMoreContinued": {
+      "message": "tietoja konversioliidien integroinnista."
+   },
+   "recipeFileABug": {
+      "message": "Ilmoita ongelmasta"
+   },
+   "recipeFileAnotherBug": {
+      "message": "Ilmoita toisesta ongelmasta"
+   },
+   "recipeIntroStartAutomationButton": {
+      "message": "Aloita automaatio"
+   },
+   "recipeMaibaCallerIndicator": {
+      "message": "Palaa Meta AI -yritysapuriin"
+   },
+   "recipeMarkAsComplete": {
+      "message": "Merkitse valmiiksi"
+   },
+   "recipeMilestoneActionNeededStatus": {
+      "message": "Edellyttää toimenpiteitä"
+   },
+   "recipeMilestoneCompleteStatus": {
+      "message": "Valmis"
+   },
+   "recipeMilestoneFailedStatus": {
+      "message": "Epäonnistui"
+   },
+   "recipeMilestoneInProgressStatus": {
+      "message": "Käynnissä"
+   },
+   "recipeMilestonePausedStatus": {
+      "message": "Keskeytetty"
+   },
+   "recipeMilestoneStepFailedSuffix": {
+      "message": "· Vaihe epäonnistui"
+   },
+   "recipeOpportunityChoiceNo": {
+      "message": "ei"
+   },
+   "recipeOpportunityChoiceYes": {
+      "message": "kyllä"
+   },
+   "recipeOpportunityQuestionDropdownLabel": {
+      "message": "Käytätkö mahdollisuuksia?"
+   },
+   "recipeOpportunityQuestionInfoText": {
+      "message": "Mahdollisuudet synkronoivat Salesforce-tarjousten tilan Metaan, jotta mainokset voidaan optimoida todellisille tuottotuloksille – ei pelkästään liideille."
+   },
+   "recipeOpportunityQuestionLearnMore": {
+      "message": "Lue lisää"
+   },
+   "recipeOpportunityQuestionNo": {
+      "message": "Ei"
+   },
+   "recipeOpportunityQuestionYes": {
+      "message": "Kyllä"
+   },
+   "recipePanelCloseWarningBody": {
+      "message": "Tämän paneelin sulkeminen lopettaa määrityksen."
+   },
+   "recipePanelCloseWarningTitle": {
+      "message": "Pidä tämä paneeli avoinna, kunnes määritys on valmis"
+   },
+   "recipePanelCloseWarningWithGrace": {
+      "message": "Tämän paneelin sulkeminen pysäyttää määrityksen, ellet avaa sitä pian uudelleen."
+   },
+   "recipePause": {
+      "message": "Keskeytä"
+   },
+   "recipeResume": {
+      "message": "Jatka"
+   },
+   "recipeRetry": {
+      "message": "Yritä uudelleen"
+   },
+   "recipeReturnToEventsManager": {
+      "message": "Palaa tapahtumien hallintaan"
+   },
+   "recipeReturnToMaiba": {
+      "message": "Palaa Meta AI -yritysapuriin"
+   },
+   "recipeReturnToTab": {
+      "message": "Palaa välilehdelle"
+   },
+   "recipeReturnToTabPrompt": {
+      "message": "Palaa välilehdelle, jolla tämä automaatio oli käynnissä, ja klikkaa sitten Jatka."
+   },
+   "recipeStepFailed": {
+      "message": "Epäonnistui"
+   },
+   "recipeStepNumber": {
+      "message": "Vaihe $1"
+   },
+   "recipeStepSkipped": {
+      "message": "Ohitettu"
+   },
+   "recipeStepSkippedTooltip": {
+      "message": "Tämä vaihe ohitettiin, koska sitä ei enää katsottu tarpeelliseksi."
+   },
+   "recipeStepUserActionRequired": {
+      "message": "Edellyttää toimenpiteitä"
+   },
+   "recipeSummaryHeaderTitle": {
+      "message": "Yhteenveto"
+   },
+   "recipeSwitchToActiveTabHint": {
+      "message": "Vaihda aktiiviselle välilehdelle klikkaamalla, jotta voit nopeuttaa automaatiota."
+   },
+   "recipeSwitchToTab": {
+      "message": "Vaihda välilehdelle"
+   },
+   "recipeThanksForFeedback": {
+      "message": "Kiitos palautteestasi"
+   },
+   "recipeVerifying": {
+      "message": "Vahvistetaan…"
+   },
+   "recipeViewInEventsManager": {
+      "message": "Näytä tapahtumien hallinnassa"
+   },
+   "recipeViewReport": {
+      "message": "Katso automaation yhteenveto"
+   },
+   "recipeWpAdminUrlInfoText": {
+      "message": "Syötä kauppasi tai WordPress-sivustosi hallinnan URL-osoite. Etsimme hallintapaneelin automaattisesti."
+   },
+   "recipeWpAdminUrlInputLabel": {
+      "message": "Syötä WooCommerce-kauppasi URL-osoite"
+   },
+   "recipeWpAdminUrlInvalidError": {
+      "message": "Syötä kelvollinen sivuston URL-osoite ja yritä uudelleen."
+   },
+   "recipeWpAdminUrlNotWordPressError": {
+      "message": "Emme voineet vahvistaa WordPress-sivustoa tässä URL-osoitteessa. Tarkista osoite ja yritä uudelleen."
+   },
+   "recipeWpAdminUrlPlaceholder": {
+      "message": "https://sivustosi.com"
+   },
+   "recipeYourActionIsRequired": {
+      "message": "Toimenpiteitä tarvitaan"
+   },
+   "remove": {
+      "message": "Poista"
+   },
+   "remove_asset_button_label": {
+      "message": "Poista tämä resurssi"
+   },
+   "remove_asset_button_required_label": {
+      "message": "Tämä resurssi vaaditaan eikä sitä voida poistaa"
+   },
+   "reportAiGenerated": {
+      "message": "Luotu tekoälyllä"
+   },
+   "reportAutomationCountPlural": {
+      "message": "$1 automaatiota"
+   },
+   "reportAutomationCountSingular": {
+      "message": "$1 automaatio"
+   },
+   "reportAutomationPanelDescription": {
+      "message": "Tarkista tila, aikajana ja tämän automaation aikana tehdyt toiminnot."
+   },
+   "reportAutomationSummaryDescription": {
+      "message": "Yksityiskohtainen erittely automaatiokokemuksestasi. Tätä ei yksityisyyssyistä tallenneta alustallemme."
+   },
+   "reportAutomationSummaryTitle": {
+      "message": "Automaation yhteenveto"
+   },
+   "reportCapturedDuringEmSelection": {
+      "message": "Tapahtumien hallinnan valinta"
+   },
+   "reportCapturedDuringGaSetup": {
+      "message": "Google Analytics -määritys"
+   },
+   "reportCapturedDuringGtmSetup": {
+      "message": "GTM-määritys"
+   },
+   "reportCapturedDuringSfWebhook": {
+      "message": "Salesforcen Webhook-integraatio"
+   },
+   "reportCapturedIdsCreatedDuringSession": {
+      "message": "Luotu istuntosi aikana"
+   },
+   "reportCapturedIdsDescription": {
+      "message": "Seuraavia tunnuksia käytettiin automaation aikana."
+   },
+   "reportCapturedIdsEmpty": {
+      "message": "Tunnuksia ei käytetty tämän automaation aikana."
+   },
+   "reportCapturedIdsExisting": {
+      "message": "Olemassa olevat"
+   },
+   "reportCapturedIdsHeading": {
+      "message": "Käytetyt tunnukset"
+   },
+   "reportClickToCopy": {
+      "message": "Kopioi klikkaamalla"
+   },
+   "reportCopied": {
+      "message": "Kopioitu"
+   },
+   "reportCopyAll": {
+      "message": "Kopioi kaikki"
+   },
+   "reportDiagnosticImagesOmitted": {
+      "message": "Jotkin vianmäärityskuvat ja raportin tiedot jätettiin pois, jotta tallennettu raportti mahtuu tallennustilaan."
+   },
+   "reportDomainEventsManager": {
+      "message": "Tapahtumien hallinta"
+   },
+   "reportDomainGoogleAnalytics": {
+      "message": "Google Analytics"
+   },
+   "reportDomainGoogleTagManager": {
+      "message": "Google Tag Manager"
+   },
+   "reportDomainSalesforce": {
+      "message": "Salesforce"
+   },
+   "reportDomainStape": {
+      "message": "Stape"
+   },
+   "reportExportPdf": {
+      "message": "Vie yhteenveto pdf-tiedostona"
+   },
+   "reportExportPdfNote": {
+      "message": "Vienti voi kestää 45 s."
+   },
+   "reportFlowAutomationName": {
+      "message": "Automaation työnkulku"
+   },
+   "reportFlowIncompletePlural": {
+      "message": "Tämä työnkulun raportti on keskeneräinen, koska $1 automaatiota ei voitu sisällyttää."
+   },
+   "reportFlowIncompleteSingular": {
+      "message": "Tämä työnkulun raportti on puutteellinen, koska yhtä automaatioraporttia ei voitu sisällyttää."
+   },
+   "reportFlowSummaryDescription": {
+      "message": "Tarkista tämän tehtävänkulun kaikkien automaatioiden tilat, aikajanat ja suoritetut toiminnot."
+   },
+   "reportFlowSummaryHeading": {
+      "message": "Tehtävänkulun yhteenveto"
+   },
+   "reportIdCountPlural": {
+      "message": "$1 tunnusta"
+   },
+   "reportIdCountSingular": {
+      "message": "$1 tunnus"
+   },
+   "reportIdLabelAdAccountId": {
+      "message": "Mainostilin tunnus"
+   },
+   "reportIdLabelBusinessId": {
+      "message": "Yritystunnus"
+   },
+   "reportIdLabelCustom": {
+      "message": "Mukautettu tunnus"
+   },
+   "reportIdLabelDatasetId": {
+      "message": "Tietojoukon tunnus"
+   },
+   "reportIdLabelGaMeasurementId": {
+      "message": "Google Analytics -analyysitunnus"
+   },
+   "reportIdLabelGtmAccountId": {
+      "message": "Google Tag Manager -tilin nimi"
+   },
+   "reportIdLabelGtmContainerId": {
+      "message": "Google Tag Manager -säilön tunnus"
+   },
+   "reportIdLabelGtmServerContainerName": {
+      "message": "Google Tag Manager -palvelinsäilö"
+   },
+   "reportIdLabelGtmWebContainerName": {
+      "message": "Google Tag Manager -verkkosäilö"
+   },
+   "reportIdLabelSgwDataPlaneUrl": {
+      "message": "Signals Gatewayn datatason URL-osoite"
+   },
+   "reportIdLabelSgwPixelId": {
+      "message": "Signals Gateway -tietojoukon tunnus"
+   },
+   "reportIdLabelWebhookIntegrationId": {
+      "message": "Webhook-integraatiotunnus"
+   },
+   "reportIdLabelWebhookUrl": {
+      "message": "Webhookin URL-osoite"
+   },
+   "reportInProgress": {
+      "message": "Käynnissä"
+   },
+   "reportKeyScreenshotEndOfAutomation": {
+      "message": "Automaation loppu"
+   },
+   "reportKeyScreenshotFinalState": {
+      "message": "Automaation lopullinen tila"
+   },
+   "reportLabelActionsTaken": {
+      "message": "Tehdyt toiminnot"
+   },
+   "reportLabelAutomations": {
+      "message": "Automaatiot"
+   },
+   "reportLabelDuration": {
+      "message": "Kesto"
+   },
+   "reportLabelStatus": {
+      "message": "Tila"
+   },
+   "reportLabelTimeline": {
+      "message": "Aikajana"
+   },
+   "reportMilestoneComplete": {
+      "message": "Valmis"
+   },
+   "reportNavHowWeUseData": {
+      "message": "Datasi käyttötavat"
+   },
+   "reportNavIdsAccessed": {
+      "message": "Käytetyt tunnukset"
+   },
+   "reportNavPagesVisited": {
+      "message": "Vieraillut sivut ja toimialueet"
+   },
+   "reportNavPrivacySecurity": {
+      "message": "Yksityisyys ja tietoturva"
+   },
+   "reportNavSummary": {
+      "message": "Yhteenveto"
+   },
+   "reportOverviewCapiGatewayDescription": {
+      "message": "Tämä automaatio määritti konversio-API-yhdyskäytävän palvelinpuolen tapahtumien seurantaa varten. Yhdyskäytävä lähettää tapahtumadataa suoraan palvelimeltasi Metalle, mikä parantaa datan luotettavuutta ja vastaavuuden laatua."
+   },
+   "reportOverviewCapiGatewayTitle": {
+      "message": "Konversio-API-yhdyskäytävän määritys"
+   },
+   "reportOverviewDefaultDescription": {
+      "message": "Tässä raportissa tiivistetään automaatioprosessin aikana tehdyt toimet."
+   },
+   "reportOverviewDefaultTitle": {
+      "message": "Automaatio valmis"
+   },
+   "reportOverviewGtmServerDescription": {
+      "message": "Tämä automaatio määritti palvelinpuolen tunnisteet Google Tag Managerin kautta. Palvelinpuolen tunnisteet parantavat datan laatua, sivuston tehokkuutta ja käyttäjien yksityisyyttä käsittelemällä tunnisteet palvelimella selaimen sijaan."
+   },
+   "reportOverviewGtmServerTitle": {
+      "message": "Google Tag Managerin palvelinpuolen määritys"
+   },
+   "reportOverviewGtmWebDescription": {
+      "message": "Tämä automaatio määritti Google Tag Managerin verkkosäilön ja määritti sen sivustollesi. Säilön avulla voit hallinnoida markkinointitunnisteita, analytiikkaa ja seurantapikseleitä muokkaamatta sivustosi koodia."
+   },
+   "reportOverviewGtmWebTitle": {
+      "message": "Google Tag Managerin verkkosäilön määritys"
+   },
+   "reportOverviewMetaPixelDescription": {
+      "message": "Tämä automaatio asensi Meta-pikselin sivustollesi ja vahvisti sen. Pikseli seuraa vierailijoiden toimintaa sekä auttaa analysoimaan mainosten tehokkuutta, luomaan kohderyhmiä ja optimoimaan mainosten jakelua."
+   },
+   "reportOverviewMetaPixelTitle": {
+      "message": "Meta-pikselin asennus"
+   },
+   "reportOverviewSalesforceDescription": {
+      "message": "Tämä automaatio määritti Metan asiakkuudenhallintajärjestelmän konversio-API:n webhookit Salesforce-esiintymässäsi. Webhook-integraatio lähettää asiakkuudenhallintajärjestelmän tapahtumia suoraan Salesforcesta Metalle, mikä auttaa parantamaan mainosten kohdentamista ja analysointia palvelinpuolen tapahtumien jakamisen kautta."
+   },
+   "reportOverviewSalesforceTitle": {
+      "message": "Salesforcen asiakkuudenhallintajärjestelmän konversio-API:n webhook-määritys"
+   },
+   "reportPagesDescription": {
+      "message": "Seuraavilla sivuilla vierailtiin automaatiokokemuksesi aikana."
+   },
+   "reportPagesDescriptionShort": {
+      "message": "Seuraavilla sivuilla vierailtiin automaatiosi aikana."
+   },
+   "reportPagesEmpty": {
+      "message": "Automaation aikana ei vierailtu millään sivuilla."
+   },
+   "reportPagesHeading": {
+      "message": "Vieraillut sivut ja toimialueet"
+   },
+   "reportRecipeNameGaCreateAccount": {
+      "message": "Luo Google Analytics -tili"
+   },
+   "reportRecipeNameGtmCreateAccount": {
+      "message": "Luo GTM-tili"
+   },
+   "reportRecipeNameGtmProvisionServer": {
+      "message": "Valmistele GTM-palvelinsäilö"
+   },
+   "reportRecipeNameInstallFacebookForWoocommerce": {
+      "message": "Asenna Facebook WooCommercelle"
+   },
+   "reportRecipeNameSalesforceWebhook": {
+      "message": "Määritä Salesforce CRM Webhook"
+   },
+   "reportRecipeNameSgwGtmSetup": {
+      "message": "Määritä Signals Gateway GTM:n avulla"
+   },
+   "reportRecipeNameShopifyProductSync": {
+      "message": "Shopify-tuotteiden synkronointi"
+   },
+   "reportRecipeNameUpdateFacebookForWoocommerce": {
+      "message": "Päivitä Facebook WooCommercelle"
+   },
+   "reportStatusFailed": {
+      "message": "Epäonnistui"
+   },
+   "reportStatusSetupIncomplete": {
+      "message": "Määritys kesken"
+   },
+   "reportStatusSuccess": {
+      "message": "Onnistui"
+   },
+   "reportSummaryDescription": {
+      "message": "Tarkista tilat, aikajanat ja toiminnot, jotka tehtiin automaatiokokemuksesi aikana."
+   },
+   "reportSummaryFailureDescription": {
+      "message": "Automaation suorittaminen loppuun ei onnistunut. Tarkista aikajana ja ennen virhettä luodut resurssit."
+   },
+   "reportSummaryHeading": {
+      "message": "Yhteenveto"
+   },
+   "reportTimelineStarted": {
+      "message": "Aloitettu $1"
+   },
+   "reportTitleFailure": {
+      "message": "Automaatio ei onnistunut: $1"
+   },
+   "reportTitleFlow": {
+      "message": "Automaation tehtävänkulun yhteenveto"
+   },
+   "reportTitleSuccess": {
+      "message": "Automaation yhteenveto: $1"
+   },
+   "required": {
+      "message": "Pakollinen"
+   },
+   "requiredLabel": {
+      "message": "· Pakollinen"
+   },
+   "resolutionStepAddingMissingEventsTitle": {
+      "message": "Lisätään puuttuvia tapahtumia"
+   },
+   "resolutionStepClickToCopy": {
+      "message": "Kopioi klikkaamalla"
+   },
+   "resolutionStepConfirmNewEvents": {
+      "message": "Vahvista uudet tapahtumat"
+   },
+   "resolutionStepEnableAAMEventsTitle": {
+      "message": "Ota käyttöön automaattinen edistynyt vastaavuuksien haku"
+   },
+   "resolutionStepEnableMAMEventsTitle": {
+      "message": "Määritä manuaalinen edistynyt vastaavuuksien haku"
+   },
+   "resolutionStepInvalidValueCurrencyTitle": {
+      "message": "Päivitä arvo ja valuutta"
+   },
+   "resolutionStepLeaveTabOpen": {
+      "message": "Jätä tämä välilehti auki"
+   },
+   "resolutionStepOpenEventSetupTool": {
+      "message": "Avaa sivustosi tapahtumien määritystyökalu"
+   },
+   "resolutionStepOpenWebsiteCode": {
+      "message": "Avaa sivustosi koodi."
+   },
+   "resolutionStepSearchFbqInit": {
+      "message": "Hae **fbq('init'...)**, jotta löydät paikat, joissa käytät Meta-pikseliä."
+   },
+   "resolutionStepSearchFbqTrackPurchase": {
+      "message": "Hae pikselisi seurattua ostotapahtumaa."
+   },
+   "resolutionStepUpdateCodeBlock": {
+      "message": "Päivitä koodilohko niin, että se sisältää alla olevan edistyneen vastaavuuksien haun datan kolmantena parametrina."
+   },
+   "resolutionStepUpdateCurrencyField": {
+      "message": "Päivitä valuuttakenttä."
+   },
+   "resolutionStepUpdateValueField": {
+      "message": "Päivitä arvokenttä."
+   },
+   "resolutionStepUserActionRequired": {
+      "message": "Käyttäjän toimenpide vaaditaan"
+   },
+   "resolutionStepValueFieldInformation": {
+      "message": "Arvokentän tiedot:"
+   },
+   "resolutionStepValueFieldRequirement1": {
+      "message": "On oltava nollaa suurempi numeroarvo"
+   },
+   "resolutionStepValueFieldRequirement2": {
+      "message": "Voi sisältää desimaalipisteen. Esimerkiksi 9.99 tai 9."
+   },
+   "resolutionStepValueFieldRequirement3": {
+      "message": "Älä lisää valuuttaparametriin ylimääräisiä numeroita, erikoismerkkejä tai symboleita."
+   },
+   "resolutionStepsDefault": {
+      "message": "Ratkaisuvaiheet"
+   },
+   "restoreEventAction": {
+      "message": "Palauta"
+   },
+   "reviewSuggestionsEmpty": {
+      "message": "Ei ehdotettuja tapahtumia tällä hetkellä."
+   },
+   "reviewSuggestionsIneligible": {
+      "message": "Ehdotetut tapahtumat eivät ole vielä saatavilla tälle pikselille."
+   },
+   "reviewSuggestionsLoading": {
+      "message": "Ladataan ehdotettuja tapahtumia..."
+   },
+   "ruleOperator_eq": {
+      "message": "on yhtä suuri kuin"
+   },
+   "ruleOperator_gt": {
+      "message": "on yli"
+   },
+   "ruleOperator_gte": {
+      "message": "on vähintään"
+   },
+   "ruleOperator_i_contains": {
+      "message": "sisältää"
+   },
+   "ruleOperator_i_greater_than_or_equal": {
+      "message": "on vähintään"
+   },
+   "ruleOperator_i_is_any": {
+      "message": "on jokin seuraavista"
+   },
+   "ruleOperator_i_less_than_or_equal": {
+      "message": "on enintään"
+   },
+   "ruleOperator_i_not_contains": {
+      "message": "ei sisällä"
+   },
+   "ruleOperator_lt": {
+      "message": "on alle"
+   },
+   "ruleOperator_lte": {
+      "message": "on enintään"
+   },
+   "ruleOperator_neq": {
+      "message": "erisuuri"
+   },
+   "ruleOperator_or": {
+      "message": "tai"
+   },
+   "ruleOperator_regex_match": {
+      "message": "vastaa"
+   },
+   "screenshotGalleryDisclaimer": {
+      "message": "Ruutukaappaukset tallennetaan vain laitteellesi, ja ne tyhjennetään, kun istunto päättyy."
+   },
+   "screenshotGalleryTimeDaysAgo": {
+      "message": "1 päivä sitten"
+   },
+   "screenshotGalleryTimeHoursAgo": {
+      "message": "$1 tunti sitten"
+   },
+   "screenshotGalleryTimeJustNow": {
+      "message": "juuri äsken"
+   },
+   "screenshotGalleryTimeMinutesAgo": {
+      "message": "$1 min sitten"
+   },
+   "selector_load_more": {
+      "message": "Lataa lisää..."
+   },
+   "selector_no_options_available": {
+      "message": "Ei vaihtoehtoja saatavilla"
+   },
+   "selector_no_results_found": {
+      "message": "Ei hakutuloksia"
+   },
+   "selector_select_placeholder": {
+      "message": "-- Valitse --"
+   },
+   "server_container_creation_title": {
+      "message": "Palvelinsäilö"
+   },
+   "server_container_name_label": {
+      "message": "Säilön nimi"
+   },
+   "server_container_tagging_url_label": {
+      "message": "Merkintöjen palvelimen URL-osoite"
+   },
+   "settingsDescription": {
+      "message": "Hallinnoi helposti Meta-pikselisi määritystä ja optimoi se, miten se toimii puolestasi."
+   },
+   "settingsErrorOccurred": {
+      "message": "Tapahtui virhe"
+   },
+   "settingsGeneralDescription": {
+      "message": "Mukauta Metan mainosdataneuvojan tapaa toimia."
+   },
+   "settingsGeneralDescriptionRenameString": {
+      "message": "Mukauta Metan mainosdataneuvojan tapaa toimia."
+   },
+   "settingsOverlayNotificationsDescription": {
+      "message": "Näytä asiayhteyteen sopivia peittokuvailmoituksia sivuilla, joissa on pikseleitäsi"
+   },
+   "settingsOverlayNotificationsTitle": {
+      "message": "Peittokuvailmoitukset"
+   },
+   "settingsTitle": {
+      "message": "Asetukset"
+   },
+   "settingsWaitSpeedFast": {
+      "message": "Nopea"
+   },
+   "settingsWaitSpeedFastDescription": {
+      "message": "Alle 1 sekunti"
+   },
+   "settingsWaitSpeedMedium": {
+      "message": "Keskinopea"
+   },
+   "settingsWaitSpeedMediumDescription": {
+      "message": "2–3 sekuntia"
+   },
+   "settingsWaitSpeedSlow": {
+      "message": "Hidas"
+   },
+   "settingsWaitSpeedSlowDescription": {
+      "message": "Yli 5 sekuntia"
+   },
+   "settingsWaitTimeBetweenActionsTitle": {
+      "message": "Toimintojen välinen odotusaika"
+   },
+   "setupAddingAllEventsLabel": {
+      "message": "Lisätään kaikkia tapahtumia"
+   },
+   "setupAddingPixelEventsCardTitle": {
+      "message": "Lisätään pikselitapahtumia"
+   },
+   "setupComplete": {
+      "message": "Asennus valmis"
+   },
+   "setupDetailsHeader": {
+      "message": "Määritystiedot"
+   },
+   "setupDetailsInfoTooltip": {
+      "message": "Kun automaatio alkaa, seuraavat vaiheet suoritetaan puolestasi."
+   },
+   "setupHowItWorksDescription": {
+      "message": "Meta AI käy läpi sivustosi, tunnistaa keskeiset konversiotapahtumat, kuten ostot, ostoskoriin lisäämiset tai liidit, ja lisää ne automaattisesti pikselitapahtumiksi. Koodausta ei tarvita."
+   },
+   "setupHowItWorksLabel": {
+      "message": "Toimintaperiaate"
+   },
+   "setupPixelEventsAddedHeader": {
+      "message": "Pikselitapahtumat lisätty"
+   },
+   "setupPixelEventsAddedSubtitle": {
+      "message": "Nyt voit ottaa rennosti ja seurata kampanjoidesi tehokkuuden paranemista."
+   },
+   "setupPixelEventsHeader": {
+      "message": "Määritä pikselitapahtumat"
+   },
+   "setupReturnToPreviousPage": {
+      "message": "Palaa edelliselle sivulle"
+   },
+   "setup_failed": {
+      "message": "Määritys epäonnistui"
+   },
+   "setup_requirements": {
+      "message": "Määritysvaatimukset"
+   },
+   "shopifyCrossingHeading": {
+      "message": "Jatka valitsemalla Shopify-kauppasi"
+   },
+   "shopifyLoginManualContinuePrompt": {
+      "message": "Kirjaudu Shopifyhin. En voi syöttää Shopifyn sisäänkirjautumistietojasi puolestasi. Kun olet valmis, klikkaa täällä Jatka."
+   },
+   "shopifyPreflightAdAccountLabel": {
+      "message": "Mainostili"
+   },
+   "shopifyPreflightAlreadyRunning": {
+      "message": "Shopify-määritys on jo käynnissä toisessa ikkunassa. Viimeistele tai peruuta se ennen uuden määrityksen aloittamista."
+   },
+   "shopifyPreflightBusinessLabel": {
+      "message": "Yritys"
+   },
+   "shopifyPreflightCatalogLabel": {
+      "message": "Luettelo"
+   },
+   "shopifyPreflightConfirmHeading": {
+      "message": "Vahvista määrityksesi"
+   },
+   "shopifyPreflightConfirmSubheading": {
+      "message": "Tarkista tämän määrityksen resurssit ja Shopify-kauppa."
+   },
+   "shopifyPreflightContinueNoLaunch": {
+      "message": "Emme voineet jatkaa Shopify-määritystäsi. Sulje tämä paneeli ja aloita uudelleen tapahtumien hallinnasta."
+   },
+   "shopifyPreflightDatasetLabel": {
+      "message": "Tietojoukko"
+   },
+   "shopifyPreflightDatasetUnknown": {
+      "message": "Autamme sinua valitsemaan tämän määrityksen aikana."
+   },
+   "shopifyPreflightDeeplinkUnavailable": {
+      "message": "Shopifyn avaaminen määrityksen jatkamiseksi epäonnistui. Yritä uudelleen."
+   },
+   "shopifyPreflightPartialChoices": {
+      "message": "Emme voineet ladata kaikkia Meta-resurssejasi, joten joitakin vaihtoehtoja ei näytetä. Voit jatkaa, ja määritämme loput määrityksen aikana."
+   },
+   "shopifyPreflightReopen": {
+      "message": "Avaa Shopify uudelleen"
+   },
+   "shopifyPreflightSelectStoreRequired": {
+      "message": "Valitse Shopify-kauppa ennen jatkamista."
+   },
+   "shopifyPreflightStatusConnected": {
+      "message": "Yhdistetty"
+   },
+   "shopifyPreflightStatusCurrent": {
+      "message": "Nykyinen"
+   },
+   "shopifyPreflightStatusInstalled": {
+      "message": "Asennettu"
+   },
+   "shopifyPreflightStoreLabel": {
+      "message": "Shopify-kauppa"
+   },
+   "shopifyPreflightTabClosed": {
+      "message": "Shopify-välilehti suljettiin. Jatka avaamalla se uudelleen. Valintasi säilyvät."
+   },
+   "shopifyPreflightTermsBusinessToolsLinkLabel": {
+      "message": "yritystyökalujen ehdot"
+   },
+   "shopifyPreflightTermsConsentLabel": {
+      "message": "Hyväksyn Metan tuoteluettelon ehdot ja yritystyökalujen käyttöehdot"
+   },
+   "shopifyPreflightTermsProductCatalogLinkLabel": {
+      "message": "tuoteluettelon ehdot"
+   },
+   "shopifyPreflightUnavailable": {
+      "message": "Määritysvalintoja ei voitu ladata. Peruuta tämä määritys ja yritä uudelleen."
+   },
+   "shopifyProductSyncIntroStep1SubA": {
+      "message": "Avaa Shopifyn ylläpitäjän sisäänkirjautumissivu"
+   },
+   "shopifyProductSyncIntroStep1SubB": {
+      "message": "Kirjaudu sisään kauppasi Shopify-hallintaan"
+   },
+   "shopifyProductSyncIntroStep1Title": {
+      "message": "Kirjaudu sisään Shopify-hallintaan"
+   },
+   "shopifyProductSyncIntroStep2SubA": {
+      "message": "Klikkaa **Tuotteet**"
+   },
+   "shopifyProductSyncIntroStep2SubB": {
+      "message": "Klikkaa välilehteä **Kaikki**"
+   },
+   "shopifyProductSyncIntroStep2SubC": {
+      "message": "Valitse kaikki tuotteet"
+   },
+   "shopifyProductSyncIntroStep2Title": {
+      "message": "Tunnista tuotteita"
+   },
+   "shopifyProductSyncIntroStep3SubA": {
+      "message": "Klikkaa **Lisää vaihtoehtoja**"
+   },
+   "shopifyProductSyncIntroStep3SubB": {
+      "message": "Klikkaa **Sisällytä myyntikanaviin**"
+   },
+   "shopifyProductSyncIntroStep3SubC": {
+      "message": "Valitse **Facebook ja Instagram**"
+   },
+   "shopifyProductSyncIntroStep3SubD": {
+      "message": "Klikkaa **Lisää tuotteita**"
+   },
+   "shopifyProductSyncIntroStep3Title": {
+      "message": "Sisällytä tuotteita"
+   },
+   "showAllEvents": {
+      "message": "Näytä kaikki tapahtumat"
+   },
+   "showAllPixels": {
+      "message": "Näytä kaikki pikselit"
+   },
+   "showAllWarnings": {
+      "message": "Näytä kaikki varoitukset"
+   },
+   "showLess": {
+      "message": "Näytä vähemmän"
+   },
+   "showLessEvents": {
+      "message": "Näytä vähemmän tapahtumia"
+   },
+   "showMore": {
+      "message": "Näytä enemmän"
+   },
+   "stepResumeTooltip": {
+      "message": "Varmista, että olet suorittanut yllä olevan toiminnon manuaalisesti ennen kuin jatkat."
+   },
+   "storeReviewPromptDismiss": {
+      "message": "Ohita tarkistuspyyntö"
+   },
+   "storeReviewPromptLink": {
+      "message": "Jätä arvostelu"
+   },
+   "storeReviewPromptText": {
+      "message": "Onko Metan mainosdataneuvoja mielestäsi hyödyllinen?"
+   },
+   "suggestionButtonTextLabel": {
+      "message": "Painikkeen teksti on ”$1”"
+   },
+   "suggestionExampleUrlsLabel": {
+      "message": "Esimerkkejä URL-osoitteista: $1"
+   },
+   "switcherCatalogSingular": {
+      "message": "$1 luettelo"
+   },
+   "switcherCatalogsPlural": {
+      "message": "$1 luetteloa"
+   },
+   "switcherPixelsPlural": {
+      "message": "$1 pikseliä"
+   },
+   "switcherPixelsSingular": {
+      "message": "$1 pikseli"
+   },
+   "testEventsHeader": {
+      "message": "Testitapahtumat"
+   },
+   "topActionsSectionHeader": {
+      "message": "Parhaat toimintosi"
+   },
+   "topActionsSectionSubHeader": {
+      "message": "Perustuu määritykseesi"
+   },
+   "topActionsSectionSubHeaderForBusinessPrefix": {
+      "message": "Perustuu määritykseesi"
+   },
+   "triggerEventDetection": {
+      "message": "Tunnista ehdotetut tapahtumat"
+   },
+   "useMetaEventSetupToolForWeb": {
+      "message": "Käytä Metan tapahtumien määritystyökalua verkossa"
+   },
+   "verificationFailedCancelButton": {
+      "message": "Peruuta automaatio"
+   },
+   "verificationFailedMessage": {
+      "message": "Tämän toiminnon tilaa ei voitu havaita. Jos tämä virhe toistuu, voit peruuttaa automaation ja jatkaa manuaalisella määrityksellä."
+   },
+   "verificationFailedTitle": {
+      "message": "Yritä uudelleen"
+   },
+   "verificationFailedTryAgainButton": {
+      "message": "Yritä uudelleen"
+   },
+   "verificationInProgressMessage": {
+      "message": "Tarkistetaan, onko toiminto suoritettu"
+   },
+   "warningsHeader": {
+      "message": "Varoitukset"
+   },
+   "webEventsProcessedBody": {
+      "message": "$1 tapahtumaa löytyi. Vahvista asetussivulla."
+   },
+   "webEventsProcessedHeader": {
+      "message": "Verkkotapahtumat käsitelty"
+   },
+   "webEventsReviewCta": {
+      "message": "Tarkista tapahtumat"
+   },
+   "web_container_creation_title": {
+      "message": "Verkkosäilö"
+   },
+   "web_container_name_label": {
+      "message": "Säilön nimi"
+   },
+   "what_we_will_create_title": {
+      "message": "Mitä luomme sinulle?"
+   },
+   "wixIntroStep1SubA": {
+      "message": "Avaa Wixin sisäänkirjautumissivu osoitteessa **users.wix.com**"
+   },
+   "wixIntroStep1SubB": {
+      "message": "Kirjaudu sivustosi Wix-tilille"
+   },
+   "wixIntroStep1Title": {
+      "message": "Kirjaudu Wixiin"
+   },
+   "wixIntroStep2SubA": {
+      "message": "Siirry **asetuksiin** ja valitse sitten **Marketing integrations**"
+   },
+   "wixIntroStep2SubB": {
+      "message": "Klikkaa kohdan **Meta Pixel & CAPI** vierestä **Connect**"
+   },
+   "wixIntroStep2SubC": {
+      "message": "Valitse yritysportfoliosi, Facebook-sivusi ja tietojoukkosi ja klikkaa sitten **Done**"
+   },
+   "wixIntroStep2Title": {
+      "message": "Yhdistä Meta-pikseli"
+   },
+   "wixPreflightAlreadyRunning": {
+      "message": "Määritys on jo käynnissä toisessa ikkunassa. Viimeistele tai peruuta se ennen uuden määrityksen aloittamista."
+   },
+   "wixPreflightBusinessLabel": {
+      "message": "Yritys"
+   },
+   "wixPreflightConfirmHeading": {
+      "message": "Vahvista määrityksesi"
+   },
+   "wixPreflightContinueNoLaunch": {
+      "message": "Tämä määritys ei ole enää aktiivinen. Aloita uudelleen."
+   },
+   "wixPreflightDatasetLabel": {
+      "message": "Tietojoukko"
+   },
+   "wixPreflightPartialChoices": {
+      "message": "Emme pystyneet lataamaan kaikkia Meta-resurssejasi, joten joitakin valintoja ei näytetä. Voit jatkaa, ja määritämme loput myöhemmin."
+   },
+   "wixPreflightStartCta": {
+      "message": "Aloita Wix-määritys"
+   },
+   "wixPreflightUnavailable": {
+      "message": "Emme pystyneet lataamaan määritysvalintoja. Peruuta tämä määritys ja yritä uudelleen."
+   },
+   "wooCommerceIntroSetUpForMeButton": {
+      "message": "Määritä puolestani"
+   },
+   "wooCommerceIntroStep1SubA": {
+      "message": "Avaa WordPressin hallintapaneeli"
+   },
+   "wooCommerceIntroStep1SubB": {
+      "message": "Kirjaudu WordPress-tilillesi"
+   },
+   "wooCommerceIntroStep1Title": {
+      "message": "Kirjaudu sisään WordPressiin"
+   },
+   "wooCommerceIntroStep2SubA": {
+      "message": "Siirry vasemmanpuoleiseen paneeliin ja valitse **Liitännäiset** ja sitten **Lisää liitännäisiä**"
+   },
+   "wooCommerceIntroStep2SubB": {
+      "message": "Klikkaa **Lisää liitännäinen**"
+   },
+   "wooCommerceIntroStep2SubC": {
+      "message": "Siirry sivun yläosassa olevaan hakukenttään"
+   },
+   "wooCommerceIntroStep2SubD": {
+      "message": "Hae Meta for WooCommerce -liitännäistä"
+   },
+   "wooCommerceIntroStep2SubE": {
+      "message": "Vieritä Meta for WooCommerce -liitännäisen kohdalle ja klikkaa **Asenna nyt**"
+   },
+   "wooCommerceIntroStep2Title": {
+      "message": "Asenna liitännäinen"
+   },
+   "wooCommerceIntroStep3SubA": {
+      "message": "Kun Meta for WooCommerce on asennettu, klikkaa **Aktivoi**"
+   },
+   "wooCommerceIntroStep3SubB": {
+      "message": "Siirry **Liitännäiset**-sivulle vasemmalla olevasta paneelista"
+   },
+   "wooCommerceIntroStep3SubC": {
+      "message": "Vieritä Meta for WooCommerce -liitännäisen kohdalle ja klikkaa **Määritä**"
+   },
+   "wooCommerceIntroStep3SubD": {
+      "message": "Klikkaa määritysnäkymästä **Aloita**"
+   },
+   "wooCommerceIntroStep3Title": {
+      "message": "Aktivoi liitännäinen"
+   },
+   "wooCommercePreflightAdAccountLabel": {
+      "message": "Mainostili"
+   },
+   "wooCommercePreflightAdminUnreachable": {
+      "message": "Löysimme WordPress-sivustosi, mutta emme voineet avata sen ylläpitäjäsivua. Jos kauppasi käyttää mukautettua sisäänkirjautumissivua, anna sen osoite, esimerkiksi yourstore.com/my-login."
+   },
+   "wooCommercePreflightAlreadyRunning": {
+      "message": "Määritys on jo käynnissä toisessa ikkunassa. Viimeistele tai peruuta se ennen uuden määrityksen aloittamista."
+   },
+   "wooCommercePreflightBusinessLabel": {
+      "message": "Yritys"
+   },
+   "wooCommercePreflightCatalogLabel": {
+      "message": "Luettelo"
+   },
+   "wooCommercePreflightConfirmHeading": {
+      "message": "Vahvista määrityksesi"
+   },
+   "wooCommercePreflightContinueNoLaunch": {
+      "message": "Tämä määritys ei ole enää aktiivinen. Aloita uudelleen."
+   },
+   "wooCommercePreflightDatasetLabel": {
+      "message": "Tietojoukko"
+   },
+   "wooCommercePreflightInvalidStoreUrl": {
+      "message": "URL-osoitteesta ei löytynyt WordPress-sivustoa. Tarkista kaupan URL-osoite ja yritä uudelleen."
+   },
+   "wooCommercePreflightPartialChoices": {
+      "message": "Emme pystyneet lataamaan kaikkia Meta-resurssejasi, joten joitakin valintoja ei näytetä. Voit jatkaa, ja määritämme loput myöhemmin."
+   },
+   "wooCommercePreflightStartCta": {
+      "message": "Aloita WooCommercen määritys"
+   },
+   "wooCommercePreflightUnavailable": {
+      "message": "Emme pystyneet lataamaan määritysvalintoja. Peruuta tämä määritys ja yritä uudelleen."
+   },
+   "wooCommerceUpdateIntroStep2SubA": {
+      "message": "Avaa Lisää liitännäisiä -sivu"
+   },
+   "wooCommerceUpdateIntroStep2SubB": {
+      "message": "Vieritä Meta for WooCommerce -liitännäisen kohdalle"
+   },
+   "wooCommerceUpdateIntroStep2SubC": {
+      "message": "Klikkaa **Päivitä nyt**"
+   },
+   "wooCommerceUpdateIntroStep2Title": {
+      "message": "Päivitä liitännäinen"
+   }
+}

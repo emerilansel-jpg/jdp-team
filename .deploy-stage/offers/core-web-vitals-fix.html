@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Core Web Vitals Speed Fix — White-Label Technical SEO | JDP.team</title>
+  <meta name="description" content="We fix your slow pages ourselves — images, scripts, caching — and prove it with before/after PageSpeed scores.">
+  <link rel="canonical" href="https://jdp.team/offers/core-web-vitals-fix.html">
+  <link rel="icon" href="https://jdp.team/assets/img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: {50:'#eef5ff',100:'#d9e8ff',400:'#4f8ef7',500:'#2f6fe4',600:'#1f56c7',700:'#1a44a3'}, accent: {500:'#10b981',600:'#059669'}, surface: {subtle:'#f8fafc'} } } } };
+  </script>
+  <style>body{font-family:'Inter',system-ui,sans-serif}</style>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/motion.css?v=20260924">
+  <style>header,footer{font-family:'Plus Jakarta Sans',sans-serif}.min-touch{min-width:44px;min-height:44px}</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Core Web Vitals Speed Fix","description":"We do not hand you a speed report — we go into your CMS and fix LCP, CLS and INP until PageSpeed shows green, with before/after proof.","provider":{"@type":"Organization","name":"JDP.team","url":"https://jdp.team"},"areaServed":"Worldwide","url":"https://jdp.team/offers/core-web-vitals-fix.html"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you need admin access?","acceptedAnswer":{"@type":"Answer","text":"Yes — WP admin, Shopify access, or SSH/SFTP depending on the platform. A staging environment is preferred but not required."}},{"@type":"Question","name":"Will the fixes break my site?","acceptedAnswer":{"@type":"Answer","text":"Changes are made incrementally with the baseline recorded, and any must-not-touch plugins are excluded per your list. Staging is preferred for exactly this reason."}},{"@type":"Question","name":"Which metric is most important?","acceptedAnswer":{"@type":"Answer","text":"LCP drives perceived speed and is usually the worst offender. INP is the one most often ignored and most often damaged by third-party tags."}},{"@type":"Question","name":"How long until the score improves?","acceptedAnswer":{"@type":"Answer","text":"Lab data updates immediately after the fix. Field data from real users takes longer to catch up because it is a rolling window."}},{"@type":"Question","name":"Is this a one-time fix?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is a one-time remediation. New plugins and new campaigns can reintroduce problems, which is why the before/after report matters as a baseline."}},{"@type":"Question","name":"What if the score cannot reach green?","acceptedAnswer":{"@type":"Answer","text":"Some platforms have hard limits. In that case you get the delta achieved plus an honest statement of what the platform prevents."}}]}</script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <header class="sticky top-0 z-50 w-full border-b border-slate-200 bg-white/95 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3 group py-1 min-touch select-none" aria-label="JDP.team Home">
+        <div class="relative flex items-center justify-center w-9 h-9 rounded-xl bg-slate-950 text-white shadow-md shadow-slate-950/20 group-hover:scale-105 transition-all overflow-hidden border border-slate-800">
+          <div class="absolute inset-0 bg-gradient-to-tr from-brand-600/40 via-transparent to-cyan-400/30 opacity-70 group-hover:opacity-100 transition-opacity"></div>
+          <svg class="w-5 h-5 relative z-10 text-white" viewBox="0 0 24 24" fill="none">
+            <path d="M5 6H19V8H5V6Z" fill="white" />
+            <path d="M11 8H13V15C13 16.6569 11.6569 18 10 18H7V16H10C10.5523 16 11 15.5523 11 15V8Z" fill="#38bdf8" />
+            <circle cx="17" cy="16.5" r="2.2" fill="#2563eb" />
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-baseline gap-1">
+            <span class="text-xl sm:text-[1.45rem] font-black tracking-[-0.055em] text-slate-950 font-sans leading-none">
+              jdp<span class="text-brand-600 font-black">.team</span>
+            </span>
+          </div>
+          <span class="text-[9px] font-extrabold uppercase tracking-[0.2em] text-slate-400 group-hover:text-brand-600 transition-colors mt-0.5 leading-none">
+            Wholesale Engine
+          </span>
+        </div>
+      </a>
+      <nav id="desktop-nav" class="nav-pill-wrapper hidden md:inline-flex items-center">
+        <div id="nav-pill-indicator"></div>
+        <a href="/" class="nav-pill-link">Home</a>
+        <a href="/services" class="nav-pill-link is-active">Services</a>
+        <a href="/calculator.html" class="nav-pill-link">Calculator</a>
+        <a href="/proof.html" class="nav-pill-link">Proof &amp; Reviews</a>
+        <a href="/contact.html" class="nav-pill-link">Contact</a>
+      </nav>
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="/services" class="px-5 py-2.5 rounded-xl text-xs font-black bg-brand-600 hover:bg-brand-500 text-white btn-motion shadow-md shadow-brand-600/20 flex items-center gap-2 transition hover:scale-105 active:scale-95">
+          <span>🛒 Browse Storefront &amp; Rates</span>
+          <span>→</span>
+        </a>
+      </div>
+      <button id="mobileMenuBtn" aria-label="Toggle Navigation" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden p-2.5 min-touch rounded-xl text-slate-700 hover:text-slate-950 hover:bg-slate-100 border border-slate-200 transition flex items-center justify-center">
+        <svg id="mobileMenuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-b border-slate-200 bg-white/98 backdrop-blur-lg px-4 pt-3 pb-6 space-y-1 text-sm font-medium shadow-xl transition">
+      <a href="/" class="flex items-center min-touch px-3 py-2 rounded-lg font-bold text-brand-600 bg-brand-50/80">Home</a>
+      <a href="/services" class="flex items-center min-touch px-3 py-2 rounded-lg text-slate-700 hover:text-brand-600 hover:bg-slate-50 transition">Services</a>
+      <a href="/calculator.html" class="flex items-center min-touch px-3 py-2 rounded-lg text-slate-700 hover:text-brand-600 hover:bg-slate-50 transition">Calculator</a>
+      <a href="/proof.html" class="flex items-center min-touch px-3 py-2 rounded-lg text-slate-700 hover:text-brand-600 hover:bg-slate-50 transition">Proof &amp; Reviews</a>
+      <a href="/contact.html" class="flex items-center min-touch px-3 py-2 rounded-lg text-slate-700 hover:text-brand-600 hover:bg-slate-50 transition">Contact</a>
+      <div class="pt-3 mt-2 border-t border-slate-100 flex flex-col gap-2">
+        <a href="/services" class="w-full py-3.5 min-touch rounded-xl text-sm font-black bg-brand-600 hover:bg-brand-700 text-white text-center flex items-center justify-center gap-2 shadow-md">
+          <span>🛒 Browse 40+ Services &amp; Rates</span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="max-w-4xl mx-auto px-4 sm:px-6 pt-10 pb-4">
+      <nav class="text-xs text-slate-500 mb-4"><a href="/services" class="hover:text-brand-600">Services</a> <span class="mx-1">/</span> <span class="text-slate-700 font-bold">Core Web Vitals Speed Fix</span></nav>
+
+      <div class="flex flex-wrap items-center gap-2 mb-3">
+        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-brand-50 text-brand-700 border border-brand-100">Technical SEO</span>
+        <span class="text-[10px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">🏷️ 100% White-Label</span>
+        <span class="text-[10px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">🔒 NDA On Request</span>
+        <span class="text-[10px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">🇬🇧 English PM</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-950 mb-4">Core Web Vitals Speed Fix</h1>
+      <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8">We do not hand you a speed report — we go into your CMS and fix LCP, CLS and INP until PageSpeed shows green, with before/after proof.</p>
+
+      
+    <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-8">
+      
+      <div class="rounded-xl border border-slate-200 bg-white px-3 py-3 text-center">
+        <div class="text-lg sm:text-2xl font-black text-slate-950 leading-none mb-1">LCP/CLS/INP</div>
+        <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 leading-tight">All three</div>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white px-3 py-3 text-center">
+        <div class="text-lg sm:text-2xl font-black text-slate-950 leading-none mb-1">Before/after</div>
+        <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 leading-tight">Proof report</div>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white px-3 py-3 text-center">
+        <div class="text-lg sm:text-2xl font-black text-slate-950 leading-none mb-1">Hands-on</div>
+        <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 leading-tight">Not advisory</div>
+      </div>
+    </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+        
+      <h2 class="text-sm font-black uppercase tracking-widest text-slate-400 mb-3">Pricing</h2>
+      <div class="rounded-xl border border-brand-100 bg-brand-50/50 p-4 mb-2 flex items-baseline justify-between gap-3">
+        <span class="text-sm font-bold text-slate-800">per site</span>
+        <span class="text-xl font-black text-slate-950">$498</span>
+      </div>
+      <div class="mb-6"></div>
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a href="https://sales.jetdigitalpro.com/cwv-speed-fix/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-extrabold text-sm transition shadow-md shadow-brand-600/20">Order Core Web Vitals Speed Fix →</a>
+        <a href="/contact.html" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl border border-slate-300 bg-white hover:border-slate-400 text-slate-800 font-extrabold text-sm transition">Ask a question first</a>
+      </div>
+    </section>
+
+    
+  <section class="py-14 sm:py-20 border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">The problem</div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">A speed report changes nothing</h2>
+      <p class="text-base text-slate-600 leading-relaxed mb-8 max-w-3xl">Every hosting dashboard shows a red Core Web Vitals score. Almost none of them tell you which line of code caused it or who is supposed to fix it.</p>
+      <div class="grid sm:grid-cols-2 gap-4">
+        
+        <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+          <div class="flex gap-3">
+            <span class="text-rose-500 font-black shrink-0 leading-none mt-0.5">✕</span>
+            <p class="text-sm text-slate-700 leading-relaxed">Render-blocking scripts that nobody wants to remove because a plugin might break.</p>
+          </div>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+          <div class="flex gap-3">
+            <span class="text-rose-500 font-black shrink-0 leading-none mt-0.5">✕</span>
+            <p class="text-sm text-slate-700 leading-relaxed">Uncompressed hero images served at 4000px on a 390px phone.</p>
+          </div>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+          <div class="flex gap-3">
+            <span class="text-rose-500 font-black shrink-0 leading-none mt-0.5">✕</span>
+            <p class="text-sm text-slate-700 leading-relaxed">Layout shift from fonts and ads loading after first paint.</p>
+          </div>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+          <div class="flex gap-3">
+            <span class="text-rose-500 font-black shrink-0 leading-none mt-0.5">✕</span>
+            <p class="text-sm text-slate-700 leading-relaxed">Third-party tags that were added for tracking and never audited again.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="py-14 sm:py-20 bg-surface-subtle border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">What changes</div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">What you actually get out of it</h2>
+      <div class="grid sm:grid-cols-2 gap-4 mt-8">
+        
+        <div class="flex gap-3 rounded-xl bg-white border border-slate-200 p-4 sm:p-5">
+          <span class="text-brand-600 font-black shrink-0 leading-none mt-0.5">✓</span>
+          <p class="text-sm text-slate-700 leading-relaxed">LCP, CLS and INP inside Google's green thresholds on the pages that matter.</p>
+        </div>
+        <div class="flex gap-3 rounded-xl bg-white border border-slate-200 p-4 sm:p-5">
+          <span class="text-brand-600 font-black shrink-0 leading-none mt-0.5">✓</span>
+          <p class="text-sm text-slate-700 leading-relaxed">A measurable before/after comparison you can show the client.</p>
+        </div>
+        <div class="flex gap-3 rounded-xl bg-white border border-slate-200 p-4 sm:p-5">
+          <span class="text-brand-600 font-black shrink-0 leading-none mt-0.5">✓</span>
+          <p class="text-sm text-slate-700 leading-relaxed">Fewer plugins doing duplicate work, which usually means a cleaner CMS as a side effect.</p>
+        </div>
+        <div class="flex gap-3 rounded-xl bg-white border border-slate-200 p-4 sm:p-5">
+          <span class="text-brand-600 font-black shrink-0 leading-none mt-0.5">✓</span>
+          <p class="text-sm text-slate-700 leading-relaxed">Speed that holds, because the fixes are configuration changes rather than a one-off cache purge.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="py-14 sm:py-20 bg-surface-subtle border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">Scope</div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">What is included, in detail</h2>
+      <div class="mt-8 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white overflow-hidden">
+        
+        <div class="p-5 sm:p-6">
+          <div class="font-extrabold text-slate-950 text-sm sm:text-base mb-1.5">Hands-on LCP / CLS / INP fixes</div>
+          <p class="text-sm text-slate-600 leading-relaxed">The actual code and configuration changes, not a list of recommendations.</p>
+        </div>
+        <div class="p-5 sm:p-6">
+          <div class="font-extrabold text-slate-950 text-sm sm:text-base mb-1.5">Image compression &amp; next-gen formats</div>
+          <p class="text-sm text-slate-600 leading-relaxed">Oversized assets resized, compressed and converted to WebP or AVIF.</p>
+        </div>
+        <div class="p-5 sm:p-6">
+          <div class="font-extrabold text-slate-950 text-sm sm:text-base mb-1.5">Critical CSS &amp; script deferral</div>
+          <p class="text-sm text-slate-600 leading-relaxed">Above-the-fold CSS inlined, non-critical JS deferred so first paint is not blocked.</p>
+        </div>
+        <div class="p-5 sm:p-6">
+          <div class="font-extrabold text-slate-950 text-sm sm:text-base mb-1.5">Caching &amp; CDN configuration</div>
+          <p class="text-sm text-slate-600 leading-relaxed">Cache headers and CDN rules set so repeat visits are fast.</p>
+        </div>
+        <div class="p-5 sm:p-6">
+          <div class="font-extrabold text-slate-950 text-sm sm:text-base mb-1.5">Before/after PageSpeed proof report</div>
+          <p class="text-sm text-slate-600 leading-relaxed">The same measurement methodology before and after, delivered as evidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="py-14 sm:py-20 border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">Process</div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">How it works, step by step</h2>
+      <ol class="mt-8 space-y-0">
+        
+        <li class="flex gap-4 sm:gap-5 pb-8 relative">
+          <span class="absolute left-[15px] sm:left-[19px] top-9 bottom-0 w-px bg-slate-200"></span>
+          <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-brand-600 text-white text-xs sm:text-sm font-black flex items-center justify-center shrink-0 relative z-10">1</span>
+          <div class="pt-0.5">
+            <div class="font-extrabold text-slate-950 mb-1 text-sm sm:text-base">Baseline measurement</div>
+            <p class="text-sm text-slate-600 leading-relaxed">We record field and lab data for the target pages before touching anything, so the improvement is provable.</p>
+          </div>
+        </li>
+        <li class="flex gap-4 sm:gap-5 pb-8 relative">
+          <span class="absolute left-[15px] sm:left-[19px] top-9 bottom-0 w-px bg-slate-200"></span>
+          <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-brand-600 text-white text-xs sm:text-sm font-black flex items-center justify-center shrink-0 relative z-10">2</span>
+          <div class="pt-0.5">
+            <div class="font-extrabold text-slate-950 mb-1 text-sm sm:text-base">Identify the blocking resources</div>
+            <p class="text-sm text-slate-600 leading-relaxed">Render-blocking CSS and JS, unoptimised media, font loading and third-party scripts are traced to specific assets.</p>
+          </div>
+        </li>
+        <li class="flex gap-4 sm:gap-5 pb-8 relative">
+          <span class="absolute left-[15px] sm:left-[19px] top-9 bottom-0 w-px bg-slate-200"></span>
+          <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-brand-600 text-white text-xs sm:text-sm font-black flex items-center justify-center shrink-0 relative z-10">3</span>
+          <div class="pt-0.5">
+            <div class="font-extrabold text-slate-950 mb-1 text-sm sm:text-base">Implement the fixes</div>
+            <p class="text-sm text-slate-600 leading-relaxed">Changes are made directly in the CMS or via SSH/SFTP — image compression, critical CSS, deferral, caching headers, CDN config.</p>
+          </div>
+        </li>
+        <li class="flex gap-4 sm:gap-5 pb-8 relative">
+          
+          <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-brand-600 text-white text-xs sm:text-sm font-black flex items-center justify-center shrink-0 relative z-10">4</span>
+          <div class="pt-0.5">
+            <div class="font-extrabold text-slate-950 mb-1 text-sm sm:text-base">Re-measure and report</div>
+            <p class="text-sm text-slate-600 leading-relaxed">The same pages are measured again and delivered as a before/after report.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+    
+  <section class="py-14 sm:py-20 border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">Comparison</div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">Why this beats the alternatives</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-8">
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+          <div class="text-[11px] font-black uppercase tracking-[0.16em] text-slate-400 mb-4">The usual way</div>
+          <ul class="space-y-3">
+            <li class="flex gap-2.5 text-sm text-slate-600 leading-relaxed"><span class="text-slate-300 font-black shrink-0">—</span><span>Free PageSpeed report: tells you the score, not the cause</span></li><li class="flex gap-2.5 text-sm text-slate-600 leading-relaxed"><span class="text-slate-300 font-black shrink-0">—</span><span>Developer ticket: "make it faster" with no baseline or verification</span></li><li class="flex gap-2.5 text-sm text-slate-600 leading-relaxed"><span class="text-slate-300 font-black shrink-0">—</span><span>Cache plugin alone: improves repeat visits, not first load</span></li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border-2 border-brand-600 bg-brand-50/40 p-5 sm:p-6">
+          <div class="text-[11px] font-black uppercase tracking-[0.16em] text-brand-700 mb-4">With JDP.team</div>
+          <ul class="space-y-3">
+            <li class="flex gap-2.5 text-sm text-slate-800 leading-relaxed"><span class="text-brand-600 font-black shrink-0">✓</span><span>Baseline, fix, re-measure — with the delta documented</span></li><li class="flex gap-2.5 text-sm text-slate-800 leading-relaxed"><span class="text-brand-600 font-black shrink-0">✓</span><span>Work done in your CMS, not handed back as advice</span></li><li class="flex gap-2.5 text-sm text-slate-800 leading-relaxed"><span class="text-brand-600 font-black shrink-0">✓</span><span>All three metrics addressed, not just LCP</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="py-14 sm:py-20 bg-surface-subtle border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">Proof</div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">What clients say</h2>
+      <div class="flex items-center gap-3 mb-8">
+        <span class="text-amber-500 text-lg tracking-tight">★★★★★</span>
+        <span class="text-sm font-bold text-slate-700">4.2 / 5.0 on Trustpilot</span>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-4">
+        
+        <figure class="rounded-xl border border-slate-200 bg-white p-5 flex flex-col">
+          <div class="text-amber-500 text-sm mb-3">★★★★★</div>
+          <blockquote class="text-sm font-bold text-slate-900 leading-snug mb-3 flex-1">"Streamlined My Workflow Completely!"</blockquote>
+          <figcaption class="text-[11px] text-slate-500 leading-tight">
+            <span class="font-bold text-slate-700">Jake L</span><br>Agency Owner, JoliDigital.com
+          </figcaption>
+        </figure>
+        <figure class="rounded-xl border border-slate-200 bg-white p-5 flex flex-col">
+          <div class="text-amber-500 text-sm mb-3">★★★★★</div>
+          <blockquote class="text-sm font-bold text-slate-900 leading-snug mb-3 flex-1">"Reliable VA — Worth Every Penny!"</blockquote>
+          <figcaption class="text-[11px] text-slate-500 leading-tight">
+            <span class="font-bold text-slate-700">Daniele Craig</span><br>Founder, McKayn.com
+          </figcaption>
+        </figure>
+        <figure class="rounded-xl border border-slate-200 bg-white p-5 flex flex-col">
+          <div class="text-amber-500 text-sm mb-3">★★★★★</div>
+          <blockquote class="text-sm font-bold text-slate-900 leading-snug mb-3 flex-1">"Exceptional Content — Full Turnkey Process"</blockquote>
+          <figcaption class="text-[11px] text-slate-500 leading-tight">
+            <span class="font-bold text-slate-700">Michael Hodgdon</span><br>SEO Agency Founder, EliteSEOConsulting.com
+          </figcaption>
+        </figure>
+      </div>
+      
+      <div class="mt-10 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+        <div class="text-[11px] font-black uppercase tracking-[0.16em] text-slate-400 mb-4">Published ranking results</div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+          
+          <div>
+            <div class="text-xl sm:text-2xl font-black text-slate-950 leading-none mb-1">86.95%</div>
+            <div class="text-[11px] text-slate-500 leading-tight">keyword coverage in 7.5 weeks<br><span class="font-bold text-slate-700">PR Agency Client (DR 35)</span></div>
+          </div>
+          <div>
+            <div class="text-xl sm:text-2xl font-black text-slate-950 leading-none mb-1">46.15%</div>
+            <div class="text-[11px] text-slate-500 leading-tight">keywords ranked in 6.5 weeks<br><span class="font-bold text-slate-700">Medical Finance (YMYL)</span></div>
+          </div>
+          <div>
+            <div class="text-xl sm:text-2xl font-black text-slate-950 leading-none mb-1">38.88%</div>
+            <div class="text-[11px] text-slate-500 leading-tight">keywords ranked in 5 weeks<br><span class="font-bold text-slate-700">Home Security (DR 0)</span></div>
+          </div>
+          <div>
+            <div class="text-xl sm:text-2xl font-black text-slate-950 leading-none mb-1">62.11%</div>
+            <div class="text-[11px] text-slate-500 leading-tight">targeted terms in top 100, 12 weeks<br><span class="font-bold text-slate-700">Telecom Operator</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="py-14 sm:py-20 border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">FAQ</div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">Questions clients ask before buying</h2>
+      <div class="mt-8 divide-y divide-slate-200 border-y border-slate-200">
+        
+        <details class="group py-4">
+          <summary class="flex items-start justify-between gap-4 cursor-pointer list-none">
+            <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Do you need admin access?</span>
+            <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 leading-relaxed mt-3 pr-8">Yes — WP admin, Shopify access, or SSH/SFTP depending on the platform. A staging environment is preferred but not required.</p>
+        </details>
+        <details class="group py-4">
+          <summary class="flex items-start justify-between gap-4 cursor-pointer list-none">
+            <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Will the fixes break my site?</span>
+            <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 leading-relaxed mt-3 pr-8">Changes are made incrementally with the baseline recorded, and any must-not-touch plugins are excluded per your list. Staging is preferred for exactly this reason.</p>
+        </details>
+        <details class="group py-4">
+          <summary class="flex items-start justify-between gap-4 cursor-pointer list-none">
+            <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Which metric is most important?</span>
+            <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 leading-relaxed mt-3 pr-8">LCP drives perceived speed and is usually the worst offender. INP is the one most often ignored and most often damaged by third-party tags.</p>
+        </details>
+        <details class="group py-4">
+          <summary class="flex items-start justify-between gap-4 cursor-pointer list-none">
+            <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">How long until the score improves?</span>
+            <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 leading-relaxed mt-3 pr-8">Lab data updates immediately after the fix. Field data from real users takes longer to catch up because it is a rolling window.</p>
+        </details>
+        <details class="group py-4">
+          <summary class="flex items-start justify-between gap-4 cursor-pointer list-none">
+            <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Is this a one-time fix?</span>
+            <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 leading-relaxed mt-3 pr-8">Yes, it is a one-time remediation. New plugins and new campaigns can reintroduce problems, which is why the before/after report matters as a baseline.</p>
+        </details>
+        <details class="group py-4">
+          <summary class="flex items-start justify-between gap-4 cursor-pointer list-none">
+            <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">What if the score cannot reach green?</span>
+            <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 leading-relaxed mt-3 pr-8">Some platforms have hard limits. In that case you get the delta achieved plus an honest statement of what the platform prevents.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+    
+  <section class="py-14 sm:py-20 bg-surface-subtle border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="rounded-2xl border-2 border-slate-950 bg-white p-6 sm:p-8">
+        <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">Our commitment</div>
+        <div class="text-xl sm:text-2xl font-extrabold text-slate-950 mb-3 leading-snug">The guarantee</div>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">Before/after measurement using the same methodology, so the improvement is documented rather than claimed.</p>
+      </div>
+    </div>
+  </section>
+
+    <section class="py-14 sm:py-20 border-t border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">Also included</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">What you get on every order</h2>
+        <ul class="grid sm:grid-cols-2 gap-2.5 mt-8 mb-8">
+          <li class="flex gap-2 text-sm text-slate-700"><span class="text-brand-600 font-bold shrink-0">✓</span><span>Hands-on fixes for LCP / CLS / INP</span></li>
+          <li class="flex gap-2 text-sm text-slate-700"><span class="text-brand-600 font-bold shrink-0">✓</span><span>Image compression &amp; next-gen formats</span></li>
+          <li class="flex gap-2 text-sm text-slate-700"><span class="text-brand-600 font-bold shrink-0">✓</span><span>Critical CSS &amp; script deferral</span></li>
+          <li class="flex gap-2 text-sm text-slate-700"><span class="text-brand-600 font-bold shrink-0">✓</span><span>Caching &amp; CDN configuration</span></li>
+          <li class="flex gap-2 text-sm text-slate-700"><span class="text-brand-600 font-bold shrink-0">✓</span><span>Before/after PageSpeed proof report</span></li>
+        </ul>
+        
+        <div class="rounded-xl border border-slate-200 bg-surface-subtle p-5">
+          <div class="text-[11px] font-black uppercase tracking-[0.16em] text-slate-400 mb-3">What we need from you</div>
+          <ul class="space-y-2">
+            <li class="flex gap-2 text-sm text-slate-700"><span class="text-slate-400 font-bold shrink-0">→</span><span>CMS/hosting access (WP admin, Shopify, or SSH/SFTP)</span></li>
+            <li class="flex gap-2 text-sm text-slate-700"><span class="text-slate-400 font-bold shrink-0">→</span><span>Staging environment preferred</span></li>
+            <li class="flex gap-2 text-sm text-slate-700"><span class="text-slate-400 font-bold shrink-0">→</span><span>List of must-not-touch plugins or scripts</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    
+  <section class="py-12 border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        
+        <div>
+          <div class="text-[11px] font-black uppercase tracking-wider text-slate-900 mb-1">100% White-Label</div>
+          <p class="text-[11px] text-slate-500 leading-relaxed">Your logo, your byline, no JDP credit anywhere.</p>
+        </div>
+        <div>
+          <div class="text-[11px] font-black uppercase tracking-wider text-slate-900 mb-1">Strict NDA</div>
+          <p class="text-[11px] text-slate-500 leading-relaxed">On request, signed before work starts.</p>
+        </div>
+        <div>
+          <div class="text-[11px] font-black uppercase tracking-wider text-slate-900 mb-1">English PM</div>
+          <p class="text-[11px] text-slate-500 leading-relaxed">One point of contact, briefed in English.</p>
+        </div>
+        <div>
+          <div class="text-[11px] font-black uppercase tracking-wider text-slate-900 mb-1">PayPal Checkout</div>
+          <p class="text-[11px] text-slate-500 leading-relaxed">No account needed, cancel any time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="py-14 sm:py-20 bg-surface-subtle border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-[11px] font-black uppercase tracking-[0.18em] text-brand-600 mb-2">Keep going</div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 mb-4">Services that pair with this</h2>
+      <div class="grid sm:grid-cols-3 gap-4 mt-8">
+        
+        <a href="/offers/technical-seo-audit.html" class="group rounded-xl border border-slate-200 bg-white p-5 hover:border-brand-600 transition">
+          <div class="text-[10px] font-black uppercase tracking-wider text-brand-600 mb-2">Technical SEO</div>
+          <div class="font-extrabold text-slate-950 text-sm leading-snug mb-2 group-hover:text-brand-700 transition">Deep Technical GEO/SEO Audit</div>
+          <p class="text-xs text-slate-500 leading-relaxed line-clamp-2">A full crawl of your site for Google rankings and AI-search readiness, with a prioritized, developer-ready fix list — plus a video walkthrough for your client.</p>
+        </a>
+        <a href="/offers/schema-implementation.html" class="group rounded-xl border border-slate-200 bg-white p-5 hover:border-brand-600 transition">
+          <div class="text-[10px] font-black uppercase tracking-wider text-brand-600 mb-2">Technical SEO</div>
+          <div class="font-extrabold text-slate-950 text-sm leading-snug mb-2 group-hover:text-brand-700 transition">Schema Markup Implementation</div>
+          <p class="text-xs text-slate-500 leading-relaxed line-clamp-2">We add and validate structured data on up to 10 pages so Google can show rich results (stars, FAQs, sitelinks).</p>
+        </a>
+        <a href="/offers/broken-link-sweep.html" class="group rounded-xl border border-slate-200 bg-white p-5 hover:border-brand-600 transition">
+          <div class="text-[10px] font-black uppercase tracking-wider text-brand-600 mb-2">Technical SEO</div>
+          <div class="font-extrabold text-slate-950 text-sm leading-snug mb-2 group-hover:text-brand-700 transition">Monthly Broken Link &amp; 404 Redirect Sweep</div>
+          <p class="text-xs text-slate-500 leading-relaxed line-clamp-2">We crawl your site for 404s and broken links, then set up 301 redirects for you — with a client-ready report.</p>
+        </a>
+      </div>
+      <div class="mt-8">
+        <a href="/services" class="inline-flex items-center gap-2 text-sm font-bold text-brand-700 hover:text-brand-600 transition">Browse all 26 services →</a>
+      </div>
+    </div>
+  </section>
+
+    <section class="py-14 sm:py-20 border-t border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="rounded-2xl bg-slate-950 text-white p-6 sm:p-10">
+          <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">Ready when you are.</h2>
+          <p class="text-sm sm:text-base text-slate-400 leading-relaxed mb-6 max-w-2xl">White-label delivery, English PM, NDA on request. We do the work — you take the credit.</p>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="https://sales.jetdigitalpro.com/cwv-speed-fix/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-extrabold text-sm transition">Order Core Web Vitals Speed Fix →</a>
+            <a href="/services" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl border border-slate-700 hover:border-slate-500 text-white font-extrabold text-sm transition">See all services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-surface-subtle py-14 text-slate-600 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div class="space-y-3">
+          <div class="flex items-center gap-2">
+            <div class="flex items-baseline">
+              <span class="text-xl font-black tracking-[-0.065em] text-slate-950">jdp<span class="text-brand-600 font-extrabold">.team</span></span>
+              <span class="inline-block w-1.5 h-1.5 rounded-full bg-accent-500 ml-1"></span>
+            </div>
+            <span class="text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-950 text-white shadow-xs">White-Label</span>
+          </div>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            Your secret remote team — white-label pod by JetDigitalPro.
+          </p>
+          <div class="text-xs text-slate-400 pt-2">
+            Nell VH • Legiit Certified
+          </div>
+        </div>
+        <div>
+          <div class="font-bold text-slate-900 mb-3 text-xs uppercase tracking-wider">Platform</div>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/" class="hover:text-brand-600 transition">Home</a></li>
+            <li><a href="/services" class="hover:text-brand-600 transition">Services</a></li>
+            <li><a href="/calculator.html" class="hover:text-brand-600 transition">Calculator</a></li>
+            <li><a href="/proof.html" class="hover:text-brand-600 transition">Proof</a></li>
+            <li><a href="/contact.html" class="hover:text-brand-600 transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-bold text-slate-900 mb-3 text-xs uppercase tracking-wider">Rates</div>
+          <ul class="space-y-2 text-xs text-slate-500">
+            <li>Junior: from <strong class="text-slate-700">$3.00/hr</strong></li>
+            <li>Senior: from <strong class="text-slate-700">$5.00/hr</strong></li>
+            <li>Video: <strong class="text-slate-700">$5.00/hr</strong></li>
+            <li>SEO Spec: <strong class="text-slate-700">$7.00/hr</strong></li>
+            <li>SEO Content: <strong class="text-slate-700">from $15.00/art</strong></li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-bold text-slate-900 mb-3 text-xs uppercase tracking-wider">Contact</div>
+          <ul class="space-y-2 text-xs">
+            <li><a href="mailto:team@jdp.team" class="text-brand-600 hover:underline">team@jdp.team</a></li>
+            <li><a href="mailto:info@jetdigitalpro.com" class="text-brand-600 hover:underline">info@jetdigitalpro.com</a></li>
+            <li>Trustpilot: <span class="font-semibold text-slate-900">4.2 / 5.0</span></li>
+            <li><a href="https://jetdigitalpro.com" target="_blank" rel="noopener noreferrer" class="hover:text-brand-600">JetDigitalPro.com ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div>
+          &copy; 2026 JDP.team. A JetDigitalPro brand. All rights reserved.
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <span>Strict NDA</span>
+          <span>•</span>
+          <span>100% White-Label Delivery</span>
+        </div>
+        <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-300 text-slate-700 hover:text-slate-950 hover:bg-slate-100 transition text-xs font-semibold min-touch" aria-label="Back to top">
+          <span>↑ Back to top</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var ref = params.get('ref') || params.get('referral_code') || localStorage.getItem('jdp_ref') || '';
+        if (!ref) return;
+        localStorage.setItem('jdp_ref', ref);
+        var affiliateMap = { james: 'jdelacey', will: 'wil123', william: 'williamjdp', joshua: 'xtechnologies', jose: 'joli123', stuart: 'tus123', jim: 'jl123', george: 'g123', jeff: 'jpr', paul: 'pae' };
+        var affId = affiliateMap[ref.toLowerCase()];
+        if (!affId) return;
+        document.querySelectorAll('a[href*="sales.jetdigitalpro.com"]').forEach(function (a) {
+          var href = a.getAttribute('href');
+          if (href.indexOf('aff_id=') === -1) {
+            a.setAttribute('href', href + (href.indexOf('?') === -1 ? '?' : '&') + 'aff_id=' + encodeURIComponent(affId));
+          }
+          var h2 = a.getAttribute('href');
+          if (h2.indexOf('ref=') === -1) {
+            a.setAttribute('href', h2 + (h2.indexOf('?') === -1 ? '?' : '&') + 'ref=' + encodeURIComponent(ref.toLowerCase()));
+          }
+        });
+      } catch (e) {}
+    })();
+  </script>
+  <script>
+    (function () {
+      const btn = document.getElementById('mobileMenuBtn');
+      const menu = document.getElementById('mobileMenu');
+      const icon = document.getElementById('mobileMenuIcon');
+      if (!btn || !menu) return;
+      function close() {
+        if (menu.classList.contains('hidden')) return;
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+        if (icon) icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+      }
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (menu.classList.contains('hidden')) {
+          menu.classList.remove('hidden');
+          btn.setAttribute('aria-expanded', 'true');
+          if (icon) icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+        } else close();
+      });
+      document.addEventListener('click', (e) => { if (!menu.contains(e.target) && !btn.contains(e.target)) close(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    })();
+  </script>
+</body>
+</html>

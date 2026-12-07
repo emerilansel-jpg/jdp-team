@@ -105,8 +105,13 @@ export async function authRoutes(fastify, options) {
 
     const db = getDb();
     const user = db.prepare('SELECT * FROM users WHERE email = ? COLLATE NOCASE').get(email.trim().toLowerCase());
-    if (!user || !user.password_hash) {
+    if (!user) {
       return reply.status(401).send({ error: 'Invalid email or password' });
+    }
+    if (!user.password_hash) {
+      return reply.status(401).send({
+        error: 'No password set for this account yet. Please use the "Send magic link" option below to sign in.'
+      });
     }
 
     const valid = bcrypt.compareSync(password, user.password_hash);

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0,maximum-scale=1.0,user-scalable=no,shrink-to-fit=no">
+<title>Open SEO Stats - Profile</title>
+<meta name="description" content="Settings">
+<Meta name="keywords"  content="Settings">
+<script type="text/javascript" src="jsr/lib/jquery-3.6.4.min.js"></script> 
+<script type="text/javascript" src="jsr/lib/jquery.lightbox_me.js"></script> 
+<script type="text/javascript" src="jsr/lib/bootstrap.bundle.min.js"></script> 
+<script type="text/javascript" src="jsr/public-chrome.js"></script> 
+<script type="text/javascript" src="jsr/config.js"></script> 
+<script type="text/javascript" src="jsr/profile_active.js"></script> 
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+
+<style type="text/css">
+.icon_64{width:4rem;height:5rem;vertical-align:middle;border:0px;}
+.site_icon{font-size:1.25rem;vertical-align: middle!important;}
+.sidebar-link:hover{background:#343b4e}
+.sidebar-nav .active{background:#394052}
+.footer{padding:0rem 0.75rem}
+
+.fs_p12{font-size:0.75rem!important;}
+.fs_p14{font-size:0.875rem!important;}
+.fs_p16{font-size:1rem!important;}
+.fs_p18{font-size:1.125rem!important;}
+.fs_p20{font-size:1.25rem!important;}
+
+.site_auth_form{max-width:640px;width:510px;background: #fff;border:1px solid #ddd;box-shadow: 0 20px 60px rgb(0 0 0 / 10%);border-radius:0.3rem;  margin:50px auto 50px auto
+}
+.site_auth_form_body{padding-left:1.8rem!important;padding-right:1.8rem!important;}
+@media (max-width: 1680px)
+{
+  .site_auth_form{max-width:510px;width:420px;}
+}
+@media (max-width: 992px)
+{
+  .site_auth_form{max-width:420px;width:420px;}
+  .site_auth_form_body{padding-left:1.5rem!important;padding-right:1.5rem!important;}
+}
+@media (max-width: 420px)
+{
+  .site_auth_form{max-width:340px;width:340px;}
+  .site_auth_form_body{padding-left:1.0rem!important;padding-right:1.0rem!important;}
+}
+@media(max-height:800px) {.site_auth_form{margin-top:50px}}
+@media(max-height:1440px){.site_auth_form{margin-top:100px}}
+@media(min-height:1440px){.site_auth_form{margin-top:150px}}
+
+
+/*overrite the bootstrap CSS*/
+:root {--input-padding-x:0.75rem;--input-padding-y:0.75rem;--bs-font-sans-serif: "Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;--bs-font-monospace: SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;--bs-dark-rgb: 41,48,66;}
+.navbar-align {    margin-left: auto;}
+.h1, h1{font-size: 1.65rem;}
+.h4, h4{font-size: 1.03125rem;}
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {color: #495057;font-weight: 500;line-height: 1.2;margin-bottom: 0.5rem;margin-top: 0;}
+.font-weight-bold, b, strong {font-weight: 500;}
+</style>  
+</head>
+
+<body data-theme="default" data-layout="fluid" data-sidebar-position="left" data-sidebar-behavior="sticky">
+<div class="wrapper">
+  <!-- begin: main -->
+  <div class="main">
+    <!-- begin: top navbar -->
+    <header id="header">
+    <nav class="navbar navbar-expand navbar-dark bg-dark navbar-bg">
+      <div class="container my-2">
+      <img src="/image/logo-128.png" class="py-2 icon_64"><div class="mx-4 text-white"><div><span class="fs-4 fw-bold">Open SEO Stats</span> &nbsp;<span id="id_version" class="fs_p14 fw-normal"></span></div><div><span class="fs_p14 fw-normal" id="id_title_desc">Chrome SEO Toolbar(Former name: PageRank Status)</span></div></div>
+      <div class="navbar-collapse collapse" id="id_nav_user">
+      </div>
+      </div>
+    </nav>
+    </header>
+    <!-- end: top navbar -->
+
+    <!-- begin: Main pannel -->
+    <main class="content" style="background:#fff"><div class="container" style="height:100%;padding-top:1rem;background:#fff"><div class="d-flex w-100">
+    
+      
+<div class="card site_auth_form" id="site_vcenter_box"><form class="mb-3" method="post" action="/en/active/">
+  <div class="card-body p-4 site_auth_form_body">
+    <div class="text-center mt-4 mb-5">
+      <h1 class="fs-5 mb-3 font-weight-normal" id="id_setting_title">Your account is confirmed</h1>
+    </div>
+    
+      <div class="alert alert-success"><div class="alert-message site_text" id="id_setting_desc">Thank you for confirming. Now you can login your account.</div></div>
+      <div class="site_text text-center">
+        <a class="btn btn-primary mt-3 px-4" href="/profile.html" title="" id="id_confirm_btn">Confirm</a>
+      </div>
+      </div></form></div>      
+      
+    </div></div></main>
+    <!-- end: Main pannel -->
+
+    <!-- begin: footer -->
+    <!-- end: footer -->
+  </div>
+  <!-- end main -->
+</div>
+<!-- end body wrapper -->
+
+</body>
+</html>

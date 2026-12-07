@@ -1,0 +1,54 @@
+{
+   "action": {
+      "default_icon": "icons/icon19gray.png",
+      "default_popup": "popup/index.html"
+   },
+   "background": {
+      "service_worker": "background.iife.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "content_scripts/tudou.js" ],
+      "matches": [ "http://www.tudou.com/*" ],
+      "run_at": "document_end"
+   }, {
+      "all_frames": true,
+      "css": [ "content_scripts/play.baidu.css" ],
+      "matches": [ "http://play.baidu.com/*" ]
+   }, {
+      "all_frames": true,
+      "js": [ "content_scripts/music.163.js" ],
+      "matches": [ "http://music.163.com/*" ],
+      "run_at": "document_end"
+   }, {
+      "all_frames": true,
+      "js": [ "content_scripts/unblockcn.js" ],
+      "matches": [ "http://unblockcn.com/*", "https://unblockcn.com/*", "http://*.unblockcn.com/*", "https://*.unblockcn.com/*", "http://unblockyouku.cn/*", "http://*.unblockyouku.cn/*", "http://724sky.com/*", "http://*.724sky.com/*", "http://tieba.baidu.com/f?kw=unblockcn*", "http://*.tieba.baidu.com/f?kw=unblockcn*" ],
+      "run_at": "document_end"
+   } ],
+   "content_security_policy": {
+      "action": "default_popup allow-scripts; script-src 'self' https://www.gstatic.com/ https://*.firebaseio.com https://www.googleapis.com"
+   },
+   "default_locale": "en",
+   "description": "__MSG_extensionDescription__",
+   "externally_connectable": {
+      "matches": [ "https://riftvpn.ai/*" ]
+   },
+   "host_permissions": [ "http://*/*", "https://*/*" ],
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDWE+tGiW4Yb80bjudelq8EZi5B7jowqAJfvHhFtn9egUcUvXcQ2Y3ATxWpw+HKReBAYuBJEExONhbZjZFz+GZ4SHkquWVosFCwjHopckJON+O9IT6+215kxMHO2T8LFNPLdtpQAbmM0M44dGoaJXZ/SXPkzqNQw9b9Ux620Nl4HwIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "114.0",
+   "name": "__MSG_extensionName__",
+   "permissions": [ "proxy", "storage", "declarativeNetRequestWithHostAccess", "alarms", "webRequest", "webRequestAuthProvider", "browsingData", "sidePanel" ],
+   "side_panel": {
+      "default_path": "popup/sidepanel.html"
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "6.3.1"
+}

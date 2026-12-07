@@ -1,0 +1,32 @@
+{
+   "author": "Vectera",
+   "background": {
+      "service_worker": "background-script.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "content-script.js" ],
+      "matches": [ "\u003Call_urls>" ]
+   } ],
+   "description": "Add video meeting rooms to your Google Calendar events, record the meetings and try cobrowsing sessions.",
+   "homepage_url": "https://www.vectera.com/",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "icon-128.png",
+      "16": "icon-16.png",
+      "48": "icon-48.png"
+   },
+   "incognito": "split",
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0mvsDR6ZpPvyNDkfDSMz4TAGDY8KDQUp+TdRqU7ElP8nA+HYEykr+ebZW/93gL2pvUFy4/dCZ836MDFsQyX3IS8NyJMiRQEUChEkgPlxp4Clheejq6G3CheCACUcMyWbYGRXGCDVjBSm7e77kbo5xpMCJA7v0L6gFvUO20RPWSH9Brr32DI/HHLb9hidh5uty/CXDnzP67oWI2X1IQg0UZXsTUWszJurwljSgTXH07oMR3GGx4IZGUk4kP8tyt/QWgVL94Tmv65i/22haXX/EFhShgg1zOK1rJ2ATNEoDE6pmpUR7p8heTrKTz3x3ERpwty02GqfSUyQrk/Ab8O4sQIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "88",
+   "name": "Customer Meetings",
+   "permissions": [ "alarms", "declarativeNetRequestWithHostAccess", "desktopCapture", "management", "offscreen", "scripting", "storage", "tabs", "unlimitedStorage", "webNavigation" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "3.1.9",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "icon-16.png", "content-script-cobrowse-override-focus.js", "content-script-cobrowse-revert-focus-override.js" ]
+   } ]
+}

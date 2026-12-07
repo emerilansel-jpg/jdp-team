@@ -1,0 +1,87 @@
+/*
+  Do not use any @import statements in this file. 
+  This file is preloaded as a constructed stylesheet where @import statements do not work.
+*/
+
+.content-panel-frame {
+    border: none;
+    border-radius: 10px;
+    box-shadow: -4px 4px 16px rgba(0, 0, 0, 0.15), -4px 4px 0px rgba(0, 0, 0, 0.1);
+    margin-right: 12px;
+    pointer-events: auto;
+}
+
+.tooltip-shadow-root {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: var(--magical-tooltip-zindex);
+}
+
+.share-transfer-dialog,
+.ai-prompt-placeholder-dialog,
+.placeholder-dialog,
+.variable-label-dialog,
+.delete-all-variables-dialog,
+.guided-transfers-dialog,
+.modified-variables-dialog {
+    border: none;
+    padding: 0;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: var(--magical-max-zindex);
+    background: none transparent;
+}
+
+.ai-prompt-placeholder-frame,
+.placeholder-frame,
+.guided-transfers-frame,
+.modified-variables-frame {
+    margin: 0;
+    box-shadow: none;
+    /* Needed until we support dark color schemes, otherwise the
+       iframe background will turn the whole webpage backdrop white.
+       sc-14549 is on file to add dark color-scheme support. */
+    color-scheme: only light;
+}
+
+.guided-transfers-frame {
+    /* Override auto-height so there is room for the dropdown to appear. */
+    height: 100vh !important;
+}
+
+.guided-transfers-frame,
+.modified-variables-frame {
+    width: 100vw;
+}
+
+.share-transfer-frame,
+.placeholder-frame {
+    width: 400px;
+    max-height: 80vh;
+}
+
+.ai-prompt-placeholder-frame {
+    width: 408px;
+    height: 408px !important;
+}
+
+/** Dropdown onboarding panel */
+#dropdown-variable-help-container {
+    /** Reference point so that #dropdown-variable-help-panel is positioned properly relative to the document origin */
+    position: absolute;
+    left: 10px;
+    top: 0;
+    z-index: 10;
+}
+
+#dropdown-variable-help-panel {
+    margin-left: var(--magical-dropdown-max-width);
+}
+
+.dropdown-variable-help-frame {
+    width: 250px;
+}

@@ -1,0 +1,227 @@
+/**
+ * Header highlighting
+ */
+
+.smin-header-highlight {
+  background: yellow;
+}
+
+/**
+ * Links highlighting
+ */
+
+.smin-link {
+}
+
+.smin-highlight-link-all .smin-link-internal,
+.smin-highlight-link-all .smin-link-external {
+  background: #99FF66 !important;
+  color: #000 !important;
+}
+
+.smin-highlight-link-internal .smin-link-internal {
+  background: #99FF66 !important;
+  color: #000 !important;
+}
+
+.smin-highlight-link-external .smin-link-external {
+  background: #99FF66 !important;
+  color: #000 !important;
+}
+
+/**
+ * Reworkd highlighting - highlight through smin-link-highlighted class
+ */
+
+.smin-link-highlighted {
+  color: #000 !important;
+  background: #99FF66 !important;
+}
+
+
+.smin-link-highlighted.smin-status-valid {
+  background: green !important;
+  color: #fff !important;
+}
+.smin-link-highlighted.smin-status-broken {
+  background: yellow !important;
+  color: #000 !important;
+}
+.smin-link-highlighted.smin-status-nodomain {
+  background: red !important;
+  color: #fff !important;
+}
+.smin-link-highlighted.smin-status-empty {
+  background: gray !important;
+  color: #fff !important;
+}
+.smin-link-highlighted.smin-status-redirect {
+  background: purple !important;
+  color: #fff !important;
+}
+.smin-link-highlighted.smin-status-server {
+  background: #632b2b !important;
+  color: #fff !important;
+}
+
+
+.smin-link-highlighted.smin-highlight-link-active {
+  background: #F58715 !important;
+  color: #000 !important;
+}
+
+/*.smin-highlight-link-internal .smin-highlight-link-active,
+.smin-highlight-link-external .smin-highlight-link-active {
+  background: #F58715 !important;
+  color: #000 !important;
+}
+*/
+.smin-highlight-link-all .smin-link-valid,
+.smin-highlight-link-internal .smin-link-internal.smin-link-valid,
+.smin-highlight-link-external .smin-link-external.smin-link-valid {
+  background: green !important;
+  color: #fff !important;
+}
+.smin-highlight-link-all .smin-link-broken,
+.smin-highlight-link-internal .smin-link-internal.smin-link-broken,
+.smin-highlight-link-external .smin-link-external.smin-link-broken {
+  background: yellow !important;
+  color: #000 !important;
+}
+.smin-highlight-link-all .smin-link-nodomain,
+.smin-highlight-link-internal .smin-link-internal.smin-link-nodomain,
+.smin-highlight-link-external .smin-link-external.smin-link-nodomain {
+  background: red !important;
+  color: #fff !important;
+}
+.smin-highlight-link-all .smin-link-empty,
+.smin-highlight-link-internal .smin-link-internal.smin-link-empty,
+.smin-highlight-link-external .smin-link-external.smin-link-empty {
+  background: gray !important;
+  color: #fff !important;
+}
+.smin-highlight-link-all .smin-link-redirect,
+.smin-highlight-link-internal .smin-link-internal.smin-link-redirect,
+.smin-highlight-link-external .smin-link-external.smin-link-redirect {
+  background: purple !important;
+  color: #fff !important;
+}
+.smin-highlight-link-all .smin-link-server,
+.smin-highlight-link-internal .smin-link-internal.smin-link-server,
+.smin-highlight-link-external .smin-link-external.smin-link-server {
+  background: #632b2b !important;
+  color: #fff !important;
+}
+
+/**
+ * This rule must be under all other highlighting rules
+ * to have priority
+ */
+.smin-highlight-link-all .smin-highlight-link-active,
+.smin-highlight-link-internal .smin-link-internal.smin-highlight-link-active,
+.smin-highlight-link-external .smin-link-external.smin-highlight-link-active {
+  background: #F58715 !important;
+  color: #000 !important;
+}
+
+.smin-link-internal img,
+.smin-link-external img,
+.smin-status-valid img,
+.smin-status-broken img,
+.smin-status-nodomain img,
+.smin-status-empty img,
+.smin-status-redirect img,
+.smin-status-server img {
+  opacity: 0.4;
+}
+
+.smin-blink {
+  animation-name: smin-blink;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes smin-blink {
+  from {opacity: 1.0}
+  to {opacity: 0.1}
+}
+
+.smin-rotate {
+  display: inline-block;
+  animation-name: smin-rotate;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes smin-rotate {
+  from {transform: rotate(0deg);}
+  to {transform: rotate(360deg);}
+}
+
+/**
+ * SERP
+ */
+
+#smin-serp-root {
+  position: fixed !important;
+  left: 0 !important;
+  top: 0 !important;
+  height: 100% !important;
+  width: calc(100% - 400px) !important;
+  border: none !important;
+  background: #fff !important;
+  z-index: 2147483647 !important;
+}
+
+/**
+ * Simulate
+ */
+
+ #smin-simulate-root {
+   position: fixed !important;
+   left: 0 !important;
+   top: 0 !important;
+   height: 100% !important;
+   width: calc(100% - 400px) !important;
+   border: none !important;
+   background: #fff !important;
+   z-index: 2147483647 !important;
+ }
+
+ .smin-simulate-iframe {
+  position: absolute !important;
+  top: 0 !important;
+  height: 100% !important;
+  width: 50%;
+  border: none !important;
+  background: #fff !important;
+  z-index: 2147483646 !important;
+ }
+
+/** 5studios.net added styles */
+
+/** Main Layout **/
+#smin-widget {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: block;
+  z-index: 2147483647; /* max int */
+  background: rgba(0, 0, 0, 0.25);
+}
+
+#smin-widget iframe {
+  position: absolute;
+  display: block;
+  right: 0;
+  border: none;
+  width: 400px;
+  height: 100%;
+  box-shadow: -3px 0 19px rgba(0, 0, 0, 0.19);
+}

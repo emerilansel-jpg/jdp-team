@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>HTML vs DOM</title>
+  <link rel="stylesheet" href="/css/sm-ui.css" />
+  <link rel="stylesheet" href="/css/htmlvsdom.css" />
+</head>
+
+<body>
+  <!-- 4.0.0 (2026-11-02): the tool-page shell of the site's design (mockup /mockups/seominion-ui/htmlvsdom.html). The ids and
+       classes the script builds on (row/col-10/col-90/col-50, cell_head, compare_status, html_cell/dom_cell, source-col,
+       table-th, copy-btn, filter-checkbox, html-code/dom-code/diff-code) are unchanged. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.1" fill="currentColor"/></symbol></svg>
+
+  <header id="header" class="title"><div class="wrap" id="header_inner">
+    <div class="brandline"><a class="brand sm" href="https://keywordseverywhere.com/seominion/" target="_blank"><img src="/img/logo_on.png" alt=""> SEO Minion</a></div>
+    <div class="row">
+      <div class="grow" id="header_left">
+        <h1><span data-i18n="HTMLvsDOM">HTML vs DOM</span> <span id="js_changes_status" class="badge compare_status"></span></h1>
+        <p class="sub"><a id="site-url-link" href="#" target="_blank"><span id="site-url">-</span></a> <span class="dim" data-i18n="HTMLvsDOMSub">the raw HTML Google fetches against the page after JavaScript ran</span></p>
+      </div>
+      <div class="actions" id="header_right">
+        <div class="showhide"><span data-i18n="ShowHide">Show/hide</span>:
+          <label><span class="ketoggle"><input type="checkbox" class="filter-checkbox toggler" checked><i></i></span> <span data-i18n="HTML">HTML</span></label>
+          <label><span class="ketoggle"><input type="checkbox" class="filter-checkbox toggler" checked><i></i></span> <span data-i18n="DOM">DOM</span></label>
+          <label><span class="ketoggle"><input type="checkbox" class="filter-checkbox toggler" checked><i></i></span> <span data-i18n="Difference">Difference</span></label>
+        </div>
+      </div>
+    </div>
+  </div></header>
+
+  <main id="main" class="wrap">
+
+    <section id="seo_primary_tags_section">
+      <h2 class="sect" data-i18n="SEOSummary">SEO summary</h2>
+      <div class="cmp">
+        <div class="row cmp-head">
+          <div class="col col-10"><div class="h" data-i18n="Element">Element</div></div>
+          <div class="col col-90">
+            <div class="row">
+              <div class="col col-50"><div class="h head" data-i18n="RawHTML">Raw HTML</div></div>
+              <div class="col col-50"><div class="h head" data-i18n="RenderedDOM">Rendered DOM</div></div>
+            </div>
+          </div>
+        </div>
+        <div id="seoSummaryWrapper"><div class="loading"><img src="/img/loading.gif" /></div></div>
+        <div class="row" id="titleRow">
+          <div class="col col-10">
+            <div class="cell_head" data-i18n="Title">Title</div>
+            <div id="title_compare_status" class="compare_status"></div>
+          </div>
+          <div class="col col-90" id="titleWrapper">
+            <div class="row">
+              <div class="col col-50 html_col"><div class="cell html_cell"><div class="loading"><img src="/img/loading.gif" /></div></div></div>
+              <div class="col col-50 dom_col"><div class="cell dom_cell"><div class="loading"><img src="/img/loading.gif" /></div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col col-10">
+            <div class="cell_head" data-i18n="Description">Description</div>
+            <div id="description_compare_status" class="compare_status"></div>
+          </div>
+          <div class="col col-90" id="descriptionWrapper">
+            <div class="row">
+              <div class="col col-50 html_col"><div class="cell html_cell"><div class="loading"><img src="/img/loading.gif" /></div></div></div>
+              <div class="col col-50 dom_col"><div class="cell dom_cell"><div class="loading"><img src="/img/loading.gif" /></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="sect"><span data-i18n="Headings">Headings</span> <span id="headings_compare_status" class="compare_status"></span></h2>
+      <div class="cmp" id="headingsWrapper"><div class="loading"><img src="/img/loading.gif" /></div></div>
+      <div class="showAllHeadingsBtnWrapper">
+        <a href="#" class="linkBtn" id="showAllHeadingsBtn" data-i18n="ShowAllHeadings">Show all headings</a>
+        <a href="#" class="linkBtn hidden" id="showFewHeadingsBtn" data-i18n="ShowFewHeadings">Show few headings</a>
+      </div>
+    </section>
+
+    <section id="compare_section">
+      <h2 class="sect" data-i18n="Source">Source</h2>
+      <div class="row panes">
+        <div class="source-col pane">
+          <table>
+            <thead>
+              <tr>
+                <th class="table-th">
+                  <div class="label"><span data-i18n="HTML">HTML</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="HTMLTooltipText"><svg><use href="#i-help"/></svg></span></div>
+                  <button class="btn ghost sm copy-btn" data-i18n="Copy">Copy</button>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="html-code"></tbody>
+            <tfoot><tr><td><div id="html-loader"></div></td></tr></tfoot>
+          </table>
+        </div>
+        <div class="source-col pane">
+          <table>
+            <thead>
+              <tr>
+                <th class="table-th">
+                  <div class="label"><span data-i18n="DOM">DOM</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="DOMTooltipText"><svg><use href="#i-help"/></svg></span></div>
+                  <button class="btn ghost sm copy-btn" data-i18n="Copy">Copy</button>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="dom-code"></tbody>
+            <tfoot><tr><td><div id="dom-loader"></div></td></tr></tfoot>
+          </table>
+        </div>
+        <div class="source-col pane">
+          <table>
+            <thead>
+              <tr>
+                <th class="table-th">
+                  <div class="label"><span data-i18n="Difference">Difference</span> <span class="hi" tabindex="0" aria-label="Help" data-tip-i18n="DifferenceTooltipText"><svg><use href="#i-help"/></svg></span> <span class="m"><span id="current-count">0</span> <span data-i18n="of">of</span> <span id="diff-count-total">0</span></span></div>
+                  <button class="btn ghost sm copy-btn" data-i18n="Copy">Copy</button>
+                  <div class="column-info"><span class="legend del" data-i18n="RedLineRemoved">Red = line removed</span> <span class="legend ins" data-i18n="GreenLineAdded">Green = line added</span></div>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="diff-code"></tbody>
+            <tfoot><tr><td><div id="diff-loader"></div></td></tr></tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+    <div class="foot"><span id="version-foot"></span> &middot; <a href="https://keywordseverywhere.com/seominion/faq" target="_blank" data-i18n="HelpLink">Help</a></div>
+  </main>
+  <div id="scroll_to_top" title="Top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg></div>
+  <div id="tip" role="tooltip"></div>
+  <script type="text/javascript" src="/lib/jquery.min.js"></script>
+  <script type="text/javascript" src="/js/Localize.js"></script>
+  <script type="text/javascript" src="/js/sm-tips.js"></script>
+  <script src="/lib/beautify-html.min.js"></script>
+  <script type="text/javascript" src="/js/Helpers.js"></script>
+  <script src="/js/htmlvsdom.js"></script>
+
+</body>
+
+</html>

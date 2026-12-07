@@ -1,0 +1,1290 @@
+{
+   "about_changelog": {
+      "message": "查看更新日志"
+   },
+   "about_donate": {
+      "message": "请我喝杯咖啡"
+   },
+   "about_eyebrow": {
+      "message": "开发者的话 · 始于 2011 年"
+   },
+   "about_featMarksDesc": {
+      "message": "可选的首字母缩写，显示在每个搜索引擎名称前。"
+   },
+   "about_featMarksTitle": {
+      "message": "双字母标记"
+   },
+   "about_featReplaceDesc": {
+      "message": "搜索前先进行查找/替换与正则转换。"
+   },
+   "about_featReplaceTitle": {
+      "message": "文本替换"
+   },
+   "about_featSidePanelDesc": {
+      "message": "常驻停靠面板，支持“全部搜索”。"
+   },
+   "about_featSidePanelTitle": {
+      "message": "侧边栏"
+   },
+   "about_featSyncDesc": {
+      "message": "使用浏览器原生同步，绝不经过我们的服务器。"
+   },
+   "about_featSyncTitle": {
+      "message": "跨浏览器同步"
+   },
+   "about_footerTagline": {
+      "message": "以长久的耐心打造"
+   },
+   "about_p1": {
+      "message": "您好！十多年来，我一直让这个小小的扩展保持免费并持续更新——靠的多半是夜晚、周末，以及对这门手艺发自内心的热爱。💻"
+   },
+   "about_p2": {
+      "message": "我在 2011 年创建了这个扩展，为的是只用鼠标就能更高效地搜索网页。当时我刚有了孩子，常常一只手抱着宝宝、另一只手窝在沙发上浏览网页，又慢又费劲。我四处寻找能帮上忙的工具却一无所获，于是便自己做了这个扩展。"
+   },
+   "about_p3": {
+      "message": "v3 是一次彻底的从零重写——花的时间比我愿意承认的要长得多。它清理了一大堆旧问题，并终于带来了大家一直期待的功能：嵌套文件夹、多个集合，以及为同步和侧边栏打下的基础。"
+   },
+   "about_p5": {
+      "message": "故事里唯一真正的变化是：从 v3.1 起，我将推出 Pro。它让这个项目终于能付得起自己的咖啡钱——同步和侧边栏所依赖的服务器，以及每次浏览器更新都躲不开的持续维护。免费版将保留它今天的全部功能，您的搜索引擎和数据仍然属于您——绝不会出售任何数据。开启使用数据后，扩展会向 Google Analytics（Google）报告：您所用搜索引擎的域名——仅限主机名，例如 duckduckgo.com，绝不包含您的搜索词、选中的文本、完整网址或该引擎的名称（不过私有或内网主机名本身就可能暴露某个内部服务）；各类操作发生次数的计数——一次搜索、打开设置页面、侧边栏或弹出窗口，或从引擎目录添加搜索引擎（后者还会记录添加的是目录中的哪一个条目）；您浏览器的语言；扩展所运行的浏览器类型（Chrome、Firefox 或 Edge）、扩展版本，以及您所用的方案（免费版或 Pro）；还有一个存储在您设备上的持久随机标识符，连同会话 ID 一起，用于在多次重启和会话之间关联这些事件。其中绝不包含您搜索的内容或您访问的网站——但由于该标识符是持久的，这些数据属于假名化数据，而非匿名数据。另外，即使您不想要或不需要 Pro，也依然可以请我喝杯咖啡——这真的能帮我把项目维持下去。☕️"
+   },
+   "about_title": {
+      "message": "关于本扩展"
+   },
+   "about_v31Title": {
+      "message": "v3.1 将带来什么"
+   },
+   "advanced_eyebrow": {
+      "message": "全局行为"
+   },
+   "advanced_groupNewTab": {
+      "message": "新标签页行为"
+   },
+   "advanced_groupReliability": {
+      "message": "可靠性"
+   },
+   "advanced_groupRightClick": {
+      "message": "右键菜单"
+   },
+   "advanced_proPreviewNote": {
+      "message": "v3.0 中作为预览免费提供——v3.1 起成为 Pro 功能。"
+   },
+   "advanced_sub": {
+      "message": "适用于每个集合中每个搜索引擎的默认设置。"
+   },
+   "background_openOnNewTab": {
+      "message": "在新标签页中打开结果"
+   },
+   "background_options": {
+      "message": "选项"
+   },
+   "background_searchEverywhere": {
+      "message": "全部搜索"
+   },
+   "background_searchStringOn": {
+      "message": "搜索“%s”，使用 "
+   },
+   "background_selectActiveSet": {
+      "message": "选择活动集合"
+   },
+   "catalog_addSelected": {
+      "message": "添加所选"
+   },
+   "catalog_addedMessageMany": {
+      "message": "已向集合添加 %s 个搜索引擎"
+   },
+   "catalog_addedMessageOne": {
+      "message": "已向集合添加 1 个搜索引擎"
+   },
+   "catalog_addedTitle": {
+      "message": "已添加搜索引擎"
+   },
+   "catalog_alreadyAdded": {
+      "message": "已添加"
+   },
+   "catalog_browseButton": {
+      "message": "浏览目录"
+   },
+   "catalog_colName": {
+      "message": "名称"
+   },
+   "catalog_featured": {
+      "message": "精选"
+   },
+   "catalog_filterLanguage": {
+      "message": "语言"
+   },
+   "catalog_filterPlaceholder": {
+      "message": "按名称或 URL 筛选"
+   },
+   "catalog_filterType": {
+      "message": "类型"
+   },
+   "catalog_loadError": {
+      "message": "目录加载失败"
+   },
+   "catalog_loading": {
+      "message": "正在加载目录…"
+   },
+   "catalog_noResults": {
+      "message": "没有符合筛选条件的搜索引擎。"
+   },
+   "catalog_presetCount": {
+      "message": "%s 个搜索引擎"
+   },
+   "catalog_selectedCount": {
+      "message": "已选择 %s 个"
+   },
+   "catalog_title": {
+      "message": "浏览目录"
+   },
+   "common_active": {
+      "message": "活动"
+   },
+   "common_cancel": {
+      "message": "取消"
+   },
+   "common_confirm": {
+      "message": "确认"
+   },
+   "common_delete": {
+      "message": "删除"
+   },
+   "common_enterKey": {
+      "message": "Enter"
+   },
+   "common_name": {
+      "message": "名称"
+   },
+   "common_ok": {
+      "message": "OK"
+   },
+   "common_preview": {
+      "message": "预览"
+   },
+   "common_save": {
+      "message": "保存"
+   },
+   "common_searchEngines": {
+      "message": "搜索引擎"
+   },
+   "common_setIsEmpty": {
+      "message": "集合为空"
+   },
+   "common_unknownError": {
+      "message": "未知错误"
+   },
+   "common_url": {
+      "message": "URL"
+   },
+   "dnd_cancelled": {
+      "message": "已取消拖动 %s。"
+   },
+   "dnd_dropFailed": {
+      "message": "无法移动 %s。"
+   },
+   "dnd_dropped": {
+      "message": "已放下 %s。"
+   },
+   "dnd_droppedInto": {
+      "message": "已将 %s 移入 %s。"
+   },
+   "dnd_instructions": {
+      "message": "要拿起搜索引擎或文件夹，请在其拖动手柄上按空格键或回车键。使用上下方向键选择位置，使用左右方向键调整嵌套层级。再次按空格键或回车键即可放下，按 Esc 键则取消。"
+   },
+   "dnd_overInto": {
+      "message": "将 %s 置于 %s 内。"
+   },
+   "dnd_overRoot": {
+      "message": "将 %s 置于顶层。"
+   },
+   "dnd_pickedUp": {
+      "message": "已拿起 %s。"
+   },
+   "dnd_roleDescription": {
+      "message": "可拖动"
+   },
+   "engineList_dropInside": {
+      "message": "放入内部 →"
+   },
+   "engineList_emptyFolder": {
+      "message": "文件夹为空。请使用 ⋯ 菜单添加搜索引擎。"
+   },
+   "engineList_emptyTopLevel": {
+      "message": "还没有搜索引擎。请使用上方或下方的按钮添加。"
+   },
+   "engineList_maxDepthReached": {
+      "message": "已达到文件夹最大嵌套深度"
+   },
+   "error_boundaryBody": {
+      "message": "页面遇到意外错误。重新加载即可继续——您已保存的设置不会受影响。"
+   },
+   "error_boundaryReload": {
+      "message": "重新加载"
+   },
+   "error_boundaryTitle": {
+      "message": "出了点问题"
+   },
+   "error_genericTitle": {
+      "message": "错误"
+   },
+   "error_retry": {
+      "message": "重试"
+   },
+   "error_validationTitle": {
+      "message": "验证错误"
+   },
+   "extDescription": {
+      "message": "选中文本，点击右键，即可在您选择的搜索引擎中搜索。您可以将引擎归入文件夹、切换集合，或一次性全部搜索。"
+   },
+   "extName": {
+      "message": "Simple = Select + Search"
+   },
+   "group_dragToReorder": {
+      "message": "拖动文件夹以重新排序"
+   },
+   "group_folderActions": {
+      "message": "文件夹操作"
+   },
+   "help_createUrlIntro": {
+      "message": "要创建搜索 URL，请按以下步骤操作："
+   },
+   "help_createUrlOutro": {
+      "message": "现在，当您用它进行搜索时，“%s”会被动态替换为您选中并要搜索的文本。"
+   },
+   "help_createUrlStep1": {
+      "message": "访问您常用的搜索引擎，或您想在其中进行搜索的网站。"
+   },
+   "help_createUrlStep2": {
+      "message": "在搜索框中输入“TESTSEARCH”并开始搜索。"
+   },
+   "help_createUrlStep3": {
+      "message": "搜索结果加载完成后，从浏览器地址栏复制 URL，其中应包含“TESTSEARCH”。"
+   },
+   "help_createUrlStep4": {
+      "message": "将 URL 中的“TESTSEARCH”替换为“%s”。当您使用该搜索引擎时，这个占位符会被替换为您实际的搜索词。"
+   },
+   "help_createUrlStep5": {
+      "message": "将修改后的 URL 粘贴到搜索引擎配置中标有“搜索 URL”的位置。"
+   },
+   "help_createUrlStep6": {
+      "message": "为这个搜索引擎起一个名称，方便您在菜单中识别它。"
+   },
+   "help_createUrlTitle": {
+      "message": "如何创建搜索 URL？"
+   },
+   "help_exampleCopied": {
+      "message": "您复制的"
+   },
+   "help_exampleLabel": {
+      "message": "示例"
+   },
+   "help_exampleSaved": {
+      "message": "您保存的"
+   },
+   "help_eyebrow": {
+      "message": "掌握要领"
+   },
+   "help_howToHeadline": {
+      "message": "找到占位符，把它替换为"
+   },
+   "help_permAlarms": {
+      "message": "定时器"
+   },
+   "help_permClipboard": {
+      "message": "剪贴板（仅 Firefox）"
+   },
+   "help_permContextMenus": {
+      "message": "右键菜单"
+   },
+   "help_permHostPermissions": {
+      "message": "主机权限"
+   },
+   "help_permStorage": {
+      "message": "存储"
+   },
+   "help_permissionsIntro": {
+      "message": "本扩展需要以下权限才能正常工作："
+   },
+   "help_permissionsLearnMore": {
+      "message": "要进一步了解权限，请点击"
+   },
+   "help_permissionsThisLink": {
+      "message": "此链接。"
+   },
+   "help_permissionsTitle": {
+      "message": "了解权限"
+   },
+   "help_sub": {
+      "message": "整个扩展的关键只在一个诀窍：一个带占位符的搜索 URL。只要做成一个，其余的一切便水到渠成。"
+   },
+   "help_title": {
+      "message": "帮助"
+   },
+   "importExport_backupDescription": {
+      "message": "每次导入前，我们都会创建本地备份。"
+   },
+   "importExport_backupSavedAt": {
+      "message": "上次备份"
+   },
+   "importExport_backupTitle": {
+      "message": "备份与恢复"
+   },
+   "importExport_copied": {
+      "message": "已将 JSON 复制到剪贴板"
+   },
+   "importExport_copyFailed": {
+      "message": "无法复制到剪贴板"
+   },
+   "importExport_copyJson": {
+      "message": "复制 JSON"
+   },
+   "importExport_description": {
+      "message": "下载您的配置，或导入 JSON 文件。我们会自动识别旧版和新版格式。"
+   },
+   "importExport_downloadBackup": {
+      "message": "下载备份"
+   },
+   "importExport_downloadJson": {
+      "message": "下载 JSON"
+   },
+   "importExport_exportDescription": {
+      "message": "保存当前 v3 配置的副本。"
+   },
+   "importExport_exportTitle": {
+      "message": "导出配置"
+   },
+   "importExport_eyebrow": {
+      "message": "转移您的数据"
+   },
+   "importExport_fileReadFailed": {
+      "message": "无法读取所选文件。"
+   },
+   "importExport_fileTooLarge": {
+      "message": "该文件过大，不像是设置导出文件（最大 5 MB）。"
+   },
+   "importExport_fixErrors": {
+      "message": "请修正验证错误后重试。"
+   },
+   "importExport_fixInEditor": {
+      "message": "请修正文件中的问题后重试。"
+   },
+   "importExport_formatLegacy": {
+      "message": "旧版（v2.x）格式"
+   },
+   "importExport_formatNew": {
+      "message": "新版 v3 格式"
+   },
+   "importExport_importButton": {
+      "message": "验证并导入"
+   },
+   "importExport_importDescription": {
+      "message": "粘贴或上传 JSON。旧版 v2 导出文件会自动转换。"
+   },
+   "importExport_importFailed": {
+      "message": "导入失败——您当前的设置未被更改。"
+   },
+   "importExport_importSuccess": {
+      "message": "导入完成，您的配置已更新。"
+   },
+   "importExport_importTitle": {
+      "message": "导入配置"
+   },
+   "importExport_invalidJson": {
+      "message": "无法解析 JSON，请检查语法。"
+   },
+   "importExport_noBackup": {
+      "message": "尚未保存备份"
+   },
+   "importExport_problemTitle": {
+      "message": "需要处理"
+   },
+   "importExport_restoreBackup": {
+      "message": "恢复备份"
+   },
+   "importExport_restoreFailed": {
+      "message": "无法恢复备份，快照无效。"
+   },
+   "importExport_restoreSuccess": {
+      "message": "备份已恢复。"
+   },
+   "importExport_successTitle": {
+      "message": "一切正常"
+   },
+   "importExport_textareaPlaceholder": {
+      "message": "在此粘贴配置 JSON"
+   },
+   "importExport_title": {
+      "message": "导入和导出设置"
+   },
+   "importExport_unknownFormat": {
+      "message": "无法识别的格式。应为 v3 集合或旧版 searchEngines 数组。"
+   },
+   "importExport_uploadJson": {
+      "message": "上传 JSON 文件"
+   },
+   "importExport_validationErrors": {
+      "message": "验证错误"
+   },
+   "migration_failedBody": {
+      "message": "您之前的设置仍然安全。请打开扩展的设置页面进行恢复。"
+   },
+   "migration_failedTitle": {
+      "message": "迁移失败"
+   },
+   "migration_successBody": {
+      "message": "您的设置已升级到新格式。"
+   },
+   "migration_successTitle": {
+      "message": "迁移成功"
+   },
+   "migration_successWithWarningsBody": {
+      "message": "您的设置已升级，但部分条目未能迁移。请打开扩展的设置页面，查看被跳过的内容。"
+   },
+   "migration_successWithWarningsTitle": {
+      "message": "迁移完成——部分项目被跳过"
+   },
+   "nav_about": {
+      "message": "关于"
+   },
+   "nav_advancedSettings": {
+      "message": "高级设置"
+   },
+   "nav_colorSchemeDark": {
+      "message": "深色"
+   },
+   "nav_colorSchemeLabel": {
+      "message": "配色方案"
+   },
+   "nav_colorSchemeLight": {
+      "message": "浅色"
+   },
+   "nav_colorSchemeSwitch": {
+      "message": "切换配色方案（当前：%s）"
+   },
+   "nav_colorSchemeSystem": {
+      "message": "跟随系统"
+   },
+   "nav_copyrightLabel": {
+      "message": "版权"
+   },
+   "nav_feedbackLabel": {
+      "message": "反馈"
+   },
+   "nav_help": {
+      "message": "帮助"
+   },
+   "nav_importExportSettings": {
+      "message": "导入和导出设置"
+   },
+   "nav_loadingColorScheme": {
+      "message": "正在加载配色方案切换器"
+   },
+   "nav_migrationRecovery": {
+      "message": "迁移到 v3.0 时遇到问题？"
+   },
+   "nav_proCardBody": {
+      "message": "免费版会保留您的全部数据。"
+   },
+   "nav_proCardTitle": {
+      "message": "Pro 将在 v3.1 中推出。"
+   },
+   "nav_searchEngines": {
+      "message": "搜索引擎"
+   },
+   "nav_searchSettings": {
+      "message": "搜索设置…"
+   },
+   "nav_sectionCore": {
+      "message": "核心"
+   },
+   "nav_sectionData": {
+      "message": "数据与帮助"
+   },
+   "nav_sectionPro": {
+      "message": "Pro"
+   },
+   "nav_sidePanel": {
+      "message": "侧边栏"
+   },
+   "nav_sync": {
+      "message": "同步"
+   },
+   "nav_twitterLabel": {
+      "message": "X"
+   },
+   "nav_websiteLabel": {
+      "message": "扩展官网"
+   },
+   "options_addFolder": {
+      "message": "添加文件夹"
+   },
+   "options_addSearchEngine": {
+      "message": "添加搜索引擎"
+   },
+   "options_advancedOptions": {
+      "message": "高级选项"
+   },
+   "options_advancedTextTransformation": {
+      "message": "🛠 高级文本转换"
+   },
+   "options_captureGroups": {
+      "message": "捕获组"
+   },
+   "options_clearSeparator": {
+      "message": "清除分隔符"
+   },
+   "options_confirmDeleteGroup": {
+      "message": "您确定要删除文件夹“%s”吗？"
+   },
+   "options_confirmDeleteGroupWithChildren": {
+      "message": "您确定要删除文件夹“%s”吗？\n该文件夹中的所有子项也将一并删除。"
+   },
+   "options_confirmDeleteSearchEngine": {
+      "message": "您确定要删除“%s”吗？"
+   },
+   "options_deleteGroup": {
+      "message": "删除文件夹"
+   },
+   "options_deleteGroupTitle": {
+      "message": "删除文件夹"
+   },
+   "options_deleteSearchEngine": {
+      "message": "删除搜索引擎"
+   },
+   "options_deleteSearchEngineTitle": {
+      "message": "删除搜索引擎"
+   },
+   "options_editSearchEngine": {
+      "message": "编辑搜索引擎"
+   },
+   "options_enableSearchEverywhere": {
+      "message": "启用“全部搜索”"
+   },
+   "options_enterName": {
+      "message": "输入名称"
+   },
+   "options_enterRegexPattern": {
+      "message": "输入正则表达式"
+   },
+   "options_enterTextToTest": {
+      "message": "输入要用该正则表达式测试的文本"
+   },
+   "options_example": {
+      "message": "示例"
+   },
+   "options_findAndReplaceText": {
+      "message": "查找并替换文本"
+   },
+   "options_fixRegexSyntaxErrors": {
+      "message": "请修正正则表达式中的语法错误。"
+   },
+   "options_focusNewTab": {
+      "message": "打开时聚焦新标签页"
+   },
+   "options_focusNewTabDesc": {
+      "message": "关闭时，结果会在后台静默打开。"
+   },
+   "options_from": {
+      "message": "来自"
+   },
+   "options_howItOpens": {
+      "message": "打开方式"
+   },
+   "options_incognitoMode": {
+      "message": "无痕模式"
+   },
+   "options_invalidRegex": {
+      "message": "无效的正则表达式"
+   },
+   "options_invalidRegularExpression": {
+      "message": "无效的正则表达式"
+   },
+   "options_keepAlive": {
+      "message": "保持后台服务运行"
+   },
+   "options_keepAliveDesc": {
+      "message": "默认开启。此选项让扩展的后台服务保持唤醒，确保浏览器闲置一段时间后，第一次搜索点一下就能触发。关闭后，第一次点击可能会失效——您需要再点一次——仅能换来少量后台功耗的节省。"
+   },
+   "options_matchText": {
+      "message": "匹配文本"
+   },
+   "options_matchTextDescription": {
+      "message": "要在选中文本中查找的文本或模式。"
+   },
+   "options_matchTextExample": {
+      "message": "示例"
+   },
+   "options_matchTextExampleResult": {
+      "message": "会移除 [DRAFT] 及其后面的空格。"
+   },
+   "options_matchTextRegexOff": {
+      "message": "关闭“使用正则表达式”时，此处为普通字符串。"
+   },
+   "options_matchTextRegexOn": {
+      "message": "开启“使用正则表达式”时，此处为正则表达式。"
+   },
+   "options_nameRequired": {
+      "message": "名称为必填项"
+   },
+   "options_newTabPosition": {
+      "message": "新标签页位置"
+   },
+   "options_openInIncognito": {
+      "message": "在无痕窗口中打开"
+   },
+   "options_openIncognito": {
+      "message": "无痕窗口"
+   },
+   "options_openIncognitoSub": {
+      "message": "在无痕窗口中打开。需要浏览器允许此操作。"
+   },
+   "options_openNewWindow": {
+      "message": "在新窗口中打开结果"
+   },
+   "options_openNewWindowDesc": {
+      "message": "每个结果都会在单独的浏览器窗口而非标签页中打开。此选项优先于上方的新标签页选项。"
+   },
+   "options_openNormal": {
+      "message": "普通窗口"
+   },
+   "options_openNormalSub": {
+      "message": "在当前窗口中打开结果。"
+   },
+   "options_openResultsInNewTab": {
+      "message": "在新标签页中打开结果"
+   },
+   "options_openResultsInNewTabDesc": {
+      "message": "关闭时，搜索结果会替换当前标签页。"
+   },
+   "options_original": {
+      "message": "原文"
+   },
+   "options_pattern": {
+      "message": "模式"
+   },
+   "options_positionEnd": {
+      "message": "标签栏末尾"
+   },
+   "options_positionNext": {
+      "message": "当前标签页之后"
+   },
+   "options_positionStart": {
+      "message": "标签栏开头"
+   },
+   "options_preview": {
+      "message": "预览"
+   },
+   "options_regexNotSupported": {
+      "message": "扩展的正则引擎（RE2）不支持此模式。反向引用（\\1）与环视断言（(?=…)、(?\u003C=…)）不可用——使用此模式时，搜索仍会执行，但不会进行替换。"
+   },
+   "options_regularExpression": {
+      "message": "正则表达式"
+   },
+   "options_renameGroup": {
+      "message": "重命名文件夹"
+   },
+   "options_replaceWith": {
+      "message": "替换为"
+   },
+   "options_replaceWithDescription": {
+      "message": "用于替换匹配内容的文本。"
+   },
+   "options_replaceWithEmpty": {
+      "message": "留空即可完全移除匹配到的文本。"
+   },
+   "options_replaceWithGroups": {
+      "message": "使用正则表达式时，您可以用 $$1、$$2 等引用捕获组。"
+   },
+   "options_replacementText": {
+      "message": "替换文本"
+   },
+   "options_result": {
+      "message": "结果"
+   },
+   "options_searchEverywhereDescription": {
+      "message": "让您可以一次使用当前集合中的所有搜索引擎进行搜索。"
+   },
+   "options_searchEverywhereGroupsDesc": {
+      "message": "同时在每个文件夹的子菜单中添加“全部搜索”项。"
+   },
+   "options_searchEverywhereItem": {
+      "message": "显示“全部搜索”菜单项"
+   },
+   "options_searchEverywhereItemDesc": {
+      "message": "一次在活动集合的每个搜索引擎中搜索选中的文本。包含两个及以上搜索引擎的集合默认开启。"
+   },
+   "options_searchEverywhereTitle": {
+      "message": "全部搜索"
+   },
+   "options_selectNewTab": {
+      "message": "自动聚焦新标签页"
+   },
+   "options_showSearchEverywhereForGroups": {
+      "message": "在所有文件夹中显示“全部搜索”"
+   },
+   "options_showSetSwitcherInContextMenu": {
+      "message": "在右键菜单中显示集合切换器"
+   },
+   "options_tabPositionEnd": {
+      "message": "末尾"
+   },
+   "options_tabPositionNext": {
+      "message": "当前标签页之后"
+   },
+   "options_tabPositionPrevious": {
+      "message": "当前标签页之前"
+   },
+   "options_tabPositionStart": {
+      "message": "开头"
+   },
+   "options_tabSettings": {
+      "message": "标签页设置"
+   },
+   "options_tabSettingsDescription": {
+      "message": "配置搜索结果在浏览器标签页中的打开方式。"
+   },
+   "options_tabSettingsTitle": {
+      "message": "标签页设置"
+   },
+   "options_testText": {
+      "message": "测试文本"
+   },
+   "options_textReplacement": {
+      "message": "文本替换"
+   },
+   "options_textToMatch": {
+      "message": "要匹配的文本"
+   },
+   "options_transformationHelp": {
+      "message": "文本转换帮助"
+   },
+   "options_transformed": {
+      "message": "转换结果"
+   },
+   "options_updateRegex": {
+      "message": "更新正则表达式"
+   },
+   "options_urlDescription": {
+      "message": "使用 %s 作为搜索词的占位符。"
+   },
+   "options_urlPreviewLabel": {
+      "message": "选中文本的去向"
+   },
+   "options_urlRequired": {
+      "message": "URL 为必填项"
+   },
+   "options_urlValidOk": {
+      "message": "URL 没有问题 · 包含 %s 占位符"
+   },
+   "options_urlWarningInvalidFormat": {
+      "message": "我们用示例值替换 %s 后，得到的结果不是有效的 URL。您仍然可以保存，但实际搜索时可能会失败。"
+   },
+   "options_urlWarningMissingPlaceholder": {
+      "message": "此 URL 中没有 %s 占位符，搜索词将无处填入。您仍然可以保存此搜索引擎，但它不会搜索任何内容。"
+   },
+   "options_urlWarningTitle": {
+      "message": "此 URL 可能无法正常工作"
+   },
+   "options_urlWarningUnsafeScheme": {
+      "message": "此 URL 使用的协议不是 http 或 https。为了您的安全，执行搜索时它将被拦截。"
+   },
+   "options_usePlusSign": {
+      "message": "用加号代替空格"
+   },
+   "options_useRegex": {
+      "message": "使用正则表达式"
+   },
+   "options_useRegexDescription": {
+      "message": "启用后，“匹配文本”中可以使用正则表达式，适合进行灵活匹配或提取字符串的部分内容。"
+   },
+   "options_useRegexForReplacement": {
+      "message": "文本替换使用正则表达式"
+   },
+   "options_validateAndTestRegex": {
+      "message": "验证并测试正则表达式"
+   },
+   "options_validateRegex": {
+      "message": "验证正则表达式"
+   },
+   "options_wordSeparator": {
+      "message": "单词分隔符"
+   },
+   "options_wordSeparatorDescription": {
+      "message": "在搜索 URL 中用来代替空格的字符（例如“+”、“-”、“_”）。留空表示不使用。"
+   },
+   "options_wordSeparatorError": {
+      "message": "单词分隔符必须为单个字符。"
+   },
+   "panel_addEngineErrorTitle": {
+      "message": "添加搜索引擎失败"
+   },
+   "panel_addFolderErrorTitle": {
+      "message": "添加文件夹失败"
+   },
+   "panel_cannotAddFolderTitle": {
+      "message": "无法添加文件夹"
+   },
+   "panel_cannotMoveFolderTitle": {
+      "message": "无法移动文件夹"
+   },
+   "panel_discardChanges": {
+      "message": "放弃更改"
+   },
+   "panel_editing": {
+      "message": "编辑中"
+   },
+   "panel_maxDepthReached": {
+      "message": "已达到最大嵌套深度（%s）"
+   },
+   "panel_newFolderName": {
+      "message": "新建文件夹"
+   },
+   "panel_parentNotFound": {
+      "message": "未找到父文件夹"
+   },
+   "panel_retrySave": {
+      "message": "重试保存"
+   },
+   "panel_saveErrorTitle": {
+      "message": "保存错误"
+   },
+   "panel_savedAt": {
+      "message": "已保存于 %s"
+   },
+   "panel_setNotFound": {
+      "message": "未找到集合"
+   },
+   "popup_activeInMenu": {
+      "message": "当前用于右键菜单"
+   },
+   "popup_emptySetDisabled": {
+      "message": "此集合为空——添加一个搜索引擎后即可使用。"
+   },
+   "popup_enginesSuffix": {
+      "message": "个搜索引擎"
+   },
+   "popup_openSettings": {
+      "message": "打开设置"
+   },
+   "popup_openSidepanel": {
+      "message": "打开侧边栏"
+   },
+   "popup_selectActiveSet": {
+      "message": "选择活动集合"
+   },
+   "popup_title": {
+      "message": "Simple Select Search"
+   },
+   "preview_appendedGlobal": {
+      "message": "追加项 · 全局"
+   },
+   "preview_eyebrow": {
+      "message": "菜单将显示的内容"
+   },
+   "preview_folders": {
+      "message": "个文件夹"
+   },
+   "preview_inMenuNow": {
+      "message": "当前菜单中"
+   },
+   "preview_items": {
+      "message": "个项目"
+   },
+   "preview_notRealMenu": {
+      "message": "预览 · 非真实菜单"
+   },
+   "preview_searchEverywhere": {
+      "message": "全部搜索"
+   },
+   "preview_switchSet": {
+      "message": "切换活动集合"
+   },
+   "pro_badgePreview": {
+      "message": "PRO · 预览"
+   },
+   "pro_badgeShort": {
+      "message": "PRO"
+   },
+   "pro_badgeSoon": {
+      "message": "PRO · 即将推出"
+   },
+   "pro_learnMore": {
+      "message": "了解 Pro"
+   },
+   "recovery_bannerDismiss": {
+      "message": "忽略"
+   },
+   "recovery_bannerFailedBody": {
+      "message": "您的原始设置安然无恙。打开恢复页面即可将它们找回。"
+   },
+   "recovery_bannerFailedTitle": {
+      "message": "升级到 v3.0 未能完成"
+   },
+   "recovery_bannerOpen": {
+      "message": "打开恢复页面"
+   },
+   "recovery_bannerWarningsBody": {
+      "message": "您的设置已完成升级，但有少量项目被跳过。打开恢复页面即可查看。"
+   },
+   "recovery_bannerWarningsTitle": {
+      "message": "升级时跳过了部分项目"
+   },
+   "recovery_contact": {
+      "message": "联系支持"
+   },
+   "recovery_description": {
+      "message": "您的原始设置始终会被妥善保存。如果升级到 v3.0 后有内容没有带过来，可以在这里恢复。"
+   },
+   "recovery_downloadQuarantine": {
+      "message": "下载另存的数据"
+   },
+   "recovery_emptyBody": {
+      "message": "没有需要恢复的内容——您的设置要么已顺利完成升级，要么这是一次全新安装。任何原始数据都绝不会被删除。"
+   },
+   "recovery_emptyTitle": {
+      "message": "未找到旧版数据"
+   },
+   "recovery_eyebrow": {
+      "message": "恢复"
+   },
+   "recovery_failedBody": {
+      "message": "无法根据您的旧数据生成 v3.0 设置，因此未做任何更改。下方显示的是您的原始设置——请按照步骤将它们找回。"
+   },
+   "recovery_failedReasonLabel": {
+      "message": "详细信息"
+   },
+   "recovery_failedTitle": {
+      "message": "升级到 v3.0 未能完成"
+   },
+   "recovery_legacyBody": {
+      "message": "这是您原始的 v2 配置，原封不动地保留着。恢复之前请先复制或下载，确保您始终留有备份。"
+   },
+   "recovery_legacyEmpty": {
+      "message": "您的原始设置中没有保存任何搜索引擎。"
+   },
+   "recovery_legacyTitle": {
+      "message": "您的原始设置"
+   },
+   "recovery_openImport": {
+      "message": "打开导入/导出"
+   },
+   "recovery_quarantineBody": {
+      "message": "之前的一份 v3.0 配置看起来无效，因此被另行保存而非删除。您可以下载它以检查或恢复。"
+   },
+   "recovery_quarantineTitle": {
+      "message": "您的一份 v3.0 数据已被另行保存"
+   },
+   "recovery_quotaBody": {
+      "message": "您的原始设置超出了浏览器允许本扩展使用的存储空间。生成 v3.0 设置将超过该限制，因此未做任何更改。请先在下方备份您的原始数据，然后删除一些搜索引擎或文件夹使其降到限制以内，再进行导入。"
+   },
+   "recovery_quotaTitle": {
+      "message": "您的设置过大，无法迁移"
+   },
+   "recovery_startFreshBody": {
+      "message": "实在不行的话，可以先从零添加几个搜索引擎，导出结果，再与上方的原始数据对比，手动重建其余内容。"
+   },
+   "recovery_startFreshTitle": {
+      "message": "从头开始并对比"
+   },
+   "recovery_step1Body": {
+      "message": "使用上方的“复制”或“下载”，将您的原始数据保存到安全的地方。"
+   },
+   "recovery_step1Title": {
+      "message": "1 · 备份您的原始设置"
+   },
+   "recovery_step2Body": {
+      "message": "打开“导入/导出”，粘贴或上传您的原始数据，将其导入 v3.0。"
+   },
+   "recovery_step2Title": {
+      "message": "2 · 尝试导入"
+   },
+   "recovery_step3Body": {
+      "message": "如果导入时报告了问题，校验器会准确列出哪些条目需要修正后才能导入。"
+   },
+   "recovery_step3Title": {
+      "message": "3 · 查看问题所在"
+   },
+   "recovery_step4Body": {
+      "message": "通过联系表单把您的原始设置发给我们，我们会帮您恢复。"
+   },
+   "recovery_step4Title": {
+      "message": "4 · 仍未解决？联系我们"
+   },
+   "recovery_stepsTitle": {
+      "message": "如何恢复"
+   },
+   "recovery_title": {
+      "message": "迁移到 v3.0 时遇到问题？"
+   },
+   "recovery_warningsBody": {
+      "message": "您的设置已完成升级，但以下项目未能迁移过来。请在下方查看——仍需要的内容可以重新添加。"
+   },
+   "recovery_warningsTitle": {
+      "message": "升级时跳过了部分项目"
+   },
+   "row_dragToReorder": {
+      "message": "拖动以重新排序"
+   },
+   "row_engineActions": {
+      "message": "搜索引擎操作"
+   },
+   "row_incognitoTitle": {
+      "message": "在无痕窗口中打开"
+   },
+   "row_regexModeTitle": {
+      "message": "正则模式已启用"
+   },
+   "row_textReplacementTitle": {
+      "message": "文本替换已启用"
+   },
+   "save_error": {
+      "message": "保存失败"
+   },
+   "save_saved": {
+      "message": "已保存"
+   },
+   "save_saving": {
+      "message": "正在保存…"
+   },
+   "save_unsaved": {
+      "message": "未保存"
+   },
+   "searchEngines_eyebrow": {
+      "message": "搜索引擎 · 您的列表"
+   },
+   "searchEngines_hidePreview": {
+      "message": "隐藏预览"
+   },
+   "searchEngines_manyEnginesNudge": {
+      "message": "此集合包含 %s 个搜索引擎。建议将它们拆分到多个集合中——这样右键菜单保持简洁，而且您随时可以在弹出窗口中切换集合。"
+   },
+   "searchEngines_manyEnginesTitle": {
+      "message": "搜索引擎有点多了"
+   },
+   "searchEngines_showPreview": {
+      "message": "显示预览"
+   },
+   "searchEngines_sub": {
+      "message": "构建显示在右键菜单中的搜索目标列表。拖动可调整顺序，文件夹最多可嵌套 5 层。"
+   },
+   "searchEngines_togglePreview": {
+      "message": "切换预览"
+   },
+   "sets_activeSetTooltip": {
+      "message": "这是活动集合——右键菜单中加载的就是它。要切换集合，请使用弹出窗口或右键菜单中的集合切换器。"
+   },
+   "sets_cannotDeleteActiveSet": {
+      "message": "无法删除活动集合"
+   },
+   "sets_cannotDeleteSetTitle": {
+      "message": "无法删除集合"
+   },
+   "sets_clearColor": {
+      "message": "无颜色"
+   },
+   "sets_confirmDeleteSet": {
+      "message": "确定要删除集合“%s”吗？"
+   },
+   "sets_createNewSet": {
+      "message": "新建集合"
+   },
+   "sets_deleteSet": {
+      "message": "删除集合"
+   },
+   "sets_deleteSetTitle": {
+      "message": "删除集合"
+   },
+   "sets_errorCannotDeleteActive": {
+      "message": "无法删除当前的活动集合。请先切换到其他集合。"
+   },
+   "sets_errorCannotDeleteLast": {
+      "message": "无法删除最后一个集合。"
+   },
+   "sets_eyebrow": {
+      "message": "集合"
+   },
+   "sets_inMenu": {
+      "message": "在菜单中"
+   },
+   "sets_newSetNamePlaceholder": {
+      "message": "新集合名称"
+   },
+   "sets_proLimitNote": {
+      "message": "自 v3.1 起，免费版最多可使用 2 个集合——多出的集合会保留，但仅供查看。"
+   },
+   "sets_renameSet": {
+      "message": "重命名集合"
+   },
+   "sets_seePro": {
+      "message": "了解 Pro"
+   },
+   "sets_setColor": {
+      "message": "集合颜色"
+   },
+   "sidepanelPage_eyebrow": {
+      "message": "常驻面板"
+   },
+   "sidepanelPage_footnote": {
+      "message": "引擎和集合在$ENGINES$页面管理——面板会即时同步您的更改。",
+      "placeholders": {
+         "engines": {
+            "content": "$1",
+            "example": "搜索引擎"
+         }
+      }
+   },
+   "sidepanelPage_howItWorks": {
+      "message": "使用方法"
+   },
+   "sidepanelPage_step1Body": {
+      "message": "顶部的下拉菜单可在与弹出窗口相同的集合之间切换。"
+   },
+   "sidepanelPage_step1Title": {
+      "message": "选择集合"
+   },
+   "sidepanelPage_step2Body": {
+      "message": "无需在页面上选中任何内容——面板会搜索您输入的文字。"
+   },
+   "sidepanelPage_step2Title": {
+      "message": "输入搜索词"
+   },
+   "sidepanelPage_step3Body": {
+      "message": "按 Enter（或搜索按钮）会把搜索词发送到集合中的每个引擎——每个引擎都会在单独的标签页中打开。点击列表中的单个引擎则只用它搜索。"
+   },
+   "sidepanelPage_step3Title": {
+      "message": "按 $KEY$ 搜索全部",
+      "placeholders": {
+         "key": {
+            "content": "$1",
+            "example": "Enter"
+         }
+      }
+   },
+   "sidepanelPage_sub": {
+      "message": "一块停靠式搜索面板，始终陪伴在您正在阅读的内容旁。"
+   },
+   "sidepanel_incognitoTitle": {
+      "message": "在无痕窗口中打开"
+   },
+   "sidepanel_previewBanner": {
+      "message": "v3.1 之前可免费试用"
+   },
+   "sidepanel_regexModeTitle": {
+      "message": "正则模式已启用"
+   },
+   "sidepanel_searchAll": {
+      "message": "全部搜索"
+   },
+   "sidepanel_searchHint": {
+      "message": "按 Enter 用所有引擎搜索，或点击下方任一引擎单独搜索。"
+   },
+   "sidepanel_searchPlaceholder": {
+      "message": "搜索…"
+   },
+   "sidepanel_searchWithEngine": {
+      "message": "使用此搜索引擎搜索"
+   },
+   "sidepanel_textReplacementTitle": {
+      "message": "文本替换已启用"
+   },
+   "sync_bannerBody": {
+      "message": "同步功能已可用，当前在此设备上处于关闭状态。开启后，您的设置会同步到登录同一浏览器账号的其他设备。此偏好设置仅保存在本设备上。"
+   },
+   "sync_bannerTitle": {
+      "message": "浏览器同步可用"
+   },
+   "sync_deviceCardBody": {
+      "message": "启用后，保存操作会在短暂延迟后推送到 browser.storage.sync，不会阻塞本地保存。"
+   },
+   "sync_deviceCardTitle": {
+      "message": "同步此设备"
+   },
+   "sync_howBody": {
+      "message": "同步使用浏览器自带的账号同步功能。本地保存优先执行（500 毫秒防抖）。若同步已开启，将在最后一次保存约 5 秒后单独执行一次同步推送，并在此标签页隐藏时立即写入。同步不会阻塞本地保存；如配置超出浏览器存储上限，本次同步可能被跳过。"
+   },
+   "sync_howTitle": {
+      "message": "工作原理"
+   },
+   "sync_intro": {
+      "message": "同步功能会将您设置的压缩镜像存储在 browser.storage.sync 中。本地存储始终是数据的权威来源；同步为尽力而为，且每台设备可单独选择是否启用。"
+   },
+   "sync_lastPush": {
+      "message": "上次推送：$TIME$",
+      "placeholders": {
+         "time": {
+            "content": "$1",
+            "example": "1/15/2026, 3:04:11 PM"
+         }
+      }
+   },
+   "sync_lastPushFailed": {
+      "message": "上次推送失败：$REASON$",
+      "placeholders": {
+         "reason": {
+            "content": "$1",
+            "example": "QUOTA_BYTES_PER_ITEM quota exceeded"
+         }
+      }
+   },
+   "sync_lockCopy": {
+      "message": "您的搜索引擎、文件夹和集合，会同步到您登录的每一个浏览器——借助浏览器自带的账号同步功能。无需服务器，也不牺牲隐私。"
+   },
+   "sync_lockCta": {
+      "message": "了解 Pro"
+   },
+   "sync_lockTitle": {
+      "message": "同步功能将随 Pro 在 v3.1 推出"
+   },
+   "sync_pushButton": {
+      "message": "推送到所有设备"
+   },
+   "sync_pushHint": {
+      "message": "立即用此设备的设置覆盖已同步的副本。"
+   },
+   "sync_sizeLabel": {
+      "message": "大小："
+   },
+   "sync_sizeValue": {
+      "message": "约 $USED$ / 上限 $LIMIT$",
+      "placeholders": {
+         "limit": {
+            "content": "$2",
+            "example": "8.0 KB"
+         },
+         "used": {
+            "content": "$1",
+            "example": "2.3 KB"
+         }
+      }
+   },
+   "sync_statusDisabled": {
+      "message": "已禁用"
+   },
+   "sync_statusEnabled": {
+      "message": "已启用"
+   },
+   "sync_statusFailed": {
+      "message": "上次推送失败"
+   },
+   "sync_statusLabel": {
+      "message": "状态："
+   },
+   "sync_statusPending": {
+      "message": "等待中"
+   },
+   "sync_statusTooLarge": {
+      "message": "数据过大，无法同步"
+   },
+   "sync_title": {
+      "message": "同步"
+   },
+   "sync_toastSkippedBody": {
+      "message": "设置已保存。已跳过同步——配置过大，超出浏览器同步限制。"
+   },
+   "sync_toastSkippedTitle": {
+      "message": "已跳过同步"
+   },
+   "sync_tooLargeHint": {
+      "message": "您的配置超出了同步大小限制。请删除一些搜索引擎或文件夹以恢复同步。"
+   }
+}

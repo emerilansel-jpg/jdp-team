@@ -1,6 +1,35 @@
 export async function onRequest(context) {
   const url = new URL(context.request.url);
 
+  // --- PayPal Webhook Proxy to VPS Portal ---
+  if (url.pathname === '/api/paypal/webhook' || url.pathname === '/api/paypal/webhook/') {
+    const vpsTargetUrl = 'https://portal.jdp.team/api/webhooks/paypal';
+    const req = context.request;
+    const headers = new Headers(req.headers);
+    headers.set('X-Forwarded-Host', 'jdp.team');
+    headers.set('X-Forwarded-Proto', 'https');
+
+    const init = {
+      method: req.method,
+      headers,
+      body: (req.method !== 'GET' && req.method !== 'HEAD') ? await req.arrayBuffer() : null
+    };
+
+    try {
+      const response = await fetch(vpsTargetUrl, init);
+      const body = await response.arrayBuffer();
+      return new Response(body, {
+        status: response.status,
+        headers: response.headers
+      });
+    } catch (err) {
+      return new Response(JSON.stringify({ error: 'Proxy to portal.jdp.team failed: ' + err.message }), {
+        status: 502,
+        headers: { 'Content-Type': 'application/json' }
+      });
+    }
+  }
+
   // --- Dashboard role guards (server-side; never trust the client) ---
   if (url.pathname.startsWith('/dashboard/')) {
     const pathname = url.pathname;

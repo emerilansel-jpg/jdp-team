@@ -28,6 +28,12 @@ services:
       - COOKIE_SECRET=${COOKIE_SECRET:-jdp-team-secret-cookie-key-32-chars-long!}
       - ADMIN_EMAIL=${ADMIN_EMAIL:-admin@jdp.team}
       - ADMIN_PASSWORD=${ADMIN_PASSWORD:-jdp123}
+      - PAYPAL_CLIENT_ID=${PAYPAL_CLIENT_ID:-}
+      - PAYPAL_CLIENT_SECRET=${PAYPAL_CLIENT_SECRET:-}
+      - PAYPAL_ENV=${PAYPAL_ENV:-live}
+      - PAYPAL_ENVIRONMENT=${PAYPAL_ENVIRONMENT:-live}
+      - PAYPAL_WEBHOOK_URL=${PAYPAL_WEBHOOK_URL:-https://jdp.team/api/paypal/webhook}
+      - PAYPAL_WEBHOOK_ID=${PAYPAL_WEBHOOK_ID:-}
     ports:
       # Port 25 for Inbound SMTP Mail Relay (Must be exposed to receive MX mail)
       - "25:25"

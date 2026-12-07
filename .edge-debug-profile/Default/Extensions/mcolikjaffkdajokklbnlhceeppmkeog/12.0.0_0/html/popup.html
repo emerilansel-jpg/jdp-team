@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Keywords Everywhere</title>
+        <meta charset="utf-8">
+        <link href="/img/icon16.png" rel="icon" type="image/png" sizes="16x16"/>
+        <link href="/img/icon32.png" rel="icon" type="image/png" sizes="32x32"/>
+
+        <link rel="stylesheet" type="text/css" href="/css/ke-ui.css">
+        <link rel="stylesheet" type="text/css" href="/css/popup.css">
+    </head>
+    <body>
+        <!-- the tile icons: one line-icon set in the text colour with one red element each (mockup /mockups/extension-ui/popup.html) -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+            <symbol id="i-bulk-keywords" viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h12"/><path stroke="var(--red)" d="M17 6h3M18.5 4.5v3"/></symbol>
+            <symbol id="i-trends" viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8"/><path stroke="var(--red)" d="M16 8h4v4"/></symbol>
+            <symbol id="i-gap" viewBox="0 0 24 24"><circle cx="9" cy="12" r="6"/><circle stroke="var(--red)" cx="15" cy="12" r="6"/></symbol>
+            <symbol id="i-favorites" viewBox="0 0 24 24"><path stroke="var(--red)" d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+            <symbol id="i-analyze-html" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><path stroke="var(--red)" d="M9.5 12l-2 2.5 2 2.5M14.5 12l2 2.5-2 2.5"/></symbol>
+            <symbol id="i-analyze-dom" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><circle stroke="var(--red)" cx="12" cy="12" r="1.2"/><circle stroke="var(--red)" cx="9" cy="17" r="1.2"/><circle stroke="var(--red)" cx="15" cy="17" r="1.2"/><path d="M12 13.2v1.3M9 15.8l3-1.3 3 1.3"/></symbol>
+            <symbol id="i-ranking-domain" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path stroke="var(--red)" d="M3.5 12h17"/><path d="M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/></symbol>
+            <symbol id="i-ranking-url" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M6 6h.01M8.5 6h.01"/><circle stroke="var(--red)" cx="12" cy="13.5" r="2.2"/><path stroke="var(--red)" d="M13.7 15.2l2 2"/></symbol>
+            <symbol id="i-top-pages" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4"/><path stroke="var(--red)" d="M6 3h12v6a6 6 0 0 1-12 0z"/><path d="M6 5H3.5v2A3.5 3.5 0 0 0 7 10.5M18 5h2.5v2A3.5 3.5 0 0 1 17 10.5"/></symbol>
+            <symbol id="i-traffic" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 20v-7M11 20V8"/><path stroke="var(--red)" d="M16 20v-11"/><path d="M21 20v-5"/></symbol>
+            <symbol id="i-backlinks" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.2 1.2"/><path stroke="var(--red)" d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.2-1.2"/></symbol>
+            <symbol id="i-authority" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 9.5C8 19.3 5 15.5 5 11V6z"/><path stroke="var(--red)" d="M9 12l2 2 4-4"/></symbol>
+        </svg>
+
+        <!-- the band (variant B of the bolder popup, approved 2026-11-06): the top row in the website header's dark red,
+             the switch and the country on the off-white ground below it; mockup /mockups/extension-ui/popup-bold.html -->
+        <div class="band">
+            <header class="band-top">
+                <a href="https://keywordseverywhere.com/" class="brand" target="_blank">
+                    <img src="/img/icon128.png" alt=""><span>Keywords Everywhere</span>
+                </a>
+                <nav class="nav">
+                    <a href="#" data-to="/account/usage">Usage</a>
+                    <a href="#" data-to="/account/invoices">Invoices</a>
+                    <a href="https://keywordseverywhere.com/contact.html" target="_blank">Contact</a>
+                    <a href="/html/options.html" target="_blank">Settings</a>
+                </nav>
+            </header>
+            <div class="ctl">
+                <label class="switch">
+                    <input type="checkbox">
+                    <span id="toggle-extension" class="toggle-button" data-state="off"></span>
+                </label>
+                <span class="state" id="toggle-label">Extension on</span>
+                <span class="country"><span class="k">Country</span><select id="country" class="field sm"></select></span>
+            </div>
+        </div>
+
+        <main class="main-content">
+            <div class="maintenance-msg notice err hidden">Keywords Everywhere is currently undergoing maintenance</div>
+
+            <div class="sec"><h2>Keywords</h2></div>
+            <div class="grid" id="feature-grid">
+                <a href="https://keywordseverywhere.com/tools/search-volume-checker/" target="_blank" class="tile feature-direct-bulk-keywords"><i><svg><use href="#i-bulk-keywords"/></svg></i><span>Bulk Keywords Data</span></a>
+                <a href="https://keywordseverywhere.com/ke/3/trends.php" data-page="trends" target="_blank" class="tile trends"><i><svg><use href="#i-trends"/></svg></i><span>Bulk Trends Data</span></a>
+                <a href="https://keywordseverywhere.com/tools/keyword-gap-analysis/" target="_blank" class="tile feature-gap-direct"><i><svg><use href="#i-gap"/></svg></i><span>Keyword Gap Analysis</span></a>
+                <a href="https://keywordseverywhere.com/account/keywords" data-to="/account/keywords" target="_blank" class="tile favorite"><i><svg><use href="#i-favorites"/></svg></i><span>My Favorite Keywords</span></a>
+            </div>
+
+            <div class="sec"><h2>This page</h2><span class="sub" id="page-domain"></span></div>
+            <div class="grid">
+                <a href="https://keywordseverywhere.com/ke/3/analyze.php" target="_blank" class="tile analyze"><i><svg><use href="#i-analyze-html"/></svg></i><span>Analyze Page HTML Content</span></a>
+                <a href="https://keywordseverywhere.com/ke/3/analyze.php" target="_blank" class="tile analyze-dom"><i><svg><use href="#i-analyze-dom"/></svg></i><span>Analyze Page DOM Content</span></a>
+                <a href="https://keywordseverywhere.com/tools/organic-ranking-checker/" target="_blank" class="tile feature-organic-domain hidden"><i><svg><use href="#i-ranking-domain"/></svg></i><span>Organic Ranking Keywords: Domain</span></a>
+                <a href="https://keywordseverywhere.com/tools/organic-ranking-checker/" target="_blank" class="tile feature-organic-url hidden"><i><svg><use href="#i-ranking-url"/></svg></i><span>Organic Ranking Keywords: URL</span></a>
+                <a href="https://keywordseverywhere.com/tools/top-pages-finder/" target="_blank" class="tile feature-toppages-direct"><i><svg><use href="#i-top-pages"/></svg></i><span>Get Top Ranking Pages</span></a>
+                <a href="https://keywordseverywhere.com/tools/website-traffic-checker/" target="_blank" class="tile feature-bulk-traffic-direct"><i><svg><use href="#i-traffic"/></svg></i><span>Bulk Traffic Metrics</span></a>
+                <a href="https://keywordseverywhere.com/tools/backlinks-checker/" target="_blank" class="tile feature-backlinks-direct"><i><svg><use href="#i-backlinks"/></svg></i><span>Backlinks Checker</span></a>
+                <a href="https://keywordseverywhere.com/tools/domain-authority-checker/" target="_blank" class="tile feature-authority-direct"><i><svg><use href="#i-authority"/></svg></i><span>Domain Authority</span></a>
+            </div>
+            <div class="alltools"><a href="https://keywordseverywhere.com/tools/" target="_blank">All free tools</a></div>
+
+            <div id="disabledWarning" class="notice hidden">Please enable the extension to use these features.</div>
+
+            <!-- the account block (12.0.0): signed-out and signed-in states -->
+            <div id="account" class="account">
+                <div class="account-state hidden" data-state="loading">
+                    <div class="small muted">Checking your sign-in&hellip;</div>
+                </div>
+
+                <div class="account-state hidden" data-state="signed-out">
+                    <div id="signin-notice" class="notice err hidden"></div>
+                    <div class="signin-card">
+                        <div class="signin-text"><h2>Sign in to use the paid features</h2></div>
+                        <button type="button" id="btn-signin" class="btn">Sign in</button>
+                    </div>
+                    <div class="acct-foot c"><span>The free features work without signing in.</span></div>
+                </div>
+
+                <div class="account-state hidden" data-state="signed-in">
+                    <!-- three figures: credits (only while the answer carries a balance), plan, active until (only with a date) -->
+                    <div class="stats">
+                        <div class="stat credits-row"><span class="k">Credits</span><span class="n" id="acct-credits"></span><a href="#" id="acct-credits-link" class="sub" data-to="/ctl/credits">Purchase additional credits</a></div>
+                        <div class="stat"><span class="k">Plan</span><span class="n plan"><img id="acct-plan-img" src="" alt=""><span id="acct-plan"></span></span><a href="#" id="acct-plan-link" class="sub"></a></div>
+                        <div class="stat hidden" id="acct-until-stat"><span class="k">Active until</span><span class="n" id="acct-until"></span><a href="#" class="sub" data-to="/account/usage">See your usage</a></div>
+                    </div>
+                    <div id="acct-notice" class="notice hidden"></div>
+                    <!-- server-side notices (update nag, expiring credits): /ke/kepopup.php?mode=notices in a signed frame, themed -->
+                    <div id="iframe-root"></div>
+                    <div class="acct-foot"><span id="acct-email"></span><a href="#" id="btn-signout">Sign out</a></div>
+                </div>
+            </div>
+        </main>
+
+        <script type="text/javascript" src="/lib/jquery-3.7.1.min.js"></script>
+        <script type="text/javascript" src="/js/popup.js"></script>
+    </body>
+</html>

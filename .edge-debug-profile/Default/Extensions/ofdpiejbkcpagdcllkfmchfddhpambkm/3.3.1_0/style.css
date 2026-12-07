@@ -1,0 +1,1187 @@
+/*.tweetai-ext {*/
+    /*! tailwindcss v3.3.2 | MIT License | https://tailwindcss.com*/
+    /*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+    .tweetai-ext *,
+.tweetai-ext ::before,
+.tweetai-ext ::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+    .tweetai-ext ::before,
+.tweetai-ext ::after {
+  --tw-content: '';
+}
+    /*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+*/
+    .tweetai-ext html {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+}
+    /*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+    .tweetai-ext body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+    /*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+    .tweetai-ext hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+    /*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+    .tweetai-ext abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+    /*
+Remove the default font size and weight for headings.
+*/
+    .tweetai-ext h1,
+.tweetai-ext h2,
+.tweetai-ext h3,
+.tweetai-ext h4,
+.tweetai-ext h5,
+.tweetai-ext h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+    /*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+    .tweetai-ext a {
+  color: inherit;
+  text-decoration: inherit;
+}
+    /*
+Add the correct font weight in Edge and Safari.
+*/
+    .tweetai-ext b,
+.tweetai-ext strong {
+  font-weight: bolder;
+}
+    /*
+1. Use the user's configured `mono` font family by default.
+2. Correct the odd `em` font sizing in all browsers.
+*/
+    .tweetai-ext code,
+.tweetai-ext kbd,
+.tweetai-ext samp,
+.tweetai-ext pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+    /*
+Add the correct font size in all browsers.
+*/
+    .tweetai-ext small {
+  font-size: 80%;
+}
+    /*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+    .tweetai-ext sub,
+.tweetai-ext sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+    .tweetai-ext sub {
+  bottom: -0.25em;
+}
+    .tweetai-ext sup {
+  top: -0.5em;
+}
+    /*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+    .tweetai-ext table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+    /*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+    .tweetai-ext button,
+.tweetai-ext input,
+.tweetai-ext optgroup,
+.tweetai-ext select,
+.tweetai-ext textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+    /*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+    .tweetai-ext button,
+.tweetai-ext select {
+  text-transform: none;
+}
+    /*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+    .tweetai-ext button,
+.tweetai-ext [type='button'],
+.tweetai-ext [type='reset'],
+.tweetai-ext [type='submit'] {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+    /*
+Use the modern Firefox focus style for all focusable elements.
+*/
+    .tweetai-ext :-moz-focusring {
+  outline: auto;
+}
+    /*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+    .tweetai-ext :-moz-ui-invalid {
+  box-shadow: none;
+}
+    /*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+    .tweetai-ext progress {
+  vertical-align: baseline;
+}
+    /*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+    .tweetai-ext ::-webkit-inner-spin-button,
+.tweetai-ext ::-webkit-outer-spin-button {
+  height: auto;
+}
+    /*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+    .tweetai-ext [type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+    /*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+    .tweetai-ext ::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+    /*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+    .tweetai-ext ::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+    /*
+Add the correct display in Chrome and Safari.
+*/
+    .tweetai-ext summary {
+  display: list-item;
+}
+    /*
+Removes the default spacing and border for appropriate elements.
+*/
+    .tweetai-ext blockquote,
+.tweetai-ext dl,
+.tweetai-ext dd,
+.tweetai-ext h1,
+.tweetai-ext h2,
+.tweetai-ext h3,
+.tweetai-ext h4,
+.tweetai-ext h5,
+.tweetai-ext h6,
+.tweetai-ext hr,
+.tweetai-ext figure,
+.tweetai-ext p,
+.tweetai-ext pre {
+  margin: 0;
+}
+    .tweetai-ext fieldset {
+  margin: 0;
+  padding: 0;
+}
+    .tweetai-ext legend {
+  padding: 0;
+}
+    .tweetai-ext ol,
+.tweetai-ext ul,
+.tweetai-ext menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+    /*
+Prevent resizing textareas horizontally by default.
+*/
+    .tweetai-ext textarea {
+  resize: vertical;
+}
+    /*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+    .tweetai-ext input::-moz-placeholder, .tweetai-ext textarea::-moz-placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+    .tweetai-ext input::placeholder,
+.tweetai-ext textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+    /*
+Set the default cursor for buttons.
+*/
+    .tweetai-ext button,
+.tweetai-ext [role="button"] {
+  cursor: pointer;
+}
+    /*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+    .tweetai-ext :disabled {
+  cursor: default;
+}
+    /*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+    .tweetai-ext img,
+.tweetai-ext svg,
+.tweetai-ext video,
+.tweetai-ext canvas,
+.tweetai-ext audio,
+.tweetai-ext iframe,
+.tweetai-ext embed,
+.tweetai-ext object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+    /*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+    .tweetai-ext img,
+.tweetai-ext video {
+  max-width: 100%;
+  height: auto;
+}
+    /* Make elements with the HTML hidden attribute stay hidden by default */
+    .tweetai-ext [hidden] {
+  display: none;
+}
+    .tweetai-ext [type='text'],.tweetai-ext [type='email'],.tweetai-ext [type='url'],.tweetai-ext [type='password'],.tweetai-ext [type='number'],.tweetai-ext [type='date'],.tweetai-ext [type='datetime-local'],.tweetai-ext [type='month'],.tweetai-ext [type='search'],.tweetai-ext [type='tel'],.tweetai-ext [type='time'],.tweetai-ext [type='week'],.tweetai-ext [multiple],.tweetai-ext textarea,.tweetai-ext select {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  background-color: #fff;
+  border-color: #6b7280;
+  border-width: 1px;
+  border-radius: 0px;
+  padding-top: 0.5rem;
+  padding-right: 0.75rem;
+  padding-bottom: 0.5rem;
+  padding-left: 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  --tw-shadow: 0 0 #0000;
+}
+    .tweetai-ext [type='text']:focus, .tweetai-ext [type='email']:focus, .tweetai-ext [type='url']:focus, .tweetai-ext [type='password']:focus, .tweetai-ext [type='number']:focus, .tweetai-ext [type='date']:focus, .tweetai-ext [type='datetime-local']:focus, .tweetai-ext [type='month']:focus, .tweetai-ext [type='search']:focus, .tweetai-ext [type='tel']:focus, .tweetai-ext [type='time']:focus, .tweetai-ext [type='week']:focus, .tweetai-ext [multiple]:focus, .tweetai-ext textarea:focus, .tweetai-ext select:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  --tw-ring-inset: var(--tw-empty,/*!*/ /*!*/);
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: #2563eb;
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  border-color: #2563eb;
+}
+    .tweetai-ext input::-moz-placeholder, .tweetai-ext textarea::-moz-placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
+    .tweetai-ext input::placeholder,.tweetai-ext textarea::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
+    .tweetai-ext ::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+    .tweetai-ext ::-webkit-date-and-time-value {
+  min-height: 1.5em;
+}
+    .tweetai-ext ::-webkit-datetime-edit,.tweetai-ext ::-webkit-datetime-edit-year-field,.tweetai-ext ::-webkit-datetime-edit-month-field,.tweetai-ext ::-webkit-datetime-edit-day-field,.tweetai-ext ::-webkit-datetime-edit-hour-field,.tweetai-ext ::-webkit-datetime-edit-minute-field,.tweetai-ext ::-webkit-datetime-edit-second-field,.tweetai-ext ::-webkit-datetime-edit-millisecond-field,.tweetai-ext ::-webkit-datetime-edit-meridiem-field {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+    .tweetai-ext select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.5rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  padding-right: 2.5rem;
+  -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+}
+    .tweetai-ext [multiple] {
+  background-image: initial;
+  background-position: initial;
+  background-repeat: unset;
+  background-size: initial;
+  padding-right: 0.75rem;
+  -webkit-print-color-adjust: unset;
+          print-color-adjust: unset;
+}
+    .tweetai-ext [type='checkbox'],.tweetai-ext [type='radio'] {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  padding: 0;
+  -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+  display: inline-block;
+  vertical-align: middle;
+  background-origin: border-box;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  flex-shrink: 0;
+  height: 1rem;
+  width: 1rem;
+  color: #2563eb;
+  background-color: #fff;
+  border-color: #6b7280;
+  border-width: 1px;
+  --tw-shadow: 0 0 #0000;
+}
+    .tweetai-ext [type='checkbox'] {
+  border-radius: 0px;
+}
+    .tweetai-ext [type='radio'] {
+  border-radius: 100%;
+}
+    .tweetai-ext [type='checkbox']:focus,.tweetai-ext [type='radio']:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  --tw-ring-inset: var(--tw-empty,/*!*/ /*!*/);
+  --tw-ring-offset-width: 2px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: #2563eb;
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+    .tweetai-ext [type='checkbox']:checked,.tweetai-ext [type='radio']:checked {
+  border-color: transparent;
+  background-color: currentColor;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+    .tweetai-ext [type='checkbox']:checked {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+}
+    .tweetai-ext [type='radio']:checked {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");
+}
+    .tweetai-ext [type='checkbox']:checked:hover,.tweetai-ext [type='checkbox']:checked:focus,.tweetai-ext [type='radio']:checked:hover,.tweetai-ext [type='radio']:checked:focus {
+  border-color: transparent;
+  background-color: currentColor;
+}
+    .tweetai-ext [type='checkbox']:indeterminate {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");
+  border-color: transparent;
+  background-color: currentColor;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+    .tweetai-ext [type='checkbox']:indeterminate:hover,.tweetai-ext [type='checkbox']:indeterminate:focus {
+  border-color: transparent;
+  background-color: currentColor;
+}
+    .tweetai-ext [type='file'] {
+  background: unset;
+  border-color: inherit;
+  border-width: 0;
+  border-radius: 0;
+  padding: 0;
+  font-size: unset;
+  line-height: inherit;
+}
+    .tweetai-ext [type='file']:focus {
+  outline: 1px solid ButtonText;
+  outline: 1px auto -webkit-focus-ring-color;
+}
+    .tweetai-ext .from-purple-400, .tweetai-ext .via-pink-500, .tweetai-ext .to-red-500 {
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+}
+    .tweetai-ext .shadow-lg, .tweetai-ext .shadow-sm {
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+}
+    .tweetai-ext .ring-1, .tweetai-ext .ring-inset, .tweetai-ext .focus\:ring-0, .tweetai-ext .focus\:ring-2, .tweetai-ext .focus\:ring-inset {
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+}
+    .tweetai-ext .filter {
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+}
+    .tweetai-ext .container {
+  width: 100%;
+}
+    @media (min-width: 640px) {
+  .tweetai-ext .container {
+    max-width: 640px;
+  }
+}
+    @media (min-width: 768px) {
+  .tweetai-ext .container {
+    max-width: 768px;
+  }
+}
+    @media (min-width: 1024px) {
+  .tweetai-ext .container {
+    max-width: 1024px;
+  }
+}
+    @media (min-width: 1280px) {
+  .tweetai-ext .container {
+    max-width: 1280px;
+  }
+}
+    @media (min-width: 1536px) {
+  .tweetai-ext .container {
+    max-width: 1536px;
+  }
+}
+    .tweetai-ext .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+    .tweetai-ext .fixed {
+  position: fixed;
+}
+    .tweetai-ext .absolute {
+  position: absolute;
+}
+    .tweetai-ext .inset-0 {
+  inset: 0px;
+}
+    .tweetai-ext .right-0 {
+  right: 0px;
+}
+    .tweetai-ext .top-0 {
+  top: 0px;
+}
+    .tweetai-ext .z-50 {
+  z-index: 50;
+}
+    .tweetai-ext .mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+    .tweetai-ext .\!mt-10 {
+  margin-top: 2.5rem !important;
+}
+    .tweetai-ext .mb-3 {
+  margin-bottom: 0.75rem;
+}
+    .tweetai-ext .ml-auto {
+  margin-left: auto;
+}
+    .tweetai-ext .mt-2 {
+  margin-top: 0.5rem;
+}
+    .tweetai-ext .mt-5 {
+  margin-top: 1.25rem;
+}
+    .tweetai-ext .block {
+  display: block;
+}
+    .tweetai-ext .flex {
+  display: flex;
+}
+    .tweetai-ext .hidden {
+  display: none;
+}
+    .tweetai-ext .h-5 {
+  height: 1.25rem;
+}
+    .tweetai-ext .h-6 {
+  height: 1.5rem;
+}
+    .tweetai-ext .w-1\/3 {
+  width: 33.333333%;
+}
+    .tweetai-ext .w-1\/4 {
+  width: 25%;
+}
+    .tweetai-ext .w-20 {
+  width: 5rem;
+}
+    .tweetai-ext .w-28 {
+  width: 7rem;
+}
+    .tweetai-ext .w-5 {
+  width: 1.25rem;
+}
+    .tweetai-ext .w-6 {
+  width: 1.5rem;
+}
+    .tweetai-ext .w-\[28\%\] {
+  width: 28%;
+}
+    .tweetai-ext .w-\[30\%\] {
+  width: 30%;
+}
+    .tweetai-ext .w-full {
+  width: 100%;
+}
+    @keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+    .tweetai-ext .animate-spin {
+  animation: spin 1s linear infinite;
+}
+    .tweetai-ext .flex-row {
+  flex-direction: row;
+}
+    .tweetai-ext .items-center {
+  align-items: center;
+}
+    .tweetai-ext .justify-end {
+  justify-content: flex-end;
+}
+    .tweetai-ext .justify-center {
+  justify-content: center;
+}
+    .tweetai-ext .justify-between {
+  justify-content: space-between;
+}
+    .tweetai-ext .rounded-lg {
+  border-radius: 0.5rem;
+}
+    .tweetai-ext .rounded-md {
+  border-radius: 0.375rem;
+}
+    .tweetai-ext .border {
+  border-width: 1px;
+}
+    .tweetai-ext .border-0 {
+  border-width: 0px;
+}
+    .tweetai-ext .border-inherit {
+  border-color: inherit;
+}
+    .tweetai-ext .bg-\[\#15202b\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(21 32 43 / var(--tw-bg-opacity));
+}
+    .tweetai-ext .bg-black {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity));
+}
+    .tweetai-ext .bg-gray-800 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(31 41 55 / var(--tw-bg-opacity));
+}
+    .tweetai-ext .bg-gray-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(17 24 39 / var(--tw-bg-opacity));
+}
+    .tweetai-ext .bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+}
+    .tweetai-ext .bg-opacity-50 {
+  --tw-bg-opacity: 0.5;
+}
+    .tweetai-ext .bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+    .tweetai-ext .from-purple-400 {
+  --tw-gradient-from: #c084fc var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(192 132 252 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+    .tweetai-ext .via-pink-500 {
+  --tw-gradient-to: rgb(236 72 153 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), #ec4899 var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+    .tweetai-ext .to-red-500 {
+  --tw-gradient-to: #ef4444 var(--tw-gradient-to-position);
+}
+    .tweetai-ext .bg-clip-text {
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+    .tweetai-ext .p-8 {
+  padding: 2rem;
+}
+    .tweetai-ext .px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+    .tweetai-ext .py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+    .tweetai-ext .pb-2 {
+  padding-bottom: 0.5rem;
+}
+    .tweetai-ext .pb-4 {
+  padding-bottom: 1rem;
+}
+    .tweetai-ext .pr-4 {
+  padding-right: 1rem;
+}
+    .tweetai-ext .pt-1 {
+  padding-top: 0.25rem;
+}
+    .tweetai-ext .pt-4 {
+  padding-top: 1rem;
+}
+    .tweetai-ext .text-center {
+  text-align: center;
+}
+    .tweetai-ext .text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+    .tweetai-ext .text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+    .tweetai-ext .text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+    .tweetai-ext .font-extrabold {
+  font-weight: 800;
+}
+    .tweetai-ext .font-medium {
+  font-weight: 500;
+}
+    .tweetai-ext .font-semibold {
+  font-weight: 600;
+}
+    .tweetai-ext .lowercase {
+  text-transform: lowercase;
+}
+    .tweetai-ext .leading-5 {
+  line-height: 1.25rem;
+}
+    .tweetai-ext .leading-6 {
+  line-height: 1.5rem;
+}
+    .tweetai-ext .tracking-tight {
+  letter-spacing: -0.025em;
+}
+    .tweetai-ext .text-gray-400 {
+  --tw-text-opacity: 1;
+  color: rgb(156 163 175 / var(--tw-text-opacity));
+}
+    .tweetai-ext .text-gray-50 {
+  --tw-text-opacity: 1;
+  color: rgb(249 250 251 / var(--tw-text-opacity));
+}
+    .tweetai-ext .text-transparent {
+  color: transparent;
+}
+    .tweetai-ext .text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity));
+}
+    .tweetai-ext .underline {
+  text-decoration-line: underline;
+}
+    .tweetai-ext .no-underline {
+  text-decoration-line: none;
+}
+    .tweetai-ext .opacity-25 {
+  opacity: 0.25;
+}
+    .tweetai-ext .opacity-75 {
+  opacity: 0.75;
+}
+    .tweetai-ext .shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+    .tweetai-ext .shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+    .tweetai-ext .ring-1 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+    .tweetai-ext .ring-inset {
+  --tw-ring-inset: inset;
+}
+    .tweetai-ext .ring-gray-600 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(75 85 99 / var(--tw-ring-opacity));
+}
+    .tweetai-ext .filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+    .tweetai-ext .transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+/*}*/
+
+/* specific */
+.tweetai-ext body, .tweetai-ext {
+    font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@keyframes animatedgradient {
+    0% {
+        background-position: 0 50%
+    }
+    50% {
+        background-position: 100% 50%
+    }
+    to {
+        background-position: 0 50%
+    }
+}
+
+.tweetai-ext .animated-gradient-text {
+    background: linear-gradient(60deg, #f79533, #f37055, #ef4e7b, #a166ab, #5073b8, #1098ad, #07b39b, #6fba82);
+    animation: animatedgradient 6s ease alternate infinite;
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    /*-webkit-text-fill-color: transparent;*/
+}
+
+.tweetai-ext .tweetai-btn {
+    font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #1da1f2;
+    border: none;
+    cursor: pointer;
+    color: white;
+    height: 36px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-bottom: 3px;
+    margin-top: 8px;
+    /*font-family: inherit;*/
+    font-size: 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    /*position: relative;*/
+    float: right;
+    /*width: 30%;*/
+    /*display: flex;
+    align-items: center;
+    justify-content: center;*/
+}
+
+.tweetai-ext .tweetai-link {
+    font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    /*background-color: white;*/
+    color: #1da1f2;
+    border: none;
+    cursor: pointer;
+    height: 36px;
+    /*padding-left: 16px;
+    padding-right: 16px;*/
+    margin-bottom: 3px;
+    margin-top: 8px;
+    /*font-family: inherit;*/
+    font-size: 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    position: relative;
+    float: right;
+    width: 30%;
+}
+
+.tweetai-ext .tweetai-link:hover {
+    color: #047fec;
+    /*background: white;*/
+}
+
+.tweetai-ext input.tweetai-input-text[type="text"] {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #AAB8C2;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    outline-color: #1DA1F2;
+}
+
+.tweetai-ext .inspiration-type {
+    height: 36px;
+    margin-top: 8px;
+    /*margin-top: 12px;*/
+    /*margin-right: 15px;*/
+    /*height-: 20px;*/
+    cursor: pointer;
+    color: #1da1f2;
+    font-size: 12px;
+    font-weight: 700;
+    margin-left: 6px;
+    font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #1da1f2;
+    -o-border-image: initial;
+       border-image: initial;
+    /*background-color: #15202b;*/
+    /*background: transparent;*/
+    border-radius: 9999px;
+    padding: 3px 14px;
+}
+
+.tweetai-ext select.inspiration-type {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' stroke='%231da1f2' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke-='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right .5rem center;
+    background-repeat: no-repeat;
+    background-size: 1.5em 1.5em;
+    padding-right: 2.5rem;
+}
+
+.tweetai-ext .inspiration-type:focus {
+    border-color: #1DA1F2FF;
+}
+
+.tweetai-ext .tweetai-btn:hover {
+    background-color: #0c7abf;
+}
+
+/* tooltips */
+.tweetai-ext .tooltip .tooltip-text {
+    visibility: hidden;
+    width: 120px;
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    border-color: #fff;
+    border-width: 2px;
+    border-style: solid;
+    padding: 5px 0;
+    top: -45px;
+    left: 23px;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.tweetai-ext .tooltip:hover .tooltip-text {
+    visibility: visible;
+}
+
+/* /tooltips */
+
+/*form-input,.form-textarea,.form-select,.form-multiselect {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #fff;
+    border-color: #6b7280;
+    border-width: 1px;
+    border-radius: 0;
+    padding: .5rem .75rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    --tw-shadow: 0 0 #0000
+}
+
+.form-input:focus,.form-textarea:focus,.form-select:focus,.form-multiselect:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    --tw-ring-inset: var(--tw-empty, );
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-color: #2563eb;
+    --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+    --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+    box-shadow: var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow);
+    border-color: #2563eb
+}*/
+
+.tweetai-ext .ext-input-keywords {
+    font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    border: none;
+    /*color: #fff;*/
+    /*background-color: #15202b;*/
+    /*color: white;*/
+    height: 36px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-bottom: 3px;
+    margin-top: 8px;
+    /*font-family: inherit;*/
+    font-size: 12px;
+    border-radius: 25px;
+    font-weight: bold;
+    /*position: relative;
+    float: right;*/
+    /*width: 30%;*/
+    /*display: flex;*/
+    align-items: center;
+    justify-content: center;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(29, 161, 242);
+}
+
+.tweetai-ext .ext-input-keywords:focus {
+    border-color: #1DA1F2FF;
+}
+
+/* Dimmed theme */
+/*@media (prefers-color-scheme: dark) {
+    .ext-input-keywords {
+        background-color: #15202b; !*#1f2836*!
+        border-color: rgb(29, 161, 242); !*#38444d*!
+        color: #ffffff;
+    }
+
+    .ext-input-keywords:focus {
+        border-color: rgb(29, 161, 242);
+        outline: none;
+    }
+}*/
+
+/* Light theme */
+/*body[data-theme='light'] .ext-input-keywords {
+    background-color: #ffffff;
+    border-color: #ccc;
+    color: #000;
+}
+
+body[data-theme='light'] .ext-input-keywords:focus {
+    border-color: #0286F4;
+    outline: none;
+}*/
+
+/* Lights Out theme */
+/*body[data-theme='lights-out'] .ext-input-keywords {
+    background-color: #000000;
+    border-color: #1B2732;
+    color: #ffffff;
+}
+
+body[data-theme='lights-out'] .ext-input-keywords:focus {
+    border-color: #19D2F3;
+    outline: none;
+}*/
+
+.tweetai-ext .input-primary {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    /*background-color: #fff;*/
+    /*border-color: #6b7280;
+    border-width: 1px;
+    border-radius: 0px;*/
+    padding-top: 0.5rem;
+    padding-right: 0.75rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.75rem;
+    font-size: 0.9rem;
+    line-height: 1rem;
+    --tw-shadow: 0 0 #0000;
+}
+
+.tweetai-ext .input-primary:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    --tw-ring-inset: var(--tw-empty, /*!*/ /*!*/);
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-color: #2563eb;
+    --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+    --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+    box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    /*border-color: #2563eb;*/
+}
+
+.tweetai-ext .input-primary {
+    margin-top: 0.5rem;
+    margin-bottom: 0.75rem;
+    border-radius: 0.25rem;
+    border-width: 0.5px;
+    --tw-border-opacity: 1;
+    /*border-color: rgb(229 231 235 / var(--tw-border-opacity));*/
+    --tw-bg-opacity: 1;
+    /*background-color: rgb(255 255 255 / var(--tw-bg-opacity));*/
+    --tw-text-opacity: 1;
+    /*color: rgb(17 24 39 / var(--tw-text-opacity));*/
+}
+
+.tweetai-ext .input-primary:focus {
+    /*border-width: 0.5px;
+    border-color: rgb(31 41 55 / var(--tw-border-opacity));*/
+    /*--tw-border-opacity: 1;
+    border-color: rgb(192 132 252 / var(--tw-border-opacity));*/
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+    --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+    --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+    box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+    --tw-ring-opacity: 1;
+    --tw-ring-color: rgb(243 112 85 / var(--tw-ring-opacity));
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #1f2937;
+}
+
+/* /specific */
+
+.tweetai-ext .placeholder\:text-gray-400::-moz-placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(156 163 175 / var(--tw-text-opacity));
+}
+
+.tweetai-ext .placeholder\:text-gray-400::placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(156 163 175 / var(--tw-text-opacity));
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tweetai-ext .hover\:cursor-pointer:hover {
+    cursor: pointer;
+  }
+  .tweetai-ext .hover\:text-gray-500:hover {
+    --tw-text-opacity: 1;
+    color: rgb(107 114 128 / var(--tw-text-opacity));
+  }
+}
+
+.tweetai-ext .focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.tweetai-ext .focus\:ring-0:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+.tweetai-ext .focus\:ring-2:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+.tweetai-ext .focus\:ring-inset:focus {
+  --tw-ring-inset: inset;
+}
+
+.tweetai-ext .focus\:ring-\[\#f37055\]:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(243 112 85 / var(--tw-ring-opacity));
+}
+
+.tweetai-ext .focus\:ring-indigo-500:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(99 102 241 / var(--tw-ring-opacity));
+}
+
+.tweetai-ext .focus\:ring-offset-0:focus {
+  --tw-ring-offset-width: 0px;
+}
+
+.tweetai-ext .focus\:ring-offset-2:focus {
+  --tw-ring-offset-width: 2px;
+}
+
+@media (min-width: 640px) {
+  .tweetai-ext .sm\:w-\[26\%\] {
+    width: 26%;
+  }
+  .tweetai-ext .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  .tweetai-ext .sm\:leading-6 {
+    line-height: 1.5rem;
+  }
+}

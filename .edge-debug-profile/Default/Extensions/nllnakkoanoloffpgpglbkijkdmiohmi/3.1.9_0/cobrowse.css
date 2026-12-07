@@ -1,0 +1,8 @@
+// Imports
+import ___CSS_LOADER_API_SOURCEMAP_IMPORT___ from "../../node_modules/css-loader/dist/runtime/sourceMaps.js";
+import ___CSS_LOADER_API_IMPORT___ from "../../node_modules/css-loader/dist/runtime/api.js";
+var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(___CSS_LOADER_API_SOURCEMAP_IMPORT___);
+// Module
+___CSS_LOADER_EXPORT___.push([module.id, `@keyframes vectera-blinking-cursor{0%,49.9%,100%{opacity:1}50%,99.9%{opacity:0}}[data-vectera-focus]{outline:-webkit-focus-ring-color auto 5px}`, "",{"version":3,"sources":["webpack://./src/content-cobrowse/cobrowse.scss"],"names":[],"mappings":"AAAA,mCACI,cAAA,SAAA,CACA,UAAA,SAAA,CAAA,CAGJ,qBACI,yCAAA","sourcesContent":["@keyframes vectera-blinking-cursor {\n    0%,  49.9%, 100%    { opacity: 1; }\n    50%, 99.9%          { opacity: 0; }\n}\n\n[data-vectera-focus] {\n    outline: -webkit-focus-ring-color auto 5px;\n}\n"],"sourceRoot":""}]);
+// Exports
+export default ___CSS_LOADER_EXPORT___;

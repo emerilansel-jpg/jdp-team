@@ -1,0 +1,330 @@
+@import url('../../shared-ui-components/variables.css');
+@import url('../../shared-ui-components/fonts.css');
+
+img.banner {
+  width: 100px;
+}
+
+.flex-child {
+  margin-left: 10px;
+}
+
+.banner {
+  display: flex;
+  padding-left: var(--magical-right-rail-footer-bottom-padding);
+  padding-top: 4px;
+  padding-bottom: 6px;
+  background: var(--magical-orange-10);
+}
+
+.banner .flex-child p {
+  margin: 0;
+  line-height: 20px;
+  font-size: var(--magical-font-size-small);
+}
+
+.banner-title {
+  font-weight: 700;
+  color: var(--magical-orange-60);
+}
+
+.banner-secondary-copy {
+  color: var(--magical-orange-60);
+}
+
+.banner svg {
+  margin-right: 8px;
+  vertical-align: middle;
+  max-width: 30px;
+  padding-left: 8px;
+  padding-top: 4px;
+  width: 25px;
+  height: 25px;
+}
+
+.right-rail-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: auto;
+}
+
+h1 {
+  padding: 0;
+  float: none;
+  display: block;
+  font-size: var(--magical-font-size-heading-small);
+  font-weight: 700;
+  line-height: 28px;
+  word-wrap: break-word;
+}
+
+p {
+  color: var(--magical-gray-60);
+  display: block;
+  font-size: var(--magical-font-size-medium);
+  margin-top: 10px;
+}
+
+
+.ha-invisible {
+  visibility: hidden;
+}
+
+svg {
+  vertical-align: middle;
+}
+
+a.full-width,
+button.full-width {
+  /* Necessary for margin-collapsing when buttons are stacked vertically. */
+  display: block;
+  width: 100%;
+}
+
+/*** LIST ***/
+
+.list ul {
+  margin: 0px;
+  padding: 0px;
+}
+
+.list ul li {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 5px;
+  font-size: var(--magical-font-size-small);
+  padding: 5px;
+  background: var(--magical-gray-10);
+  border-radius: 8px;
+  border: 1px solid var(--magical-gray-20);
+  cursor: pointer;
+}
+
+.list li:hover {
+  background: var(--magical-primary-10);
+  border: 1px solid var(--magical-primary-20);
+  color: var(--magical-primary-60);
+}
+
+.list li:focus {
+  background: var(--magical-primary-20);
+  border: 1px solid var(--magical-primary-20);
+}
+
+.list .list-full-title {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.list-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+.list-subtitle {
+  max-width: 90%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--magical-font-size-xsmall);
+  line-height: 20px;
+  color: var(--magical-gray-60);
+}
+
+.list-icon {
+  padding: 0 8px 5px 5px;
+}
+
+/*** ICONS ****/
+
+/* Use <button class="actionable-icon"> instead for actionable icons */
+.icon {
+  margin-bottom: 4px;
+  height: 16px;
+  line-height: 16px;
+  width: 16px;
+  fill: var(--magical-secondary-80);
+  cursor: pointer;
+  vertical-align: text-bottom;
+}
+
+.nest-icon {
+  position: relative;
+  bottom: 3px;
+  fill: var(--magical-secondary-80);
+  left: 1px;
+}
+
+/*******************/
+
+.popup-body {
+  font-size: var(--magical-font-size-medium);
+  margin-bottom: 5px;
+  text-align: left;
+  color: var(--magical-gray-60);
+  line-height: 20px;
+}
+
+ol.popup-body {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+.popup-img {
+  border-radius: 10px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.button-container {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.button-container__button-group {
+  display: flex;
+  gap: 12px;
+}
+
+button.sign-in-button {
+  right: 0;
+  margin-right: -16px;
+}
+
+.panel-view {
+  --panel-view-width: var(--magical-right-rail-width);
+  --panel-view-content-width: calc(var(--panel-view-width) - calc(2 * var(--magical-right-rail-outer-padding)));
+
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.panel-view.panel-view--large {
+  --panel-view-width: var(--magical-right-rail-large-width);
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.nav-bar .mgds--tabs {
+  justify-content: space-between;
+}
+
+.nav-bar .mgds--tab {
+  padding: 8px;
+  flex-grow: 1;
+}
+
+.nav-bar .mgds--tab:after {
+  width: 100%;
+  left: 0;
+}
+
+.main__scrollable-content {
+  overflow-y: auto;
+  overflow-x: hidden;
+  /* Having 0 top padding helps to have sticky top items within this element */
+  padding: 0 var(--magical-right-rail-outer-padding) 12px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.main__scrollable-content > div {
+  min-width: var(--panel-view-content-width);
+}
+
+.variables-list {
+  padding-top: 12px;
+}
+
+header {
+  background-color: var(--magical-gray-00);
+}
+
+footer {
+  padding: 0 var(--magical-right-rail-outer-padding);
+  background-color: var(--magical-background-color);
+  text-align: center;
+  position: sticky;
+  bottom: 0;
+  /* Prevent snippet body editor from showing through footer when panel height is short (allows scrolling) */
+  z-index: 2;
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+footer.time-saved {
+  background: linear-gradient(90deg, #AFFBA3 0%, #D7FFCF 100%);
+  color: var(--magical-secondary-80);
+  padding: 5px 24px;
+  position: fixed;
+  cursor: pointer;
+  border: none;
+  font-size: var(--magical-font-size-small);
+  width: 100%;
+  display: flex;
+}
+
+footer.time-saved > svg {
+  margin-inline-end: 5px;
+}
+
+footer.time-saved .time-saved-quantity {
+  font-weight: 700;
+}
+
+footer .footer-text {
+  text-align: left;
+  flex-grow: 1;
+  margin-top: 3px;
+  display: flex;
+}
+
+footer .join-workspace-text {
+  text-align: left;
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+}
+
+footer .join-workspace-left-col,
+footer .join-workspace-right-col {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+footer .join-workspace-left-col > .text--small {
+  color: var(--magical-primary-60);
+  text-overflow: ellipsis;
+  max-width: 120px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+footer .join-workspace-right-col {
+  justify-content: flex-end;
+  white-space: nowrap;
+}

@@ -1,0 +1,32 @@
+@import url('./variables.css');
+
+.banner {
+  text-align: center;
+  padding: 5px;
+  font-size: var(--magical-font-size-small);
+}
+
+.banner.warning {
+  background: var(--magical-orange-10);
+  color: var(--magical-orange-70);
+  padding: 20px;
+}
+
+.banner .banner-title {
+  font-weight: 700;
+}
+
+.banner a {
+  color: var(--magical-primary-60);
+  font-weight: 700;
+}
+
+.banner > .close {
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.banner > svg {
+  margin-right: 8px;
+  vertical-align: top;
+}

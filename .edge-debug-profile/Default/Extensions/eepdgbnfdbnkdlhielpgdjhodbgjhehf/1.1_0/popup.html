@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image.png</title>
+    <meta name="description" content="Meta-Tune is a Chrome extension that helps you create and optimize your SEO title and meta description for your website.">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        
+        <header class="app-header">
+            <div class="header-content">
+                <img src="icon48.png" alt="Meta-Tune Icon" class="header-icon">
+                <div class="header-text">
+                    <h1 class="app-title">Meta-Tune</h1>
+                    <p class="app-subtitle">The SEO Title & Meta Editor</p>
+                </div>
+            </div>
+        </header>
+        <div class="section">
+            <h2>Title</h2>
+            <div class="length-info">
+                <span id="title-char-count">0</span> / 60 characters
+                <span id="title-pixel-info">(0px / 580px)</span>
+            </div>
+            <textarea id="title-input" placeholder="Enter page title..." maxlength="200"></textarea>
+            <div id="title-alert" class="alert hidden"></div>
+        </div>
+
+        <div class="section">
+            <h2>Meta Description</h2>
+            <div class="length-info">
+                <span id="meta-char-count">0</span> / 160 characters
+                <span id="meta-pixel-info">(0px / 920px)</span>
+            </div>
+            <textarea id="meta-input" placeholder="Enter meta description..." maxlength="300"></textarea>
+            <div id="meta-alert" class="alert hidden"></div>
+        </div>
+
+        <div class="buttons">
+            <button id="extract-btn">Extract from Page</button>
+            <button id="clear-btn">Clear All</button>
+            <div class="copy-buttons">
+                <button id="copy-title-btn">Copy Title</button>
+                <button id="copy-meta-btn">Copy Meta</button>
+            </div>
+            <div class="header-link">
+                Built by <a href="https://4rdmarketing.com" target="_blank">4rd Marketing</a>
+            </div>
+        </div>
+        <div class="status" id="status"></div>
+        
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
+

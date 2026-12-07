@@ -1,0 +1,38 @@
+{
+   "background": {
+      "persistent": true,
+      "scripts": [ "background.bundle.js" ]
+   },
+   "browser_action": {
+      "default_icon": "src/assets/static/icons/badge_48.png",
+      "default_title": "Crystal"
+   },
+   "content_scripts": [ {
+      "css": [ "src/assets/static/css/noprint.css" ],
+      "js": [ "content_base.bundle.js" ],
+      "matches": [ "*://*/*" ]
+   }, {
+      "css": [ "src/assets/static/css/noprint.css" ],
+      "exclude_globs": [ "*://*.linkedin.com/*" ],
+      "js": [ "content.bundle.js" ],
+      "matches": [ "*://*/*" ]
+   }, {
+      "css": [ "src/assets/static/css/noprint.css" ],
+      "js": [ "content_linkedin.bundle.js" ],
+      "matches": [ "*://*.linkedin.com/*" ]
+   } ],
+   "content_security_policy": "script-src 'self' https://www.google-analytics.com; object-src 'self'",
+   "description": "Communicate with anyone based on their unique personality.",
+   "icons": {
+      "128": "src/assets/static/icons/badge_128.png",
+      "16": "src/assets/static/icons/badge_16.png",
+      "48": "src/assets/static/icons/badge_48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvqcHP+gj1MxjhHt4cwQbwuRFScbTnsCG/3CqEjUoeReA42ik7XJyxMhSN0qoBKFirQfqeYxJo9iNoAfS9ijahLScQXqKOSjlY3cMyDXQRRb9gDZFm0MO5cBcK6RdHDVV8cqs5LWvM60/Yl3I/XtqDWX4S5h3p3jyNB3gZLNSWw9Zfq+lTm/NYDIpsp8z5G4xJ8DzYNNR58sIb2e29QCpVvBZSMG9ACgfvtZxcMI8RSJTLQx+rLxKFoVM1VWT0qqzHBtEUUwNckcYOFMDeQJwEnewUhRlWOaqHxiaggOo/hlx67Q6gQ/1hoh2EC+Ln3bfhZhjj1pYrFTHgpl0ToXqWQIDAQAB",
+   "manifest_version": 2,
+   "name": "Crystal",
+   "permissions": [ "tabs", "storage", "contextMenus", "http://*/", "https://*/" ],
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "9.2.1",
+   "web_accessible_resources": [ "src/assets/*", "sidebar.html" ]
+}

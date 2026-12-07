@@ -1,0 +1,1 @@
+const s=()=>{try{return!!chrome.runtime?.id}catch{return!1}},m=(r,t)=>s()?new Promise(e=>{try{chrome.runtime.sendMessage({messageType:"trackLog",name:r,details:t},()=>{chrome.runtime.lastError,e()})}catch{e()}}):Promise.resolve();export{m as t};

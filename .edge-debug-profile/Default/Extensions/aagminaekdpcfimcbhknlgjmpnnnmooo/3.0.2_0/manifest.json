@@ -1,0 +1,37 @@
+{
+   "action": {
+      "default_icon": {
+         "16": "icon/16.png",
+         "32": "icon/32.png"
+      },
+      "default_popup": "popup.html",
+      "default_title": "Simple = Select + Search"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "default_locale": "en",
+   "description": "__MSG_extDescription__",
+   "host_permissions": [ "https://simpleselectsearch.com/*" ],
+   "icons": {
+      "128": "icon/128.png",
+      "16": "icon/16.png",
+      "32": "icon/32.png",
+      "48": "icon/48.png",
+      "96": "icon/96.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC8XFzRLCEbP/4WgN2Pf4ujNaA+DenkSnINtrSe+aE7Tfc+xN/09om4Aw08oGeSO30jCf4/G3SY8dsr6I0sIxMuO/GRkyafoW/NEhZHWeUU+cWKFAmj8hBJW80FKzugHQ3aKoXbly/6O4CSF8UrM4QnxPTiBIVr49erh/qa52xWRQIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "123",
+   "name": "__MSG_extName__",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "storage", "contextMenus", "alarms", "sidePanel" ],
+   "side_panel": {
+      "default_path": "sidepanel.html"
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "3.0.2"
+}

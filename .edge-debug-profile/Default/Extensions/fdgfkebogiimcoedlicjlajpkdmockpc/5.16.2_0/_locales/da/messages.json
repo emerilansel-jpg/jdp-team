@@ -1,0 +1,4448 @@
+{
+   "aamConfirmButton": {
+      "message": "Bekræft"
+   },
+   "aamEditButton": {
+      "message": "Rediger"
+   },
+   "aamFieldCityStatePostal": {
+      "message": "By, delstat, postnummer"
+   },
+   "aamFieldCountry": {
+      "message": "Land"
+   },
+   "aamFieldDateOfBirth": {
+      "message": "Fødselsdato"
+   },
+   "aamFieldEmail": {
+      "message": "E-mail"
+   },
+   "aamFieldExternalId": {
+      "message": "Eksternt id"
+   },
+   "aamFieldFirstLastName": {
+      "message": "For- og efternavn"
+   },
+   "aamFieldGender": {
+      "message": "Køn"
+   },
+   "aamFieldPhoneNumber": {
+      "message": "Telefonnummer"
+   },
+   "aamInfoDescription": {
+      "message": "Automatisk avanceret matchning bruger kundedata, som dine kunder allerede har givet til din virksomhed, f.eks. e-mailadresse eller telefonnummer, til at matche dine besøgende, der også bruger Meta."
+   },
+   "aamNoEditPermissionTooltip": {
+      "message": "Ingen redigeringstilladelse. Kontakt din administrator"
+   },
+   "aamStepConfirmFieldsDescription": {
+      "message": "Bekræft de felter, du vil sende"
+   },
+   "aamStepUserActionRequired": {
+      "message": "Brugerhandling påkrævet"
+   },
+   "aboutAdvancedMatchingForWeb": {
+      "message": "Om avanceret matchning for web"
+   },
+   "aboutEventSetupTool": {
+      "message": "Om værktøjet til opsætning af hændelser"
+   },
+   "acceptedEventsEmpty": {
+      "message": "Endnu ingen accepterede begivenheder."
+   },
+   "acceptedEventsTab": {
+      "message": "Accepterede hændelser"
+   },
+   "actionAddMissingEventsCtaLabel": {
+      "message": "Opsæt for mig"
+   },
+   "actionAddMissingEventsDescription": {
+      "message": "Boost nemt din annoncepræstation og målenøjagtighed ved at føje manglende hændelser til din opsætning."
+   },
+   "actionAddMissingEventsHeader": {
+      "message": "Tilføj manglende hændelser"
+   },
+   "actionAutomatableValueLabel": {
+      "message": "Kan automatiseres"
+   },
+   "actionBigCommerceSignalsSetupCtaLabel": {
+      "message": "Kom i gang"
+   },
+   "actionBigCommerceSignalsSetupDescription": {
+      "message": "Knyt din BigCommerce-forretning til Meta for at sende pixelhændelser. Automatiseringen logger på din forretning, tilknytter Meta-pixlen og verificerer, at hændelserne udløses."
+   },
+   "actionBigCommerceSignalsSetupHeader": {
+      "message": "Opsæt Meta-pixlen på BigCommerce"
+   },
+   "actionCAPIGTMProductRecommendationHeader": {
+      "message": "Del dine data sikkert via Google Tag Manager"
+   },
+   "actionCAPIGTMSetupDescription": {
+      "message": "Dette forenkler implementering og administration af tags, hvilket muliggør effektiv hændelsessporing uden kodeændringer for bedre marketingpræstation."
+   },
+   "actionCAPIGTMSetupHeader": {
+      "message": "Opsæt API for konverteringer med Google Tag Manager"
+   },
+   "actionCAPIGeneralSetupDescription": {
+      "message": "Maksimer de data, der måles på dit website, og sænk din pris pr. resultat."
+   },
+   "actionCAPIGeneralSetupHeader": {
+      "message": "Opsæt API for konverteringer"
+   },
+   "actionCAPISalesforceCRMSetupDescription": {
+      "message": "Automatisk opsætning muliggør problemfri præcis sporing af server-til-server-hændelse i realtid for bedre kundeindblik og markedsføring."
+   },
+   "actionCAPISalesforceCRMSetupHeader": {
+      "message": "Opsæt API for konverteringer med Salesforce CRM"
+   },
+   "actionCardDatasetTooltip": {
+      "message": "Gå til Hændelsesadministrator for at se dette datasæt"
+   },
+   "actionCatalogUpsellCtaLabel": {
+      "message": "Tilføj produkter"
+   },
+   "actionCatalogUpsellDescription": {
+      "message": "Tiltræk nye målgrupper, og levér en tilpasset shoppingoplevelse baseret på målgruppens adfærd og interesser. Engager kunder fra overvejelse til køb med en række annonceformater."
+   },
+   "actionCatalogUpsellHeader": {
+      "message": "Føj produkter til et Meta-katalog, og maksimér din annonceeffektivitet"
+   },
+   "actionFixInvalidValueCurrencyDescription": {
+      "message": "Ved at rette ugyldige værdi- og valutaparametre for købshændelser på website kan du opnå nøjagtig rapportering og bedre kampagneoptimering."
+   },
+   "actionFixInvalidValueCurrencyHeader": {
+      "message": "Ret ugyldige værdi- og valutaparametre"
+   },
+   "actionFreeCAPIGOneClickDatasetDescription": {
+      "message": "Tilknyt dette datasæt til API for konverteringer med Meta. Dette fungerer sammen med din Meta-pixel om at sende webhændelser til Meta-serversiden for at opnå mere varig effektivitet."
+   },
+   "actionFreeCAPIGOneClickDescription": {
+      "message": "Knyt alle nye og eksisterende datasæt til API for konverteringer med Meta. Dette fungerer sammen med din Meta-pixel for at sende webhændelser til Meta-serversiden for at opnå mere varig effektivitet."
+   },
+   "actionFreeCAPIGOneClickHeader": {
+      "message": "Opsæt API for konverteringer med Meta"
+   },
+   "actionFreeCAPIGOneClickTooltip": {
+      "message": "Når du klikker, aktiveres levering af Meta-forvaltet hændelse på serversiden for denne virksomhed. Du kan ændre dette senere i Hændelsesadministrator."
+   },
+   "actionFreeCAPIGOneClickTooltipAccountOwned": {
+      "message": "Når du klikker, aktiveres levering af Meta-forvaltet hændelse på serversiden for dette datasæt. Du kan ændre dette senere i Hændelsesadministrator."
+   },
+   "actionFreeCAPIGOneClickValueLift": {
+      "message": "17,8 % lavere pris pr. resultat"
+   },
+   "actionFreeCAPIGOneClickViewDetails": {
+      "message": "Vis detaljer"
+   },
+   "actionFreeCAPIGScopedOptInTooltip": {
+      "message": "Når du klikker, aktiveres levering af Meta-forvaltet hændelse på serversiden for de gældende datasæt. Du kan ændre dette senere i Business Manager."
+   },
+   "actionInstallFacebookForWooCommerceCtaLabel": {
+      "message": "Kom i gang"
+   },
+   "actionInstallFacebookForWooCommercePluginDescription": {
+      "message": "Meta for WooCommerce sørger for, at din butik er synkroniseret med Facebook, Instagram og WhatsApp. Mindre administrator for dig – mere tid til din virksomhed."
+   },
+   "actionInstallFacebookForWooCommercePluginHeader": {
+      "message": "Installer Meta for WooCommerce-plugin"
+   },
+   "actionInstallFacebookForWooCommercePluginSubtitle": {
+      "message": "Spar tid, og få de rigtige produkter ud til de rigtige personer."
+   },
+   "actionSetupMamAamDescription": {
+      "message": "Avanceret matchning giver flere konverteringer til dine annoncer, så du kan nå ud til flere personer med remarketingkampagner."
+   },
+   "actionSetupMamAamHeader": {
+      "message": "Opsæt avanceret matchning"
+   },
+   "actionShopifyProductSyncCtaLabel": {
+      "message": "Kom i gang"
+   },
+   "actionShopifyProductSyncDescription": {
+      "message": "Visse indholds-id'er på denne side kan ikke matches med produkter i dit katalog. Brug synkroniseringen af Shopify-produkter til at tilføje manglende produkter."
+   },
+   "actionShopifyProductSyncHeader": {
+      "message": "Synkroniser manglende produkter fra Shopify"
+   },
+   "actionSignalsGatewayGTMSetupDescription": {
+      "message": "Dette muliggør præcis sporing af server-til-server-hændelser i realtid for bedre kundeindblik og markedsføring."
+   },
+   "actionSignalsGatewayGTMSetupHeader": {
+      "message": "Opsæt Signals Gateway Pixel med Google Tag Manager"
+   },
+   "actionSurfaceCanceling": {
+      "message": "Meta Ads Data Advisor annullerer automatiseringen"
+   },
+   "actionSurfaceChooseOption": {
+      "message": "Vælg en mulighed i sidepanelet for at fortsætte."
+   },
+   "actionSurfaceChooseSalesforcePreference": {
+      "message": "Vælg, hvordan dine Salesforce-muligheder skal håndteres."
+   },
+   "actionSurfaceCompleteForm": {
+      "message": "Udfyld de anmodede oplysninger i sidepanelet for at fortsætte."
+   },
+   "actionSurfaceEnterWordPressAdminUrl": {
+      "message": "Indtast din WordPress-administratorwebadresse for at fortsætte."
+   },
+   "actionSurfaceFailed": {
+      "message": "Automatisering af Meta Ads Data Advisor mislykkedes"
+   },
+   "actionSurfaceInputRequired": {
+      "message": "Meta Ads Data Advisor er sat på pause og skal bruge dit input. Klik for at se, hvad der er behov for."
+   },
+   "actionSurfaceInterrupted": {
+      "message": "Automatisering af Meta Ads Data Advisor er blevet afbrudt"
+   },
+   "actionSurfaceMapFields": {
+      "message": "Tilknyt de påkrævede felter i sidepanelet for at fortsætte."
+   },
+   "actionSurfacePaused": {
+      "message": "Automatisering af Meta Ads Data Advisor er sat på pause"
+   },
+   "actionSurfacePixelDetected": {
+      "message": "Meta-pixel registreret"
+   },
+   "actionSurfacePixelEvents": {
+      "message": "Meta-pixelhændelser registreret: $1"
+   },
+   "actionSurfaceRetryRequired": {
+      "message": "Meta Ads Data Advisor beder dig om at prøve igen eller annullere"
+   },
+   "actionSurfaceReviewOAuth": {
+      "message": "Vælg, om du vil prøve igen eller annullere forbindelsen."
+   },
+   "actionSurfaceRunning": {
+      "message": "Automatisering af Meta Ads Data Advisor kører"
+   },
+   "actionUpdateFacebookForWooCommerceCtaLabel": {
+      "message": "Opdater plugin"
+   },
+   "actionUpdateFacebookForWooCommercePluginDescription": {
+      "message": "Opdater nu for at få de seneste forbedringer og holde din butik synkroniseret med Facebook, Instagram og WhatsApp."
+   },
+   "actionUpdateFacebookForWooCommercePluginHeader": {
+      "message": "Opdater Meta for WooCommerce-plugin"
+   },
+   "actionUpdateFacebookForWooCommercePluginSubtitle": {
+      "message": "En ny version af dit plugin er klar."
+   },
+   "actionWixSignalsSetupCtaLabel": {
+      "message": "Kom i gang"
+   },
+   "actionWixSignalsSetupDescription": {
+      "message": "Knyt dit Wix-website til Meta for at sende pixelhændelser. Automatiseringen logger på Wix, tilknytter pixlen og verificerer, at hændelserne udløses."
+   },
+   "actionWixSignalsSetupHeader": {
+      "message": "Opsæt Meta-pixlen på Wix"
+   },
+   "actionWooCommerceSetupDescription": {
+      "message": "Installer eller opdater Meta for WooCommerce-plugin'et for at knytte din WooCommerce-forretning til Meta og synkronisere dine produkter."
+   },
+   "actionWooCommerceSetupHeader": {
+      "message": "Opsæt Meta for WooCommerce"
+   },
+   "addMissingEventsAddEventsButton": {
+      "message": "Tilføj hændelser"
+   },
+   "addMissingEventsCancel": {
+      "message": "Annuller"
+   },
+   "addMissingEventsCardConsent": {
+      "message": "Når dette er aktiveret, accepterer du, at Meta automatisk tilføjer og administrerer [standardhændelser]($1) på dit website. Du kan til enhver tid gennemgå hændelserne og slå denne funktion fra [her]($2)."
+   },
+   "addMissingEventsCardConsentMiddle": {
+      "message": "til dit website. Du kan til enhver tid gennemgå hændelser og slå denne funktion fra"
+   },
+   "addMissingEventsCardConsentPrefix": {
+      "message": "Når dette er aktiveret, accepterer du, at AI tilføjer og administrerer"
+   },
+   "addMissingEventsCardDatasetLabel": {
+      "message": "Datasæt:"
+   },
+   "addMissingEventsCardDetectionDescription": {
+      "message": "Denne funktion registrerer standardhændelser fra dit website og sender dem sikkert til Meta."
+   },
+   "addMissingEventsCardEditButton": {
+      "message": "Rediger"
+   },
+   "addMissingEventsCardEnableAllButton": {
+      "message": "Slå til"
+   },
+   "addMissingEventsCardEnableButton": {
+      "message": "Aktivér"
+   },
+   "addMissingEventsCardEnabledSuccessTitle": {
+      "message": "Automatiske hændelser aktiveret"
+   },
+   "addMissingEventsCardEnablingLoadingTitle": {
+      "message": "Aktiverer automatiske hændelser ..."
+   },
+   "addMissingEventsCardHeader": {
+      "message": "Aktivér automatiske hændelser for at hjælpe med at forbedre annonceresultater"
+   },
+   "addMissingEventsCardHereLink": {
+      "message": "her"
+   },
+   "addMissingEventsCardRecommendedHeader": {
+      "message": "Tilføj automatisk anbefalede hændelser"
+   },
+   "addMissingEventsCardReviewAllEventsLink": {
+      "message": "Gennemgå alle $1 hændelser"
+   },
+   "addMissingEventsCardReviewAllEventsSuffix": {
+      "message": "i Hændelsesadministrator"
+   },
+   "addMissingEventsCardReviewButton": {
+      "message": "Gennemgå"
+   },
+   "addMissingEventsCardStandardEventsLink": {
+      "message": "Standardhændelser"
+   },
+   "addMissingEventsCardSuggestedEventsMore": {
+      "message": "+$1 mere"
+   },
+   "addMissingEventsCardSuggestedEventsTooltipHeader": {
+      "message": "Anbefalede hændelser"
+   },
+   "addMissingEventsDescription": {
+      "message": "Automatiske hændelser registrerer standardhændelser fra dit website og sender dem sikkert til Meta."
+   },
+   "addMissingEventsHeader": {
+      "message": "Tilføj manglende hændelser"
+   },
+   "addMissingEventsMoreDatasets": {
+      "message": "$1 flere datasæt"
+   },
+   "addMissingEventsNextSteps": {
+      "message": "Næste trin"
+   },
+   "addMissingEventsPotentialBadge": {
+      "message": "Potentielt -1 % af CPR"
+   },
+   "addMissingEventsReviewConfirmButton": {
+      "message": "Bekræft og opsæt"
+   },
+   "addMissingEventsReviewConsent": {
+      "message": "Når automatiske hændelser er aktiveret, accepterer du, at Meta automatisk tilføjer og administrerer [standardhændelser]($1) på dit website. Du kan til enhver tid gennemgå hændelserne og slå denne funktion fra [her]($2)."
+   },
+   "addMissingEventsReviewDatasetsHeader": {
+      "message": "Vælg, hvilke datasæt der skal anvendes"
+   },
+   "addMissingEventsReviewEnableError": {
+      "message": "Automatiske hændelser kunne ikke slås til for de valgte datasæt. Prøv igen."
+   },
+   "addMissingEventsReviewTitle": {
+      "message": "Acceptér automatisk anbefalede hændelser"
+   },
+   "addMissingEventsSetUpForMe": {
+      "message": "Opsæt for mig"
+   },
+   "addMissingEventsSubtitle": {
+      "message": "Tilføj manglende pixelhændelser for at begynde at spore og optimere konverteringshændelser som hjælp til at forbedre annonceresultater."
+   },
+   "addMissingEventsTimeEstimate": {
+      "message": "Mindre end \u003C 1 minut"
+   },
+   "add_more_label": {
+      "message": "Tilføj flere"
+   },
+   "additionalRecommendation": {
+      "message": "yderligere anbefaling"
+   },
+   "additionalRecommendations": {
+      "message": "yderligere anbefalinger"
+   },
+   "agenticActionAskUserSelect": {
+      "message": "Beder dig om at vælge"
+   },
+   "agenticActionBcVerifyPixelFire": {
+      "message": "Verificer, at pixlen udløses"
+   },
+   "agenticActionBcVerifyPixelFireActive": {
+      "message": "Verificerer, at pixlen udløses"
+   },
+   "agenticActionBcVerifyPixelFirePast": {
+      "message": "Verificerede, at pixlen udløses"
+   },
+   "agenticActionCaptureDropdown": {
+      "message": "Optag valgmuligheder i rullemenu fra $1"
+   },
+   "agenticActionCaptureDropdownActive": {
+      "message": "Optager rullemenuvalgmuligheder fra $1"
+   },
+   "agenticActionCaptureDropdownPast": {
+      "message": "Optog valgmuligheder i rullemenu fra $1"
+   },
+   "agenticActionCaptureStoreAsDetail": {
+      "message": "Gem som $1"
+   },
+   "agenticActionClick": {
+      "message": "Klik på $1"
+   },
+   "agenticActionClickActive": {
+      "message": "Klikker på $1"
+   },
+   "agenticActionClickPast": {
+      "message": "Klikkede på $1"
+   },
+   "agenticActionCloseTab": {
+      "message": "Luk fane $1"
+   },
+   "agenticActionCloseTabActive": {
+      "message": "Lukker $1"
+   },
+   "agenticActionCloseTabPast": {
+      "message": "Lukkede $1"
+   },
+   "agenticActionCopyMatchDetail": {
+      "message": "Match $1"
+   },
+   "agenticActionCopyMatchingText": {
+      "message": "Kopiér matchende tekst ind i cache $1"
+   },
+   "agenticActionCopyMatchingTextActive": {
+      "message": "Kopiér matchende tekst ind i cachelager $1"
+   },
+   "agenticActionCopyMatchingTextPast": {
+      "message": "Kopiér matchende tekst ind i cache $1"
+   },
+   "agenticActionCopyTextFromTarget": {
+      "message": "Kopiér tekst fra $1 til cache $2"
+   },
+   "agenticActionCopyTextFromTargetActive": {
+      "message": "Kopierer tekst fra $1 til cachelager $2"
+   },
+   "agenticActionCopyTextFromTargetPast": {
+      "message": "Har kopieret tekst fra $1 til cache $2"
+   },
+   "agenticActionCopyVisibleText": {
+      "message": "Kopiér synlig tekst ind i cache $1"
+   },
+   "agenticActionCopyVisibleTextActive": {
+      "message": "Kopierer synlig tekst ind i cachelager $1"
+   },
+   "agenticActionCopyVisibleTextPast": {
+      "message": "Har kopieret synlig tekst ind i cache $1"
+   },
+   "agenticActionGetDropdownOptions": {
+      "message": "Læs valgmuligheder fra $1"
+   },
+   "agenticActionGoToUrl": {
+      "message": "Gå til $1"
+   },
+   "agenticActionHover": {
+      "message": "Peg på $1"
+   },
+   "agenticActionLcGenerateCapiAccessToken": {
+      "message": "Generér adgangstoken"
+   },
+   "agenticActionLcGenerateCapiAccessTokenActive": {
+      "message": "Genererer adgangstoken"
+   },
+   "agenticActionLcGenerateCapiAccessTokenPast": {
+      "message": "Genereret adgangstoken"
+   },
+   "agenticActionMultiClick": {
+      "message": "Klik på $1 elementer"
+   },
+   "agenticActionMultiClickActive": {
+      "message": "Klikker på $1 elementer"
+   },
+   "agenticActionMultiClickPast": {
+      "message": "Klikkede på $1 elementer"
+   },
+   "agenticActionNeededTitle": {
+      "message": "Handling påkrævet"
+   },
+   "agenticActionOpenNewTab": {
+      "message": "Åbn ny fane"
+   },
+   "agenticActionOpenPage": {
+      "message": "Åbn en ny side"
+   },
+   "agenticActionOpenPageActive": {
+      "message": "Åbner en ny side"
+   },
+   "agenticActionOpenPagePast": {
+      "message": "Åbnede en ny side"
+   },
+   "agenticActionOpenRelativePath": {
+      "message": "Åbn en relativ sti"
+   },
+   "agenticActionOpenRelativePathActive": {
+      "message": "Åbner en relativ sti"
+   },
+   "agenticActionOpenRelativePathPast": {
+      "message": "Åbnede en relativ sti"
+   },
+   "agenticActionOpenTab": {
+      "message": "Åbn fane til $1"
+   },
+   "agenticActionOpenTabActive": {
+      "message": "Åbner en ny fane"
+   },
+   "agenticActionOpenTabDestinationDetail": {
+      "message": "Destination: $1"
+   },
+   "agenticActionOpenTabPast": {
+      "message": "Åbnede en ny fane"
+   },
+   "agenticActionPaste": {
+      "message": "Indsæt i $1"
+   },
+   "agenticActionPasteSourceDetail": {
+      "message": "Kildecache: $1"
+   },
+   "agenticActionPasteText": {
+      "message": "Indsæt gemt tekst i $1"
+   },
+   "agenticActionPasteTextActive": {
+      "message": "Indsætter gemt tekst i $1"
+   },
+   "agenticActionPasteTextPast": {
+      "message": "Indsatte gemt tekst i $1"
+   },
+   "agenticActionReloadPage": {
+      "message": "Genindlæs siden"
+   },
+   "agenticActionReloadPageActive": {
+      "message": "Genindlæser siden"
+   },
+   "agenticActionReloadPagePast": {
+      "message": "Siden er genindlæst"
+   },
+   "agenticActionScrollBottom": {
+      "message": "Rul til bunden"
+   },
+   "agenticActionScrollBottomActive": {
+      "message": "Ruller til bunden af siden"
+   },
+   "agenticActionScrollBottomPast": {
+      "message": "Rullede til bunden af siden"
+   },
+   "agenticActionScrollElementPercent": {
+      "message": "Rul $1 til $2%"
+   },
+   "agenticActionScrollIntoViewDetail": {
+      "message": "Rul, før du interagerer med et element uden for skærmen."
+   },
+   "agenticActionScrollPercent": {
+      "message": "Rul til $1 %"
+   },
+   "agenticActionScrollPercentActive": {
+      "message": "Ruller $1 til $2"
+   },
+   "agenticActionScrollPercentPage": {
+      "message": "siden"
+   },
+   "agenticActionScrollPercentPast": {
+      "message": "Rullede $1 til $2"
+   },
+   "agenticActionScrollTo": {
+      "message": "Rul til $1"
+   },
+   "agenticActionScrollToActive": {
+      "message": "Ruller til $1"
+   },
+   "agenticActionScrollToPast": {
+      "message": "Rullede til $1"
+   },
+   "agenticActionScrollTop": {
+      "message": "Rul til toppen"
+   },
+   "agenticActionScrollTopActive": {
+      "message": "Ruller til toppen af siden"
+   },
+   "agenticActionScrollTopPast": {
+      "message": "Rullede til toppen af siden"
+   },
+   "agenticActionSelect": {
+      "message": "Vælg $1 i $2"
+   },
+   "agenticActionSelectActive": {
+      "message": "Vælger $1 i $2"
+   },
+   "agenticActionSelectPast": {
+      "message": "Valgte $1 i $2"
+   },
+   "agenticActionSfAskOpportunityPreference": {
+      "message": "Spørg om sporing af muligheder"
+   },
+   "agenticActionSfAskOpportunityPreferenceActive": {
+      "message": "Spørger om sporing af muligheder"
+   },
+   "agenticActionSfAskOpportunityPreferencePast": {
+      "message": "Har spurgt om sporing af muligheder"
+   },
+   "agenticActionSfConfirmFieldMappings": {
+      "message": "Bekræft felttilknytninger"
+   },
+   "agenticActionSfConfirmFieldMappingsActive": {
+      "message": "Bekræfter felttilknytninger"
+   },
+   "agenticActionSfConfirmFieldMappingsPast": {
+      "message": "Bekræftede felttilknytninger"
+   },
+   "agenticActionSfGetFieldMappings": {
+      "message": "Få anbefalede felttilknytninger"
+   },
+   "agenticActionSfGetFieldMappingsActive": {
+      "message": "Får anbefalede felttilknytninger"
+   },
+   "agenticActionSfGetFieldMappingsPast": {
+      "message": "Har fået anbefalede felttilknytninger"
+   },
+   "agenticActionSfMutateWebhookIntegration": {
+      "message": "Opsæt webhookintegration"
+   },
+   "agenticActionSfMutateWebhookIntegrationActive": {
+      "message": "Opsætter webhookintegration"
+   },
+   "agenticActionSfMutateWebhookIntegrationPast": {
+      "message": "Opsæt webhookintegration"
+   },
+   "agenticActionSwitchTab": {
+      "message": "Skift til fanen $1"
+   },
+   "agenticActionSwitchTabActive": {
+      "message": "Skifter til $1"
+   },
+   "agenticActionSwitchTabPast": {
+      "message": "Skiftede til $1"
+   },
+   "agenticActionTypeInto": {
+      "message": "Indtast i $1"
+   },
+   "agenticActionTypeIntoActive": {
+      "message": "Indtaster i $1"
+   },
+   "agenticActionTypeIntoPast": {
+      "message": "Indtastede i $1"
+   },
+   "agenticActionWaitForPageUpdate": {
+      "message": "Vent på, at siden opdateres"
+   },
+   "agenticActionWcClickGetStarted": {
+      "message": "Kom i gang"
+   },
+   "agenticActionWcEnsureWordpressAdminUrl": {
+      "message": "Sørg for, at WordPress-administratorens URL er korrekt"
+   },
+   "agenticActionWcOAuthStatus": {
+      "message": "Kontrollér forbindelsesstatus"
+   },
+   "agenticActionWcOpenWordpressAdminTab": {
+      "message": "Åbn WordPress-administrator"
+   },
+   "agenticActionWcPluginStatus": {
+      "message": "Kontrollér pluginstatus"
+   },
+   "agenticActionWcStartFbeOauthAndWait": {
+      "message": "Begynd at tilknytte Meta-aktiver"
+   },
+   "agenticActionWcWaitFbeOauthComplete": {
+      "message": "Venter på, at du afslutter tilknytningen"
+   },
+   "agenticActionWixVerifyPixelFire": {
+      "message": "Verificer, at pixlen udløses"
+   },
+   "agenticActionWixVerifyPixelFireActive": {
+      "message": "Verificerer, at pixlen udløses"
+   },
+   "agenticActionWixVerifyPixelFirePast": {
+      "message": "Verificerede, at pixlen udløses"
+   },
+   "agenticAskUserSelectDescriptionFallback": {
+      "message": "Vælg en mulighed for at fortsætte."
+   },
+   "agenticAskUserSelectFieldLabel": {
+      "message": "Valgmulighed"
+   },
+   "agenticAskUserSelectPlaceholder": {
+      "message": "Vælg en mulighed"
+   },
+   "agenticConnectionFailed": {
+      "message": "Kunne ikke genoprette forbindelse. Opdater siden."
+   },
+   "agenticConnectionReconnecting": {
+      "message": "Forbindelsen gik tabt. Opretter forbindelse igen ... ($1/$2)"
+   },
+   "agenticDefaultWaitPrompt": {
+      "message": "Fuldfør den ønskede handling."
+   },
+   "agenticElementNameOnly": {
+      "message": "\"$1\""
+   },
+   "agenticElementNounAccordion": {
+      "message": "harmonika"
+   },
+   "agenticElementNounBanner": {
+      "message": "banner"
+   },
+   "agenticElementNounButton": {
+      "message": "knap"
+   },
+   "agenticElementNounCard": {
+      "message": "kort"
+   },
+   "agenticElementNounCell": {
+      "message": "celle"
+   },
+   "agenticElementNounCheckbox": {
+      "message": "afkrydsningsfelt"
+   },
+   "agenticElementNounChip": {
+      "message": "chip"
+   },
+   "agenticElementNounDialog": {
+      "message": "dialog"
+   },
+   "agenticElementNounDropdown": {
+      "message": "rullemenu"
+   },
+   "agenticElementNounElement": {
+      "message": "element"
+   },
+   "agenticElementNounFileInput": {
+      "message": "filinput"
+   },
+   "agenticElementNounImage": {
+      "message": "billede"
+   },
+   "agenticElementNounInputField": {
+      "message": "Indtastningsfelt"
+   },
+   "agenticElementNounItem": {
+      "message": "element"
+   },
+   "agenticElementNounLink": {
+      "message": "link"
+   },
+   "agenticElementNounMenu": {
+      "message": "menu"
+   },
+   "agenticElementNounOption": {
+      "message": "mulighed"
+   },
+   "agenticElementNounPanel": {
+      "message": "panel"
+   },
+   "agenticElementNounRadioButton": {
+      "message": "radioknap"
+   },
+   "agenticElementNounRow": {
+      "message": "række"
+   },
+   "agenticElementNounStep": {
+      "message": "trin"
+   },
+   "agenticElementNounSubmitButton": {
+      "message": "Indsendelsesknap"
+   },
+   "agenticElementNounTab": {
+      "message": "fane"
+   },
+   "agenticElementNounTextArea": {
+      "message": "Tekstområde"
+   },
+   "agenticElementNounTile": {
+      "message": "felt"
+   },
+   "agenticElementNounToggle": {
+      "message": "til/fra"
+   },
+   "agenticElementWithName": {
+      "message": "\"$1\" $2"
+   },
+   "agenticErrorApi": {
+      "message": "Der kunne ikke oprettes forbindelse til AI-tjenesten. Vil du prøve igen?"
+   },
+   "agenticErrorProhibitedSite": {
+      "message": "Denne automatisering kan ikke fortsætte på dette website. Der blev ikke sendt noget sideindhold."
+   },
+   "agenticErrorRateLimit": {
+      "message": "AI-tjenesten er optaget. Vent, eller prøv igen om et øjeblik."
+   },
+   "agenticErrorTimeout": {
+      "message": "AI'en tager længere tid end forventet. Vil du prøve igen?"
+   },
+   "agenticErrorTitle": {
+      "message": "Fejl"
+   },
+   "agenticErrorUnknown": {
+      "message": "Der gik noget galt. Vil du prøve igen?"
+   },
+   "agenticErrorUrlCheckUnavailable": {
+      "message": "Vi kunne ikke fuldføre sikkerhedstjekket af websitet. Prøv igen."
+   },
+   "agenticNavigationPageLoadFailed": {
+      "message": "Siden kunne ikke indlæses. Forsøger igen ..."
+   },
+   "agenticNavigationReorienting": {
+      "message": "Siden navigerede uventet. Genorienterer ..."
+   },
+   "agenticPleaseCompleteAction": {
+      "message": "Fuldfør handlingen for at fortsætte"
+   },
+   "agenticReconnectNow": {
+      "message": "Opret forbindelse igen nu"
+   },
+   "agenticResyncWithPage": {
+      "message": "Synkroniser igen med side"
+   },
+   "agenticScrollPercentFallback": {
+      "message": "det anmodede punkt"
+   },
+   "agenticSessionCanceled": {
+      "message": "Annulleret"
+   },
+   "agenticSetupIncompleteDescription": {
+      "message": "Opsætningen stoppede, før den var færdig. Tjek oversigten over automatiseringer for at se, hvad der allerede er opsat."
+   },
+   "agenticStartSetupAgain": {
+      "message": "Start opsætning igen"
+   },
+   "agenticTabFallbackById": {
+      "message": "fane $1"
+   },
+   "agenticTabFallbackSelected": {
+      "message": "den valgte fane"
+   },
+   "agenticThinking": {
+      "message": "Tænker..."
+   },
+   "agenticTryAgain": {
+      "message": "Prøv igen"
+   },
+   "agenticVerbClick": {
+      "message": "Klik"
+   },
+   "agenticVerbCopyText": {
+      "message": "Kopiér tekst"
+   },
+   "agenticVerbEnterText": {
+      "message": "Indtast tekst"
+   },
+   "agenticVerbPasteText": {
+      "message": "Indsæt tekst"
+   },
+   "agenticVerbReadDropdown": {
+      "message": "Læs valgmuligheder i rullemenu"
+   },
+   "agenticVerbScrollToElement": {
+      "message": "Rul til element"
+   },
+   "agenticVerbSelectOption": {
+      "message": "Vælg mulighed"
+   },
+   "agenticViewHelpArticle": {
+      "message": "Vis hjælpeartikel"
+   },
+   "agenticWaitingForAction": {
+      "message": "Venter på din handling …"
+   },
+   "allRecommendationsHeader": {
+      "message": "Alle anbefalinger"
+   },
+   "attentionCardBody": {
+      "message": "Din automatisering er sat på pause, indtil du svarer."
+   },
+   "attentionCardTitle": {
+      "message": "Meta Ads Data Advisor skal bruge dit input"
+   },
+   "automatableBadge": {
+      "message": "Automatiser"
+   },
+   "automationDismiss": {
+      "message": "Luk"
+   },
+   "automationFlowCompleteTitle": {
+      "message": "Opsæt Google Tag Manager"
+   },
+   "automationHydrationCanceled": {
+      "message": "Denne automatisering blev annulleret, før den blev afsluttet."
+   },
+   "automationHydrationChecking": {
+      "message": "Kontrollerer status for automatisering ..."
+   },
+   "automationHydrationComplete": {
+      "message": "Denne automatisering er afsluttet. Den gemte rapport forbliver tilgængelig fra Meta Ads Data Advisor."
+   },
+   "automationHydrationFailed": {
+      "message": "Denne automatisering stoppede, før den kunne blive afsluttet."
+   },
+   "automationHydrationInterrupted": {
+      "message": "Denne automatisering blev afbrudt. Gennemgå dens seneste fremskridt, før du prøver igen."
+   },
+   "automationHydrationNeedsConfirmation": {
+      "message": "Denne automatisering blev afbrudt under et trin, der kan have ændret en ekstern tjeneste. Tjek den pågældende tjeneste, før du starter igen."
+   },
+   "automationHydrationRestoring": {
+      "message": "Gendanner den seneste automatiseringsproces ..."
+   },
+   "automationHydrationRetryable": {
+      "message": "Denne automatisering blev afbrudt, før den ændrede noget. Du kan starte den igen."
+   },
+   "automationHydrationSucceeded": {
+      "message": "Denne automatisering er afsluttet."
+   },
+   "automationReportUnavailable": {
+      "message": "Rapporten for denne automatisering er ikke længere tilgængelig."
+   },
+   "automationReviewDetails": {
+      "message": "Vis detaljer"
+   },
+   "automationRunningElsewhereDescription": {
+      "message": "Åbn Meta Ads Data Advisor i det vindue for at se fremskridt eller svare."
+   },
+   "automationRunningElsewhereTitle": {
+      "message": "Automatisering kører i et andet vindue"
+   },
+   "automationSuccessFeedbackCommentPlaceholder": {
+      "message": "Valgfrit: Tilføj en kommentar"
+   },
+   "automationSuccessFeedbackFallbackName": {
+      "message": "Automatisering"
+   },
+   "automationSuccessFeedbackPromptTitle": {
+      "message": "Var dette resultat nyttigt?"
+   },
+   "automationSuccessFeedbackStarLabel": {
+      "message": "stjernebedømmelse"
+   },
+   "automationSuccessFeedbackSubmitError": {
+      "message": "Kunne ikke indsende feedback"
+   },
+   "automationSuccessNegativeFeedbackTitle": {
+      "message": "Fortæl os, hvad der er sket"
+   },
+   "automationSuccessPositiveFeedbackTitle": {
+      "message": "Skriv en anmeldelse"
+   },
+   "automationSuccessReviewOnChromeWebStoreLink": {
+      "message": "Gennemgå i Chrome-webbutikken"
+   },
+   "automationSuccessReviewOnEdgeAddOnsLink": {
+      "message": "Gennemgå Microsoft Edge-tilføjelser"
+   },
+   "automationSuccessSentimentNegativeLabel": {
+      "message": "Det gik ikke så godt"
+   },
+   "automationSuccessSentimentPositiveLabel": {
+      "message": "Det gik godt"
+   },
+   "automationSuccessSentimentQuestion": {
+      "message": "Hvad synes du?"
+   },
+   "automationSuccessWriteFeedbackLink": {
+      "message": "Send os feedback"
+   },
+   "automationTabGroupClosed": {
+      "message": "Gruppen af faner for automatisering blev lukket, så automatiseringen stoppede."
+   },
+   "backgroundPopupActionFailed": {
+      "message": "Denne handling kunne ikke fuldføres. Prøv igen."
+   },
+   "backgroundPopupGoToAutomation": {
+      "message": "Åbn sidepanel"
+   },
+   "backgroundPopupInputBody": {
+      "message": "Din automatisering er sat på pause, indtil du svarer i sidepanelet."
+   },
+   "backgroundPopupNeedsInput": {
+      "message": "Sat på pause – venter på dig"
+   },
+   "backgroundPopupNotNow": {
+      "message": "Ikke nu"
+   },
+   "bigCommerceIntroStep1SubA": {
+      "message": "Åbn BigCommerce-loginsiden på **login.bigcommerce.com**"
+   },
+   "bigCommerceIntroStep1SubB": {
+      "message": "Log på BigCommerce-administratoren for din forretning"
+   },
+   "bigCommerceIntroStep1Title": {
+      "message": "Log på BigCommerce"
+   },
+   "bigCommerceIntroStep2SubA": {
+      "message": "Gå til **Indstillinger** og derefter **Dataløsninger**"
+   },
+   "bigCommerceIntroStep2SubB": {
+      "message": "Ud for **Meta-pixel** skal du klikke på **Tilknyt**"
+   },
+   "bigCommerceIntroStep2SubC": {
+      "message": "Vælg din virksomhed, annoncekonto og pixel, og klik derefter på **Færdig**"
+   },
+   "bigCommerceIntroStep2Title": {
+      "message": "Tilknyt Meta-pixel"
+   },
+   "bigCommercePreflightAdAccountLabel": {
+      "message": "Annoncekonto"
+   },
+   "bigCommercePreflightAlreadyRunning": {
+      "message": "Der kører allerede en opsætning i et andet vindue. Afslut eller annuller den, før du starter en anden."
+   },
+   "bigCommercePreflightBusinessLabel": {
+      "message": "Virksomhed"
+   },
+   "bigCommercePreflightConfirmHeading": {
+      "message": "Bekræft din opsætning"
+   },
+   "bigCommercePreflightContinueNoLaunch": {
+      "message": "Denne opsætning er ikke længere aktiv. Start igen."
+   },
+   "bigCommercePreflightDatasetLabel": {
+      "message": "Datasæt"
+   },
+   "bigCommercePreflightPartialChoices": {
+      "message": "Vi kunne ikke indlæse alle dine Meta-aktiver, så nogle af valgene bliver ikke vist. Du kan fortsætte, og vi opsætter resten senere."
+   },
+   "bigCommercePreflightStartCta": {
+      "message": "Start opsætning af BigCommerce"
+   },
+   "bigCommercePreflightUnavailable": {
+      "message": "Vi kunne ikke indlæse opsætningsvalgene. Annuller denne opsætning, og prøv igen."
+   },
+   "business_scope_selector_ad_account_id": {
+      "message": "Annoncekonto-id: $1"
+   },
+   "business_scope_selector_business_assets": {
+      "message": "Virksomhedsaktiver"
+   },
+   "business_scope_selector_business_id": {
+      "message": "Virksomheds-id: $1"
+   },
+   "business_scope_selector_child_error": {
+      "message": "Vi kunne ikke indlæse annoncekontiene for denne virksomhed."
+   },
+   "business_scope_selector_empty_assets": {
+      "message": "Denne virksomhed har ingen tilgængelige annoncekonti."
+   },
+   "business_scope_selector_empty_root": {
+      "message": "Der er ingen tilgængelige virksomheder eller annoncekonti."
+   },
+   "business_scope_selector_empty_search": {
+      "message": "Ingen matchende virksomheder eller annoncekonti"
+   },
+   "business_scope_selector_label": {
+      "message": "Virksomheds- eller annoncekonto"
+   },
+   "business_scope_selector_placeholder": {
+      "message": "Vælg en virksomheds- eller annoncekonto"
+   },
+   "business_scope_selector_retry": {
+      "message": "Prøv igen"
+   },
+   "business_scope_selector_root_error": {
+      "message": "Vi kunne ikke indlæse dine virksomheder og annoncekonti."
+   },
+   "business_scope_selector_search_placeholder": {
+      "message": "Søg efter virksomheder og annoncekonti"
+   },
+   "buttonLoading": {
+      "message": "Indlæser"
+   },
+   "buttonStartEventSetupTool": {
+      "message": "Opsæt hændelser"
+   },
+   "buttonTroubleshootPixel": {
+      "message": "Find fejl i pixel"
+   },
+   "cancelAutomationCancelButton": {
+      "message": "Annuller automatisering"
+   },
+   "cancelAutomationCancellingButton": {
+      "message": "Annullerer ..."
+   },
+   "cancelAutomationFeedbackOtherPlaceholder": {
+      "message": "Fortæl os mere"
+   },
+   "cancelAutomationFeedbackQuestion": {
+      "message": "Hvorfor stoppede du?"
+   },
+   "cancelAutomationFeedbackReasonChangesOrDataAccess": {
+      "message": "Bekymret over ændringer eller dataadgang"
+   },
+   "cancelAutomationFeedbackReasonContinueLater": {
+      "message": "Fortsæt senere"
+   },
+   "cancelAutomationFeedbackReasonNeedsAccessOrApproval": {
+      "message": "Skal bruge adgang eller godkendelse"
+   },
+   "cancelAutomationFeedbackReasonNoLongerNeedsSetup": {
+      "message": "Har ikke længere brug for denne opsætning"
+   },
+   "cancelAutomationFeedbackReasonOther": {
+      "message": "Andet"
+   },
+   "cancelAutomationFeedbackReasonPreferManualControl": {
+      "message": "Foretrækker at gøre det manuelt"
+   },
+   "cancelAutomationFeedbackReasonSomethingNotWorking": {
+      "message": "Der er noget, der ikke virker"
+   },
+   "cancelAutomationFeedbackReasonTakingTooLong": {
+      "message": "Det tager for lang tid"
+   },
+   "cancelAutomationFeedbackSkipButton": {
+      "message": "Spring over"
+   },
+   "cancelAutomationFromVerificationCancelButton": {
+      "message": "Annuller automatisering"
+   },
+   "cancelAutomationFromVerificationMessage": {
+      "message": "Vi kunne stadig ikke verificere status for denne handling. Annuller automatisering for at opsætte manuelt."
+   },
+   "cancelAutomationFromVerificationTitle": {
+      "message": "Annuller automatisering"
+   },
+   "cancelAutomationFromVerificationTryAgainButton": {
+      "message": "Prøv igen"
+   },
+   "cancelAutomationResumeButton": {
+      "message": "Genoptag automatisering"
+   },
+   "cancelAutomationTitle": {
+      "message": "Er du sikker på, at du vil lukke og annullere automatiseringen?"
+   },
+   "cancelSetupCancelButton": {
+      "message": "Annuller opsætning"
+   },
+   "cancelSetupResumeButton": {
+      "message": "Genoptag opsætning"
+   },
+   "cancelSetupTitle": {
+      "message": "Er du sikker på, at du vil lukke og annullere opsætningen?"
+   },
+   "capiFieldCity": {
+      "message": "By"
+   },
+   "capiFieldClickId": {
+      "message": "Klik-id"
+   },
+   "capiFieldCountry": {
+      "message": "Land"
+   },
+   "capiFieldDateOfBirth": {
+      "message": "Fødselsdato"
+   },
+   "capiFieldEmail": {
+      "message": "E-mail"
+   },
+   "capiFieldEventName": {
+      "message": "Hændelsesnavn"
+   },
+   "capiFieldEventTime": {
+      "message": "Klokkeslæt for hændelse"
+   },
+   "capiFieldExternalId": {
+      "message": "Eksternt id"
+   },
+   "capiFieldFirstName": {
+      "message": "Fornavn"
+   },
+   "capiFieldGender": {
+      "message": "Køn"
+   },
+   "capiFieldLastName": {
+      "message": "Efternavn"
+   },
+   "capiFieldLeadId": {
+      "message": "Meta-lead-id"
+   },
+   "capiFieldPhone": {
+      "message": "Telefonnummer"
+   },
+   "capiFieldState": {
+      "message": "Delstat"
+   },
+   "capiFieldZipCode": {
+      "message": "Postnummer"
+   },
+   "catalogConnectedTo": {
+      "message": "Knyttet til 1 USD"
+   },
+   "catalogConnections": {
+      "message": "Tilknytninger"
+   },
+   "catalogCsvHeaderHowToFix": {
+      "message": "Sådan løser du det"
+   },
+   "catalogCsvHeaderIssueType": {
+      "message": "Problemtype"
+   },
+   "catalogCsvHeaderMoreInfo": {
+      "message": "Flere oplysninger"
+   },
+   "catalogCsvHeaderSampleType": {
+      "message": "Eksempeltype"
+   },
+   "catalogCsvHeaderSampleValue": {
+      "message": "Eksempelværdi"
+   },
+   "catalogCsvHeaderTotalReceived": {
+      "message": "Modtaget i alt"
+   },
+   "catalogCsvHowToFixText": {
+      "message": "Læs mere om, hvordan du tilføjer produkter i dit katalog: https://www.facebook.com/business/help/384041892421495?id=725943027795860"
+   },
+   "catalogCsvMoreInfoText": {
+      "message": "Tilføj produkterne for disse indholds-id'er i dit katalog, eller sørg for, at du sender de rette indholds-id'er i dine hændelser."
+   },
+   "catalogCsvUnmatchedEvents": {
+      "message": "Ikke-matchede begivenheder"
+   },
+   "catalogEventNameAddToCart": {
+      "message": "Tilføjelser i indkøbsvogn"
+   },
+   "catalogEventNameAddToWishlist": {
+      "message": "Tilføjelser på ønskeliste"
+   },
+   "catalogEventNameInitiateCheckout": {
+      "message": "Begyndte betalinger"
+   },
+   "catalogEventNameLead": {
+      "message": "Leads"
+   },
+   "catalogEventNamePurchase": {
+      "message": "Køb"
+   },
+   "catalogEventNameSearch": {
+      "message": "Søgninger"
+   },
+   "catalogEventNameSubscribe": {
+      "message": "Abonnementer"
+   },
+   "catalogEventNameViewContent": {
+      "message": "Sidevisninger"
+   },
+   "catalogFooterManageConnection": {
+      "message": "Administrer tilknytning"
+   },
+   "catalogFooterViewInCommerceManager": {
+      "message": "Vis i Handelsadministrator"
+   },
+   "catalogLiveMatchCount": {
+      "message": "$1/$2 produkter matchet"
+   },
+   "catalogLoadError": {
+      "message": "Katalogdata kunne ikke indlæses"
+   },
+   "catalogManageCatalogConnections": {
+      "message": "Administrer katalogtilknytninger"
+   },
+   "catalogMatchRate": {
+      "message": "1 % USD matchrate for katalog"
+   },
+   "catalogMatchRateAdsImpactedBody": {
+      "message": "Med 1 % har du et begrænset antal tilgængelige produkter til annoncemålretning. Dette kan føre til mindre målgrupper, højere omkostninger og færre salg."
+   },
+   "catalogMatchRateAdsImpactedFollowup": {
+      "message": "Se nedenfor, hvordan du kan forbedre din matchrate."
+   },
+   "catalogMatchRateAdsImpactedTitle": {
+      "message": "Dine annoncer bliver muligvis påvirket"
+   },
+   "catalogMatchRateByEventHeader": {
+      "message": "Produktmatch efter hændelse"
+   },
+   "catalogMatchRateDescription": {
+      "message": "af produktinteraktioner matcher produkter i dette katalog"
+   },
+   "catalogMatchRateHeader": {
+      "message": "Matchrate for katalog"
+   },
+   "catalogMatchRateImproveStep1Body": {
+      "message": "Sørg for, at alle dine produkter er i dit katalog."
+   },
+   "catalogMatchRateImproveStep1Title": {
+      "message": "Gennemgå synkroniserede produkter"
+   },
+   "catalogMatchRateImproveStep2Body": {
+      "message": "Produkt-id'erne skal matche dit katalog nøjagtigt."
+   },
+   "catalogMatchRateImproveStep2Title": {
+      "message": "Verificer produkt-id'er"
+   },
+   "catalogMatchRateImproveStep3Body": {
+      "message": "Sørg for, at din pixel og dine konverteringshændelser fungerer korrekt."
+   },
+   "catalogMatchRateImproveStep3Title": {
+      "message": "Verificer opsætning af hændelse"
+   },
+   "catalogMatchRateImproveTitle": {
+      "message": "Styrk matchraten for dit produkt"
+   },
+   "catalogMatchRateLearnMore": {
+      "message": "Læs mere"
+   },
+   "catalogMatchRateMissing": {
+      "message": "Mangler"
+   },
+   "catalogMatchRateTimeframe": {
+      "message": "På tværs af alle tilknyttede websites i løbet af de sidste 28 dage"
+   },
+   "catalogMatchRateWarning": {
+      "message": "Vi anbefaler, at du holder matchraten for dit katalog over 90 %."
+   },
+   "catalogMenuCopyCatalogId": {
+      "message": "Kopiér katalog-id"
+   },
+   "catalogMenuGiveFeedback": {
+      "message": "Giv feedback"
+   },
+   "catalogMenuGoToCatalog": {
+      "message": "Gå til katalog"
+   },
+   "catalogMenuMoreOptions": {
+      "message": "Flere indstillinger"
+   },
+   "catalogMoreCatalogs": {
+      "message": "Over 1 USD katalog mere"
+   },
+   "catalogOnboardingBannerLearnMore": {
+      "message": "Vis mig"
+   },
+   "catalogOnboardingBannerText": {
+      "message": "Du kan nu se dine kataloger sammen med dine pixels med de samme tilstandskontroller og advarsler."
+   },
+   "catalogPixelAssociatedWebsites": {
+      "message": "Tilknyttede websites"
+   },
+   "catalogPixelConnectionDetailsHeader": {
+      "message": "Oplysninger om pixeltilknytning"
+   },
+   "catalogPixelProducts": {
+      "message": "Produkter"
+   },
+   "catalogProductImageAlt": {
+      "message": "Produktbillede"
+   },
+   "catalogProductMatchedBadge": {
+      "message": "Matchet"
+   },
+   "catalogProductNotMatchedBadge": {
+      "message": "Ikke matchet"
+   },
+   "catalogProductsSectionTitle": {
+      "message": "Produkter på denne side"
+   },
+   "catalogUnmatchedAddProductsDescription": {
+      "message": "Folk interagerer med varer på dit website, der ikke matcher noget katalog, der er knyttet til din app. Sørg for, at alle varer på dit website er føjet til dit katalog."
+   },
+   "catalogUnmatchedAddProductsLink": {
+      "message": "Se, hvordan du tilføjer produkter"
+   },
+   "catalogUnmatchedAddProductsTitle": {
+      "message": "Føj interagerede varer til dit katalog"
+   },
+   "catalogUnmatchedContentIdColumnHeader": {
+      "message": "Indholds-id"
+   },
+   "catalogUnmatchedDescription": {
+      "message": "Tilføj produkterne for disse indholds-id'er i dit katalog, eller sørg for, at du sender de rette indholds-id'er i dine hændelser."
+   },
+   "catalogUnmatchedDownloadList": {
+      "message": "Download liste"
+   },
+   "catalogUnmatchedOtherWaysHeader": {
+      "message": "Andre måder at løse dette problem på"
+   },
+   "catalogUnmatchedRecommendationsHeader": {
+      "message": "Anbefalinger"
+   },
+   "catalogUnmatchedSendContentIdDescription": {
+      "message": "Tjek, at du sender det rette indholds-id, der svarer til et produkt i dette katalog eller et hvilket som helst katalog, der er knyttet til din pixel."
+   },
+   "catalogUnmatchedSendContentIdTitle": {
+      "message": "Send det tilsvarende indholds-id"
+   },
+   "catalogUnmatchedTitle": {
+      "message": "Visse indholds-id'er matcher ikke nogen kataloger"
+   },
+   "catalogUnmatchedTopInteractionsHeader": {
+      "message": "Relevante interaktioner med problemer"
+   },
+   "catalogUnmatchedTotalReceivedColumnHeader": {
+      "message": "Modtaget i alt"
+   },
+   "catalogWarningsFromPixel": {
+      "message": "Fra $1"
+   },
+   "catalogWarningsHeader": {
+      "message": "Advarsler"
+   },
+   "catalogWarningsUnmatchedProductsDescription": {
+      "message": "Indholds-id'er, der ikke matcher noget katalog"
+   },
+   "catalogWarningsUnmatchedProductsHeader": {
+      "message": "Ikke-matchede produkter"
+   },
+   "confirmEventsToSetUpHeader": {
+      "message": "Bekræft de hændelser, du vil opsætte"
+   },
+   "continueButton": {
+      "message": "Fortsæt"
+   },
+   "continueToNextDatasetButton": {
+      "message": "Fortsæt til næste datasæt"
+   },
+   "copyToClipboardCopied": {
+      "message": "Kopieret!"
+   },
+   "copyToClipboardTitle": {
+      "message": "Kopiér til udklipsholder"
+   },
+   "copyWebhookUrlTitle": {
+      "message": "Dette er et webhook-slutpunkt kun til POST. Klik her for at kopiere det ind i din Salesforce-konfiguration – åbn det ikke i en browser."
+   },
+   "create_new_asset_already_added": {
+      "message": "Allerede tilføjet"
+   },
+   "create_new_asset_button": {
+      "message": "Opret nyt"
+   },
+   "customConversionActionSourceLabel": {
+      "message": "Handlingskilde"
+   },
+   "customConversionEventLabel": {
+      "message": "Hændelse"
+   },
+   "customConversionNameLabel": {
+      "message": "Navn"
+   },
+   "customConversionRulesLabel": {
+      "message": "Regler"
+   },
+   "customConversionValueFormat": {
+      "message": "$$1"
+   },
+   "customConversionValueLabel": {
+      "message": "Standardværdi"
+   },
+   "datasetIdPrefix": {
+      "message": "Id: $1"
+   },
+   "datasetsAffected": {
+      "message": "$1 datasæt er påvirket"
+   },
+   "debug_gtm_pixel_verification_button": {
+      "message": "Forhåndsvis verificering af GTM-pixel"
+   },
+   "debug_gtm_pixel_verification_label": {
+      "message": "Verificering af GTM-pixel: datasæt-id"
+   },
+   "debug_gtm_pixel_verification_placeholder": {
+      "message": "Datasæt-id ..."
+   },
+   "disconnectEventAction": {
+      "message": "Fjern tilknytning"
+   },
+   "disconnectedEventsEmpty": {
+      "message": "Ingen hændelser med fjernet tilknytning."
+   },
+   "disconnectedEventsTab": {
+      "message": "Ikke-tilknyttede hændelser"
+   },
+   "dismissEventAction": {
+      "message": "Afvis"
+   },
+   "dismissedEventsEmpty": {
+      "message": "Ingen afviste begivenheder."
+   },
+   "dismissedEventsTab": {
+      "message": "Afviste begivenheder"
+   },
+   "dropdownSearchPlaceholder": {
+      "message": "Søg"
+   },
+   "dropdownTagIdentifier": {
+      "message": "Identifikator"
+   },
+   "dropdownTagRecommended": {
+      "message": "Anbefalet"
+   },
+   "duplicateEventMessage": {
+      "message": "Hændelsen \"$1\" blev udløst $2 gange med identiske data, hvilket kan forårsage sporingsfejl"
+   },
+   "duplicateEventRecommendation": {
+      "message": "Kontroller din pixelimplementering for at sikre, at hændelser ikke bliver udløst flere gange utilsigtet. Dette sker ofte, når den samme hændelseskode køres flere gange, eller når pixlen initialiseres mere end én gang."
+   },
+   "emptyActionsStateDescriptionPart1": {
+      "message": "Besøg"
+   },
+   "emptyActionsStateDescriptionPart2": {
+      "message": "for at se effektivitetsmuligheder"
+   },
+   "emptyActionsStateEventsManagerLink": {
+      "message": "Hændelsesadministrator"
+   },
+   "emptyActionsStateTitle": {
+      "message": "Ingen tilgængelige handlinger"
+   },
+   "enableFreeCAPIGButton": {
+      "message": "Opsæt nu"
+   },
+   "error_generic": {
+      "message": "Der opstod en fejl"
+   },
+   "estLaunchFailedError": {
+      "message": "Opsætning af hændelser kunne ikke starte. Prøv igen."
+   },
+   "estLaunchMountTimeoutError": {
+      "message": "Opsætning af hændelser kunne ikke åbnes på denne side."
+   },
+   "estLaunchPixelNotFoundError": {
+      "message": "Vi kunne ikke finde dette datasæts pixel på denne side. Genindlæs siden, og prøv igen."
+   },
+   "estOpenInEventsManagerButton": {
+      "message": "Åbn Hændelsesadministrator"
+   },
+   "estPixelInIframeNotice": {
+      "message": "Denne Meta-pixel kører i en indlejret ramme på denne side, så opsætning af hændelser åbner muligvis ikke her. Hvis ikke, skal du opsætte hændelser via Hændelsesadministrator."
+   },
+   "estPixelNotFiredNotice": {
+      "message": "Denne Meta-pixel har ikke udløst på denne side endnu. Hvis siden beder om samtykke til cookies, skal du acceptere det og genindlæse, før du opsætter hændelser."
+   },
+   "estRetryInNewTabButton": {
+      "message": "Prøv i en ny fane"
+   },
+   "estSuccessCardLabel": {
+      "message": "Automatiske hændelser aktiveret"
+   },
+   "eventDeduplicated": {
+      "message": "Deduplikeret"
+   },
+   "eventDetailsAdvancedMatchingHeader": {
+      "message": "Avanceret matchning af parametre sendt"
+   },
+   "eventDetailsBrowserOnlyAriaLabel": {
+      "message": "Parameter kun i browserdata"
+   },
+   "eventDetailsBrowserOnlyBadge": {
+      "message": "Kun browser"
+   },
+   "eventDetailsCustomParamsHeader": {
+      "message": "Brugerdefinerede parametre"
+   },
+   "eventDetailsDpoHeader": {
+      "message": "Databehandlingsparametre sendt"
+   },
+   "eventDetailsDpoWarning": {
+      "message": "Da databehandlingsindstillingerne sendes, fungerer brugerdefinerede konverteringer eller katalogfeedback muligvis ikke."
+   },
+   "eventDetailsEventIdLabel": {
+      "message": "Hændelses-id"
+   },
+   "eventDetailsEventInfoHeader": {
+      "message": "Hændelsesoplysninger"
+   },
+   "eventDetailsFrameIFrame": {
+      "message": "IFrame"
+   },
+   "eventDetailsFrameLabel": {
+      "message": "Ramme"
+   },
+   "eventDetailsFrameWindow": {
+      "message": "Vindue"
+   },
+   "eventDetailsLoadTimeLabel": {
+      "message": "Indlæsningstid"
+   },
+   "eventDetailsPixelCodeLabel": {
+      "message": "Pixelkode"
+   },
+   "eventDetailsPixelLocationLabel": {
+      "message": "Pixellokation"
+   },
+   "eventDetailsServerOnlyAriaLabel": {
+      "message": "Parameter kun i serverdata"
+   },
+   "eventDetailsServerOnlyBadge": {
+      "message": "Kun server"
+   },
+   "eventDetailsSetupMethodAutomatic": {
+      "message": "Automatisk"
+   },
+   "eventDetailsSetupMethodLabel": {
+      "message": "Opsætningsmetode"
+   },
+   "eventDetailsSetupMethodManual": {
+      "message": "Manuelt"
+   },
+   "eventDetailsUrlCalledLabel": {
+      "message": "Webadresse kaldet"
+   },
+   "eventsHeader": {
+      "message": "Hændelser"
+   },
+   "eventsOnThisPageHeader": {
+      "message": "Hændelser på denne side"
+   },
+   "extensionDescription": {
+      "message": "Meta Ads Data Advisor automatiserer tilknytningen af dit website og dine marketingdata til Meta for at opnå bedre annonceeffektivitet. Der er ikke behov for udviklere."
+   },
+   "extensionName": {
+      "message": "Meta Ads Data Advisor"
+   },
+   "feedbackAddButton": {
+      "message": "Tilføj"
+   },
+   "feedbackAttachScreenshots": {
+      "message": "Vedhæft screenshots"
+   },
+   "feedbackAutomaticScreenshot": {
+      "message": "Automatisk screenshot"
+   },
+   "feedbackDeleteAttachment": {
+      "message": "Slet vedhæftet fil"
+   },
+   "feedbackDescriptionPlaceholder": {
+      "message": "Beskriv feedbacken detaljeret"
+   },
+   "feedbackDropdownLabel": {
+      "message": "Giv feedback"
+   },
+   "feedbackErrorScreenshotLabel": {
+      "message": "Screenshot af fejl"
+   },
+   "feedbackPageDescription": {
+      "message": "Hjælp os med at forbedre os ved at anmelde problemer eller dele din feedback."
+   },
+   "feedbackPagePrivacyLink": {
+      "message": "Se, hvordan vi bruger disse data."
+   },
+   "feedbackPageTitle": {
+      "message": "Send feedback"
+   },
+   "feedbackReceivedSubTitle": {
+      "message": "Tak for at gøre denne oplevelse bedre."
+   },
+   "feedbackReceivedTitle": {
+      "message": "Feedback modtaget"
+   },
+   "feedbackReturnToPreviousPage": {
+      "message": "Tilbage til forrige side"
+   },
+   "feedbackSelectorTypeBug": {
+      "message": "Fejl"
+   },
+   "feedbackSelectorTypeFeatureRequest": {
+      "message": "Funktionsanmodning"
+   },
+   "feedbackSelectorTypeGeneralFeedback": {
+      "message": "Generel feedback"
+   },
+   "feedbackSelectorTypeQuestion": {
+      "message": "Hvilken type feedback?"
+   },
+   "feedbackStoredLocally": {
+      "message": "Gemt lokalt"
+   },
+   "feedbackSubmitButton": {
+      "message": "Indsend"
+   },
+   "feedbackSubmitDisabledTooltip": {
+      "message": "Udfyld alle obligatoriske felter for at indsende feedback"
+   },
+   "feedbackSubmittingButton": {
+      "message": "Indsender …"
+   },
+   "feedbackTitleLabel": {
+      "message": "Titel på feedback"
+   },
+   "feedbackUploadButton": {
+      "message": "Overfør"
+   },
+   "fieldItemCopyTooltip": {
+      "message": "Kopiér $1"
+   },
+   "fieldItemHide": {
+      "message": "Skjul"
+   },
+   "fieldItemShow": {
+      "message": "Vis"
+   },
+   "freeCapigCardPillFree": {
+      "message": "Gratis"
+   },
+   "freeCapigCardPillOneClickSetup": {
+      "message": "Opsætning med ét klik"
+   },
+   "freeCapigCardPillSupportedByMeta": {
+      "message": "Understøttet af Meta"
+   },
+   "freeCapigL2AppliesToPrefix": {
+      "message": "Anvendes på"
+   },
+   "freeCapigL2BusinessDescription": {
+      "message": "Dette knytter alle nye og eksisterende datasæt under din virksomhedsportefølje til API for konverteringer med Meta."
+   },
+   "freeCapigL2ConnectsBusinessNote": {
+      "message": "Dette knytter alle eksisterende og fremtidige datasæt under dit Business Manager-id til API for konverteringer til nettet."
+   },
+   "freeCapigL2DisableNote": {
+      "message": "Du kan når som helst deaktivere dette i Hændelsesadministrator."
+   },
+   "freeCapigL2MoreDatasets": {
+      "message": "+$1 mere"
+   },
+   "freeCapigL2OverlayHeader": {
+      "message": "Opret forbindelse til API for konverteringer med Meta"
+   },
+   "freeCapigL2ReturnHome": {
+      "message": "Gå tilbage til startsiden"
+   },
+   "freeCapigL2SeeTermsLabel": {
+      "message": "Se vilkår"
+   },
+   "freeCapigL2SetupDetailsHeader": {
+      "message": "Dette gør vi for dig"
+   },
+   "freeCapigL2SetupStep1": {
+      "message": "Meta opsætter forbindelse på serversiden i baggrunden."
+   },
+   "freeCapigL2SetupStep2": {
+      "message": "Dine pixelhændelser spejles automatisk til API for konverteringer"
+   },
+   "freeCapigL2SetupStep3": {
+      "message": "Nyd den øgede pålidelighed i sporingen på serversiden!"
+   },
+   "freeCapigL2SuccessExplainerEMLink": {
+      "message": "Hændelsesadministrator"
+   },
+   "freeCapigL2SuccessExplainerPrefix": {
+      "message": "Forvent at ændringerne træder i kraft inden for de næste 7 dage. Udforsk og rediger ændringerne i"
+   },
+   "freeCapigL2SuccessExplainerSuffix": {
+      "message": "når som helst."
+   },
+   "freeCapigL2SuccessOverlayExplainerPrefix": {
+      "message": "Ændringerne for $1 begynder inden for de næste 7 dage. Udforsk og rediger ændringerne i"
+   },
+   "freeCapigL2SuccessOverlayScopeAfterLabel": {
+      "message": "begynder inden for de næste 7 dage. Udforsk og rediger ændringerne i"
+   },
+   "freeCapigL2SuccessOverlayScopePrefix": {
+      "message": "Ændringer for"
+   },
+   "freeCapigL2SuccessTitle": {
+      "message": "API for konverteringer er aktiveret"
+   },
+   "freeCapigL2TermsBusinessToolsTermsLink": {
+      "message": "Vilkår for virksomhedsværktøjer"
+   },
+   "freeCapigL2TermsDisclosureMiddle": {
+      "message": "og"
+   },
+   "freeCapigL2TermsDisclosurePrefix": {
+      "message": "Ved at fortsætte giver du Meta tilladelse til og bemyndiger Meta til at opsætte en Meta-aktiveret API for konverteringer-integration på dine vegne, og du accepterer, at din brug af integrationen er omfattet af Metas"
+   },
+   "freeCapigL2TermsPlatformTermsLink": {
+      "message": "Vilkår for platformen"
+   },
+   "freeCapigManagementAccountPrefix": {
+      "message": "Du kan fjerne tilknytningen af dette datasæt når som helst i dets"
+   },
+   "freeCapigManagementBusinessManagerLink": {
+      "message": "Business Manager"
+   },
+   "freeCapigManagementDatasetSettingsLink": {
+      "message": "indstillinger for datasæt"
+   },
+   "freeCapigManagementLearnHowItWorksLink": {
+      "message": "se, hvordan det fungerer"
+   },
+   "freeCapigManagementOr": {
+      "message": "eller"
+   },
+   "freeCapigManagementPrefix": {
+      "message": "Du kan til enhver tid fjerne tilknytningen af individuelle datasæt eller slå tilknytningen fra for hele din portefølje i"
+   },
+   "freeCapigOptInErrorMessage": {
+      "message": "API for konverteringer kunne ikke aktiveres. Prøv igen, eller opsæt dette fra Hændelsesadministrator."
+   },
+   "freeCapigOptInLoadingLabel": {
+      "message": "Aktiverer…"
+   },
+   "freeCapigOptInSuccessTitle": {
+      "message": "API for konverteringer er aktiveret!"
+   },
+   "freeCapigSetupCompleteTitle": {
+      "message": "API for konverteringer med Meta er opsat"
+   },
+   "ga_account_creation_title": {
+      "message": "Google Analytics-konto"
+   },
+   "ga_account_display_name_label": {
+      "message": "Kontonavn"
+   },
+   "ga_property_creation_title": {
+      "message": "Google Analytics-egenskab"
+   },
+   "ga_property_display_name_label": {
+      "message": "Ejendomsnavn"
+   },
+   "ga_property_time_zone_label": {
+      "message": "Tidszone"
+   },
+   "ga_stream_creation_title": {
+      "message": "Google Analytics-webstream"
+   },
+   "ga_stream_display_name_label": {
+      "message": "Streamnavn"
+   },
+   "ga_stream_url_label": {
+      "message": "Webadresse"
+   },
+   "go_back": {
+      "message": "Tilbage"
+   },
+   "gtmAccountSelectorLabel": {
+      "message": "Google Tag Manager-konto"
+   },
+   "gtmAccountSelectorPlaceholder": {
+      "message": "Vælg en konto"
+   },
+   "gtmChooseHostingProvider": {
+      "message": "Vælg en værtsudbyder:"
+   },
+   "gtmCreateNewServerContainer": {
+      "message": "Opret en ny servercontainer"
+   },
+   "gtmHostingGoogleBullet1": {
+      "message": "Der er ikke brug for en udvikler"
+   },
+   "gtmHostingGoogleBullet2": {
+      "message": "~30 minutter"
+   },
+   "gtmHostingGoogleBullet3": {
+      "message": "Betal for skyressourcer"
+   },
+   "gtmHostingGoogleBullet4": {
+      "message": "Kan tilpasses fuldt ud"
+   },
+   "gtmHostingGoogleDescription": {
+      "message": "Integrer Google Tag Manager direkte for at strømline og administrere dine tags. Velegnet til dem, der ønsker at administrere tagging med Googles egne værktøjer."
+   },
+   "gtmHostingGoogleLabel": {
+      "message": "Google"
+   },
+   "gtmHostingStapeBullet1": {
+      "message": "Der er ikke brug for en udvikler"
+   },
+   "gtmHostingStapeBullet2": {
+      "message": "~15 minutter"
+   },
+   "gtmHostingStapeBullet3": {
+      "message": "Freemium-abonnement tilgængeligt"
+   },
+   "gtmHostingStapeBullet4": {
+      "message": "Abonnementsbaseret pris"
+   },
+   "gtmHostingStapeDescription": {
+      "message": "Stape forenkler opsætning af serverbeholder og håndterer opbevaring for dig. Et gratis niveau er tilgængeligt."
+   },
+   "gtmHostingStapeLabel": {
+      "message": "Stape"
+   },
+   "gtmInvalidUrlError": {
+      "message": "Indtast en gyldig webadresse."
+   },
+   "gtmServerConnectionOptionGoogleTagManager": {
+      "message": "Google Tag Manager"
+   },
+   "gtmServerConnectionOptionMetaEnabledCapig": {
+      "message": "Meta-aktiveret API for konverteringer (anbefalet)"
+   },
+   "gtmServerConnectionOptionNone": {
+      "message": "Ingen"
+   },
+   "gtmServerConnectionSelectorLabel": {
+      "message": "Serverforbindelse"
+   },
+   "gtmServerContainerLabel": {
+      "message": "Servercontainer"
+   },
+   "gtmServerContainerNotProvisionedWarning": {
+      "message": "Denne server er ikke klargjort"
+   },
+   "gtmServerContainerPlaceholder": {
+      "message": "Vælg en servercontainer"
+   },
+   "gtmStepAnalyticsStream": {
+      "message": "Analysestream"
+   },
+   "gtmStepGtmAccount": {
+      "message": "GTM-konto"
+   },
+   "gtmStepPreExistingTooltip": {
+      "message": "Dette aktiv eksisterede allerede eller blev automatiseret via API."
+   },
+   "gtmStepProvisionedServerContainer": {
+      "message": "Servercontainer er klargjort"
+   },
+   "gtmStepPublished": {
+      "message": "Offentliggjort"
+   },
+   "gtmStepServerContainer": {
+      "message": "Servercontainer"
+   },
+   "gtmStepWebContainer": {
+      "message": "Webcontainer"
+   },
+   "gtmTaggingServerUrlLabel": {
+      "message": "Webadresse for taggingserver"
+   },
+   "gtmTaggingServerUrlPlaceholder": {
+      "message": "https://your-tagging-server.example.com"
+   },
+   "gtm_account_creation_title": {
+      "message": "Google Tag Manager-konto"
+   },
+   "gtm_account_name_label": {
+      "message": "Kontonavn"
+   },
+   "gtm_action_needed": {
+      "message": "Handling påkrævet"
+   },
+   "gtm_ai_setup_loading": {
+      "message": "Afslutter opsætning ..."
+   },
+   "gtm_api_fetch_accounts_error": {
+      "message": "Kontiene kunne ikke hentes. Prøv igen, eller tjek din adgang til Google Tag Manager."
+   },
+   "gtm_api_fetch_containers_error": {
+      "message": "Kunne ikke hente containere for kontoen $1. Prøv igen, eller tjek dine tilladelser for Google Tag Manager."
+   },
+   "gtm_api_fetch_data_streams_error": {
+      "message": "Kunne ikke hente datastreams for egenskaben $1"
+   },
+   "gtm_api_fetch_ga_accounts_error": {
+      "message": "Kunne ikke hente Google Analytics-konti"
+   },
+   "gtm_api_fetch_ga_properties_error": {
+      "message": "Google Analytics-egenskaberne kunne ikke hentes. Prøv igen, eller tjek din adgang til Google Analytics."
+   },
+   "gtm_api_get_token_error": {
+      "message": "Kunne ikke hente token"
+   },
+   "gtm_api_invalid_token_response": {
+      "message": "Ugyldigt tokensvar"
+   },
+   "gtm_automatic_advanced_matching_label": {
+      "message": "Match automatisk vigtige kundeoplysninger, f.eks. e-mail og telefonnummer, fra dit website for at forbedre annonceleveringen."
+   },
+   "gtm_availability_load_error": {
+      "message": "Kunne ikke indlæse Google Tag Manager-aktiver"
+   },
+   "gtm_availability_no_account_error": {
+      "message": "Der blev ikke fundet nogen Google Tag Manager-konto."
+   },
+   "gtm_availability_no_web_container_error": {
+      "message": "Der blev ikke fundet nogen webcontainer i Google Tag Manager."
+   },
+   "gtm_capi_token_error": {
+      "message": "Kunne ikke generere adgangstoken til API for konverteringer. Sørg for, at du er virksomhedsadministrator for denne pixel."
+   },
+   "gtm_dataset_label": {
+      "message": "Datasæt"
+   },
+   "gtm_fetch_accounts_fallback_error": {
+      "message": "Kontiene kunne ikke hentes"
+   },
+   "gtm_fetch_containers_fallback_error": {
+      "message": "Kontainerne kunne ikke hentes"
+   },
+   "gtm_fetch_google_analytics_accounts_fallback_error": {
+      "message": "Kunne ikke hente Google Analytics-konti"
+   },
+   "gtm_fetch_google_analytics_properties_fallback_error": {
+      "message": "Kunne ikke hente Google Analytics-egenskaber"
+   },
+   "gtm_fetch_google_analytics_web_streams_fallback_error": {
+      "message": "Kunne ikke hente Google Analytics-webstreams"
+   },
+   "gtm_fetch_server_containers_fallback_error": {
+      "message": "Kunne ikke hente Google Tag Manager-serverbeholdere"
+   },
+   "gtm_ga4_data_stream_label": {
+      "message": "Google Analytics-datastream"
+   },
+   "gtm_ga4_web_stream_toggle_label": {
+      "message": "Videresend Google Analytics-hændelser"
+   },
+   "gtm_ga_account_label": {
+      "message": "Google Analytics-konto"
+   },
+   "gtm_ga_account_placeholder": {
+      "message": "Vælg en Google Analytics-konto"
+   },
+   "gtm_ga_data_stream_placeholder": {
+      "message": "Vælg en datastream"
+   },
+   "gtm_google_auth_warning_body": {
+      "message": "Det ser ud til, at din Google-session er blevet inaktiv under opsætningen. Log på igen for at fortsætte, hvor du slap."
+   },
+   "gtm_google_auth_warning_primary_cta": {
+      "message": "Log på"
+   },
+   "gtm_google_auth_warning_title": {
+      "message": "Log på Google igen for at fortsætte"
+   },
+   "gtm_next_step_back_aria_label": {
+      "message": "Tilbage"
+   },
+   "gtm_next_step_confirm_button": {
+      "message": "Bekræft"
+   },
+   "gtm_next_step_event_setup_description": {
+      "message": "Værktøjet til opsætning af hændelser giver dig mulighed for at vælge konverteringshændelser, f.eks. køb eller tilføjelser i indkøbsvogn, direkte fra dine websitesider og sende dem sikkert til Meta."
+   },
+   "gtm_next_step_event_setup_error": {
+      "message": "Opsætning af hændelse kunne ikke starte. Prøv igen, eller vælg manuel opsætning."
+   },
+   "gtm_next_step_event_setup_title": {
+      "message": "Send vigtige konverteringshændelser til Meta"
+   },
+   "gtm_next_step_eyebrow": {
+      "message": "Handling påkrævet"
+   },
+   "gtm_next_step_manual_setup_title": {
+      "message": "Manuel opsætning"
+   },
+   "gtm_next_step_missing_pixel_error": {
+      "message": "Vælg et datasæt-id for at fortsætte"
+   },
+   "gtm_next_step_missing_url_error": {
+      "message": "Indtast en webadresse for at fortsætte"
+   },
+   "gtm_next_step_mount_timeout_error": {
+      "message": "Opsætning af hændelse kunne ikke åbnes på denne side. Prøv igen, eller vælg manuel opsætning."
+   },
+   "gtm_next_step_nav_title": {
+      "message": "Tilknyt dine data sikkert"
+   },
+   "gtm_next_step_pixel_not_found_error": {
+      "message": "Vi kunne ikke finde det valgte datasæt-id på denne side. Kontrollér webadressen, eller vælg manuel opsætning."
+   },
+   "gtm_next_step_title": {
+      "message": "Tilknyt dine data sikkert"
+   },
+   "gtm_next_step_website_url_label": {
+      "message": "Webadresse"
+   },
+   "gtm_next_step_website_url_placeholder": {
+      "message": "Indtast websitets webadresse"
+   },
+   "gtm_pixel_business_fetch_error": {
+      "message": "Kunne ikke hente pixeloplysninger for pixlen $1. Du har muligvis ikke tilladelse til at få adgang til denne pixel. Detaljer: $2"
+   },
+   "gtm_pixel_business_load_error": {
+      "message": "Datasættet $1 kunne ikke indlæses. Kontrollér, at datasæt-id'et er korrekt, og at du har tilladelse til at se det."
+   },
+   "gtm_pixel_business_no_business_error": {
+      "message": "Pixel $1 har ikke en ejervirksomhed. En virksomhed skal gøre krav på pixlen for at generere et adgangstoken til API for konverteringer."
+   },
+   "gtm_pixel_creation_accepting_terms_status": {
+      "message": "Accepterer de påkrævede vilkår ..."
+   },
+   "gtm_pixel_creation_ad_account_limit_error": {
+      "message": "Denne annoncekonto har allerede en Pixel."
+   },
+   "gtm_pixel_creation_adding_to_picker_status": {
+      "message": "Føjer Pixelen til vælgeren ..."
+   },
+   "gtm_pixel_creation_back": {
+      "message": "Tilbage"
+   },
+   "gtm_pixel_creation_business_limit_error": {
+      "message": "Denne virksomhed har nået sin Pixelgrænse."
+   },
+   "gtm_pixel_creation_cancel": {
+      "message": "Annuller"
+   },
+   "gtm_pixel_creation_check_failed_error": {
+      "message": "Vi kunne ikke tjekke, om du kan oprette denne pixel. Prøv igen."
+   },
+   "gtm_pixel_creation_checking_eligibility_status": {
+      "message": "Kontrollerer, om denne ejer kan oprette en pixel ..."
+   },
+   "gtm_pixel_creation_checking_name_status": {
+      "message": "Kontrollerer, om dette pixelnavn er tilgængeligt ..."
+   },
+   "gtm_pixel_creation_create": {
+      "message": "Opret"
+   },
+   "gtm_pixel_creation_create_new": {
+      "message": "Opret ny"
+   },
+   "gtm_pixel_creation_creating_status": {
+      "message": "Opretter pixlen ..."
+   },
+   "gtm_pixel_creation_failed_error": {
+      "message": "Vi kunne ikke oprette pixlen. Prøv igen."
+   },
+   "gtm_pixel_creation_help_center_link": {
+      "message": "Hjælp"
+   },
+   "gtm_pixel_creation_logged_out_error": {
+      "message": "Log på Facebook for at oprette en Pixel."
+   },
+   "gtm_pixel_creation_name_label": {
+      "message": "Pixelnavn"
+   },
+   "gtm_pixel_creation_name_placeholder": {
+      "message": "Indtast et pixelnavn"
+   },
+   "gtm_pixel_creation_name_required_error": {
+      "message": "Indtast et pixelnavn."
+   },
+   "gtm_pixel_creation_name_too_long_error": {
+      "message": "Pixelnavnet er for langt."
+   },
+   "gtm_pixel_creation_name_unavailable_error": {
+      "message": "Der findes allerede en Pixel med dette navn. Indtast et andet navn."
+   },
+   "gtm_pixel_creation_permission_error": {
+      "message": "Du har ikke tilladelse til at oprette en Pixel for dette valg."
+   },
+   "gtm_pixel_creation_privacy_disclosure": {
+      "message": "For at overholde vores politikker og hjælpe med at beskytte dine brugeres personoplysninger må du ikke dele data, der inkluderer eller er baseret på, direkte eller på anden måde, helbredsoplysninger, økonomiske oplysninger, forbrugerrapportoplysninger eller andre kategorier af følsomme oplysninger, når du integrerer Meta Business-værktøjerne. Gå til $1 for at læse mere om forbudte oplysninger."
+   },
+   "gtm_pixel_creation_registration_failed_error": {
+      "message": "Denne pixel er blevet oprettet, men vi kunne ikke føje den til vælgeren. Prøv at tilføje den igen."
+   },
+   "gtm_pixel_creation_returning_status": {
+      "message": "Går tilbage til opsætning af Google Tag Manager …"
+   },
+   "gtm_pixel_creation_terms_disclosure": {
+      "message": "Ved at fortsætte accepterer du $1"
+   },
+   "gtm_pixel_creation_terms_failed_error": {
+      "message": "Vi kunne ikke acceptere de påkrævede vilkår. Prøv igen."
+   },
+   "gtm_pixel_creation_terms_link": {
+      "message": "Vilkår for Meta Business-værktøjer."
+   },
+   "gtm_pixel_creation_title": {
+      "message": "Opret en pixel"
+   },
+   "gtm_pixel_creation_try_add_again": {
+      "message": "Prøv at tilføje den igen"
+   },
+   "gtm_pixel_creation_try_again": {
+      "message": "Prøv igen"
+   },
+   "gtm_pixel_creation_unknown_outcome_error": {
+      "message": "Vi kunne ikke bekræfte, at pixlen blev oprettet. Gå tilbage til pixelvælgeren, opdater den, og tjek Hændelsesadministrator, før du opretter en anden pixel."
+   },
+   "gtm_pixel_dataset_id_label": {
+      "message": "Datasæt-id"
+   },
+   "gtm_pixel_detected_on_page": {
+      "message": "Registreret på side"
+   },
+   "gtm_pixel_load_more": {
+      "message": "Indlæs flere pixels ..."
+   },
+   "gtm_pixel_no_pixels_detected": {
+      "message": "Der blev ikke registreret nogen pixels på denne side. Indtast et datasæt-id manuelt."
+   },
+   "gtm_pixel_no_pixels_found": {
+      "message": "Der blev ikke fundet nogen pixels"
+   },
+   "gtm_pixel_picker_dataset_id_numeric_error": {
+      "message": "Datasæt-id'et skal være numerisk"
+   },
+   "gtm_pixel_picker_dataset_id_placeholder": {
+      "message": "Indtast datasæt-id"
+   },
+   "gtm_pixel_picker_enter_manually": {
+      "message": "Indtast manuelt"
+   },
+   "gtm_pixel_search_placeholder": {
+      "message": "Søg efter pixels"
+   },
+   "gtm_pixel_select_placeholder": {
+      "message": "Vælg en pixel"
+   },
+   "gtm_pixel_your_pixels": {
+      "message": "Dine pixler"
+   },
+   "gtm_publish_asset_preparation_failed": {
+      "message": "Forberedelse af aktiver mislykkedes"
+   },
+   "gtm_publish_asset_preparation_missing_ids": {
+      "message": "Forberedelse af aktiver fuldført uden id'er klar til offentliggørelse"
+   },
+   "gtm_publish_automatic_advanced_matching_progress": {
+      "message": "Aktiverer automatisk avanceret matchning ..."
+   },
+   "gtm_publish_automatic_advanced_matching_warning": {
+      "message": "Automatisk avanceret matchning kunne ikke aktiveres, men Google Tag Manager-tags er blevet offentliggjort."
+   },
+   "gtm_publish_completed_with_warnings_title": {
+      "message": "Offentliggjort med advarsler"
+   },
+   "gtm_publish_confirm_button": {
+      "message": "Bekræft"
+   },
+   "gtm_publish_create_ga_account_and_property_progress": {
+      "message": "Oprettelse af Google Analytics-konto og -egenskab…"
+   },
+   "gtm_publish_create_ga_property_progress": {
+      "message": "Opretter Google Analytics-ejendom..."
+   },
+   "gtm_publish_create_ga_stream_progress": {
+      "message": "Opretter Google Analytics-webstream..."
+   },
+   "gtm_publish_create_gtm_account_and_web_container_progress": {
+      "message": "Opretter Google Tag Manager-konto og webcontainer ..."
+   },
+   "gtm_publish_create_server_container_progress": {
+      "message": "Opretter servercontainer …"
+   },
+   "gtm_publish_create_version_error": {
+      "message": "Oprettelse af $1 container-version mislykkedes"
+   },
+   "gtm_publish_create_web_container_progress": {
+      "message": "Opretter webcontainer ..."
+   },
+   "gtm_publish_failed_title": {
+      "message": "Offentliggørelse mislykkedes"
+   },
+   "gtm_publish_fetch_pixel_business_progress": {
+      "message": "Henter pixelvirksomhedsoplysninger ..."
+   },
+   "gtm_publish_free_capig_opt_in_progress": {
+      "message": "Opsætter Meta-aktiveret API for konverteringer ..."
+   },
+   "gtm_publish_free_capig_opt_in_warning": {
+      "message": "Metas aktiverede API for konverteringer kunne ikke opsættes, men Google Tag Manager-tags blev offentliggjort."
+   },
+   "gtm_publish_ga_account_recipe_flow_error": {
+      "message": "Oprettelse af Google Analytics-konto kræver opskriftsbaseret proces"
+   },
+   "gtm_publish_generate_capi_token_progress": {
+      "message": "Genererer adgangstoken til API for konverteringer ..."
+   },
+   "gtm_publish_google_tag_manager_missing_ga_measurement_id": {
+      "message": "Målings-id for Google Analytics"
+   },
+   "gtm_publish_google_tag_manager_missing_requirements": {
+      "message": "Serverforbindelsen til Google Tag Manager mangler: $1"
+   },
+   "gtm_publish_google_tag_manager_missing_server_container": {
+      "message": "Servercontainer for Google Tag Manager"
+   },
+   "gtm_publish_google_tag_manager_missing_tagging_server_url": {
+      "message": "Webadresse for taggingserver"
+   },
+   "gtm_publish_gtm_account_recipe_flow_error": {
+      "message": "Oprettelse af Google Tag Manager-konto kræver et opskriftsbaseret flow"
+   },
+   "gtm_publish_missing_ga_account_draft": {
+      "message": "Ingen Google Analytics-kontokladde"
+   },
+   "gtm_publish_missing_ga_account_for_property": {
+      "message": "Der er ikke valgt nogen Google Analytics-konto til oprettelse af ejendom"
+   },
+   "gtm_publish_missing_ga_property_draft": {
+      "message": "Ingen Google Analytics-ejendomskladde"
+   },
+   "gtm_publish_missing_ga_property_for_stream": {
+      "message": "Der er ikke valgt nogen Google Analytics-ejendom til streamoprettelse"
+   },
+   "gtm_publish_missing_ga_stream_draft": {
+      "message": "Ingen Google Analytics-streamkladde"
+   },
+   "gtm_publish_missing_google_auth": {
+      "message": "Ikke godkendt med Google"
+   },
+   "gtm_publish_missing_gtm_account_draft": {
+      "message": "Ingen Google Tag Manager-kontokladde"
+   },
+   "gtm_publish_missing_gtm_account_for_server_container": {
+      "message": "Der er ikke valgt nogen Google Tag Manager-konto til oprettelse af servercontainer"
+   },
+   "gtm_publish_missing_gtm_account_for_web_container": {
+      "message": "Der er ikke valgt nogen Google Tag Manager-konto til oprettelse af webcontainer"
+   },
+   "gtm_publish_missing_pixel_id": {
+      "message": "Der er ikke valgt et datasæt-id"
+   },
+   "gtm_publish_missing_required_asset": {
+      "message": "$1 mangler. Tilføj den via \"Opret ny\", eller vælg en eksisterende."
+   },
+   "gtm_publish_missing_required_assets_error": {
+      "message": "Mangler påkrævede aktiver: $1"
+   },
+   "gtm_publish_missing_requirements_title": {
+      "message": "Nogle krav er ikke opfyldt:"
+   },
+   "gtm_publish_missing_server_container_draft": {
+      "message": "Ingen servercontainerkladde"
+   },
+   "gtm_publish_missing_web_container_draft": {
+      "message": "Ingen webcontainerkladde"
+   },
+   "gtm_publish_no_workspaces_error": {
+      "message": "Der blev ikke fundet nogen arbejdsområder for $1-beholderen på $2. Opret et arbejdsområde i Google Tagadministrator, og prøv derefter igen."
+   },
+   "gtm_publish_pixel_label": {
+      "message": "Datasæt-id: $1"
+   },
+   "gtm_publish_prepare_assets_progress": {
+      "message": "Klargør aktiver ..."
+   },
+   "gtm_publish_progress_complete": {
+      "message": "Offentliggørelse er fuldført."
+   },
+   "gtm_publish_progress_creating_datalayer_variables": {
+      "message": "Opretter datalagvariabler ..."
+   },
+   "gtm_publish_progress_creating_pixel_template_tag": {
+      "message": "Opretter pixelskabelontag ..."
+   },
+   "gtm_publish_progress_creating_server_action_source": {
+      "message": "Opretter variabel for handlingskilde på serversiden ..."
+   },
+   "gtm_publish_progress_creating_server_tag": {
+      "message": "Opretter tag på serversiden …"
+   },
+   "gtm_publish_progress_creating_server_trigger": {
+      "message": "Opretter udløser på serversiden …"
+   },
+   "gtm_publish_progress_creating_web_tags": {
+      "message": "Opretter webtags..."
+   },
+   "gtm_publish_progress_creating_web_tags_web_only": {
+      "message": "Opretter webtags ..."
+   },
+   "gtm_publish_progress_creating_web_triggers": {
+      "message": "Opretter webudløsere …"
+   },
+   "gtm_publish_progress_enabling_builtin_variables": {
+      "message": "Aktiverer indbyggede variabler ..."
+   },
+   "gtm_publish_progress_getting_web_workspace": {
+      "message": "Henter webarbejdsområde..."
+   },
+   "gtm_publish_progress_getting_workspaces": {
+      "message": "Henter arbejdsområder ..."
+   },
+   "gtm_publish_progress_importing_web_pixel_template": {
+      "message": "Importerer skabelon til webpixel ..."
+   },
+   "gtm_publish_progress_pixel_template_complete": {
+      "message": "Offentliggørelse af pixelskabelon er fuldført."
+   },
+   "gtm_publish_progress_publishing_server_container": {
+      "message": "Offentliggør servercontainer…"
+   },
+   "gtm_publish_progress_publishing_web_container": {
+      "message": "Offentliggør webcontainer..."
+   },
+   "gtm_publish_progress_setting_up_server_template": {
+      "message": "Opsætter skabelon på serversiden …"
+   },
+   "gtm_publish_progress_web_only_complete": {
+      "message": "Offentliggørelse kun på nettet er fuldført."
+   },
+   "gtm_publish_published_button": {
+      "message": "Offentliggjort"
+   },
+   "gtm_publish_publishing_button": {
+      "message": "Offentliggør ..."
+   },
+   "gtm_publish_server_container_no_url_notice": {
+      "message": "Servercontaineren bliver oprettet, men tagging på serversiden bliver ikke offentliggjort, før der er en tilgængelig webadresse til taggingserveren."
+   },
+   "gtm_publish_success_message": {
+      "message": "Tags offentliggjort!"
+   },
+   "gtm_publish_unsupported_draft_asset": {
+      "message": "Oprettelse af kladder under offentliggørelsen understøttes ikke endnu for $1"
+   },
+   "gtm_publish_web_only_notice": {
+      "message": "Der er ikke valgt nogen servercontainer. Offentliggør opsætning kun til nettet. Du kan tilføje og offentliggøre en servercontainer senere."
+   },
+   "gtm_reauthenticate": {
+      "message": "Godkend igen"
+   },
+   "gtm_review_setup_and_publish": {
+      "message": "Gennemgå din opsætning, og offentliggør"
+   },
+   "gtm_setup_authenticate_button": {
+      "message": "Godkend og hent konti"
+   },
+   "gtm_setup_button": {
+      "message": "Opsæt"
+   },
+   "gtm_setup_complete_finish_button": {
+      "message": "Afslut"
+   },
+   "gtm_setup_complete_manual_setup_link": {
+      "message": "Opsæt hændelser manuelt"
+   },
+   "gtm_setup_header_title": {
+      "message": "Tilknyt dine data sikkert"
+   },
+   "gtm_setup_prototype_entrypoint": {
+      "message": "GTM-opsætning (prototype)"
+   },
+   "gtm_setup_required_message": {
+      "message": "Du skal opsætte en webbeholder i Google Tag Manager for at fortsætte"
+   },
+   "gtm_setup_required_primary_cta": {
+      "message": "Gå til Google Tag Manager"
+   },
+   "gtm_setup_required_secondary_cta": {
+      "message": "Prøv igen"
+   },
+   "gtm_setup_settings": {
+      "message": "Opsætningsindstillinger"
+   },
+   "gtm_setup_summary_description": {
+      "message": "Aktiverer ubesværet implementering og administration af tags samt effektiv hændelsessporing uden kode, så du får bedre annonceresultater."
+   },
+   "gtm_setup_warning_loading_label": {
+      "message": "Indlæser ..."
+   },
+   "gtm_web_container_label": {
+      "message": "Webbeholder"
+   },
+   "gtm_web_container_placeholder": {
+      "message": "Vælg en webcontainer"
+   },
+   "guidanceEventsAffectedBadge": {
+      "message": "$1 % hændelser påvirket"
+   },
+   "guidanceMoreIssuesPlural": {
+      "message": "$1 problemer mere"
+   },
+   "guidanceMoreIssuesSingular": {
+      "message": "$1 problem mere"
+   },
+   "guidanceViewAllButton": {
+      "message": "Vis alle"
+   },
+   "guidanceViewButton": {
+      "message": "Vis"
+   },
+   "highlightTooltipChooseAccount": {
+      "message": "Vælg en konto at logge på"
+   },
+   "highlightTooltipClickToContinue": {
+      "message": "Klik her for at fortsætte"
+   },
+   "highlightTooltipSelectAll": {
+      "message": "Vælg alle"
+   },
+   "idLabel": {
+      "message": "Id: $1"
+   },
+   "islandActionFailedMessage": {
+      "message": "Fuldfør handlingen manuelt for at fortsætte"
+   },
+   "islandActionRequiredMessage": {
+      "message": "Fuldfør handlingen for at fortsætte"
+   },
+   "islandContinueFailed": {
+      "message": "Kunne ikke fortsætte. Åbn sidepanelet, og prøv igen."
+   },
+   "islandCurrentMilestoneLabel": {
+      "message": "Nuværende trin"
+   },
+   "islandExpandAction": {
+      "message": "Udvid automatiseringsstatus"
+   },
+   "islandFBEConfirmBusinessAssetsMessage": {
+      "message": "For at færdiggøre installationen skal du bekræfte dit virksomheds-id, dit katalog og din pixel og acceptere tilladelser i pop op-vinduet."
+   },
+   "islandMinimizeAction": {
+      "message": "Minimer"
+   },
+   "islandPauseFailed": {
+      "message": "Kunne ikke sætte på pause. Åbn sidepanelet, og prøv igen."
+   },
+   "learnAboutManualAdvancedMatching": {
+      "message": "Læs mere om manuel avanceret matchning"
+   },
+   "learnAboutValueAndCurrencyParameters": {
+      "message": "Angiv værdi og valuta i Meta-pixlen"
+   },
+   "learnHowToSetupAdvancedMatchingManually": {
+      "message": "Se, hvordan du opsætter avanceret matchning manuelt"
+   },
+   "learnMoreLink": {
+      "message": "Læs mere"
+   },
+   "loadingText": {
+      "message": "Indlæser..."
+   },
+   "madaConnectorUnavailableError": {
+      "message": "Den valgte CRM er ikke tilgængelig i $1. Gå tilbage til opsætning af CRM, og prøv igen."
+   },
+   "madaImportDisclosureBody": {
+      "message": "Dette ark vil indeholde kundeoplysninger som f.eks. e-mail og telefonnummer. Personoplysninger som f.eks. e-mail og telefonnummer hashkrypteres, når de bringes ind i Metas systemer og bruges til at matche dine leads."
+   },
+   "madaInstallProviderTitle": {
+      "message": "Installerer $1-plugin"
+   },
+   "madaRecipeTitle": {
+      "message": "Tilknyt opdateringer om CRM-leadstatus til Meta"
+   },
+   "madaReturnError": {
+      "message": "Kunne ikke vende tilbage til CRM-opsætning. Prøv igen."
+   },
+   "madaReturnToCRMSetup": {
+      "message": "Tilbage til opsætning af CRM"
+   },
+   "madaReturnToEventsManager": {
+      "message": "Gå tilbage til Hændelsesadministrator"
+   },
+   "madaReturnToEventsManagerError": {
+      "message": "Kunne ikke vende tilbage til Hændelsesadministrator. Prøv igen."
+   },
+   "madaSetUpProviderTitle": {
+      "message": "Opsætter $1-plugin"
+   },
+   "madaSetupCompleteBody": {
+      "message": "Gå derefter tilbage til Hændelsesadministrator for at knytte dette ark til Meta."
+   },
+   "madaSetupCompleteTitle": {
+      "message": "CRM-data importeret til $1"
+   },
+   "madaStartingSetup": {
+      "message": "Starter opsætning ..."
+   },
+   "madaSyncLeadsTitle": {
+      "message": "Synkroniserer CRM-leads"
+   },
+   "mamStepExampleLabel": {
+      "message": "Eksempel: $1"
+   },
+   "missingEventsActiveSessionTooltip": {
+      "message": "Hændelsesopsætningen er allerede i gang"
+   },
+   "missingEventsTab": {
+      "message": "Manglende hændelser"
+   },
+   "missingEventsTabSwitchTooltip": {
+      "message": "Skift tilbage til fanen, hvor du startede hændelsesopsætningen"
+   },
+   "moreInformationHeader": {
+      "message": "Flere oplysninger"
+   },
+   "moreLabel": {
+      "message": "+ $1 mere"
+   },
+   "nextStepsHeader": {
+      "message": "Næste trin"
+   },
+   "noEventsOnThisPageMessage": {
+      "message": "Ingen hændelser på denne side. Klik på \"Vis alle hændelser\" for at se hændelser fra andre sider."
+   },
+   "noPixelEventsDisclaimer": {
+      "message": "Der spores og sendes ingen pixelhændelser til Meta."
+   },
+   "noPixelEventsInfoButtonLabel": {
+      "message": "Derfor spores der ingen pixelhændelser"
+   },
+   "noPixelEventsTooltipDescription": {
+      "message": "Der sendes ingen hændelsesdata til Meta i denne session, selv hvis der har været aktivitet på dit website."
+   },
+   "noPixelEventsTooltipEventsManagerLink": {
+      "message": "Hændelsesadministrator"
+   },
+   "noPixelEventsTooltipFooter": {
+      "message": "For at se den aktuelle status for dine hændelser og datasæt kan du se dem i"
+   },
+   "noPixelEventsTooltipReasonCookies": {
+      "message": "Cookies blev afvist for denne webside"
+   },
+   "noPixelEventsTooltipReasonJavaScript": {
+      "message": "Javascript er slået fra i din browser"
+   },
+   "noPixelEventsTooltipReasonPermissions": {
+      "message": "Der blev ikke givet tilladelser"
+   },
+   "noPixelEventsTooltipReasonsHeader": {
+      "message": "Typiske årsager kan være:"
+   },
+   "noPixelsFoundAdBlockerTooltip": {
+      "message": "Pixelanmodningen kan være blokeret. Prøv at deaktivere eventuelle annonceblokeringer, og opdater siden."
+   },
+   "noPixelsFoundCSPTooltip": {
+      "message": "Dit websites CSP-indstillinger blokerer muligvis Meta-pixelanmodninger. Sørg for, at connect.facebook.net er tilladt for scripts, og at www.facebook.com er tilladt for pixelanmodninger."
+   },
+   "noPixelsFoundCardHeader": {
+      "message": "Der blev ikke fundet nogen pixels på denne side"
+   },
+   "noPixelsFoundCookiesTooltip": {
+      "message": "Hvis din pixel indlæses betinget baseret på brugersamtykke (typisk i et banner på sideindlæsning), skal du sikre, at der er givet samtykke."
+   },
+   "noPixelsFoundNotInstalledTooltip": {
+      "message": "Pixel-stamkoden eller fbq('track', 'PageView')-opkaldet kan mangle på denne side. Sørg for, at begge er korrekt implementeret."
+   },
+   "noPixelsFoundReasonAdBlocker": {
+      "message": "Annonceblokering forstyrrer muligvis"
+   },
+   "noPixelsFoundReasonCSP": {
+      "message": "Politik om indholdssikkerhed (CSP) blokerer muligvis pixelanmodninger"
+   },
+   "noPixelsFoundReasonCookies": {
+      "message": "Du har muligvis ikke accepteret cookies for dette website"
+   },
+   "noPixelsFoundReasonNotInstalled": {
+      "message": "Pixlen er muligvis ikke installeret på dette website"
+   },
+   "noPixelsOrCatalogsDetected": {
+      "message": "Ingen pixel eller kataloger fundet"
+   },
+   "onThisPageHeader": {
+      "message": "På denne side"
+   },
+   "optionalLabel": {
+      "message": "· Valgfrit"
+   },
+   "overlayActionCompletedTitle": {
+      "message": "Handlingen er gennemført"
+   },
+   "overlayCloseButton": {
+      "message": "Luk"
+   },
+   "overlayDatasetCountPlural": {
+      "message": "Flere datasæt"
+   },
+   "overlayDatasetCountSingular": {
+      "message": "1 datasæt"
+   },
+   "overlayDescriptionBusiness": {
+      "message": "Vi har fundet en optimering for eksisterende og fremtidige datasæt i din virksomhed:"
+   },
+   "overlayDescriptionPluralActions": {
+      "message": "$1 handlinger, du kan udføre"
+   },
+   "overlayDescriptionPluralPixelsPluralActions": {
+      "message": "Der er 1 USD pixels på denne side og 2 handlinger, du kan foretage."
+   },
+   "overlayDescriptionPluralPixelsSingularAction": {
+      "message": "Der er 1 USD pixels på denne side og 1 handling, du kan foretage."
+   },
+   "overlayDescriptionSingularAction": {
+      "message": "Vi har fundet en optimering til dig:"
+   },
+   "overlayDescriptionSingularPixelPluralActions": {
+      "message": "Der er 1 pixel på denne side og 1 USD handlinger, du kan foretage."
+   },
+   "overlayDescriptionSingularPixelSingularAction": {
+      "message": "Der er 1 pixel på denne side og 1 handling, du kan foretage."
+   },
+   "overlayFreeCapigEnabledLabel": {
+      "message": "Til"
+   },
+   "overlayGoBackButton": {
+      "message": "Tilbage"
+   },
+   "overlayGreetingAfternoon": {
+      "message": "God eftermiddag, 1 USD"
+   },
+   "overlayGreetingEvening": {
+      "message": "Godaften, 1 USD"
+   },
+   "overlayGreetingMorning": {
+      "message": "Godmorgen, 1 USD"
+   },
+   "overlayGtmSetupForMeCta": {
+      "message": "Opsæt for mig"
+   },
+   "overlayNotificationSettingsButton": {
+      "message": "Notifikationsindstillinger"
+   },
+   "overlayNotificationSettingsDescription": {
+      "message": "Vælg, hvordan du vil underrettes om din opsætning. Du kan administrere dette når som helst i sidepanelet ved at klikke på klokkeikonet."
+   },
+   "overlayNotificationSettingsTitle": {
+      "message": "Notifikationsindstillinger"
+   },
+   "overlayNotificationsToggleDescription": {
+      "message": "Vis notifikationer på sider med dine pixels"
+   },
+   "overlayNotificationsToggleLabel": {
+      "message": "Notifikationer"
+   },
+   "overlayTitle": {
+      "message": "Meta Ads Data Advisor"
+   },
+   "overlayTitleRenameString": {
+      "message": "Meta Ads Data Advisor"
+   },
+   "overlayToggleDescription": {
+      "message": "Vis handlinger baseret på din kontekst og pixelstatus, mens du browser."
+   },
+   "overlayToggleOff": {
+      "message": "Kontekstuelle notifikationer er deaktiveret"
+   },
+   "overlayToggleOn": {
+      "message": "Kontekstuelle notifikationer er slået til"
+   },
+   "overlayViewAllButton": {
+      "message": "Se alle"
+   },
+   "overlayViewDatasetButton": {
+      "message": "Se datasæt"
+   },
+   "overlayViewDatasetsButton": {
+      "message": "Vis datasæt"
+   },
+   "pageIssueHeaderPlural": {
+      "message": "$1 advarsler fundet på denne side"
+   },
+   "pageIssueHeaderSingular": {
+      "message": "En advarsel fundet på denne side"
+   },
+   "pinExtensionBannerDescription": {
+      "message": "Fastgør Meta Ads Data Advisor for at få hurtig adgang."
+   },
+   "pixelBackButton": {
+      "message": "Tilbage"
+   },
+   "pixelCopyIdTitle": {
+      "message": "Kopiér datasæt-id"
+   },
+   "pixelCopyIdTooltip": {
+      "message": "Kopiér datasæt-id"
+   },
+   "pixelCustomConversionBadge": {
+      "message": "Brugerdefineret konvertering"
+   },
+   "pixelErrorCommonStep1": {
+      "message": "Åbn koden for dit website."
+   },
+   "pixelErrorConflictingVersionsCardTitle": {
+      "message": "Fjern gamle eller modstridende pixler"
+   },
+   "pixelErrorConflictingVersionsExample": {
+      "message": "Eksempel: n.version='2.0'"
+   },
+   "pixelErrorConflictingVersionsMessage": {
+      "message": "Fjern gamle eller modstridende pixler"
+   },
+   "pixelErrorConflictingVersionsRecommendation": {
+      "message": "Der blev registreret flere pixels med modstridende versioner på denne side. Brug kun én version af Meta-pixel."
+   },
+   "pixelErrorConflictingVersionsStep2": {
+      "message": "Søg efter **n.version='** i din pixelinstallationsbasiskode"
+   },
+   "pixelErrorConflictingVersionsStep3": {
+      "message": "Sørg for, at versionerne er ens for alle pixels"
+   },
+   "pixelErrorDuplicatePixelIdCardTitle": {
+      "message": "Fjern dubleret id for datasæt"
+   },
+   "pixelErrorDuplicatePixelIdMessage": {
+      "message": "Fjern dubleret id for datasæt"
+   },
+   "pixelErrorDuplicatePixelIdRecommendation": {
+      "message": "Du har et dubleret id for datasæt: $1. Hver pixel bør kun initialiseres én gang pr. side for at undgå dublerede data."
+   },
+   "pixelErrorDuplicatePixelIdStep2": {
+      "message": "Søg efter **fbq('init', $1)** i din pixelinstallationsbasiskode"
+   },
+   "pixelErrorDuplicatePixelIdStep3": {
+      "message": "Fjern dubleret **fbq('init', $1)**"
+   },
+   "pixelErrorFbqNoMethodNameCardTitle": {
+      "message": "Manglende metodenavn i fbq()-opkald"
+   },
+   "pixelErrorFbqNoMethodNameExample": {
+      "message": "Eksempel: fbq('track', 'PageView')"
+   },
+   "pixelErrorFbqNoMethodNameMessage": {
+      "message": "Angiv et argument til fbq{}"
+   },
+   "pixelErrorFbqNoMethodNameRecommendation": {
+      "message": "Angiv et metodenavn, når du kalder fbq(). Eksempel: fbq('track', 'AddToCart')."
+   },
+   "pixelErrorFbqNoMethodNameStep2": {
+      "message": "Find det fbq()-opkald, der mangler et metodenavn."
+   },
+   "pixelErrorFbqNoMethodNameStep3": {
+      "message": "Tilføj et gyldigt metodenavn som \"track\" eller \"init\" som det første argument."
+   },
+   "pixelErrorInvalidConsentActionCardTitle": {
+      "message": "Send en gyldig samtykkehandling"
+   },
+   "pixelErrorInvalidConsentActionMessage": {
+      "message": "Send en gyldig samtykkehandling"
+   },
+   "pixelErrorInvalidConsentActionRecommendation": {
+      "message": "\"fbq('$1', ...);\" er ikke en gyldig fbq('consent', ...)-handling. Gyldige samtykkehandlinger er \"grant\" og \"revoke\". Kontrollér implementeringen af din samtykkeadministration."
+   },
+   "pixelErrorInvalidConsentActionStep2": {
+      "message": "Søg efter **fbq('$1', ...)**"
+   },
+   "pixelErrorInvalidConsentActionStep3": {
+      "message": "Opdater metodenavnet til **tilbagekald**, eller **tildel**"
+   },
+   "pixelErrorInvalidEventIdFormatCardTitle": {
+      "message": "Tilføj en strengværdi for eventID"
+   },
+   "pixelErrorInvalidEventIdFormatMessage": {
+      "message": "Tilføj en strengværdi for eventID"
+   },
+   "pixelErrorInvalidEventIdFormatRecommendation": {
+      "message": "Forkert eventID-type for datasæt-id: $1 for hændelsen '$2'. Parameteren eventID skal være en streng. Eksempel: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})."
+   },
+   "pixelErrorInvalidEventIdFormatRecommendationGeneric": {
+      "message": "Forkert eventID-type for datasæt-id: $1. Parameteren eventID skal være en streng. Eksempel: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'}})."
+   },
+   "pixelErrorInvalidEventIdFormatStep2": {
+      "message": "Søg efter **fbq('track', '$1', ..., {eventID: ...})**, og kontrollér, om eventID er en streng"
+   },
+   "pixelErrorInvalidEventIdFormatStep2Generic": {
+      "message": "Søg efter **fbq('track', ..., {eventID: ...})**, og kontrollér, om eventID er en streng"
+   },
+   "pixelErrorInvalidEventIdFormatStep3": {
+      "message": "Konverter eventID-værdien til en strengtype"
+   },
+   "pixelErrorInvalidFbqMethodCardTitle": {
+      "message": "Ugyldig metode i fbq()-opkald"
+   },
+   "pixelErrorInvalidFbqMethodExample": {
+      "message": "Gyldige metoder: \"init\", \"track\", \"trackCustom\", \"trackSingle\", \"trackSingleCustom\""
+   },
+   "pixelErrorInvalidFbqMethodMessage": {
+      "message": "Brug gyldige fbq-kommandoer"
+   },
+   "pixelErrorInvalidFbqMethodParameterCardTitle": {
+      "message": "Opdater parameterformat"
+   },
+   "pixelErrorInvalidFbqMethodParameterExample": {
+      "message": "Eksempel: fbq('init', '123456789', {em: 'user@example.com', ph: '1234567890'}); // user_data skal være objekt"
+   },
+   "pixelErrorInvalidFbqMethodParameterMessage": {
+      "message": "Match parametre med det forventede format"
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendation": {
+      "message": "Opkald til \"fbq('$1', $2);\" med parameteren \"$3\" har en ugyldig værdi på \"$4\"."
+   },
+   "pixelErrorInvalidFbqMethodParameterRecommendationSimple": {
+      "message": "Ugyldig parameter for fbq()-metode."
+   },
+   "pixelErrorInvalidFbqMethodParameterStep2": {
+      "message": "Søg efter **fbq('$1', $2);**"
+   },
+   "pixelErrorInvalidFbqMethodParameterStep3": {
+      "message": "Opdater **$1** til et gyldigt parameternavn"
+   },
+   "pixelErrorInvalidFbqMethodRecommendation": {
+      "message": "\"fbq('$1', ...);\" er ikke en gyldig fbq-kommando. Brug gyldige fbq-metoder som \"init\", \"track\", \"trackCustom\"."
+   },
+   "pixelErrorInvalidFbqMethodStep2": {
+      "message": "Find fbq()-opkaldet med den ugyldige metode \"$1\"."
+   },
+   "pixelErrorInvalidFbqMethodStep3": {
+      "message": "Udskift den med et gyldigt metodenavn som \"track\", \"init\" eller \"trackCustom\"."
+   },
+   "pixelErrorInvalidJsonLdCardTitle": {
+      "message": "Opdater JSON-LD-format"
+   },
+   "pixelErrorInvalidJsonLdMessage": {
+      "message": "Sørg for, at JSON-LD er formateret korrekt og er gyldig"
+   },
+   "pixelErrorInvalidJsonLdRecommendation": {
+      "message": "Kan ikke parse JSON-LD-tag. JSON med forkert format fundet: \"$1\". Sørg for, at JSON-LD-markeringen er korrekt formateret og gyldig, før du sender den til pixlen."
+   },
+   "pixelErrorInvalidJsonLdStep2": {
+      "message": "Søg efter **$1**"
+   },
+   "pixelErrorInvalidJsonLdStep3": {
+      "message": "Ret formatet, og sørg for, at det er gyldigt JSON"
+   },
+   "pixelErrorInvalidParamCardTitle": {
+      "message": "Opdater ugyldigt parameter for din hændelse"
+   },
+   "pixelErrorInvalidParamExample": {
+      "message": "Eksempel: fbq('track', 'Køb', {currency: 'USD', value: 30.00})"
+   },
+   "pixelErrorInvalidParamFormatCardTitle": {
+      "message": "Opdater dit parameterformat"
+   },
+   "pixelErrorInvalidParamFormatExample": {
+      "message": "Almindelige parametre: value, currency, content_ids, content_type osv. Komplet liste i wiki: https://developers.facebook.com/docs/meta-pixel/reference/"
+   },
+   "pixelErrorInvalidParamFormatMessage": {
+      "message": "Opdater dit parameterformat"
+   },
+   "pixelErrorInvalidParamFormatRecommendation": {
+      "message": "Ugyldigt parameterformat for $1."
+   },
+   "pixelErrorInvalidParamFormatStep2": {
+      "message": "Søg efter **$1**"
+   },
+   "pixelErrorInvalidParamMessage": {
+      "message": "Fjern eller opdater ugyldig parameter for din hændelse"
+   },
+   "pixelErrorInvalidParamRecommendation": {
+      "message": "Parameteren \"$1\" er ugyldig for hændelsen \"$2\"."
+   },
+   "pixelErrorInvalidParamStep2": {
+      "message": "Søg efter **fbq('track', $1, ...)**"
+   },
+   "pixelErrorInvalidParamStep3": {
+      "message": "Fjern eller opdater $1"
+   },
+   "pixelErrorInvalidPixelIdCardTitle": {
+      "message": "Tilføj et gyldigt datasæt-id"
+   },
+   "pixelErrorInvalidPixelIdMessage": {
+      "message": "Tilføj et gyldigt datasæt-id"
+   },
+   "pixelErrorInvalidPixelIdRecommendation": {
+      "message": "Dit datasæt-id $1 er ugyldigt. Verificer, at id'et er korrekt i din Meta Hændelsesadministrator, og opdater din pixelkode."
+   },
+   "pixelErrorInvalidPixelIdStep2": {
+      "message": "Søg efter **fbq('init', $1)** i din pixelinstallationsbasiskode"
+   },
+   "pixelErrorInvalidPixelIdStep3": {
+      "message": "Erstat '$1' med en gyldig værdi, der kan findes i Meta Hændelsesadministrator."
+   },
+   "pixelErrorMultiplePixelsCardTitle": {
+      "message": "Konsolider til en enkelt Meta-pixel"
+   },
+   "pixelErrorMultiplePixelsMessage": {
+      "message": "Konsolider til en enkelt Meta-pixel"
+   },
+   "pixelErrorMultiplePixelsRecommendation": {
+      "message": "Flere pixels blev registreret på denne side. Flere pixels kan indikere opsætningsproblemer og forhindre problemfri hændelsessporing."
+   },
+   "pixelErrorMultiplePixelsStep2": {
+      "message": "Søg efter **fbq('init', ...)** i din pixelinstallationsbasiskode"
+   },
+   "pixelErrorMultiplePixelsStep3": {
+      "message": "Fjern alle pixler med undtagelse af én, og sørg for at opdatere dine kampagner, hvis der anvendes en dubleret pixel"
+   },
+   "pixelErrorNegativeEventParamCardTitle": {
+      "message": "Føj positiv værdi til 1 USD"
+   },
+   "pixelErrorNegativeEventParamMessage": {
+      "message": "Kontrollér dine $1-hændelsesdata"
+   },
+   "pixelErrorNegativeEventParamRecommendation": {
+      "message": "Parameteren '$1' er negativ for hændelsen '$2'. Hændelsesparametre som værdi, mængde osv. må ikke være negative."
+   },
+   "pixelErrorNegativeEventParamStep2": {
+      "message": "Søg efter **fbq('track', $1)**"
+   },
+   "pixelErrorNegativeEventParamStep3": {
+      "message": "Opdater værdien til et positivt tal"
+   },
+   "pixelErrorNoEventIdCardTitle": {
+      "message": "Tilføj hændelses-id'er"
+   },
+   "pixelErrorNoEventIdMessage": {
+      "message": "Inkluder et hændelses-id til sporing og deduplikering"
+   },
+   "pixelErrorNoEventIdRecommendation": {
+      "message": "Vi registrerede et null eller tomt hændelses-id fra 4. parameter for datasæt-id: $1. Inkluder et hændelses-id. Eksempel: fbq('track', 'Purchase', {value: 12, currency: 'USD'}, {eventID: 'EVENT_ID'})."
+   },
+   "pixelErrorNoEventIdStep2": {
+      "message": "Søg **fbq('track', ..., ..., ..., {})** og se efter, hvor den fjerde parameter er tom, eller eventID er tom"
+   },
+   "pixelErrorNoEventIdStep3": {
+      "message": "Angiv hændelses-id, eller fjern den 4. parameter"
+   },
+   "pixelErrorNoEventNameCardTitle": {
+      "message": "Tilføj et hændelsesnavn"
+   },
+   "pixelErrorNoEventNameExample": {
+      "message": "Eksempel: fbq('track', 'AddToCart')"
+   },
+   "pixelErrorNoEventNameMessage": {
+      "message": "Tilføj et hændelsesnavn for at spore din hændelse"
+   },
+   "pixelErrorNoEventNameRecommendation": {
+      "message": "Hændelsesnavn mangler. Hændelser skal logges med et hændelsesnavn fbq(\"track\", eventName). For eksempel: fbq('track', 'AddToCart')."
+   },
+   "pixelErrorNoEventNameStep2": {
+      "message": "Søg efter **fbq('track', '', ...)** eller **fbq('track', ' ', ...)**"
+   },
+   "pixelErrorNoEventNameStep3": {
+      "message": "Tilføj et hændelsesnavn"
+   },
+   "pixelErrorNonstandardEventCardTitle": {
+      "message": "Opdater din ikke-standardhændelse"
+   },
+   "pixelErrorNonstandardEventMessage": {
+      "message": "Send din ikke-standardhændelse ved hjælp af trackCustom"
+   },
+   "pixelErrorNonstandardEventRecommendation": {
+      "message": "Du sender en ikke-standardhændelse '$1'. Send disse hændelser ved hjælp af trackCustom. Brug i stedet fbq('trackCustom', ...)."
+   },
+   "pixelErrorNonstandardEventStep2": {
+      "message": "Søg efter **fbq('track', $1)**"
+   },
+   "pixelErrorNonstandardEventStep3": {
+      "message": "Udskift med **fbq('trackCustom', $1)**"
+   },
+   "pixelErrorPiiInvalidTypeCardTitle": {
+      "message": "Fjern ugyldige kundeoplysninger"
+   },
+   "pixelErrorPiiInvalidTypeExample": {
+      "message": "Eksempel: **em**, **ph**, **fn**, **ln**, **db**, **ge**, **ct**, **zp**, **external_id** osv."
+   },
+   "pixelErrorPiiInvalidTypeMessage": {
+      "message": "Fjern ugyldige kundeoplysninger"
+   },
+   "pixelErrorPiiInvalidTypeRecommendation": {
+      "message": "Et ugyldigt $1 blev angivet for \"$2\". Disse data vil ikke blive sendt med nogen hændelser for denne pixel."
+   },
+   "pixelErrorPiiInvalidTypeStep2": {
+      "message": "Søg efter **fbq('init', $1, {$2:...})**"
+   },
+   "pixelErrorPiiInvalidTypeStep3": {
+      "message": "Opdater **$1**, eller erstat med gyldige oplysninger"
+   },
+   "pixelErrorPiiUnhashedPiiCardTitle": {
+      "message": "Send e-mails med det korrekte nøglefelt"
+   },
+   "pixelErrorPiiUnhashedPiiMessage": {
+      "message": "Send e-mails med det korrekte nøglefelt"
+   },
+   "pixelErrorPiiUnhashedPiiRecommendation": {
+      "message": "Værdien for nøglen \"$1\" lader til at være personoplysninger. Disse data bliver ikke sendt med nogen hændelser for denne pixel. Den anbefalede måde er at kalde fbq('init', 'PIXEL_ID', {em: 'email@email.com', ...})."
+   },
+   "pixelErrorPiiUnhashedPiiStep2": {
+      "message": "Søg efter **$1**, og se, om der er nogen værdi, der er angivet til en e-mail"
+   },
+   "pixelErrorPiiUnhashedPiiStep3": {
+      "message": "Opdater **$1** til **em**"
+   },
+   "pixelErrorRequiredParamMissingCardTitle": {
+      "message": "Tilføj manglende parameter"
+   },
+   "pixelErrorRequiredParamMissingMessage": {
+      "message": "Føj den manglende påkrævede parameter til din hændelse"
+   },
+   "pixelErrorRequiredParamMissingRecommendation": {
+      "message": "Den påkrævede parameter \"$1\" mangler for hændelsen \"$2\"."
+   },
+   "pixelErrorRequiredParamMissingStep2": {
+      "message": "Søg efter **fbq('track', $1, ...)**"
+   },
+   "pixelErrorRequiredParamMissingStep3": {
+      "message": "Tilføj manglende parameter"
+   },
+   "pixelErrorRestrictedEventCardTitle": {
+      "message": "Gennemgå blokerede hændelser"
+   },
+   "pixelErrorRestrictedEventMessage": {
+      "message": "Gå til Hændelsesadministrator for at gennemgå blokerede hændelser"
+   },
+   "pixelErrorRestrictedEventRecommendation": {
+      "message": "Du forsøger at sende en begrænset hændelse. Hændelsen blev undertrykt."
+   },
+   "pixelErrorRestrictedEventStep1": {
+      "message": "Gå til fanen Indstillinger for dit Hændelsesadministrator-datasæt"
+   },
+   "pixelErrorRestrictedEventStep2": {
+      "message": "Gå til Trafiktilladelser > afsnittet Websites"
+   },
+   "pixelErrorRestrictedEventStep3": {
+      "message": "Gennemgå og opdater blokerede hændelser, eller stop med at sende blokerede hændelser fra dit website"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelCardTitle": {
+      "message": "Initialiser din pixel"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelMessage": {
+      "message": "Initialiser pixel, før du angiver metadata"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendation": {
+      "message": "Prøver at indstille argument $1 for ikke-initialiseret datasæt-id $2. Initialiser pixlen, før du indstiller metadata. Ring fbq('init', '$3') først."
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelRecommendationSimple": {
+      "message": "Prøver at indstille metadata på ikke-initialiseret pixel."
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep2": {
+      "message": "Søg efter **fbq()**"
+   },
+   "pixelErrorSetMetadataOnUninitializedPixelStep3": {
+      "message": "Kald **fbq('init', 'PIXEL_ID')** først"
+   },
+   "pixelErrorSiteCodelessOptOutCardTitle": {
+      "message": "Aktivér opsætning af hændelse uden kode"
+   },
+   "pixelErrorSiteCodelessOptOutMessage": {
+      "message": "Aktivér kodefri opsætning af hændelser, eller brug manuel pixel-integration"
+   },
+   "pixelErrorSiteCodelessOptOutRecommendation": {
+      "message": "Kan ikke åbne Codeless-hændelsesgrænseflade for pixel, da siden har fravalgt det. Datasæt-id: $1."
+   },
+   "pixelErrorSiteCodelessOptOutStep2": {
+      "message": "Søg efter **fbq('set', 'codeless', 'false', $1)**"
+   },
+   "pixelErrorSiteCodelessOptOutStep3": {
+      "message": "Fjern denne linje for at genaktivere den eller aktivér den eksplicit **fbq('set', 'codeless', 'true', $1);"
+   },
+   "pixelErrorUnableLoadFbqCardTitle": {
+      "message": "Fjern annonceblokering"
+   },
+   "pixelErrorUnableLoadFbqMessage": {
+      "message": "Kontrollér din netværksforbindelse og browserkonsol"
+   },
+   "pixelErrorUnableLoadFbqRecommendation": {
+      "message": "Kan ikke indlæse fbq. Annonceblokeringer kan også forhindre indlæsning af pixel."
+   },
+   "pixelErrorUnableLoadFbqStep1": {
+      "message": "Kontrollér din netværksforbindelse"
+   },
+   "pixelErrorUnableLoadFbqStep2": {
+      "message": "Sørg for, at annonceblokering er slået fra"
+   },
+   "pixelErrorUninitializedPixelCardTitle": {
+      "message": "Initialiser din pixel"
+   },
+   "pixelErrorUninitializedPixelMessage": {
+      "message": "Initialiser din pixel"
+   },
+   "pixelErrorUninitializedPixelRecommendation": {
+      "message": "Pixel $1 blev ikke fundet. Initialiser pixlen med fbq('init', 'PIXEL_ID'), før du kalder andre fbq-metoder."
+   },
+   "pixelErrorUninitializedPixelStep1": {
+      "message": "Gå til fanen Oversigt i Hændelsesadministrator for at kopiere stamkoden for Meta-pixel"
+   },
+   "pixelErrorUninitializedPixelStep2": {
+      "message": "Indsæt Meta-pixelkoden mellem taggene `\u003Chead>` og `\u003C/head>` på dit website"
+   },
+   "pixelErrorUnknownErrorMessage": {
+      "message": "Der opstod en ukendt pixelfejl"
+   },
+   "pixelErrorUnknownErrorRecommendation": {
+      "message": "Tjek browserkonsollen for at få mere at vide om denne fejl."
+   },
+   "pixelErrorUnsupportedMetadataCardTitle": {
+      "message": "Fjern eller opdater ikke-understøttede metadatafelter"
+   },
+   "pixelErrorUnsupportedMetadataMessage": {
+      "message": "Fjern eller opdater ikke-understøttede metadatafelter"
+   },
+   "pixelErrorUnsupportedMetadataRecommendation": {
+      "message": "Metadataargument understøttes ikke: $1. Gyldige metadataargumenter er \"agent\", \"automaticMatchingConfig\", \"codeless\", \"trackSingleOnly\", \"cbData.oneTrustId\"."
+   },
+   "pixelErrorUnsupportedMetadataStep2": {
+      "message": "Søg efter **fbq('set', $1)**"
+   },
+   "pixelErrorUnsupportedMetadataStep3": {
+      "message": "Erstat med et gyldigt argument"
+   },
+   "pixelErrorUnverifiedEventCardTitle": {
+      "message": "Verificer dine hændelser"
+   },
+   "pixelErrorUnverifiedEventMessage": {
+      "message": "Verificer dine hændelser i Hændelsesadministrator"
+   },
+   "pixelErrorUnverifiedEventRecommendation": {
+      "message": "Du prøver at sende en ikke-verificeret hændelse. Hændelsen blev tilbageholdt. Gå til Hændelsesadministrator for at få mere at vide."
+   },
+   "pixelErrorUnverifiedEventStep1": {
+      "message": "Gå til Diagnostik-fanen for dit Hændelsesadministrator-datasæt"
+   },
+   "pixelErrorUnverifiedEventStep2": {
+      "message": "Verificer hændelser"
+   },
+   "pixelErrorUnwantedCustomDataCardTitle": {
+      "message": "Fjern potentielle overtrædelser"
+   },
+   "pixelErrorUnwantedCustomDataExample": {
+      "message": "Eksempel: fbq('track', 'Køb', {...}) - Fjern felterne ssn, credit_card, password"
+   },
+   "pixelErrorUnwantedCustomDataMessage": {
+      "message": "Fjern brugerdefinerede datafelter med potentielle overtrædelser"
+   },
+   "pixelErrorUnwantedCustomDataRecommendation": {
+      "message": "Fjernede parametre fra brugerdefinerede data på grund af potentielle overtrædelser. Gå til Hændelsesadministrator for at gennemgå."
+   },
+   "pixelErrorUnwantedCustomDataStep2": {
+      "message": "Fjern adgangskode eller eventuelle finansielle oplysninger, tjek flere overtrædelsestyper på wiki"
+   },
+   "pixelErrorUnwantedEventNameCardTitle": {
+      "message": "Gennemgå hændelsesnavne"
+   },
+   "pixelErrorUnwantedEventNameExample": {
+      "message": "Eksempel: forkerte hændelsesnavne som \"CreditCardSubmit\", \"PasswordEntered\", \"SSNCollected\""
+   },
+   "pixelErrorUnwantedEventNameMessage": {
+      "message": "Sørg for, at dit hændelsesnavn ikke indeholder forbudte oplysninger"
+   },
+   "pixelErrorUnwantedEventNameRecommendation": {
+      "message": "Din hændelse er blevet blokeret på grund af potentielle overtrædelser."
+   },
+   "pixelErrorUnwantedEventNameStep2": {
+      "message": "Søg efter **fbq('track', ...)**"
+   },
+   "pixelErrorUnwantedEventNameStep3": {
+      "message": "Gennemgå dit hændelsesnavn for at sikre, at det ikke indeholder forbudte oplysninger (f.eks. adgangskode, SSN, kreditkort osv.)"
+   },
+   "pixelErrorUnwantedUrlDataCardTitle": {
+      "message": "Gennemgå potentielle overtrædelser"
+   },
+   "pixelErrorUnwantedUrlDataExample": {
+      "message": "Eksempel:\\n❌ Forkerte webadresser:\\nhttps://example.com/checkout?email=user@test.com&ssn=123-45-6789\\nhttps://example.com/login?password=secret123&credit_card=4111...\\n\\n✅ Rigtige webadresser:\\nhttps://example.com/checkout?order_id=12345\\nhttps://example.com/login (ingen følsomme forespørgselsparametre)"
+   },
+   "pixelErrorUnwantedUrlDataMessage": {
+      "message": "Gennemgå webadressedata for at sikre, at ingen indeholder forbudte oplysninger"
+   },
+   "pixelErrorUnwantedUrlDataRecommendation": {
+      "message": "Fjernede parametre for webadressegøgning på grund af potentielle overtrædelser."
+   },
+   "pixelErrorUnwantedUrlDataStep2": {
+      "message": "Gennemgå dine webadresser – tjek både den aktuelle side (dl) og henviseren (rl) for at sikre, at der ikke er følsomme oplysninger."
+   },
+   "pixelEventCountPlural": {
+      "message": "$1 hændelser"
+   },
+   "pixelEventCountSingular": {
+      "message": "$1 hændelse"
+   },
+   "pixelEventUnnamed": {
+      "message": "Hændelse (unavngivet)"
+   },
+   "pixelHeaderPlural": {
+      "message": "$1 pixels fundet på denne side"
+   },
+   "pixelHeaderSingular": {
+      "message": "Der blev fundet en pixel på denne side"
+   },
+   "pixelIdLabel": {
+      "message": "Id: $1"
+   },
+   "pixelLoadTime": {
+      "message": "$1 ms"
+   },
+   "pixelMetaPixelTitle": {
+      "message": "Meta-pixel"
+   },
+   "pixelMissingFiresMessage": {
+      "message": "Ingen pixels er udløst på den aktuelle side, men pixels er udløst på andre sider på dette website"
+   },
+   "pixelMissingFiresRecommendation": {
+      "message": "Overvej at tilføje pixelsporingshændelser på denne side, eller kontrollér, om eksisterende pixels fungerer korrekt"
+   },
+   "pixelNoEventsRecorded": {
+      "message": "Ingen hændelser registreret endnu"
+   },
+   "pixelNotFiringMessage": {
+      "message": "Pixel $1 er installeret, men er ikke blevet udløst for nylig."
+   },
+   "pixelStatusActive": {
+      "message": "Aktiv"
+   },
+   "pixelStatusAutomaticallyDetected": {
+      "message": "Automatisk registreret"
+   },
+   "pixelStatusError": {
+      "message": "Fejl"
+   },
+   "pixelStatusEventNotProcessed": {
+      "message": "Hændelse ikke behandlet"
+   },
+   "pixelStatusEventReceived": {
+      "message": "Hændelse modtaget"
+   },
+   "pixelStatusInactive": {
+      "message": "Inaktiv"
+   },
+   "pixelStatusReceived": {
+      "message": "Modtaget"
+   },
+   "pixelStatusSent": {
+      "message": "Hændelse sendt"
+   },
+   "pixelStatusWarning": {
+      "message": "Advarsel"
+   },
+   "pixel_verification_action_needed": {
+      "message": "Handling påkrævet"
+   },
+   "pixel_verification_browser_check_action_needed": {
+      "message": "Acceptér cookies på **dit website**"
+   },
+   "pixel_verification_browser_check_checking": {
+      "message": "Kontrollerer anmodningen i **din browser**"
+   },
+   "pixel_verification_browser_check_not_started": {
+      "message": "Kontrollér anmodningen i **din browser**"
+   },
+   "pixel_verification_browser_check_passed": {
+      "message": "Så anmodningen i **din browser**"
+   },
+   "pixel_verification_browser_check_unlock_store": {
+      "message": "Lås op for **din forretning**"
+   },
+   "pixel_verification_card_title": {
+      "message": "Verificering af din opsætning"
+   },
+   "pixel_verification_checking_description": {
+      "message": "Dette tager normalt under et minut og verificerer, at dit website sender hændelser nøjagtigt."
+   },
+   "pixel_verification_checking_status": {
+      "message": "Kontrollerer for hændelser"
+   },
+   "pixel_verification_complete_status": {
+      "message": "Fuldført"
+   },
+   "pixel_verification_done_button": {
+      "message": "Færdig"
+   },
+   "pixel_verification_eyebrow_last_step": {
+      "message": "Sidste trin"
+   },
+   "pixel_verification_invalid_url_error": {
+      "message": "Indtast en gyldig webadresse, der starter med http:// eller https://."
+   },
+   "pixel_verification_meta_check_action_needed": {
+      "message": "Opdater **dit website**"
+   },
+   "pixel_verification_meta_check_checking": {
+      "message": "Kontrollerer, at **Meta** modtager dine hændelser"
+   },
+   "pixel_verification_meta_check_not_started": {
+      "message": "Kontrollér, at **Meta** modtager dine hændelser"
+   },
+   "pixel_verification_meta_check_passed": {
+      "message": "**Meta** har modtaget dine hændelser"
+   },
+   "pixel_verification_meta_not_received_fix": {
+      "message": "Meta har endnu ikke modtaget dine hændelser. Hold dit website åbent, opdater siden, og prøv derefter igen."
+   },
+   "pixel_verification_missing_url_error": {
+      "message": "Indtast webadressen til dit website."
+   },
+   "pixel_verification_nav_title": {
+      "message": "Verificer dine hændelser"
+   },
+   "pixel_verification_no_events_sent_fix": {
+      "message": "Din pixel er på siden, men den har ikke sendt nogen hændelser. Acceptér cookie-banneret på dit website, og prøv derefter igen."
+   },
+   "pixel_verification_open_description": {
+      "message": "Åbn dit website, så din pixel kan udløses. Vi kontrollerer, at Meta modtager hændelsen."
+   },
+   "pixel_verification_open_error": {
+      "message": "Vi kunne ikke åbne dit website. Kontrollér webadressen, og prøv igen."
+   },
+   "pixel_verification_open_title": {
+      "message": "Tjek, at hændelserne kommer"
+   },
+   "pixel_verification_open_website_button": {
+      "message": "Åbn website"
+   },
+   "pixel_verification_site_blocked_shopify_password": {
+      "message": "Din forretning er beskyttet med adgangskode. Indtast adgangskoden på forretningssiden, eller slå den fra i Shopify, så pixlen kan indlæses."
+   },
+   "pixel_verification_site_suffix": {
+      "message": "Website"
+   },
+   "pixel_verification_skip_button": {
+      "message": "Spring over for nu"
+   },
+   "pixel_verification_try_again_button": {
+      "message": "Prøv igen"
+   },
+   "pixel_verification_website_helper_shopify": {
+      "message": "Fra din Shopify-forretning. Du kan ændre den."
+   },
+   "pixel_verification_website_label": {
+      "message": "Website"
+   },
+   "preflightCancel": {
+      "message": "Annuller"
+   },
+   "preflightStepReview": {
+      "message": "Gennemgå, før vi starter"
+   },
+   "recipeAddMoreFields": {
+      "message": "Tilføj flere"
+   },
+   "recipeCancelAutomation": {
+      "message": "Annuller automatisering"
+   },
+   "recipeCompleteActionToContinue": {
+      "message": "Fuldfør handling for at fortsætte"
+   },
+   "recipeErrorBackButton": {
+      "message": "Gå til startsiden"
+   },
+   "recipeErrorMessage": {
+      "message": "Vi kunne ikke starte automatiseringen på grund af et uventet problem. Kontrollér din internetforbindelse, og prøv igen senere."
+   },
+   "recipeErrorTitle": {
+      "message": "Prøv igen senere."
+   },
+   "recipeFailedStateDescription": {
+      "message": "Der opstod et problem under fuldførelsen af denne handling. Du skal udføre denne handling manuelt for at fortsætte med din opsætning."
+   },
+   "recipeFbeOAuthPopupBlockedBody": {
+      "message": "Din browser har blokeret Meta-forbindelsesvinduet. Vælg pop op-ikonet i adresselinjen, tillad pop op-vinduer for dette site, og vælg derefter Prøv igen."
+   },
+   "recipeFbeOAuthPopupBlockedRetryButton": {
+      "message": "Prøv igen"
+   },
+   "recipeFbeOAuthPopupBlockedTitle": {
+      "message": "Pop op blokeret"
+   },
+   "recipeFieldIdentifierLabel": {
+      "message": "Identifikator"
+   },
+   "recipeFieldMappingInfoBoxTextLead": {
+      "message": "For at fortsætte skal du bekræfte Hændelsens navn og Tidspunkt for hændelsen og vælge mindst 1 identifikatorfelt (lead-id anbefales)."
+   },
+   "recipeFieldMappingInfoBoxTextOpportunity": {
+      "message": "For at fortsætte skal du bekræfte Hændelsens navn og Tidspunkt for hændelsen."
+   },
+   "recipeFieldOptionalLabel": {
+      "message": "Valgfrit"
+   },
+   "recipeFieldsDropdownNoResultsFound": {
+      "message": "Der blev ikke fundet nogen resultater"
+   },
+   "recipeFieldsEventNameTooltipContent": {
+      "message": "Dette navn henviser til leads i din CRM-tragt. Send alle faser, når de opdateres."
+   },
+   "recipeFieldsEventNameTooltipExample": {
+      "message": "dvs."
+   },
+   "recipeFieldsEventNameTooltipExample1": {
+      "message": "Rå lead fra Meta"
+   },
+   "recipeFieldsEventNameTooltipExample2": {
+      "message": "Marketingkvalificeret lead"
+   },
+   "recipeFieldsEventNameTooltipExample3": {
+      "message": "Salgsmulighed"
+   },
+   "recipeFieldsEventNameTooltipExample4": {
+      "message": "Kunde"
+   },
+   "recipeFieldsEventNameTooltipLearnMore": {
+      "message": "Læs mere"
+   },
+   "recipeFieldsEventNameTooltipLearnMoreContinued": {
+      "message": "om at integrere konverteringsleads."
+   },
+   "recipeFileABug": {
+      "message": "Rapportér en fejl"
+   },
+   "recipeFileAnotherBug": {
+      "message": "Rapportér en anden fejl"
+   },
+   "recipeIntroStartAutomationButton": {
+      "message": "Start automatisering"
+   },
+   "recipeMaibaCallerIndicator": {
+      "message": "Gå tilbage til MAIBA"
+   },
+   "recipeMarkAsComplete": {
+      "message": "Markér som fuldført"
+   },
+   "recipeMilestoneActionNeededStatus": {
+      "message": "Handling påkrævet"
+   },
+   "recipeMilestoneCompleteStatus": {
+      "message": "Udfør"
+   },
+   "recipeMilestoneFailedStatus": {
+      "message": "Mislykkedes"
+   },
+   "recipeMilestoneInProgressStatus": {
+      "message": "I gang"
+   },
+   "recipeMilestonePausedStatus": {
+      "message": "Sat på pause"
+   },
+   "recipeMilestoneStepFailedSuffix": {
+      "message": "· Trin mislykkedes"
+   },
+   "recipeOpportunityChoiceNo": {
+      "message": "nej"
+   },
+   "recipeOpportunityChoiceYes": {
+      "message": "ja"
+   },
+   "recipeOpportunityQuestionDropdownLabel": {
+      "message": "Bruger du muligheder?"
+   },
+   "recipeOpportunityQuestionInfoText": {
+      "message": "Muligheder synkroniserer Salesforce-tilbudsstatus med Meta, så annoncer kan optimeres til reelle omsætningsresultater – ikke bare leads."
+   },
+   "recipeOpportunityQuestionLearnMore": {
+      "message": "Læs mere"
+   },
+   "recipeOpportunityQuestionNo": {
+      "message": "Nej"
+   },
+   "recipeOpportunityQuestionYes": {
+      "message": "Ja"
+   },
+   "recipePanelCloseWarningBody": {
+      "message": "Hvis du lukker dette panel, stopper opsætningen."
+   },
+   "recipePanelCloseWarningTitle": {
+      "message": "Hold dette panel åbent, indtil opsætningen er fuldført"
+   },
+   "recipePanelCloseWarningWithGrace": {
+      "message": "Hvis du lukker dette panel, stopper opsætningen, medmindre du genåbner det om kort tid."
+   },
+   "recipePause": {
+      "message": "Pause"
+   },
+   "recipeResume": {
+      "message": "Fortsæt"
+   },
+   "recipeRetry": {
+      "message": "Prøv igen"
+   },
+   "recipeReturnToEventsManager": {
+      "message": "Gå tilbage til Hændelsesadministrator"
+   },
+   "recipeReturnToMaiba": {
+      "message": "Gå tilbage til MAIBA"
+   },
+   "recipeReturnToTab": {
+      "message": "Gå tilbage til fane"
+   },
+   "recipeReturnToTabPrompt": {
+      "message": "Gå tilbage til fanen, hvor denne automatisering kørte, og klik derefter på Fortsæt."
+   },
+   "recipeStepFailed": {
+      "message": "Mislykket"
+   },
+   "recipeStepNumber": {
+      "message": "Trin $1"
+   },
+   "recipeStepSkipped": {
+      "message": "Sprunget over"
+   },
+   "recipeStepSkippedTooltip": {
+      "message": "Dette trin blev sprunget over, fordi det blev vurderet, at det ikke længere var nødvendigt."
+   },
+   "recipeStepUserActionRequired": {
+      "message": "Skal behandles"
+   },
+   "recipeSummaryHeaderTitle": {
+      "message": "Oversigt"
+   },
+   "recipeSwitchToActiveTabHint": {
+      "message": "Klik for at skifte til aktiv fane for at gøre automatiseringen hurtigere."
+   },
+   "recipeSwitchToTab": {
+      "message": "Skift til fanen"
+   },
+   "recipeThanksForFeedback": {
+      "message": "Tak for din feedback"
+   },
+   "recipeVerifying": {
+      "message": "Verificerer ..."
+   },
+   "recipeViewInEventsManager": {
+      "message": "Vis i Hændelsesadministrator"
+   },
+   "recipeViewReport": {
+      "message": "Se oversigt over automatisering"
+   },
+   "recipeWpAdminUrlInfoText": {
+      "message": "Indtast webadressen til din butiksfacade eller WordPress-administrator. Vi finder administratorpanelet automatisk."
+   },
+   "recipeWpAdminUrlInputLabel": {
+      "message": "Indtast webadressen til din WooCommerce-forretning"
+   },
+   "recipeWpAdminUrlInvalidError": {
+      "message": "Indtast en gyldig webadresse, og prøv igen."
+   },
+   "recipeWpAdminUrlNotWordPressError": {
+      "message": "Vi kunne ikke verificere et WordPress-website på denne webadresse. Kontrollér adressen, og prøv igen."
+   },
+   "recipeWpAdminUrlPlaceholder": {
+      "message": "https://yoursite.com"
+   },
+   "recipeYourActionIsRequired": {
+      "message": "Din handling er påkrævet"
+   },
+   "remove": {
+      "message": "Fjern"
+   },
+   "remove_asset_button_label": {
+      "message": "Fjern dette aktiv"
+   },
+   "remove_asset_button_required_label": {
+      "message": "Dette aktiv er obligatorisk og kan ikke fjernes"
+   },
+   "reportAiGenerated": {
+      "message": "AI-genereret"
+   },
+   "reportAutomationCountPlural": {
+      "message": "$1 automatiseringer"
+   },
+   "reportAutomationCountSingular": {
+      "message": "$1 automatisering"
+   },
+   "reportAutomationPanelDescription": {
+      "message": "Gennemgå status, tidslinje og handlinger, der er foretaget under denne automatisering."
+   },
+   "reportAutomationSummaryDescription": {
+      "message": "En detaljeret udspecificering af din automatiseringsoplevelse. Af hensyn til beskyttelsen af dine personoplysninger lagres dette ikke på vores platform."
+   },
+   "reportAutomationSummaryTitle": {
+      "message": "Oversigt over automatisering"
+   },
+   "reportCapturedDuringEmSelection": {
+      "message": "Valg i Hændelsesadministrator"
+   },
+   "reportCapturedDuringGaSetup": {
+      "message": "Opsætning af Google Analytics"
+   },
+   "reportCapturedDuringGtmSetup": {
+      "message": "GTM-opsætning"
+   },
+   "reportCapturedDuringSfWebhook": {
+      "message": "Integration af Salesforce-webhook"
+   },
+   "reportCapturedIdsCreatedDuringSession": {
+      "message": "Oprettet under din session"
+   },
+   "reportCapturedIdsDescription": {
+      "message": "Der blev tilgået følgende id'er under din automatisering."
+   },
+   "reportCapturedIdsEmpty": {
+      "message": "Der blev ikke tilgået nogen id'er under denne automatisering."
+   },
+   "reportCapturedIdsExisting": {
+      "message": "Eksisterende"
+   },
+   "reportCapturedIdsHeading": {
+      "message": "Id'er, der er blevet tilgået"
+   },
+   "reportClickToCopy": {
+      "message": "Klik for at kopiere"
+   },
+   "reportCopied": {
+      "message": "Kopieret"
+   },
+   "reportCopyAll": {
+      "message": "Kopiér alle"
+   },
+   "reportDiagnosticImagesOmitted": {
+      "message": "Visse diagnostiske billeder og rapportoplysninger er blevet udeladt for at holde denne gemte rapport inden for lagergrænserne."
+   },
+   "reportDomainEventsManager": {
+      "message": "Hændelsesadministrator"
+   },
+   "reportDomainGoogleAnalytics": {
+      "message": "Google Analytics"
+   },
+   "reportDomainGoogleTagManager": {
+      "message": "Google Tag Manager"
+   },
+   "reportDomainSalesforce": {
+      "message": "Salesforce"
+   },
+   "reportDomainStape": {
+      "message": "Stape"
+   },
+   "reportExportPdf": {
+      "message": "Eksportér oversigt som .pdf"
+   },
+   "reportExportPdfNote": {
+      "message": "Eksport kan tage op til 45 sek."
+   },
+   "reportFlowAutomationName": {
+      "message": "Automatiseringsproces"
+   },
+   "reportFlowIncompletePlural": {
+      "message": "Denne flowrapport er ufuldstændig, fordi $1 automatiseringsrapporter ikke kunne inkluderes."
+   },
+   "reportFlowIncompleteSingular": {
+      "message": "Denne flowrapport er ufuldstændig, fordi 1 automatiseringsrapport ikke kunne inkluderes."
+   },
+   "reportFlowSummaryDescription": {
+      "message": "Gennemgå statusser, tidslinjer og handlinger på tværs af alle automatiseringer i dette flow."
+   },
+   "reportFlowSummaryHeading": {
+      "message": "Oversigt over flow"
+   },
+   "reportIdCountPlural": {
+      "message": "$1 id'er"
+   },
+   "reportIdCountSingular": {
+      "message": "$1 id"
+   },
+   "reportIdLabelAdAccountId": {
+      "message": "Annoncekonto-id"
+   },
+   "reportIdLabelBusinessId": {
+      "message": "Virksomheds-id"
+   },
+   "reportIdLabelCustom": {
+      "message": "Brugerdefineret id"
+   },
+   "reportIdLabelDatasetId": {
+      "message": "Datasæt-id"
+   },
+   "reportIdLabelGaMeasurementId": {
+      "message": "Målings-id for Google Analytics"
+   },
+   "reportIdLabelGtmAccountId": {
+      "message": "Navn på Google Tag Manager-konto"
+   },
+   "reportIdLabelGtmContainerId": {
+      "message": "Container-id for Google Tag Manager"
+   },
+   "reportIdLabelGtmServerContainerName": {
+      "message": "Servercontainer for Google Tag Manager"
+   },
+   "reportIdLabelGtmWebContainerName": {
+      "message": "Webcontainer for Google Tag Manager"
+   },
+   "reportIdLabelSgwDataPlaneUrl": {
+      "message": "Webadresse for Signals Gateway-dataplan"
+   },
+   "reportIdLabelSgwPixelId": {
+      "message": "Datasæt-id for Signals Gateway"
+   },
+   "reportIdLabelWebhookIntegrationId": {
+      "message": "Integrations-id for webhook"
+   },
+   "reportIdLabelWebhookUrl": {
+      "message": "Webadresse for webhook"
+   },
+   "reportInProgress": {
+      "message": "I gang"
+   },
+   "reportKeyScreenshotEndOfAutomation": {
+      "message": "Slut på automatisering"
+   },
+   "reportKeyScreenshotFinalState": {
+      "message": "Endelig automatiseringstilstand"
+   },
+   "reportLabelActionsTaken": {
+      "message": "Udførte handlinger"
+   },
+   "reportLabelAutomations": {
+      "message": "Automatiseringer"
+   },
+   "reportLabelDuration": {
+      "message": "Varighed"
+   },
+   "reportLabelStatus": {
+      "message": "Status"
+   },
+   "reportLabelTimeline": {
+      "message": "Tidslinje"
+   },
+   "reportMilestoneComplete": {
+      "message": "Fuldført"
+   },
+   "reportNavHowWeUseData": {
+      "message": "Sådan bruger vi dine data"
+   },
+   "reportNavIdsAccessed": {
+      "message": "Id'er, der er tilgået"
+   },
+   "reportNavPagesVisited": {
+      "message": "Besøgte sider og domæner"
+   },
+   "reportNavPrivacySecurity": {
+      "message": "Privatindstillinger og sikkerhed"
+   },
+   "reportNavSummary": {
+      "message": "Oversigt"
+   },
+   "reportOverviewCapiGatewayDescription": {
+      "message": "Denne automatisering har konfigureret gateway for API for konverteringer til sporing af hændelser på serversiden. Gatewayen sender hændelsesdata direkte fra din server til Meta, hvilket forbedrer datapålideligheden og matchkvaliteten."
+   },
+   "reportOverviewCapiGatewayTitle": {
+      "message": "Opsætning af gateway for API for konverteringer"
+   },
+   "reportOverviewDefaultDescription": {
+      "message": "Denne rapport opsummerer de handlinger, der er foretaget under automatiseringsprocessen."
+   },
+   "reportOverviewDefaultTitle": {
+      "message": "Automatisering fuldført"
+   },
+   "reportOverviewGtmServerDescription": {
+      "message": "Denne automatisering har konfigureret tagging på serversiden via Google Tag Manager. Tagging på serversiden forbedrer datakvalitet, sideeffektivitet og brugeres privatindstillinger ved at behandle tags på en server i stedet for i browseren."
+   },
+   "reportOverviewGtmServerTitle": {
+      "message": "Opsætning af Google Tag Manager på serversiden"
+   },
+   "reportOverviewGtmWebDescription": {
+      "message": "Denne automatisering opsætter en Google Tag Manager-webcontainer og konfigurerer den til dit website. Beholderen giver dig mulighed for at administrere marketingtags, analyse og sporingspixels uden at ændre koden på dit website."
+   },
+   "reportOverviewGtmWebTitle": {
+      "message": "Opsætning af webcontainer til Google Tag Manager"
+   },
+   "reportOverviewMetaPixelDescription": {
+      "message": "Denne automatisering har installeret og verificeret Meta-pixlen på dit website. Pixlen sporer besøgsaktivitet for at hjælpe dig med at måle annonceeffektivitet, opbygge målgrupper og optimere annoncelevering."
+   },
+   "reportOverviewMetaPixelTitle": {
+      "message": "Installation af Meta-pixel"
+   },
+   "reportOverviewSalesforceDescription": {
+      "message": "Denne automatisering har konfigureret Meta CRM-CAPI-webhooks i din Salesforce-forekomst. Webhook-integrationen sender CRM-hændelser fra Salesforce direkte til Meta, hvilket muliggør bedre annoncemålretning og måling gennem deling af hændelser på serversiden."
+   },
+   "reportOverviewSalesforceTitle": {
+      "message": "Opsætning af Salesforce CRM-CAPI Webhook"
+   },
+   "reportPagesDescription": {
+      "message": "Følgende sider er blevet besøgt under din automatiseringsoplevelse."
+   },
+   "reportPagesDescriptionShort": {
+      "message": "Følgende sider blev besøgt under din automatisering."
+   },
+   "reportPagesEmpty": {
+      "message": "Der blev ikke besøgt nogen sider under denne automatisering."
+   },
+   "reportPagesHeading": {
+      "message": "Besøgte sider og domæner"
+   },
+   "reportRecipeNameGaCreateAccount": {
+      "message": "Opret Google Analytics-konto"
+   },
+   "reportRecipeNameGtmCreateAccount": {
+      "message": "Opret GTM-konto"
+   },
+   "reportRecipeNameGtmProvisionServer": {
+      "message": "Klargør GTM-serverbeholder"
+   },
+   "reportRecipeNameInstallFacebookForWoocommerce": {
+      "message": "Installer Facebook for WooCommerce"
+   },
+   "reportRecipeNameSalesforceWebhook": {
+      "message": "Opsæt Salesforce CRM Webhook"
+   },
+   "reportRecipeNameSgwGtmSetup": {
+      "message": "Opsæt Signals Gateway med GTM"
+   },
+   "reportRecipeNameShopifyProductSync": {
+      "message": "Synkronisering af Shopify-produkter"
+   },
+   "reportRecipeNameUpdateFacebookForWoocommerce": {
+      "message": "Opdater Facebook til WooCommerce"
+   },
+   "reportStatusFailed": {
+      "message": "Mislykket"
+   },
+   "reportStatusSetupIncomplete": {
+      "message": "Opsætningen er ikke fuldført"
+   },
+   "reportStatusSuccess": {
+      "message": "Udført"
+   },
+   "reportSummaryDescription": {
+      "message": "Gennemgå statusser, tidslinjer og handlinger, der er foretaget under din automatiseringsoplevelse."
+   },
+   "reportSummaryFailureDescription": {
+      "message": "Automatiseringen blev ikke fuldført. Gennemgå tidslinjen og eventuelle ressourcer, der er oprettet før fejlen."
+   },
+   "reportSummaryHeading": {
+      "message": "Oversigt"
+   },
+   "reportTimelineStarted": {
+      "message": "Startede $1"
+   },
+   "reportTitleFailure": {
+      "message": "Automatisering mislykkedes: $1"
+   },
+   "reportTitleFlow": {
+      "message": "Oversigt over automatiseringsflow"
+   },
+   "reportTitleSuccess": {
+      "message": "Oversigt over automatisering: $1"
+   },
+   "required": {
+      "message": "Obligatorisk"
+   },
+   "requiredLabel": {
+      "message": "· Påkrævet"
+   },
+   "resolutionStepAddingMissingEventsTitle": {
+      "message": "Tilføjelse af manglende hændelser"
+   },
+   "resolutionStepClickToCopy": {
+      "message": "Klik for at kopiere"
+   },
+   "resolutionStepConfirmNewEvents": {
+      "message": "Bekræft nye hændelser"
+   },
+   "resolutionStepEnableAAMEventsTitle": {
+      "message": "Slå automatisk avanceret matchning til"
+   },
+   "resolutionStepEnableMAMEventsTitle": {
+      "message": "Opsæt manuel avanceret matchning"
+   },
+   "resolutionStepInvalidValueCurrencyTitle": {
+      "message": "Opdater værdi og valuta"
+   },
+   "resolutionStepLeaveTabOpen": {
+      "message": "Lad denne fane være åben"
+   },
+   "resolutionStepOpenEventSetupTool": {
+      "message": "Åbn værktøjet til opsætning af hændelser for dit website"
+   },
+   "resolutionStepOpenWebsiteCode": {
+      "message": "Åbn koden for dit website."
+   },
+   "resolutionStepSearchFbqInit": {
+      "message": "Søg efter **fbq('init'...)** for at finde de steder, hvor du bruger Meta-pixlen."
+   },
+   "resolutionStepSearchFbqTrackPurchase": {
+      "message": "Søg efter din pixels sporede købshændelse."
+   },
+   "resolutionStepUpdateCodeBlock": {
+      "message": "Opdater kodeblokken for at inkludere data om avanceret matchning nedenfor som det tredje parameter."
+   },
+   "resolutionStepUpdateCurrencyField": {
+      "message": "Opdater valutafeltet."
+   },
+   "resolutionStepUpdateValueField": {
+      "message": "Opdater værdifeltet."
+   },
+   "resolutionStepUserActionRequired": {
+      "message": "Brugerhandling påkrævet"
+   },
+   "resolutionStepValueFieldInformation": {
+      "message": "Oplysninger i værdifelt:"
+   },
+   "resolutionStepValueFieldRequirement1": {
+      "message": "Skal være en numerisk værdi, der er større end 0"
+   },
+   "resolutionStepValueFieldRequirement2": {
+      "message": "Kan indeholde decimaltegnet. F.eks. 9.99 eller 9."
+   },
+   "resolutionStepValueFieldRequirement3": {
+      "message": "Inkluder ikke nogen ekstra cifre, specialtegn eller symboler i valutaparameteren."
+   },
+   "resolutionStepsDefault": {
+      "message": "Løsningstrin"
+   },
+   "restoreEventAction": {
+      "message": "Gendan"
+   },
+   "reviewSuggestionsEmpty": {
+      "message": "Ingen foreslåede hændelser lige nu."
+   },
+   "reviewSuggestionsIneligible": {
+      "message": "Foreslåede hændelser er ikke tilgængelige for denne pixel endnu."
+   },
+   "reviewSuggestionsLoading": {
+      "message": "Indlæser foreslåede hændelser ..."
+   },
+   "ruleOperator_eq": {
+      "message": "er lig med"
+   },
+   "ruleOperator_gt": {
+      "message": "er større end"
+   },
+   "ruleOperator_gte": {
+      "message": "er større end eller lig med"
+   },
+   "ruleOperator_i_contains": {
+      "message": "indeholder"
+   },
+   "ruleOperator_i_greater_than_or_equal": {
+      "message": "er større end eller lig med"
+   },
+   "ruleOperator_i_is_any": {
+      "message": "er en af"
+   },
+   "ruleOperator_i_less_than_or_equal": {
+      "message": "er mindre end eller lig med"
+   },
+   "ruleOperator_i_not_contains": {
+      "message": "indeholder ikke"
+   },
+   "ruleOperator_lt": {
+      "message": "er mindre end"
+   },
+   "ruleOperator_lte": {
+      "message": "er mindre end eller lig med"
+   },
+   "ruleOperator_neq": {
+      "message": "er ikke lig med"
+   },
+   "ruleOperator_or": {
+      "message": "eller"
+   },
+   "ruleOperator_regex_match": {
+      "message": "match"
+   },
+   "screenshotGalleryDisclaimer": {
+      "message": "Screenshots gemmes kun på din enhed og slettes, når din session afsluttes."
+   },
+   "screenshotGalleryTimeDaysAgo": {
+      "message": "for $1 dag siden"
+   },
+   "screenshotGalleryTimeHoursAgo": {
+      "message": "for $1 time siden"
+   },
+   "screenshotGalleryTimeJustNow": {
+      "message": "lige nu"
+   },
+   "screenshotGalleryTimeMinutesAgo": {
+      "message": "$1 min. siden"
+   },
+   "selector_load_more": {
+      "message": "Indlæs flere ..."
+   },
+   "selector_no_options_available": {
+      "message": "Ingen valgmuligheder er tilgængelige"
+   },
+   "selector_no_results_found": {
+      "message": "Der blev ikke fundet nogen resultater"
+   },
+   "selector_select_placeholder": {
+      "message": "-- Vælg --"
+   },
+   "server_container_creation_title": {
+      "message": "Serverbeholder"
+   },
+   "server_container_name_label": {
+      "message": "Beholdernavn"
+   },
+   "server_container_tagging_url_label": {
+      "message": "Webadresse for taggingserver"
+   },
+   "settingsDescription": {
+      "message": "Du kan nemt administrere din Meta Pixel-konfiguration og optimere, hvordan den fungerer for dig."
+   },
+   "settingsErrorOccurred": {
+      "message": "Der opstod en fejl"
+   },
+   "settingsGeneralDescription": {
+      "message": "Tilpas, hvordan Meta Ads Data Advisor fungerer for dig."
+   },
+   "settingsGeneralDescriptionRenameString": {
+      "message": "Tilpas, hvordan Meta Ads Data Advisor fungerer for dig."
+   },
+   "settingsOverlayNotificationsDescription": {
+      "message": "Vis kontekstuelle overlejringsnotifikationer på sider med dine pixels"
+   },
+   "settingsOverlayNotificationsTitle": {
+      "message": "Overlejringsnotifikationer"
+   },
+   "settingsTitle": {
+      "message": "Indstillinger"
+   },
+   "settingsWaitSpeedFast": {
+      "message": "Hurtig"
+   },
+   "settingsWaitSpeedFastDescription": {
+      "message": "Mindre end 1 sekund"
+   },
+   "settingsWaitSpeedMedium": {
+      "message": "Middel"
+   },
+   "settingsWaitSpeedMediumDescription": {
+      "message": "2-3 sekunder"
+   },
+   "settingsWaitSpeedSlow": {
+      "message": "Langsom"
+   },
+   "settingsWaitSpeedSlowDescription": {
+      "message": "Mere end 5 sekunder"
+   },
+   "settingsWaitTimeBetweenActionsTitle": {
+      "message": "Ventetid mellem handlinger"
+   },
+   "setupAddingAllEventsLabel": {
+      "message": "Tilføjer alle hændelser"
+   },
+   "setupAddingPixelEventsCardTitle": {
+      "message": "Tilføjer pixelhændelser"
+   },
+   "setupComplete": {
+      "message": "Opsætning fuldført"
+   },
+   "setupDetailsHeader": {
+      "message": "Opsætningsoplysninger"
+   },
+   "setupDetailsInfoTooltip": {
+      "message": "Når automatiseringen starter, fuldføres følgende trin automatisk for dig."
+   },
+   "setupHowItWorksDescription": {
+      "message": "Meta AI scanner dit website, identificerer vigtige konverteringshændelser som f.eks. køb, tilføjelser i indkøbsvogn eller leads og tilføjer dem automatisk som pixelhændelser. Der kræves ingen kodning."
+   },
+   "setupHowItWorksLabel": {
+      "message": "Sådan virker det"
+   },
+   "setupPixelEventsAddedHeader": {
+      "message": "Pixelhændelser tilføjet"
+   },
+   "setupPixelEventsAddedSubtitle": {
+      "message": "Nu kan du læne dig tilbage og nyde boostet i din kampagneeffektivitet."
+   },
+   "setupPixelEventsHeader": {
+      "message": "Opsæt pixelhændelser"
+   },
+   "setupReturnToPreviousPage": {
+      "message": "Tilbage til forrige side"
+   },
+   "setup_failed": {
+      "message": "Opsætning mislykkedes"
+   },
+   "setup_requirements": {
+      "message": "Opsætningskrav"
+   },
+   "shopifyCrossingHeading": {
+      "message": "Vælg din Shopify-forretning for at fortsætte"
+   },
+   "shopifyLoginManualContinuePrompt": {
+      "message": "Log på Shopify. Jeg kan ikke indtaste dine loginoplysninger til Shopify for dig. Når du er færdig, skal du klikke på Fortsæt her."
+   },
+   "shopifyPreflightAdAccountLabel": {
+      "message": "Annoncekonto"
+   },
+   "shopifyPreflightAlreadyRunning": {
+      "message": "Der kører allerede en Shopify-opsætning i et andet vindue. Afslut eller annuller den, før du starter en anden."
+   },
+   "shopifyPreflightBusinessLabel": {
+      "message": "Virksomhed"
+   },
+   "shopifyPreflightCatalogLabel": {
+      "message": "Katalog"
+   },
+   "shopifyPreflightConfirmHeading": {
+      "message": "Bekræft din opsætning"
+   },
+   "shopifyPreflightConfirmSubheading": {
+      "message": "Gennemgå aktiverne og Shopify-forretningen for denne opsætning."
+   },
+   "shopifyPreflightContinueNoLaunch": {
+      "message": "Vi kunne ikke genoptage din Shopify-opsætning. Luk dette panel, og start igen fra Hændelsesadministrator."
+   },
+   "shopifyPreflightDatasetLabel": {
+      "message": "Datasæt"
+   },
+   "shopifyPreflightDatasetUnknown": {
+      "message": "Vi hjælper dig med at vælge dette under opsætningen."
+   },
+   "shopifyPreflightDeeplinkUnavailable": {
+      "message": "Vi kunne ikke åbne Shopify for at fortsætte opsætningen. Prøv igen."
+   },
+   "shopifyPreflightPartialChoices": {
+      "message": "Vi kunne ikke indlæse alle dine Meta-aktiver, så nogle af valgene bliver ikke vist. Du kan fortsætte – så sætter vi resten op under opsætningsfasen."
+   },
+   "shopifyPreflightReopen": {
+      "message": "Genåbn Shopify"
+   },
+   "shopifyPreflightSelectStoreRequired": {
+      "message": "Vælg en Shopify-forretning, før du fortsætter."
+   },
+   "shopifyPreflightStatusConnected": {
+      "message": "Forbundet"
+   },
+   "shopifyPreflightStatusCurrent": {
+      "message": "Aktuelt"
+   },
+   "shopifyPreflightStatusInstalled": {
+      "message": "Installeret"
+   },
+   "shopifyPreflightStoreLabel": {
+      "message": "Shopify-forretning"
+   },
+   "shopifyPreflightTabClosed": {
+      "message": "Fanen med Shopify blev lukket. Åbn den igen for at fortsætte. Dine valg forbliver gemte."
+   },
+   "shopifyPreflightTermsBusinessToolsLinkLabel": {
+      "message": "Vilkår for virksomhedsværktøjer"
+   },
+   "shopifyPreflightTermsConsentLabel": {
+      "message": "Jeg accepterer Metas vilkår for produktkataloger og virksomhedsværktøjer"
+   },
+   "shopifyPreflightTermsProductCatalogLinkLabel": {
+      "message": "vilkårene for produktkataloger"
+   },
+   "shopifyPreflightUnavailable": {
+      "message": "Vi kunne ikke indlæse opsætningsvalgene. Annuller denne opsætning, og prøv igen."
+   },
+   "shopifyProductSyncIntroStep1SubA": {
+      "message": "Åbn Shopify-administratorernes loginside"
+   },
+   "shopifyProductSyncIntroStep1SubB": {
+      "message": "Log på Shopify-administratoren for din forretning"
+   },
+   "shopifyProductSyncIntroStep1Title": {
+      "message": "Log på Shopify-administrator"
+   },
+   "shopifyProductSyncIntroStep2SubA": {
+      "message": "Klik på **Produkter**"
+   },
+   "shopifyProductSyncIntroStep2SubB": {
+      "message": "Klik på fanen **Alle**"
+   },
+   "shopifyProductSyncIntroStep2SubC": {
+      "message": "Vælg alle produkter"
+   },
+   "shopifyProductSyncIntroStep2Title": {
+      "message": "Identificer produkter"
+   },
+   "shopifyProductSyncIntroStep3SubA": {
+      "message": "Klik på **Flere muligheder**"
+   },
+   "shopifyProductSyncIntroStep3SubB": {
+      "message": "Klik på **Inkluder i salgskanaler**"
+   },
+   "shopifyProductSyncIntroStep3SubC": {
+      "message": "Vælg **Facebook og Instagram**"
+   },
+   "shopifyProductSyncIntroStep3SubD": {
+      "message": "Klik på **Inkluder produkter**"
+   },
+   "shopifyProductSyncIntroStep3Title": {
+      "message": "Inkluder produkter"
+   },
+   "showAllEvents": {
+      "message": "Vis alle hændelser"
+   },
+   "showAllPixels": {
+      "message": "Vis alle pixels"
+   },
+   "showAllWarnings": {
+      "message": "Vis alle advarsler"
+   },
+   "showLess": {
+      "message": "Vis færre"
+   },
+   "showLessEvents": {
+      "message": "Vis færre hændelser"
+   },
+   "showMore": {
+      "message": "Vis flere"
+   },
+   "stepResumeTooltip": {
+      "message": "Sørg for, at du har fuldført ovenstående handling manuelt, før du fortsætter."
+   },
+   "storeReviewPromptDismiss": {
+      "message": "Afvis anmodning om gennemgang"
+   },
+   "storeReviewPromptLink": {
+      "message": "Skriv en anmeldelse"
+   },
+   "storeReviewPromptText": {
+      "message": "Er Meta Ads Data Advisor nyttig?"
+   },
+   "suggestionButtonTextLabel": {
+      "message": "Knapteksten er \"$1\""
+   },
+   "suggestionExampleUrlsLabel": {
+      "message": "Eksempel på webadresser: $1"
+   },
+   "switcherCatalogSingular": {
+      "message": "1 USD katalog"
+   },
+   "switcherCatalogsPlural": {
+      "message": "1 USD kataloger"
+   },
+   "switcherPixelsPlural": {
+      "message": "1 USD pixels"
+   },
+   "switcherPixelsSingular": {
+      "message": "1 USD pixel"
+   },
+   "testEventsHeader": {
+      "message": "Testhændelser"
+   },
+   "topActionsSectionHeader": {
+      "message": "Dine mest relevante handlinger"
+   },
+   "topActionsSectionSubHeader": {
+      "message": "Baseret på din opsætning"
+   },
+   "topActionsSectionSubHeaderForBusinessPrefix": {
+      "message": "Baseret på din opsætning for"
+   },
+   "triggerEventDetection": {
+      "message": "Registrer foreslåede hændelser"
+   },
+   "useMetaEventSetupToolForWeb": {
+      "message": "Brug Metas værktøj til opsætning af hændelser til internettet"
+   },
+   "verificationFailedCancelButton": {
+      "message": "Annuller automatisering"
+   },
+   "verificationFailedMessage": {
+      "message": "Vi kunne ikke registrere status for denne handling. Hvis denne fejl fortsætter, kan du annullere automatiseringen og fortsætte med manuel opsætning."
+   },
+   "verificationFailedTitle": {
+      "message": "Prøv igen"
+   },
+   "verificationFailedTryAgainButton": {
+      "message": "Prøv igen"
+   },
+   "verificationInProgressMessage": {
+      "message": "Kontrollerer, om handlingen er fuldført"
+   },
+   "warningsHeader": {
+      "message": "Advarsler"
+   },
+   "webEventsProcessedBody": {
+      "message": "$1 hændelser fundet. Bekræft på indstillingssiden."
+   },
+   "webEventsProcessedHeader": {
+      "message": "Webhændelser er behandlet"
+   },
+   "webEventsReviewCta": {
+      "message": "Gennemgå hændelser"
+   },
+   "web_container_creation_title": {
+      "message": "Webbeholder"
+   },
+   "web_container_name_label": {
+      "message": "Beholdernavn"
+   },
+   "what_we_will_create_title": {
+      "message": "Dette opretter vi for dig"
+   },
+   "wixIntroStep1SubA": {
+      "message": "Åbn Wix-loginsiden på **users.wix.com**"
+   },
+   "wixIntroStep1SubB": {
+      "message": "Log på Wix-kontoen for dit website"
+   },
+   "wixIntroStep1Title": {
+      "message": "Log på Wix"
+   },
+   "wixIntroStep2SubA": {
+      "message": "Gå til **Indstillinger** og derefter **Marketingintegrationer**"
+   },
+   "wixIntroStep2SubB": {
+      "message": "Ud for **Meta-pixel og CAPI** skal du klikke på **Tilknyt**"
+   },
+   "wixIntroStep2SubC": {
+      "message": "Vælg din virksomhedsportefølje, Facebook-side og dit datasæt, og klik derefter på **Færdig**"
+   },
+   "wixIntroStep2Title": {
+      "message": "Tilknyt Meta-pixel"
+   },
+   "wixPreflightAlreadyRunning": {
+      "message": "Der kører allerede en opsætning i et andet vindue. Afslut eller annuller den, før du starter en anden."
+   },
+   "wixPreflightBusinessLabel": {
+      "message": "Virksomhed"
+   },
+   "wixPreflightConfirmHeading": {
+      "message": "Bekræft din opsætning"
+   },
+   "wixPreflightContinueNoLaunch": {
+      "message": "Denne opsætning er ikke længere aktiv. Start igen."
+   },
+   "wixPreflightDatasetLabel": {
+      "message": "Datasæt"
+   },
+   "wixPreflightPartialChoices": {
+      "message": "Vi kunne ikke indlæse alle dine Meta-aktiver, så nogle af valgene bliver ikke vist. Du kan fortsætte, og så opsætter vi resten senere."
+   },
+   "wixPreflightStartCta": {
+      "message": "Start opsætning af Wix"
+   },
+   "wixPreflightUnavailable": {
+      "message": "Vi kunne ikke indlæse opsætningsvalgene. Annuller denne opsætning, og prøv igen."
+   },
+   "wooCommerceIntroSetUpForMeButton": {
+      "message": "Opsæt for mig"
+   },
+   "wooCommerceIntroStep1SubA": {
+      "message": "Åbn dit WordPress-administratorpanel"
+   },
+   "wooCommerceIntroStep1SubB": {
+      "message": "Log på din WordPress-konto"
+   },
+   "wooCommerceIntroStep1Title": {
+      "message": "Log på WordPress"
+   },
+   "wooCommerceIntroStep2SubA": {
+      "message": "Gå til panelet i venstre side, og vælg **Plugins** og derefter **Tilføj plugins**"
+   },
+   "wooCommerceIntroStep2SubB": {
+      "message": "Klik på **Tilføj plugin**"
+   },
+   "wooCommerceIntroStep2SubC": {
+      "message": "Gå til søgefeltet øverst på siden"
+   },
+   "wooCommerceIntroStep2SubD": {
+      "message": "Søg efter Meta for WooCommerce-plugin"
+   },
+   "wooCommerceIntroStep2SubE": {
+      "message": "Rul ned til Meta for WooCommerce-pluginet, og klik på **Installer nu**"
+   },
+   "wooCommerceIntroStep2Title": {
+      "message": "Installer plugin"
+   },
+   "wooCommerceIntroStep3SubA": {
+      "message": "Når Meta for WooCommerce er installeret, skal du klikke på **Aktivér**"
+   },
+   "wooCommerceIntroStep3SubB": {
+      "message": "Gå til siden **Plugins** i panelet til venstre"
+   },
+   "wooCommerceIntroStep3SubC": {
+      "message": "Rul ned til Meta for WooCommerce-pluginet, og klik på **Konfigurer**"
+   },
+   "wooCommerceIntroStep3SubD": {
+      "message": "På konfigurationsskærmen skal du klikke på **Kom i gang**"
+   },
+   "wooCommerceIntroStep3Title": {
+      "message": "Aktivér plugin"
+   },
+   "wooCommercePreflightAdAccountLabel": {
+      "message": "Annoncekonto"
+   },
+   "wooCommercePreflightAdminUnreachable": {
+      "message": "Vi har fundet dit WordPress-website, men kunne ikke åbne dets administratorside. Hvis din forretning bruger en brugerdefineret loginside, skal du indtaste dens adresse, f.eks. yourstore.com/my-login."
+   },
+   "wooCommercePreflightAlreadyRunning": {
+      "message": "Der kører allerede en opsætning i et andet vindue. Afslut eller annuller den, før du starter en anden."
+   },
+   "wooCommercePreflightBusinessLabel": {
+      "message": "Virksomhed"
+   },
+   "wooCommercePreflightCatalogLabel": {
+      "message": "Katalog"
+   },
+   "wooCommercePreflightConfirmHeading": {
+      "message": "Bekræft din opsætning"
+   },
+   "wooCommercePreflightContinueNoLaunch": {
+      "message": "Denne opsætning er ikke længere aktiv. Start igen."
+   },
+   "wooCommercePreflightDatasetLabel": {
+      "message": "Datasæt"
+   },
+   "wooCommercePreflightInvalidStoreUrl": {
+      "message": "Vi kunne ikke finde et WordPress-site på denne webadresse. Kontrollér din forretnings webadresse, og prøv igen."
+   },
+   "wooCommercePreflightPartialChoices": {
+      "message": "Vi kunne ikke indlæse alle dine Meta-aktiver, så nogle af valgene bliver ikke vist. Du kan fortsætte, og så opsætter vi resten senere."
+   },
+   "wooCommercePreflightStartCta": {
+      "message": "Start opsætning af WooCommerce"
+   },
+   "wooCommercePreflightUnavailable": {
+      "message": "Vi kunne ikke indlæse opsætningsvalgene. Annuller denne opsætning, og prøv igen."
+   },
+   "wooCommerceUpdateIntroStep2SubA": {
+      "message": "Åbn siden Tilføj plugins"
+   },
+   "wooCommerceUpdateIntroStep2SubB": {
+      "message": "Rul til Meta for WooCommerce-plugin"
+   },
+   "wooCommerceUpdateIntroStep2SubC": {
+      "message": "Klik på **Opdater nu**"
+   },
+   "wooCommerceUpdateIntroStep2Title": {
+      "message": "Opdater plugin"
+   }
+}

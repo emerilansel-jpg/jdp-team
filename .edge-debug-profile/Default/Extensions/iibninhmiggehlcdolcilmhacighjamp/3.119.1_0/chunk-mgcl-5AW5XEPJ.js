@@ -1,0 +1,1 @@
+import{da as e}from"./chunk-mgcl-T7QKCVM3.js";function l(o){e({panel:{modals:{[o]:null}}})}function n(o,t){e({panel:{modals:{[o]:t??!0}}})}function s(){e({panel:{modals:null}})}export{l as a,n as b,s as c};
