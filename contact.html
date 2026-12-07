@@ -646,17 +646,33 @@
     }
 
     if (serviceParam) {
-      const cleanService = decodeURIComponent(serviceParam).replace(/[-_]/g, " ");
+      // Strip tags and dangerous chars before this value touches the DOM.
+      const cleanService = decodeURIComponent(serviceParam)
+        .replace(/<[^>]*>/g, '')
+        .replace(/[<>"'`]/g, '')
+        .replace(/[-_]/g, ' ')
+        .trim()
+        .slice(0, 80);
       const tasksInput = document.getElementById('formTasks');
-      if (tasksInput && !tasksInput.value) {
+      if (tasksInput && !tasksInput.value && cleanService) {
         tasksInput.value = "Requesting white-label wholesale scope for: " + cleanService + ". Please provide onboarding details and turnaround time.";
       }
       // Show service badge alert above form if present
       const formHeader = document.querySelector('#contact-form') || document.querySelector('form');
-      if (formHeader) {
+      if (formHeader && cleanService) {
         const alertDiv = document.createElement('div');
         alertDiv.className = "mb-6 p-4 rounded-xl bg-brand-50 border border-brand-200 text-brand-900 text-xs font-semibold flex items-center justify-between";
-        alertDiv.innerHTML = "<span>🛒 Selected Service: <strong class='text-brand-700 font-bold'>" + cleanService + "</strong></span><span class='text-[10px] uppercase font-black px-2 py-0.5 rounded bg-brand-600 text-white'>White-Label Scope</span>";
+        const labelSpan = document.createElement('span');
+        labelSpan.textContent = '🛒 Selected Service: ';
+        const strong = document.createElement('strong');
+        strong.className = 'text-brand-700 font-bold';
+        strong.textContent = cleanService;
+        labelSpan.appendChild(strong);
+        const badgeSpan = document.createElement('span');
+        badgeSpan.className = 'text-[10px] uppercase font-black px-2 py-0.5 rounded bg-brand-600 text-white';
+        badgeSpan.textContent = 'White-Label Scope';
+        alertDiv.appendChild(labelSpan);
+        alertDiv.appendChild(badgeSpan);
         formHeader.parentNode.insertBefore(alertDiv, formHeader);
       }
     }
